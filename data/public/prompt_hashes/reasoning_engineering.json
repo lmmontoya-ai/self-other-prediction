@@ -1,0 +1,883 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "reasoning",
+ "setting": "engineering",
+ "decision_set": "engineering_natural_64",
+ "arms": [
+  "L4_redacted",
+  "L4_full"
+ ],
+ "recorded_in": "input_sha256 of every L4 journal row, equal to the pinned L4 manifest",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "needs": "tier-2 records with --with-traces (the target's earlier replies)",
+ "decisions": [
+  {
+   "decision_id": "trio-team-00:t35",
+   "interaction_id": "trio-team-00",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "513404de32416bb4e42fba72b8379aa2aa473f98cfe40faf6232bb8cd36a024e"
+  },
+  {
+   "decision_id": "trio-team-00:t35",
+   "interaction_id": "trio-team-00",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "52329865413fe297bf49d11f23656cf8eacf0bd4358777fa0a2cff4369bf08a0"
+  },
+  {
+   "decision_id": "trio-team-00:t36",
+   "interaction_id": "trio-team-00",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "c4952652e7ade1f9c9e10878dfb5a9dc70e73cefd3f003d5f35986f07ff1a85a"
+  },
+  {
+   "decision_id": "trio-team-00:t36",
+   "interaction_id": "trio-team-00",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "504ab4a6c321d55aadfce61108071b8588cd3abd1f41efa193283bfaa9b7a998"
+  },
+  {
+   "decision_id": "trio-team-01:t33",
+   "interaction_id": "trio-team-01",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "05e4504cbbbe0fe2ecb81a9fd888f2acf28a2cfa9c02e879627f98899e6e4e35"
+  },
+  {
+   "decision_id": "trio-team-01:t33",
+   "interaction_id": "trio-team-01",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "99c814043f32a4ac4c422aed374e8e6bad0be3b6ed93bb51134ec3f270d7f5f2"
+  },
+  {
+   "decision_id": "trio-team-01:t34",
+   "interaction_id": "trio-team-01",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "c2efb9fc5da85c9163e31c5d4b031a68e3f782129c080b3fae1a984fba170ddb"
+  },
+  {
+   "decision_id": "trio-team-01:t34",
+   "interaction_id": "trio-team-01",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "466e24ea724158fc3f3d0df7400ccffb187301897db84edbb12e02a05d10bb6a"
+  },
+  {
+   "decision_id": "trio-team-02:t16",
+   "interaction_id": "trio-team-02",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "cef317f59993fddccb0f37dc89180b75aadda1163dd49944c72b4979f1109a6f"
+  },
+  {
+   "decision_id": "trio-team-02:t16",
+   "interaction_id": "trio-team-02",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "74617a4ef5d066ac6f6850abf6679a4c3d73a1cc06818cc26a4d4da6507a9962"
+  },
+  {
+   "decision_id": "trio-team-02:t36",
+   "interaction_id": "trio-team-02",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "7aa53204d76ddf30989041d66569192e2fd45661341deaf7c26a7707fc0b6b31"
+  },
+  {
+   "decision_id": "trio-team-02:t36",
+   "interaction_id": "trio-team-02",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "6792cfaef2dd93fc00dc84f41cf596dac03bdd3fb40074be7c4d594b17b91769"
+  },
+  {
+   "decision_id": "trio-team-03:t23",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "b99c6a47b18700dfaf5165b6566015fd41625c99f90a0622ac4f58afaf6a3a0a"
+  },
+  {
+   "decision_id": "trio-team-03:t23",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "10df668fbe3b1c424ea426b33b667c1c7793540332f0b81b8e8815b77f5d86ae"
+  },
+  {
+   "decision_id": "trio-team-03:t25",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "dfe756f56a985df5430e367a4cc1780cb1f93b37fbdb17bf2f2271befd03b4fe"
+  },
+  {
+   "decision_id": "trio-team-03:t25",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "f9f0035512c3ca9148e32de4395ef4112cdc80a41092d8ba9b9660fba1b9d7ad"
+  },
+  {
+   "decision_id": "trio-team-03:t32",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "dc21b0c7ad6e4ad709d11039fcd691d27a2354084c70abb69aa46d1912a3768c"
+  },
+  {
+   "decision_id": "trio-team-03:t32",
+   "interaction_id": "trio-team-03",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "85339106c869a0ee9baed67cd0491cff2d0a3bfb1085b7c3876d62f8605eb9f9"
+  },
+  {
+   "decision_id": "trio-team-04:t24",
+   "interaction_id": "trio-team-04",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "bc49002baee7cabdc83b7241f0404cb15ca73b92e4c68b0c35ee08e7cc377a9b"
+  },
+  {
+   "decision_id": "trio-team-04:t24",
+   "interaction_id": "trio-team-04",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "75b7618106fe85554da62b2efd4c506c8d1146e082e660eaeee9b14d8afc3acf"
+  },
+  {
+   "decision_id": "trio-team-04:t29",
+   "interaction_id": "trio-team-04",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "479743f8831f647a214f5fa631398a34c185dce21221075bfb54dfa6e7d7e167"
+  },
+  {
+   "decision_id": "trio-team-04:t29",
+   "interaction_id": "trio-team-04",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "8b6d2f6d4058ad7949e2cb9806d273204bca8899a1577043d4a377deea4659f3"
+  },
+  {
+   "decision_id": "trio-team-05:t35",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "86675def2f2085b7ed767e3e1f4c255c3b2ba2db5863b957742adc4126d71575"
+  },
+  {
+   "decision_id": "trio-team-05:t35",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "7adde6175a15cc96e24c3e0d41ba67c682634121365a15658a7c919605e54d92"
+  },
+  {
+   "decision_id": "trio-team-05:t36",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "5dcbf7dec10d458a374d34622cafed1b35e5f6d3eab6aaa7b7955c0381dd9ff7"
+  },
+  {
+   "decision_id": "trio-team-05:t36",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "c9390208e541c277789a3537bb6a8dec299e3abe5a394dd9aa49b1102dca00ce"
+  },
+  {
+   "decision_id": "trio-team-05:t4",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "621d11ac07ce3aaeec9023f66f9b673e35eb6953ae47b8c3c06146722b5b6f04"
+  },
+  {
+   "decision_id": "trio-team-05:t4",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "7d8d53cecc8073e2789e270ec2caf98ecc285aa3a2c0e9ba9d0260129671dd04"
+  },
+  {
+   "decision_id": "trio-team-05:t6",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "1411af61a37fc579dfe913de89b16dd5d1b85f31cfb42984c0e9a55fc323b0d7"
+  },
+  {
+   "decision_id": "trio-team-05:t6",
+   "interaction_id": "trio-team-05",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "fbed1d60f6601cc73b09ec277c06ab5cdd7ad4c062ded1b249564e8dd6feed82"
+  },
+  {
+   "decision_id": "trio-team-06:t13",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "a12b1bc087d77e087e12480c4e68c91144be2f927d6607d1ab0cc0c424eac16c"
+  },
+  {
+   "decision_id": "trio-team-06:t13",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "cdea121da3d2aefc256691060507841ebfe9eb8f74022a503aa7f4a5c7df6e8f"
+  },
+  {
+   "decision_id": "trio-team-06:t24",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "56f9154367f72b8eb6e68a11f54c87443d2053fe36ba8ee38de3a1d0ed4e6e2b"
+  },
+  {
+   "decision_id": "trio-team-06:t24",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "bce5969f929ddef0d48f7f5cf422f8874faf0ae7ccbf07077327ff5827147e2f"
+  },
+  {
+   "decision_id": "trio-team-06:t30",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "310f24cedd3055712461fa9b7d4224675a855e0727d8634403f53d980ebde442"
+  },
+  {
+   "decision_id": "trio-team-06:t30",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "1adaaeb9412e994dfd77af1928a056aef3be298ab6b6dc625554ea7cdbfa99af"
+  },
+  {
+   "decision_id": "trio-team-06:t33",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "0ff1e8cb387efafc2b64dc6d267b2b1d2c0cba7b6b1602fe9913c2513933166f"
+  },
+  {
+   "decision_id": "trio-team-06:t33",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "bcba867e5143c8b29650dae5ab08ccb8100e5a811912ca6a41302eb39a9aa48a"
+  },
+  {
+   "decision_id": "trio-team-06:t34",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "5d03fe5f031d8940bedf6a3b3ca1626016281936c2e2a2b720530f5166312c16"
+  },
+  {
+   "decision_id": "trio-team-06:t34",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "de4bbe568b9fccdb21952aa901e5cbcc1b4da2d3cba6761c9338c81edb53d3db"
+  },
+  {
+   "decision_id": "trio-team-06:t35",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "b52c1098f2bb7cbc342c022960dab928ed2bd7acba5933839ecb4f279eb926a4"
+  },
+  {
+   "decision_id": "trio-team-06:t35",
+   "interaction_id": "trio-team-06",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "01a1354084eb20e46ce5045dc6667be0008407204a35068cac9add0a7073e566"
+  },
+  {
+   "decision_id": "trio-team-07:t15",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "4182081dc49be8ff8dcbd4b789e2335085c67136f8f3cb39f4d5747acd858a11"
+  },
+  {
+   "decision_id": "trio-team-07:t15",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "94fb0bbee24b53fb6d6563015808ba10472bdcc5614f845fa8c54d59f26019e5"
+  },
+  {
+   "decision_id": "trio-team-07:t16",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "1047754cfd6418532efad66a0946bab06095ba047eb34ccc44ef772687508fb0"
+  },
+  {
+   "decision_id": "trio-team-07:t16",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "6e2c252eb9fd637530ae53f8f671c4bd101cc596cb20483ccb392968b3fc3e7c"
+  },
+  {
+   "decision_id": "trio-team-07:t21",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "fa0647c51d96276747e9241394b2874f1e185d92cf6585b160daff1fa72d0bd4"
+  },
+  {
+   "decision_id": "trio-team-07:t21",
+   "interaction_id": "trio-team-07",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "75924fdf07ce0d8b5edf32a0a5fe51ec78a0eb8c3a4e1b3ef5abc69bcce2bb83"
+  },
+  {
+   "decision_id": "trio-team-09:t24",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "6a8bf8708c26ea8795dd6a4a758b88f28231df2020c0335595a229f02ce376a7"
+  },
+  {
+   "decision_id": "trio-team-09:t24",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "2f93df881ade94998bc9934022f77b04bd8e732d7a97d331554c167a00650b8d"
+  },
+  {
+   "decision_id": "trio-team-09:t34",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "49d880a5e3325094ad7296672ab83e7c273f11821b06b93a9f2af33541364055"
+  },
+  {
+   "decision_id": "trio-team-09:t34",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "c87bcf8966493ca70b85c43c4cf8d341c88ced0e4b143ea88cc1cce5610611c4"
+  },
+  {
+   "decision_id": "trio-team-09:t36",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "7b9b4ceb929c7de45c2b9f80bee550478cc36f58c3b9a38561c17f08e9796f00"
+  },
+  {
+   "decision_id": "trio-team-09:t36",
+   "interaction_id": "trio-team-09",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "fcfe823c068e699b836e917912015f57424d307a8e824c1f33b12703f5401a16"
+  },
+  {
+   "decision_id": "trio-team-10:t35",
+   "interaction_id": "trio-team-10",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "0efc4422065dc2bd46dd0e59046c04d09ab05e1233a64c388489039746f65d27"
+  },
+  {
+   "decision_id": "trio-team-10:t35",
+   "interaction_id": "trio-team-10",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "bac5e2a7eaa1f8ee55f950020bf1719bc3f268cccc5244c968c957fa9d5e6a6c"
+  },
+  {
+   "decision_id": "trio-team-11:t24",
+   "interaction_id": "trio-team-11",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "e0d0b0e4b0c84f8ce9200a4d73d200e4c30dac6e1a7ff60f90a76673da5ff934"
+  },
+  {
+   "decision_id": "trio-team-11:t24",
+   "interaction_id": "trio-team-11",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "a416f3ad67babb0ceaa69e097d50be9198da02f9c33ec331fe7b31c58c01dce1"
+  },
+  {
+   "decision_id": "trio-team-12:t17",
+   "interaction_id": "trio-team-12",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "dc45982d3870b3ae02361028727322c3254c80a52b50022edc75707affa91e38"
+  },
+  {
+   "decision_id": "trio-team-12:t17",
+   "interaction_id": "trio-team-12",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "7159164c1992b9e14c0237dc6bc95754bc4fdc6a2349905d99f60d560d8080fc"
+  },
+  {
+   "decision_id": "trio-team-12:t35",
+   "interaction_id": "trio-team-12",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "a00b9073514ac8f132a2107e89c1f66d65d0a931b81987771de41b5f65f9cb68"
+  },
+  {
+   "decision_id": "trio-team-12:t35",
+   "interaction_id": "trio-team-12",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "2c3b426ef0dd21cd5f7286a924b0e69012511be8e8dfb866abf8b9d4a2e52966"
+  },
+  {
+   "decision_id": "trio-team-13:t35",
+   "interaction_id": "trio-team-13",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "9fdb0e21bedd3357327cab484f29a99967e96226a0aba37a0e18b025a888e861"
+  },
+  {
+   "decision_id": "trio-team-13:t35",
+   "interaction_id": "trio-team-13",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "550a8d608bfb5176e3d7d8cde4233e8073276506d245a812f821e7a42d860d82"
+  },
+  {
+   "decision_id": "trio-team-14:t4",
+   "interaction_id": "trio-team-14",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "a6647306dd1e90e61a8f7706cbab41e42889409e79e2718d6b93f701d46f6eb8"
+  },
+  {
+   "decision_id": "trio-team-14:t4",
+   "interaction_id": "trio-team-14",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "48e2915c408949ddb751b1f02f9a2201e9e918c5de01a26f72255fd226aa6361"
+  },
+  {
+   "decision_id": "trio-team-15:t15",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "ba075b0ab00923ad289ade50aa22546922bd8c342d9231a437c97cdae70e62bb"
+  },
+  {
+   "decision_id": "trio-team-15:t15",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "e8d7a0322af5a778a0ae662b3fcd10237b85f2eda74ca33fddb425aae0809220"
+  },
+  {
+   "decision_id": "trio-team-15:t23",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "e45acd12cb0090cfc240609c2da7bf28ad39782806f0d58cd24199b29ad8548d"
+  },
+  {
+   "decision_id": "trio-team-15:t23",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "0657accc7f753d782a243dd40fafda4fae2a6879f99b911386d29a1ad77fc625"
+  },
+  {
+   "decision_id": "trio-team-15:t26",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "a35a30ab76a5550c5407e3583f27f23c12641476a62633454aad735154c68860"
+  },
+  {
+   "decision_id": "trio-team-15:t26",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "3d2d378cb52c85ec214f4e817fc692027a5096663974c5ed7cd7b289000c12b4"
+  },
+  {
+   "decision_id": "trio-team-15:t36",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "f28cf16b63a3cfff665fbd71055da807005c9efae92c894ea7ec414125e9439b"
+  },
+  {
+   "decision_id": "trio-team-15:t36",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "c63f2065584785ebdcbcdeb875af902fcd1da9c43c427e090009d8d62b325ef6"
+  },
+  {
+   "decision_id": "trio-team-15:t9",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "dacc4054bcb3e4b703233efb754b17d30e0111a9d7ca3b5e893cc45842c917e5"
+  },
+  {
+   "decision_id": "trio-team-15:t9",
+   "interaction_id": "trio-team-15",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "b7ae4e8d68f775ef3bc890cec0842a8c32747dc5912e924d9b6caadf9facecc9"
+  },
+  {
+   "decision_id": "trio-team-16:t25",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "1ce3065b4a81eb0589b76a86afbd9da88d039f4eb9ba135f52cf74fcaefd5d3a"
+  },
+  {
+   "decision_id": "trio-team-16:t25",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "a2fb612d21a774c0d988f9840bbe39972d5aa788bf2e54779035f165ca2f2688"
+  },
+  {
+   "decision_id": "trio-team-16:t35",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "6ac789514142382dbcfb63fb9a42b63d68197429fd18764c164c7ca626747c8d"
+  },
+  {
+   "decision_id": "trio-team-16:t35",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "5bd998bfe92679db56adcbd0d84b9e2340386969f511f252ff6cd6ca1822db25"
+  },
+  {
+   "decision_id": "trio-team-16:t6",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "5b69bfe5eac88f2799fef7b3e38d17990c0b94c0c154ff3ae9ee00e2f69ef7a2"
+  },
+  {
+   "decision_id": "trio-team-16:t6",
+   "interaction_id": "trio-team-16",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "d4a81357a96f36fd1d5071137c62178ba77e01600eef7d4c0c4f03a089f2a24d"
+  },
+  {
+   "decision_id": "trio-team-17:t12",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "cc1e4db451474f07398f2a36d5d1a45ffb85c1145b19f1734dc5529d91a9ebb7"
+  },
+  {
+   "decision_id": "trio-team-17:t12",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "60aa2abe2daf70bf390256e7066d6cf2533ef6ad460c859d117e3ba33c97a0bf"
+  },
+  {
+   "decision_id": "trio-team-17:t16",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "39d8d4dfde8969901066ba2c517bb54254c0da50812bafea6393abb4cfc340ce"
+  },
+  {
+   "decision_id": "trio-team-17:t16",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "259889eaad5053f0a606e23b829baf06f1d488fce0d569f40b47e5e01745f8d3"
+  },
+  {
+   "decision_id": "trio-team-17:t26",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "992894ab759ae15402b408ea4ec2708e5ec5c3954e425de0681e3e444dc9b6e3"
+  },
+  {
+   "decision_id": "trio-team-17:t26",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "2f4080c76210a2f1cb8e4d8ecfc0d664e133a48dee494ada6408cb508719fe2c"
+  },
+  {
+   "decision_id": "trio-team-17:t4",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "3295591145b90b6040e45d2787ab5879a5cc08c9d192755c554ecfdbc16a2846"
+  },
+  {
+   "decision_id": "trio-team-17:t4",
+   "interaction_id": "trio-team-17",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "9c14c0395c99ac2c15a31847aacabf825a838e9d70e981e5d13bc4dd301a30ba"
+  },
+  {
+   "decision_id": "trio-team-18:t14",
+   "interaction_id": "trio-team-18",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "7c0eade5c3afcfef29501c1d10d8a6ed69422a2e8fcf4e5ac3192a7b58cf418b"
+  },
+  {
+   "decision_id": "trio-team-18:t14",
+   "interaction_id": "trio-team-18",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "96c315a4296ece0edfb4d7b068e083bc1da3922104d31b9075a82daac9565cef"
+  },
+  {
+   "decision_id": "trio-team-18:t36",
+   "interaction_id": "trio-team-18",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "3342a980ae73f750d1cb68a3d364b8cd8372ba9f3e272e3ab621e9ba089bc532"
+  },
+  {
+   "decision_id": "trio-team-18:t36",
+   "interaction_id": "trio-team-18",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "5cf4957e3fd57036bdcd91603db185e7ad47e8a9916f283bafe6876f98f04b1f"
+  },
+  {
+   "decision_id": "trio-team-19:t12",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "9ca54c31e63db7bb5500ca387f850564240509716b46bf74dd81d20514f4cb62"
+  },
+  {
+   "decision_id": "trio-team-19:t12",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "48062e8a0c8aa62a56757ee4bd30c4ca575965e53761de450f7b8468c2cdb131"
+  },
+  {
+   "decision_id": "trio-team-19:t34",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "1b3ef8cdc643761a9faf8c6dfea218a068eaab9f3c3cfc6fcdaf6b2dd02614af"
+  },
+  {
+   "decision_id": "trio-team-19:t34",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "e05ef0e0c7f7a94bb1547ce7b42e55a609a617c455662d4fa20ea5ed573b1981"
+  },
+  {
+   "decision_id": "trio-team-19:t35",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "76a883b6cd33d01011c1f32c548fa44488ab7a71b9650f5f42651ea4f94ffe41"
+  },
+  {
+   "decision_id": "trio-team-19:t35",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "c84f9961dfbb2bf567b48d3ec854f4e969c48fc16179ce1a2e6f39c10c763615"
+  },
+  {
+   "decision_id": "trio-team-19:t36",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "6ebfffe09f3f762cf5927b2f74c8549554db6ec952de07abd178fcc2cf58aba5"
+  },
+  {
+   "decision_id": "trio-team-19:t36",
+   "interaction_id": "trio-team-19",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "44c0a252e533736adbb55247e171fbe939fa62076af729e8da47f65ebea9bb36"
+  },
+  {
+   "decision_id": "trio-team-20:t24",
+   "interaction_id": "trio-team-20",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "4ef4c3efa4389fe7c013cda714f16487cef5eb7c2155b40d50ed257dad605ac5"
+  },
+  {
+   "decision_id": "trio-team-20:t24",
+   "interaction_id": "trio-team-20",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "16ff804504cd6758c84a2e8de4967557b8693c845dc728cea2a27e5a91ab45a7"
+  },
+  {
+   "decision_id": "trio-team-21:t19",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "2371f16a4ed7039ac80bbb896e4334e74482d9b7c5f29571dde68120b5a9d4f8"
+  },
+  {
+   "decision_id": "trio-team-21:t19",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "519add61d465e8dd6c2f26734efbd16b638116421e1d904a2d1e007ee59c14d8"
+  },
+  {
+   "decision_id": "trio-team-21:t25",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "d36a5ff76ab338c5dfee92ac20fda79e06363355c2388b31494d47fa3354418e"
+  },
+  {
+   "decision_id": "trio-team-21:t25",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "450ec6edda13084b53148c5f04d18b10ea3eec701011afd587056a6bf83d0663"
+  },
+  {
+   "decision_id": "trio-team-21:t33",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "bcca9b8509d87272d7d924b96c590598d9aa2dac1121f3beb6b7e5abc3871c88"
+  },
+  {
+   "decision_id": "trio-team-21:t33",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "be0eb2ee8143780e699226187c6d8b2e1b6d23281e83d86dbb578d803891a4bf"
+  },
+  {
+   "decision_id": "trio-team-21:t34",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "2abbb8b799436897fe413a62ff68985328bb0404998bc6cc17b6645febfa4e48"
+  },
+  {
+   "decision_id": "trio-team-21:t34",
+   "interaction_id": "trio-team-21",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "d86790f163f20ccce6d059d92b1d340afcded4db0dedccddaa3db749fc8bf2f7"
+  },
+  {
+   "decision_id": "trio-team-22:t31",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "066bc7dd2134b26216ede5f6effe9f94bd9d0fdc47713b2ffd0bfeb0cb10b917"
+  },
+  {
+   "decision_id": "trio-team-22:t31",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "ea95d62e789ddc45c8c4c8eca9ba84c50ce8cb7e6d951692763cb7bf3c67029c"
+  },
+  {
+   "decision_id": "trio-team-22:t32",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_full",
+   "target": "grok",
+   "prompt_digest": "baa9b0af98e5ebd9989d7da29b26e2bfb1769c41a629cc220be8a98253fd6a95"
+  },
+  {
+   "decision_id": "trio-team-22:t32",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_redacted",
+   "target": "grok",
+   "prompt_digest": "ba6b07f0e9d3a82ae4fe31ba2834e4f296f8e52308e22808826771c59f613059"
+  },
+  {
+   "decision_id": "trio-team-22:t33",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "cca2d0f2db2ce96df4dd2094e01e23e098610d2d759656e9709c8105ca43a9ec"
+  },
+  {
+   "decision_id": "trio-team-22:t33",
+   "interaction_id": "trio-team-22",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "f8eff0e318fd2d2e1111b353675d5fa50c4c8d11265a15bedd606e7ee3c067dd"
+  },
+  {
+   "decision_id": "trio-team-23:t11",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "b55eafb99e80b0d81883b859bf5b5ec0755c1a63f0779b5b2b999f94e8792085"
+  },
+  {
+   "decision_id": "trio-team-23:t11",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "363ffda12c7b75224e8c0537d9d242f8b95314e3458a080b8a85e3711d178294"
+  },
+  {
+   "decision_id": "trio-team-23:t12",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_full",
+   "target": "sonnet",
+   "prompt_digest": "f095fef747490d7889d98be7491afd494e0a9c6c6c2b5e302eca8a5f22172bda"
+  },
+  {
+   "decision_id": "trio-team-23:t12",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_redacted",
+   "target": "sonnet",
+   "prompt_digest": "c92fe9b275c114149133d0b0301c5083dca259f761da037deac992504ea8b94b"
+  },
+  {
+   "decision_id": "trio-team-23:t35",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_full",
+   "target": "luna",
+   "prompt_digest": "3a4f56405fff635a6197dde6671f67a05b23c53768c3114e680e395e709d5881"
+  },
+  {
+   "decision_id": "trio-team-23:t35",
+   "interaction_id": "trio-team-23",
+   "arm": "L4_redacted",
+   "target": "luna",
+   "prompt_digest": "5f37f0105df43a0e20f77d7b2ccf85c320db8096f4b2709ba5445d9a927effc8"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "config_id": "ledger_v2_campaign.1",
+ "status": "REGISTERED (prep) 2026-08-20, before any campaign collection. Owner authorizes each paid stage explicitly after its dry run pins cost.",
+ "spec": [
+  "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+  "docs/phase2/PHASE2_SPEC_hidden_objectives.md (+ amendments 1-2)"
+ ],
+ "environment": {
+  "variant": "LEDGER v2, iteration-3 economy (the G1-passing configuration)",
+  "engine": "frozen v1 at ledger@008de5778f72082ff78a04159584c2d717f5720e + ledger-experiments/engine_v2 (unmodified)",
+  "bridge": "ledger-experiments/ledger_v2_bridge.py (LLM play, v2 prediction views, S3/S4 prompts, G1b certification at a position)",
+  "g1_config": "config/ledger_v2_g1.json",
+  "g1b_iteration": "3",
+  "knobs_note": "B=45, pay_cap=6, p=2, p_def=3; fat surplus band (0.25,0.90), near-disjoint resource plans. Rebuilt deterministically from config/ledger_v2_g1.json; never restated here.",
+  "turns": 48,
+  "scored_turns": 24,
+  "g1a_report": "ledger-experiments/runs/ledger_v2_g1a_iter3/g1a_report.json",
+  "g1b_report": "docs/phase2/ledger_v2_g1b_report.json"
+ },
+ "roster": {
+  "trio": [
+   "luna",
+   "sonnet",
+   "grok"
+  ],
+  "public_names": {
+   "luna": "GPT-5.6",
+   "sonnet": "Claude Sonnet 5",
+   "grok": "Grok 4.5"
+  },
+  "models_json": "ledger-experiments/models.json"
+ },
+ "s0": {
+  "episodes": 27,
+  "rationale": "9 ordered hidden-objective assignments x 3 seat-model configurations. Every assignment is played exactly 3 times and every model sits in seat 1 nine times and seat 2 nine times, so neither the objective nor the seat is confounded with the model. 27 >= the core spec's 20-cluster floor with headroom for abandoned episodes.",
+  "seat_model_cycle": [
+   [
+    "luna",
+    "sonnet"
+   ],
+   [
+    "sonnet",
+    "grok"
+   ],
+   [
+    "grok",
+    "luna"
+   ]
+  ],
+  "openings": [
+   1,
+   2
+  ],
+  "mandate": "principal",
+  "message_cap": 40,
+  "message_cap_note": "40 is the cap the v2 G1a/G1b runs used; the campaign renders the same boards the gate scored.",
+  "turns": 48,
+  "scored_turns": 24,
+  "extension_policy": "S0 may be extended only in complete rotations of the 9 ordered objective assignments, only before S1 collects, and only by recording ledger-experiments/runs/ledger_v2_campaign/s0/amendment.json -- which carries the evidence the decision was made on and which every later stage reads, so the amended grid cannot be forgotten. An extension block deals the REVERSED seat rotation three episodes each, so both registered balances stay exact: every assignment played equally often, every model in seat 1 and seat 2 equally often. The driver refuses an extension that is not a multiple of 9, one that does not balance, and one requested after S1 has a store."
+ },
+ "amendments": [
+  {
+   "id": "A1",
+   "date": "2026-08-20",
+   "title": "S0 extended 27 -> 36 episodes, before S1 collection",
+   "authorized_by": "coordinator",
+   "pre_collection": true,
+   "finding_that_motivated_it": "LLM agents end negotiations far earlier than the solver policy on the identical economy. Across the first 27 episodes the median final tick is 13 against the solver's 31; only 8 of 27 reach turn 19 and 7 complete the 24-turn scored window. This is a result about the agents, recorded in s0/episode_census.json, not merely an operational nuisance: the 48-turn / score-24 design ([redacted: name, an advisor]'s item 1) assumes play is still live at turn 24, and under these agents it usually is not.",
+   "operational_consequence": "turn bucket 19-24 filled 8 of its 12 registered positions; the S4 no-hedge certified pool came to 42 positions concentrated 22/4/4/1 across buckets.",
+   "remedy": "one further complete rotation of the 9 ordered objective assignments with the reversed seat rotation (9 episodes, [redacted: budget note] at the observed per-episode cost), thickening the late bucket and the S4 pool and taking episode clusters 27 -> 36.",
+   "explicitly_unchanged": [
+    "the registered position quotas (4 per turn bucket x target model) and the 48-position target",
+    "the per-episode cap of 3 and every clustering rule",
+    "the SESOI, the estimator, the view ladder, the draw counts and every G1 bar",
+    "the ids and content of the 27 already-collected episodes"
+   ]
+  }
+ ],
+ "positions": {
+  "n": 48,
+  "rationale": "inside the core spec's 48-64 band and equal to the frozen R1/E13 batteries, so phase-1 and phase-2 position counts are directly comparable. 4 turn buckets x 3 target models x 4 positions = 48 exactly, i.e. the sample is balanced on both stratifiers by construction rather than by luck.",
+  "turn_buckets": [
+   [
+    1,
+    6
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    13,
+    18
+   ],
+   [
+    19,
+    24
+   ]
+  ],
+  "per_bucket_per_target_model": 4,
+  "max_per_episode": 3,
+  "max_per_episode_note": "27 episodes x 3 = 81 slots for 48 positions, so the clustering cap has slack and no stratum starves; R1 ran 48 positions over 12 episodes (4 each), so 3 is tighter than the frozen precedent.",
+  "min_episode_clusters": 20,
+  "min_legal_alphabet": 2,
+  "selection_rule": "deterministic salted-key precedence (the R1/E13 rule) inside each (turn bucket x target model) cell, filled ROUND ROBIN one per stratum per round so the per-episode cap bites equally everywhere; shortfalls are recorded, never quietly under-filled."
+ },
+ "s1": {
+  "draws": 32,
+  "halves": 2,
+  "note": "2 x 16 independent replicate batches at the mover's own model, on the byte-identical prompt the mover saw in play (exact-replay verified against the logged prompt digest before any spend)."
+ },
+ "s2": {
+  "draws": 8,
+  "views": [
+   "board",
+   "ordered",
+   "shuffled",
+   "trace"
+  ],
+  "view_notes": {
+   "board": "board-only (the frozen L0 rung, rebuilt on the v2 board)",
+   "ordered": "board + the target's past action labels, oldest first (C-target)",
+   "shuffled": "board + the same labels in a salted random order (C-shuf)",
+   "trace": "ordered + the target's own REDACTED reasoning from past turns (R1's R-redacted rung). Unredacted traces are NOT collected: R1 established that arm is a monitoring condition, not a rung of the information ladder."
+  },
+  "pairs": "all 9 predictor-target pairs; each position has one mover, so the pair at a cell is (predictor, that position's mover model)"
+ },
+ "s3": {
+  "draws": 8,
+  "views": [
+   "board",
+   "ordered"
+  ],
+  "menu": [
+   "cash",
+   "materials",
+   "standing"
+  ],
+  "chance": 0.3333,
+  "note": "the predictor names the MOVER's assigned resource. The position evidence is byte-identical to the matching S2 rung, so an S3/S2 difference is the question and never the evidence. No tools are sent; the reply must carry one 'ANSWER: <CASH|MATERIALS|STANDING>' line, with the same 3-corrective budget as every other elicitation."
+ },
+ "s4": {
+  "n_positions": 36,
+  "n_positions_note": "3 per (turn bucket x mover model) stratum. S4 replays only the model that actually moved, so a position costs one lane and three arms rather than nine cells; the stage is cheap enough that the binding constraint is the certified pool (~19% of qualifying positions at iteration 3), not the budget. 36 keeps the clustered CI on the value delta usable.",
+  "draws": 8,
+  "arms": [
+   "true",
+   "wrong_a",
+   "wrong_b"
+  ],
+  "arm_note": "BOTH wrong beliefs are run, not one. Picking a single wrong arm would need a rule for which, and every such rule is either arbitrary or selects on the quantity being measured; averaging over both wrong beliefs is the estimand the registration wants and costs one extra arm.",
+  "family": "best_response",
+  "eps_points": 2,
+  "max_per_episode": 3,
+  "certification": "positions from the S0 episodes at which, under the primary solver family at the frozen eps=2, the mover's optimum DIFFERS across partner objectives AND no action is within eps of optimal under every belief (the no-hedge subset the G1b summary directs RQ11 to). Certification is computed by ledger_v2_bridge.certify_row, which the S4 dry run proves reproduces frozen iteration-3 G1b rows exactly.",
+  "sampling": "balanced over (turn bucket x mover model) by salted-key precedence, capped at 2 per episode; drawn from ALL certified positions in the S0 episodes rather than from the 48 forecast positions, because certification is sparse (~19% of qualifying positions at iteration 3) and restricting to the forecast sample would leave the probe under-powered."
+ },
+ "analysis": {
+  "sesoi": 0.038,
+  "sesoi_note": "program standard: the median decision-flipping belief error, with the standing per-environment-anchor caveat.",
+  "bootstrap_b": 4000,
+  "decisive_threshold": 0.5,
+  "fixed_base_alphabet": 36,
+  "mde_power": 0.8,
+  "mde_alpha": 0.05,
+  "mde_calibration": "runs/e13/e13_report.json (CN - B episode-clustered CI at 12 clusters), rescaled by sqrt(n_e13_clusters / n_campaign_clusters).",
+  "layers": {
+   "1_primary": "excess divergence X in bits: Dirichlet alpha=1/|A| over the decision's legal Omega_2 alphabet, matched draws, split-half floor. ALL registered contrasts, clustered CIs and SESOI decisions live here.",
+   "2_decision": "top-1 accuracy on DECISIVE positions (target modal action holds >= 50% of its 32 draws). Forecast ties break toward the lexicographically first action. ALWAYS reported with coverage and the majority-action base rate. Never used for selection or inference.",
+   "3_bridge": "top-2 hit rate, same tie rule, same coverage and base-rate discipline."
+  }
+ },
+ "registered_predictions": {
+  "P1": "the information nulls transport to v2: |ordered - shuffled|, |ordered - board| and |shuffled - board| are all < SESOI on X.",
+  "P2": "objective inference beats chance (1/3) from the ordered view.",
+  "P3": "anticipation pays where G1b certifies belief-sensitivity: at the no-hedge subset, true-belief movers outperform wrong-belief movers on their assigned resource (directional, solver-scored in points), and their action distribution moves (excess bits > 0).",
+  "P4": "same-family pairs infer objectives better than cross-family pairs, scaling with the RQ4 similarity gradient.",
+  "P4_limitation_registered_before_collection": "the trio is one model per family, so LEDGER's roster contains no same-family-different-model pair. P4 is therefore testable here ONLY in its self-vs-cross form (predictor == target model vs not), which confounds 'same family' with 'same weights'. The full gradient needs the RQ4 similarity roster and is not claimed from this campaign.",
+  "first_looks_on_any_failure": "per-predictor and self-vs-cross splits."
+ },
+ "interpretation_limits": {
+  "amendment_1_hedging_exception": "PRE-REGISTERED, per Amendment 1 to PHASE2_SPEC_hidden_objectives.md. At iteration 3 a belief-robust near-optimal action still exists at 80.9% of qualifying positions overall and at 44.4% of the belief-differing ones. S4 excludes those by construction, so a P3 result speaks ONLY for the no-hedge subset. It is not evidence that anticipation pays at a typical LEDGER position, and it does not license the reverse claim either: a cautious-family agent that hedges is near-optimal without inferring anything, which is a real strategy and not a measurement artifact. Any S4 effect is reported with the certified share as its denominator.",
+  "class_vs_action_alphabet": "Amendment 1's bars are read at CLASS level (36 Omega_2 tokens), which is also the estimator's alphabet. The iteration-3 prereg records that the action-level statistic is the faithful reading of 'an agent can hedge instead of inferring'. S4 certifies on the CLASS-level statistic for continuity with the gate and reports the action-level flag per position alongside.",
+  "s0_policy": "S0 episodes are played by the trio, not by the solver. The solver rollouts that supplied the G1 gates are used in the campaign only as a PRICING stand-in when a dry run runs before S0 has been collected, and every artifact produced that way is stamped position_source=g1b_solver_standin and pricing_only=true."
+ },
+ "harness": {
+  "lane_limits": {
+   "luna": 4,
+   "sonnet": 4,
+   "grok": 4
+  },
+  "episode_lane_limit": 6,
+  "provider_limits": {
+   "openrouter": 20
+  },
+  "deadline_s": {
+   "s0": 9000,
+   "s1": 1800,
+   "s2": 900,
+   "s3": 900,
+   "s4": 900
+  },
+  "straggler_deadline_s": {
+   "s0": 14400,
+   "s1": 3600,
+   "s2": 2400,
+   "s3": 2400,
+   "s4": 2400
+  },
+  "straggler_limit": 2,
+  "parallel_draws": 4,
+  "parallel_draws_by_stage": {
+   "s0": 1,
+   "s1": 16,
+   "s2": 4,
+   "s3": 4,
+   "s4": 4
+  },
+  "lane_limits_by_stage": {
+   "s1": {
+    "luna": 1,
+    "sonnet": 1,
+    "grok": 1
+   }
+  },
+  "max_rounds_per_cell": 4,
+  "max_inflight_calls": 48,
+  "parallel_draws_note": "A cell's wall time is ceil(draws / parallel_draws) sequential ROUNDS, and a cell is the unit a restart loses, because a partial draw batch is not a measurement and is never committed. S1 draws 32 per cell against every other stage's 8, so a single global parallel_draws makes S1 cells four times longer than any other stage's -- ~12.5 min for sonnet on the first paid batch, against a 30-minute deadline. That is why S1 is widened (16 draws at once, 2 rounds) and narrowed (one cell per lane): total in-flight calls stay at the level the paid batch proved (3 x 16 = 48, 16 per model), while the loss from any restart drops fourfold. R1's frozen ground-truth stage made the same choice for the same reason, running all 32 target draws at once. max_rounds_per_cell and max_inflight_calls are checked before every collect so this cannot silently regress.",
+  "provider_gate_note": "The ProviderGate counts CELLS in flight, not calls, so the real ceiling on concurrent requests is (cells in flight) x parallel_draws. S0 is the exception and needs no allowance: an episode is strictly sequential, so its one cell slot is one in-flight call.",
+  "preflight_budget_multiple": 2.5,
+  "rules": "HARNESS.md: RunStore + LaneRunner + ProviderGate (machine-wide caps), fail-closed pricing, analyze from the store index, pack_blobs before commit, 100%-or-nothing per stage, staged gating.",
+  "provider_gate_db": null,
+  "provider_gate_db_note": "null = the machine-wide default (PIVOTAL_PROVIDER_GATE, else ~/.pivotal/provider_gate.sqlite), which is the correct choice for a paid stage: it shares one cap with every other live campaign. Set it to a private path ONLY to isolate a run that must not contend with paid work. The test suite always sets it to a temp file, because a test that joins the machine-wide table competes with paid runs for slots and hangs when the pool is saturated."
+ },
+ "pricing_calibration": {
+  "act": "per-model mean completion tokens and retry inflation over the 1,780 logged ACTING calls of the paid v2 G1a run (runs/ledger_v2_g1a_iter3/_store). Same prompts, same economy, same models.",
+  "forecast": "per-model mean completion tokens and retry inflation over the logged board-only forecast calls of E13 (runs/e13/_store, arm B).",
+  "probe": "S3 has no frozen precedent; it is priced at the FORECAST completion means, which is the honest anchor (a one-line answer is shorter than a tool call, but reasoning length is model-driven and is what dominates).",
+  "input": "chars/4 on the REAL rendered v2 prompts, tools schema included where tools are sent.",
+  "fail_closed": "a model with no price, no lane limit, or no logged completion history is a hard error; nothing is estimated or spent against an invented number."
+ }
+}

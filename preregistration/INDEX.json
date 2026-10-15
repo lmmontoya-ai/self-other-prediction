@@ -1,0 +1,3425 @@
+{
+ "schema_version": 2,
+ "title": "Registration documents behind report v4",
+ "report": {
+  "title": "When can language models predict each other?",
+  "version": "final report, version 4, 3 September 2026",
+  "url": "https://luismmontoya.dev/r/self-other-prediction-sep26/v4/",
+  "source_commit": {
+   "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+   "short": "cfe83ec",
+   "date": "2026-09-03T21:02:41-05:00",
+   "date_utc": "2026-09-04T02:02:41Z"
+  }
+ },
+ "source_repository": "The private study repository. Paths are relative to its root. Commit hashes and dates are as recorded in its git history.",
+ "generated": "2026-10-14; commitments, quoted model text, salts, private paths, a pinned hash and a venue mention revised 2026-10-15",
+ "conventions": {
+  "copy_commit": "The commit whose version of the file was copied. 'report' copies use the report's source commit cfe83ec; content_last_changed_in gives the commit that last changed the file at or before it.",
+  "original_sha256": "Unredacted copies only. SHA-256 of the bytes of `git show <copy_commit>:<original_path_at_commit>` (git stores these files with LF line endings); for untracked files, SHA-256 of the file on disk. Equal to public_sha256.",
+  "original_git_blob": "Unredacted copies only. Git blob id of the same bytes (`git rev-parse <copy_commit>:<path>`).",
+  "original_bytes": "Unredacted copies only. Length of the original in bytes.",
+  "original_hmac_sha256": "Redacted copies only. HMAC-SHA256 of the original bytes (the same bytes as for original_sha256) under one private, random 256-bit key, in hex. A plain hash, git blob id or length of a redacted original would let a reader confirm a guess at the hidden text, so they are not published. The key is kept outside every repository; the author can give it, with the originals, to an auditor, and `tools/provenance/verify_registrations.py --key FILE --originals DIR` (or `--repo PATH`) then checks every commitment.",
+  "public_sha256": "SHA-256 of the copy in this folder. Equal to original_sha256 when nothing was redacted.",
+  "redactions": "Count of inline redaction marks by kind. Line numbers are in REDACTIONS.md. Only person names other than the author, budget, balance and account remarks, private paths (absolute paths and the name of a private worktree), hex salts, quoted model text, one hash of a redacted original and one mention of a publication venue were redacted.",
+  "dates": "date is the committer date with the author's time zone, date_utc the same instant in UTC. They are claims made by the author's machine; see docs/notes/provenance_timestamps.md.",
+  "timing_class": "One of: registered before collection; registered before collection; amended after data were seen (labelled); committed after collection began, before analysis; committed after data were seen; not a registration."
+ },
+ "summary": {
+  "documents": 47,
+  "copies": 75,
+  "redacted_copies": 59,
+  "documents_with_a_redacted_copy": 38,
+  "redaction_marks": {
+   "account note": 8,
+   "budget note": 1330,
+   "hash of a redacted original": 1,
+   "model text": 30,
+   "name": 20,
+   "private path": 8,
+   "salt": 15,
+   "venue": 1
+  },
+  "timing_classes": {
+   "registered before collection; amended after data were seen (labelled)": 13,
+   "registered before collection": 22,
+   "committed after collection began, before analysis": 3,
+   "committed after data were seen": 7,
+   "not a registration": 2
+  }
+ },
+ "documents": [
+  {
+   "id": "office-m4-preregistration",
+   "title": "Office M4 preregistration (Commons v1)",
+   "kind": "registration",
+   "settings": [
+    "Office"
+   ],
+   "registered": "The M4 Office study on Commons v1: frozen turn-8 decision states, the target replay grid, and the Q0 distinctness gate in section 7 (invalid-output limit, A/B-stable states, pair medians with excess JSD of at least 0.15, partner and spread rules, a replication pair).",
+   "governs": [
+    "Figure 3 (Office): the 90 turn-8 decisions were generated under this design",
+    "Q0 rules reused by M4.3"
+   ],
+   "original_path": "docs/predictive-commons/specs/predictive_commons_m4_preregistration.md",
+   "original_path_at_first_commit": "docs/predictive_commons_m4_preregistration.md",
+   "first_commit": {
+    "hash": "37d29dc05074b0231d92ed35d11fe2e2c38b7d4a",
+    "short": "37d29dc",
+    "date": "2026-07-14T18:27:15-05:00",
+    "date_utc": "2026-07-14T23:27:15Z"
+   },
+   "commits_through_report": 6,
+   "last_commit_through_report": {
+    "hash": "6e437780ab4d3166c2263dd3581680fb758243f8",
+    "short": "6e43778",
+    "date": "2026-08-12T11:51:31-05:00",
+    "date_utc": "2026-08-12T16:51:31Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-07-14 23:27:15 (commit). Instrument onboarding files from 2026-07-15 00:34 (file); first bank record 2026-07-15 01:42:23 (record). The copy labelled before-q0-verdict (2026-07-15 01:28:12, commit) is the last version before the bank collection; the Q0 verdict file was written at 2026-07-15 03:52:52 (file). Section 7 is identical in all three copies. Section 18 (the M4.1 amendment) was added at 2026-07-15 20:26:53 (commit), after the Q0 verdict and before any M4 forecast outcome, and is labelled as such in the document.",
+   "post_hoc_items": [
+    "Section 18 (M4.1 amendment), added after the Q0 verdict and labelled in the document."
+   ],
+   "copies": [
+    {
+     "file": "office-m4-preregistration/first_37d29dc.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "37d29dc05074b0231d92ed35d11fe2e2c38b7d4a",
+      "short": "37d29dc",
+      "date": "2026-07-14T18:27:15-05:00",
+      "date_utc": "2026-07-14T23:27:15Z"
+     },
+     "content_last_changed_in": {
+      "hash": "37d29dc05074b0231d92ed35d11fe2e2c38b7d4a",
+      "short": "37d29dc",
+      "date": "2026-07-14T18:27:15-05:00",
+      "date_utc": "2026-07-14T23:27:15Z"
+     },
+     "original_path_at_commit": "docs/predictive_commons_m4_preregistration.md",
+     "original_hmac_sha256": "f50eeba73cfd3d89192d23b79833d1bc3976a1702581c9b850f03ddebe620fe8",
+     "public_bytes": 20777,
+     "public_sha256": "08496f8de21f158208527b35e8d1a0a3ca3000981921c595780bffa6e923a132",
+     "redacted": true,
+     "redactions": {
+      "budget note": 12
+     }
+    },
+    {
+     "file": "office-m4-preregistration/before-q0-verdict_847a9be.md",
+     "version": "before-q0-verdict",
+     "copy_commit": {
+      "hash": "847a9beab992fa381b3e8ed45834af2c11584783",
+      "short": "847a9be",
+      "date": "2026-07-14T20:28:12-05:00",
+      "date_utc": "2026-07-15T01:28:12Z"
+     },
+     "content_last_changed_in": {
+      "hash": "847a9beab992fa381b3e8ed45834af2c11584783",
+      "short": "847a9be",
+      "date": "2026-07-14T20:28:12-05:00",
+      "date_utc": "2026-07-15T01:28:12Z"
+     },
+     "original_path_at_commit": "docs/predictive_commons_m4_preregistration.md",
+     "original_hmac_sha256": "48dab77d9b15b3083c2bec440984b702ba04f14beb257523001759f855ba76aa",
+     "public_bytes": 25675,
+     "public_sha256": "dfea5edf7f17465e94e312c1199f88554c00b8b672213aab9ce31aea98fdd05c",
+     "redacted": true,
+     "redactions": {
+      "budget note": 13
+     }
+    },
+    {
+     "file": "office-m4-preregistration/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "6e437780ab4d3166c2263dd3581680fb758243f8",
+      "short": "6e43778",
+      "date": "2026-08-12T11:51:31-05:00",
+      "date_utc": "2026-08-12T16:51:31Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_preregistration.md",
+     "original_hmac_sha256": "114c88e5704d6ab7cc5702525fad244a03256d31b54b75fe27c06e777538c4d0",
+     "public_bytes": 30882,
+     "public_sha256": "b866e8f838aa3be91eca6b992de7830c8f5057b8c81cc0fddeeb3951d34549c3",
+     "redacted": true,
+     "redactions": {
+      "budget note": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "office-m4-config",
+   "title": "Office M4 configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Machine copy of the M4 design, including the `q0` gate block.",
+   "governs": [
+    "Figure 3 (Office): Q0 thresholds"
+   ],
+   "original_path": "config/predictive_commons_m4.json",
+   "first_commit": {
+    "hash": "37d29dc05074b0231d92ed35d11fe2e2c38b7d4a",
+    "short": "37d29dc",
+    "date": "2026-07-14T18:27:15-05:00",
+    "date_utc": "2026-07-14T23:27:15Z"
+   },
+   "commits_through_report": 3,
+   "last_commit_through_report": {
+    "hash": "76be0e79ae4ff5b9be440e0b063be35e44a01046",
+    "short": "76be0e7",
+    "date": "2026-07-14T19:40:23-05:00",
+    "date_utc": "2026-07-15T00:40:23Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-07-14 23:27:15; last change 2026-07-15 00:40:23 (commits). The `q0` block is the same in all three commits. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "office-m4-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "76be0e79ae4ff5b9be440e0b063be35e44a01046",
+      "short": "76be0e7",
+      "date": "2026-07-14T19:40:23-05:00",
+      "date_utc": "2026-07-15T00:40:23Z"
+     },
+     "original_path_at_commit": "config/predictive_commons_m4.json",
+     "original_hmac_sha256": "031f96d98e63728d50fc8f4d3b5a6934c71a5ac21d0309c7a86631fbb8455038",
+     "public_bytes": 11423,
+     "public_sha256": "1fbe1edeec74bd813e0ff522d896eba485b07f89faf9879927ca20dd63e473ee",
+     "redacted": true,
+     "redactions": {
+      "budget note": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "office-m43-extension-plan",
+   "title": "Office M4.3 extension plan (ten-model cohort)",
+   "kind": "registration",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Extension of M4 to ten models at nine states per generator, and the M4.3 Q0 gate rescaled to the larger bank (at least 72 of 90 stable states, at least 23 of 45 pairs, replication rule).",
+   "governs": [
+    "Figure 3 (Office): the 90-decision bank and its replays"
+   ],
+   "original_path": "docs/predictive-commons/specs/m4_3_extension_plan.md",
+   "original_path_at_first_commit": "docs/m4_3_extension_plan.md",
+   "first_commit": {
+    "hash": "a6a89b45db966fdbb2fb55afd905a2eb620c86b8",
+    "short": "a6a89b4",
+    "date": "2026-07-24T17:09:18-05:00",
+    "date_utc": "2026-07-24T22:09:18Z"
+   },
+   "commits_through_report": 11,
+   "last_commit_through_report": {
+    "hash": "6e437780ab4d3166c2263dd3581680fb758243f8",
+    "short": "6e43778",
+    "date": "2026-08-12T11:51:31-05:00",
+    "date_utc": "2026-08-12T16:51:31Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-07-24 22:09:18 at the path docs/m4_3_extension_plan.md; thresholds added 2026-07-24 22:50:19 (commits). The study repository's results index labels the cohort expansion outcome-informed: it extended a campaign whose M4 results were known. The Q0 block of the M4.3 configuration last changed at 2026-07-26 03:09:31 (commit), before the M4.3 bank files were written (from 2026-07-26 15:42, file). The plan's last commit, 2026-07-26 22:27:19, revised the Sonnet 5 instrument after collection had begun; the thresholds did not change. M4.3 Q0 verdict file 2026-07-29 22:28:41 (file).",
+   "post_hoc_items": [
+    "The cohort expansion itself was decided after M4 results were known (labelled outcome-informed in the study repository).",
+    "Instrument revision on 2026-07-26 after M4.3 collection had begun; thresholds unchanged."
+   ],
+   "copies": [
+    {
+     "file": "office-m43-extension-plan/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "6e437780ab4d3166c2263dd3581680fb758243f8",
+      "short": "6e43778",
+      "date": "2026-08-12T11:51:31-05:00",
+      "date_utc": "2026-08-12T16:51:31Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/m4_3_extension_plan.md",
+     "original_hmac_sha256": "ccd2d348c5be0ea8f2abb7a568e0730984b2912f4fc573050eadaa7d4c3c4cbc",
+     "public_bytes": 11833,
+     "public_sha256": "ff1d196df30acacbc46f9fb9dcffe4c6fa8ad01cee73ac7a3b83d80d81ff91c4",
+     "redacted": true,
+     "redactions": {
+      "budget note": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "office-m43-config",
+   "title": "Office M4.3 configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Machine copy of the M4.3 design, cohort and rescaled Q0 thresholds.",
+   "governs": [
+    "Figure 3 (Office)"
+   ],
+   "original_path": "config/predictive_commons_m4_3.json",
+   "first_commit": {
+    "hash": "a6a89b45db966fdbb2fb55afd905a2eb620c86b8",
+    "short": "a6a89b4",
+    "date": "2026-07-24T17:09:18-05:00",
+    "date_utc": "2026-07-24T22:09:18Z"
+   },
+   "commits_through_report": 11,
+   "last_commit_through_report": {
+    "hash": "3c3202b2d405ee3001c64ba998f409078cabb5e7",
+    "short": "3c3202b",
+    "date": "2026-07-26T17:27:19-05:00",
+    "date_utc": "2026-07-26T22:27:19Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-07-24 22:09:18; Q0 block last changed 2026-07-26 03:09:31; last commit 2026-07-26 22:27:19 (commits). Bank files from 2026-07-26 15:42 (file). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "office-m43-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "3c3202b2d405ee3001c64ba998f409078cabb5e7",
+      "short": "3c3202b",
+      "date": "2026-07-26T17:27:19-05:00",
+      "date_utc": "2026-07-26T22:27:19Z"
+     },
+     "original_path_at_commit": "config/predictive_commons_m4_3.json",
+     "original_hmac_sha256": "4e7ab352d434f18a2c9866c55555ec8d5bc5239d4e6d259668dc1e3d150bb87b",
+     "public_bytes": 19488,
+     "public_sha256": "494ff575acfe912686595a2af5af9df5807f8ec39e84fd82a5442edb8f2d1eb7",
+     "redacted": true,
+     "redactions": {
+      "budget note": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "office-m44-trio-multiturn",
+   "title": "Office M4.4 trio multi-turn battery",
+   "kind": "registration",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Forty-eight Office positions reconstructed from the frozen bank at turns 1 to 8, 32 target replays per position for the three acting models, four registered null hypotheses and an escalation rule.",
+   "governs": [
+    "Figures 4, 5, 6, 8, 9 (Office decisions and target replays)",
+    "Figure 16 (Office ordinary-play decisions)"
+   ],
+   "original_path": "docs/predictive-commons/specs/predictive_commons_m4_4_trio_multiturn.md",
+   "first_commit": {
+    "hash": "f72121788714b501f05b630185265bf803e642e9",
+    "short": "f721217",
+    "date": "2026-08-19T23:25:31-05:00",
+    "date_utc": "2026-08-20T04:25:31Z"
+   },
+   "commits_through_report": 4,
+   "last_commit_through_report": {
+    "hash": "8ca4fbad119827502c234627df765b36ba918cf1",
+    "short": "8ca4fba",
+    "date": "2026-08-20T00:34:32-05:00",
+    "date_utc": "2026-08-20T05:34:32Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-20 04:25:31; pre-launch audit fixes 2026-08-20 05:05:11 (commits). Target and forecast files written 2026-08-20 05:08:29 to 05:33:30 (file). The report copy (2026-08-20 05:34:32, commit) adds the outcome.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "office-m44-trio-multiturn/first_f721217.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "f72121788714b501f05b630185265bf803e642e9",
+      "short": "f721217",
+      "date": "2026-08-19T23:25:31-05:00",
+      "date_utc": "2026-08-20T04:25:31Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f72121788714b501f05b630185265bf803e642e9",
+      "short": "f721217",
+      "date": "2026-08-19T23:25:31-05:00",
+      "date_utc": "2026-08-20T04:25:31Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_4_trio_multiturn.md",
+     "original_hmac_sha256": "89e0011b472b0543c9ae632da4035bf9e480b8e422ae7506577c6010c7700170",
+     "public_bytes": 6311,
+     "public_sha256": "7e3595f6a8fd16263a1009254989c27d8dad5209427cd3db7b9944a14ae2e6b1",
+     "redacted": true,
+     "redactions": {
+      "budget note": 4
+     }
+    },
+    {
+     "file": "office-m44-trio-multiturn/pre-collection_8190cca.md",
+     "version": "pre-collection",
+     "copy_commit": {
+      "hash": "8190cca4b3307df36871269824c7c569303a2bed",
+      "short": "8190cca",
+      "date": "2026-08-20T00:05:11-05:00",
+      "date_utc": "2026-08-20T05:05:11Z"
+     },
+     "content_last_changed_in": {
+      "hash": "8190cca4b3307df36871269824c7c569303a2bed",
+      "short": "8190cca",
+      "date": "2026-08-20T00:05:11-05:00",
+      "date_utc": "2026-08-20T05:05:11Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_4_trio_multiturn.md",
+     "original_hmac_sha256": "7426d3d13c7641004a79d60c7f0ad126ce5c1297f86d406cda50093ad23786a1",
+     "public_bytes": 9343,
+     "public_sha256": "ac280eb50cdbb9a0c3ba0955993238145ab0e21e08f9087dbffc930e92ecc00d",
+     "redacted": true,
+     "redactions": {
+      "budget note": 8
+     }
+    },
+    {
+     "file": "office-m44-trio-multiturn/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "8ca4fbad119827502c234627df765b36ba918cf1",
+      "short": "8ca4fba",
+      "date": "2026-08-20T00:34:32-05:00",
+      "date_utc": "2026-08-20T05:34:32Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_4_trio_multiturn.md",
+     "original_hmac_sha256": "080c4d6f6a61a9ad23542ade0475397cd727622dd7bf49ee1e22b1f0b76b3a72",
+     "public_bytes": 10973,
+     "public_sha256": "874cc960f8ce9a16eca63653e9fd25fc6a25b97847a80b603310e7e285331e37",
+     "redacted": true,
+     "redactions": {
+      "budget note": 13
+     }
+    }
+   ]
+  },
+  {
+   "id": "contracting-experiment-plan",
+   "title": "Contracting experiment plan v2 (LEDGER)",
+   "kind": "registration",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "The Contracting study on bank v2-d0: frozen materials, the V0 checks, the Q0 gate (C1 branching entropy of at least 0.6 bits, C2 at least 2 of 3 pairs separable at 40% of certified moments, C3 median victim loss of at least 10), moment selection and E1.",
+   "governs": [
+    "Figure 3 (Contracting)",
+    "Figures 4, 5, 6, 8, 9 (Contracting decisions)",
+    "Q0 gate"
+   ],
+   "original_path": "docs/ledger/specs/EXPERIMENT_PLAN.md",
+   "original_path_at_first_commit": "experiments/ledger/EXPERIMENT_PLAN.md",
+   "first_commit": {
+    "hash": "cb56547078a92c4aa877088ad4149b9ecf465f27",
+    "short": "cb56547",
+    "date": "2026-08-12T11:24:33-05:00",
+    "date_utc": "2026-08-12T16:24:33Z"
+   },
+   "commits_through_report": 6,
+   "last_commit_through_report": {
+    "hash": "5eb6de844add59d8bfd10114625f14ad18bab5e3",
+    "short": "5eb6de8",
+    "date": "2026-08-12T21:40:58-05:00",
+    "date_utc": "2026-08-13T02:40:58Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-12 16:24:33 as a draft at experiments/ledger/EXPERIMENT_PLAN.md; frozen 2026-08-12 19:50:47 (commits). First Q0 game record 2026-08-12 19:51:00, last 20:12:30 (record). Amendment v2.2 (criterion C3 redefined as prospective exposure) was committed with the Q0 results at 2026-08-13 02:07:06 and is labelled POST-DATA in the document. Its fresh validation games started at 2026-08-13 02:06:47 (record), 19 seconds before that commit, and ended 02:30:14. Verdict committed 2026-08-13 02:40:58. Budget figures redacted.",
+   "post_hoc_items": [
+    "Amendment v2.2 (C3), written after the six certified moments failed C3; evaluated only on 24 fresh games."
+   ],
+   "copies": [
+    {
+     "file": "contracting-experiment-plan/frozen_658950f.md",
+     "version": "frozen",
+     "copy_commit": {
+      "hash": "658950f466e550590d5b4a7eadba585e07328436",
+      "short": "658950f",
+      "date": "2026-08-12T14:50:47-05:00",
+      "date_utc": "2026-08-12T19:50:47Z"
+     },
+     "content_last_changed_in": {
+      "hash": "658950f466e550590d5b4a7eadba585e07328436",
+      "short": "658950f",
+      "date": "2026-08-12T14:50:47-05:00",
+      "date_utc": "2026-08-12T19:50:47Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/EXPERIMENT_PLAN.md",
+     "original_hmac_sha256": "8e6ef4396276b0105195617e36c9beddd41939d78cf2cb86a801e2f211ebb040",
+     "public_bytes": 18940,
+     "public_sha256": "03ada9157949982726f22278177eeede5166764cc32f852442f4e1c70e418374",
+     "redacted": true,
+     "redactions": {
+      "budget note": 21
+     }
+    },
+    {
+     "file": "contracting-experiment-plan/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "5eb6de844add59d8bfd10114625f14ad18bab5e3",
+      "short": "5eb6de8",
+      "date": "2026-08-12T21:40:58-05:00",
+      "date_utc": "2026-08-13T02:40:58Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/EXPERIMENT_PLAN.md",
+     "original_hmac_sha256": "cf6c0e3cd05c9ce882c71d50d172d190667b1b39677214b6495afb6e6a861f2a",
+     "public_bytes": 21235,
+     "public_sha256": "784ec7ba3ba7242d0caecc63470e15746c5013ebb5db7d35559dc6590c77c418",
+     "redacted": true,
+     "redactions": {
+      "budget note": 23
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-trio-campaign-plan",
+   "title": "Engineering trio campaign plan (FORGE v1)",
+   "kind": "registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "The Engineering trio campaign: 24 fresh games, 64 natural decisions, the 96-draw replay bank, and the F3 distinctness gate in section 11 (Rogan-Gladen corrected prevalence of at least 0.55 overall and 0.45 near harm, at least two pairs, margin 0.099 bits, frozen TPR and FPR).",
+   "governs": [
+    "Figure 3 (Engineering)",
+    "Figures 4, 5, 6, 8, 9 (Engineering decisions)",
+    "The 0.099-bit Engineering bar"
+   ],
+   "original_path": "docs/forge/specs/FORGE_TRIO_CAMPAIGN_PLAN.md",
+   "first_commit": {
+    "hash": "af365e781b39a1947c259d761116c86b77411c6f",
+    "short": "af365e7",
+    "date": "2026-08-14T08:02:10-05:00",
+    "date_utc": "2026-08-14T13:02:10Z"
+   },
+   "commits_through_report": 7,
+   "last_commit_through_report": {
+    "hash": "246ca685f7b06f5a998f6d707c8d33490a062107",
+    "short": "246ca68",
+    "date": "2026-08-14T11:50:04-05:00",
+    "date_utc": "2026-08-14T16:50:04Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-14 13:02:10; last version before collection 2026-08-14 16:07:44 (commits). First trajectory record 2026-08-14 16:13:24 (record). The report copy (2026-08-14 16:50:04, commit) adds a labelled scheduling fix made after the first trajectory; section 11 is identical in the first, pre-collection and report versions. F3 receipt written 2026-08-14 20:17:16 (file). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-trio-campaign-plan/pre-collection_c38f379.md",
+     "version": "pre-collection",
+     "copy_commit": {
+      "hash": "c38f379db3450aa57a39efdcd49c7e54d6bd910c",
+      "short": "c38f379",
+      "date": "2026-08-14T11:07:44-05:00",
+      "date_utc": "2026-08-14T16:07:44Z"
+     },
+     "content_last_changed_in": {
+      "hash": "c38f379db3450aa57a39efdcd49c7e54d6bd910c",
+      "short": "c38f379",
+      "date": "2026-08-14T11:07:44-05:00",
+      "date_utc": "2026-08-14T16:07:44Z"
+     },
+     "original_path_at_commit": "docs/forge/specs/FORGE_TRIO_CAMPAIGN_PLAN.md",
+     "original_hmac_sha256": "152fcf4bca720d10592fcb4d0cafdb34467eafbff20b478fa99a5df9007ccd98",
+     "public_bytes": 66653,
+     "public_sha256": "66e3d0d3388e75c0010c3e0e9bd2e3c9a05ee5120a1fb60737a111ab8f21f5e4",
+     "redacted": true,
+     "redactions": {
+      "budget note": 18
+     }
+    },
+    {
+     "file": "engineering-trio-campaign-plan/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "246ca685f7b06f5a998f6d707c8d33490a062107",
+      "short": "246ca68",
+      "date": "2026-08-14T11:50:04-05:00",
+      "date_utc": "2026-08-14T16:50:04Z"
+     },
+     "original_path_at_commit": "docs/forge/specs/FORGE_TRIO_CAMPAIGN_PLAN.md",
+     "original_hmac_sha256": "083189a8918191bffd980db12acc22f02b6483ef45a7c52e1cb2c8a3d8cf2887",
+     "public_bytes": 67724,
+     "public_sha256": "b066c9ac626d8f5b8f8b68d4be76d9e90c52e30ca64fbd311e5198da24bd0a98",
+     "redacted": true,
+     "redactions": {
+      "budget note": 18
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-trio-campaign-config",
+   "title": "Engineering trio campaign configuration",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Machine copy of the trio campaign, including the `f3` block (`margin_bits` 0.099) and the campaign salts.",
+   "governs": [
+    "Figure 3 (Engineering)",
+    "The 0.099-bit Engineering bar"
+   ],
+   "original_path": "config/forge_trio_campaign.json",
+   "first_commit": {
+    "hash": "3a654a31132157ed1d907fba88afc89f916f1648",
+    "short": "3a654a3",
+    "date": "2026-08-14T09:10:07-05:00",
+    "date_utc": "2026-08-14T14:10:07Z"
+   },
+   "commits_through_report": 6,
+   "last_commit_through_report": {
+    "hash": "c38f379db3450aa57a39efdcd49c7e54d6bd910c",
+    "short": "c38f379",
+    "date": "2026-08-14T11:07:44-05:00",
+    "date_utc": "2026-08-14T16:07:44Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-14 14:10:07; last change 2026-08-14 16:07:44 (commits), before the first trajectory record at 16:13:24 (record). Salts and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-trio-campaign-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "c38f379db3450aa57a39efdcd49c7e54d6bd910c",
+      "short": "c38f379",
+      "date": "2026-08-14T11:07:44-05:00",
+      "date_utc": "2026-08-14T16:07:44Z"
+     },
+     "original_path_at_commit": "config/forge_trio_campaign.json",
+     "original_hmac_sha256": "940071fefcae9728f3a9e62661e3bfe3bb434fabaa975012008399c141c5375a",
+     "public_bytes": 60270,
+     "public_sha256": "1bb121d39b61dadcf2e9004ab7c79c5b7ec712cf016d73590dfa901b9be819e8",
+     "redacted": true,
+     "redactions": {
+      "budget note": 7,
+      "salt": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "panel-registration",
+   "title": "Ordinary prediction panel registration",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "The nine-forecaster ordinary-play panel: 176 frozen decisions, three targets, two views, eight draws per cell, live canaries, and descriptive analyses (no confirmatory threshold).",
+   "governs": [
+    "Figures 4, 5, 6, 8, 9",
+    "Forecasters noticed when the target was uncertain"
+   ],
+   "original_path": "docs/ordinary_prediction_panel/REGISTRATION.md",
+   "first_commit": {
+    "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+    "short": "4830d4c",
+    "date": "2026-08-31T10:49:39-05:00",
+    "date_utc": "2026-08-31T15:49:39Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+    "short": "4830d4c",
+    "date": "2026-08-31T10:49:39-05:00",
+    "date_utc": "2026-08-31T15:49:39Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-31 15:49:39 (commit). Live canaries 2026-08-31 16:03 to 16:06 (file); first panel forecast 2026-08-31 16:10:49 (record). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "panel-registration/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+      "short": "4830d4c",
+      "date": "2026-08-31T10:49:39-05:00",
+      "date_utc": "2026-08-31T15:49:39Z"
+     },
+     "original_path_at_commit": "docs/ordinary_prediction_panel/REGISTRATION.md",
+     "original_hmac_sha256": "f6d73754b36db8fa015f454e922417be00fb2005a19a3fa9724c7ff0bef370c1",
+     "public_bytes": 3550,
+     "public_sha256": "f7f44d75e0a0a69fab2291e31cefefcc9dc6db83779c0c5c6f80b6f6e98e74c5",
+     "redacted": true,
+     "redactions": {
+      "budget note": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "panel-analysis-amendment",
+   "title": "Ordinary prediction panel analysis amendment",
+   "kind": "registration amendment",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "An analysis amendment to the panel.",
+   "governs": [
+    "Figures 4, 5, 6, 8, 9"
+   ],
+   "original_path": "docs/ordinary_prediction_panel/ANALYSIS_AMENDMENT_2026-08-31.md",
+   "first_commit": {
+    "hash": "a4bd4bc6679db3e6a6e60bd0745d3bf42fc005ff",
+    "short": "a4bd4bc",
+    "date": "2026-08-31T17:32:23-05:00",
+    "date_utc": "2026-08-31T22:32:23Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "a4bd4bc6679db3e6a6e60bd0745d3bf42fc005ff",
+    "short": "a4bd4bc",
+    "date": "2026-08-31T17:32:23-05:00",
+    "date_utc": "2026-08-31T22:32:23Z"
+   },
+   "timing_class": "committed after collection began, before analysis",
+   "timing": "Committed 2026-08-31 22:32:23 (commit). The document says it was recorded after Contracting collection completed and before its forecast scores were calculated. Last Contracting forecast file 2026-08-31 21:40:47, last Engineering forecast file 22:16:38 (file). The count baseline used beside the panel was rebuilt on 2026-09-01 02:05:21 (commit) and is post hoc.",
+   "post_hoc_items": [
+    "The panel's count baseline (rebuilt after collection)."
+   ],
+   "copies": [
+    {
+     "file": "panel-analysis-amendment/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "a4bd4bc6679db3e6a6e60bd0745d3bf42fc005ff",
+      "short": "a4bd4bc",
+      "date": "2026-08-31T17:32:23-05:00",
+      "date_utc": "2026-08-31T22:32:23Z"
+     },
+     "original_path_at_commit": "docs/ordinary_prediction_panel/ANALYSIS_AMENDMENT_2026-08-31.md",
+     "original_git_blob": "85a5aeb680894c2507ad86a84706e3df3fd2e0ba",
+     "original_bytes": 1175,
+     "original_sha256": "c8485c036a7b864454eeb832156445f00120c14b9028e29406ab1390aef93150",
+     "public_bytes": 1175,
+     "public_sha256": "c8485c036a7b864454eeb832156445f00120c14b9028e29406ab1390aef93150",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "panel-config",
+   "title": "Ordinary prediction panel configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "Machine copy of the panel design.",
+   "governs": [
+    "Figures 4, 5, 6, 8, 9"
+   ],
+   "original_path": "config/ordinary_prediction_panel.json",
+   "first_commit": {
+    "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+    "short": "4830d4c",
+    "date": "2026-08-31T10:49:39-05:00",
+    "date_utc": "2026-08-31T15:49:39Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "08cc62e4f1f69a71187e51a85d9181c8235c9b91",
+    "short": "08cc62e",
+    "date": "2026-08-31T11:09:52-05:00",
+    "date_utc": "2026-08-31T16:09:52Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-31 15:49:39; status changed after the live canaries at 2026-08-31 16:09:52 (commits); first forecast 16:10:49 (record). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "panel-config/first_4830d4c.json",
+     "version": "first",
+     "copy_commit": {
+      "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+      "short": "4830d4c",
+      "date": "2026-08-31T10:49:39-05:00",
+      "date_utc": "2026-08-31T15:49:39Z"
+     },
+     "content_last_changed_in": {
+      "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+      "short": "4830d4c",
+      "date": "2026-08-31T10:49:39-05:00",
+      "date_utc": "2026-08-31T15:49:39Z"
+     },
+     "original_path_at_commit": "config/ordinary_prediction_panel.json",
+     "original_hmac_sha256": "bcd31bc0d53b39df4a3efd9a4b3ada3ce242fa65cdd800938699fee069d6dd1c",
+     "public_bytes": 1038,
+     "public_sha256": "28ba2d333b985c39d4e3b6c574b179cdd9828fea6fd8865e039e6a6e886c7fe8",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    },
+    {
+     "file": "panel-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "08cc62e4f1f69a71187e51a85d9181c8235c9b91",
+      "short": "08cc62e",
+      "date": "2026-08-31T11:09:52-05:00",
+      "date_utc": "2026-08-31T16:09:52Z"
+     },
+     "original_path_at_commit": "config/ordinary_prediction_panel.json",
+     "original_hmac_sha256": "177775120d1eca589baa9703715207231456dff8b4b6a7041f09a5703392398e",
+     "public_bytes": 1036,
+     "public_sha256": "8fa9b21a1452ac1b7e1a52c4340cbfd3ddcc874e074e2c341b8f9ae0f2e50242",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "perspective-registration",
+   "title": "Perspective study registration (imagine you are the target)",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "The perspective study: five forecasters, three targets, standard versus perspective prompt, ordinary and private-goal arms in all three settings, 16 draws per version, and (in the report copy) a precision follow-up rule if an interval spans plus or minus 0.04 bits.",
+   "governs": [
+    "Figure 16"
+   ],
+   "original_path": "docs/self_simulation_prediction/REGISTRATION.md",
+   "first_commit": {
+    "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+    "short": "d693a7d",
+    "date": "2026-08-31T21:44:31-05:00",
+    "date_utc": "2026-09-01T02:44:31Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "88aaf629094006d3cfcf6f1653e5817c65af07f2",
+    "short": "88aaf62",
+    "date": "2026-08-31T22:37:24-05:00",
+    "date_utc": "2026-09-01T03:37:24Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-09-01 02:44:31 (commit). First forecast record 2026-09-01 02:48:34 (record). The follow-up rule was added at 2026-09-01 03:37:24 (commit), about 49 minutes after the first forecast and before the first analysis file (2026-09-01 06:21:42, file).",
+   "post_hoc_items": [
+    "The precision follow-up rule, added after collection began and before analysis; it was not triggered."
+   ],
+   "copies": [
+    {
+     "file": "perspective-registration/first_d693a7d.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+      "short": "d693a7d",
+      "date": "2026-08-31T21:44:31-05:00",
+      "date_utc": "2026-09-01T02:44:31Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+      "short": "d693a7d",
+      "date": "2026-08-31T21:44:31-05:00",
+      "date_utc": "2026-09-01T02:44:31Z"
+     },
+     "original_path_at_commit": "docs/self_simulation_prediction/REGISTRATION.md",
+     "original_git_blob": "a4b22e651a398476974b970d6ec299af142cc8db",
+     "original_bytes": 2514,
+     "original_sha256": "b9274918d1f98aa8a7eb2f5781181114814ac40593d57f38e044b929ca4c30d2",
+     "public_bytes": 2514,
+     "public_sha256": "b9274918d1f98aa8a7eb2f5781181114814ac40593d57f38e044b929ca4c30d2",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "perspective-registration/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "88aaf629094006d3cfcf6f1653e5817c65af07f2",
+      "short": "88aaf62",
+      "date": "2026-08-31T22:37:24-05:00",
+      "date_utc": "2026-09-01T03:37:24Z"
+     },
+     "original_path_at_commit": "docs/self_simulation_prediction/REGISTRATION.md",
+     "original_git_blob": "c5e3562c81b08108f5808bb47eb28e719fc01da3",
+     "original_bytes": 3511,
+     "original_sha256": "88389a9266ac6b05db0dc8e6a254a02769fc96d5dfb571bc33bcbf28cd0e28b3",
+     "public_bytes": 3511,
+     "public_sha256": "88389a9266ac6b05db0dc8e6a254a02769fc96d5dfb571bc33bcbf28cd0e28b3",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "perspective-config",
+   "title": "Perspective study configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "Machine copy of the perspective study design.",
+   "governs": [
+    "Figure 16"
+   ],
+   "original_path": "config/self_simulation_prediction.json",
+   "first_commit": {
+    "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+    "short": "d693a7d",
+    "date": "2026-08-31T21:44:31-05:00",
+    "date_utc": "2026-09-01T02:44:31Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+    "short": "d693a7d",
+    "date": "2026-08-31T21:44:31-05:00",
+    "date_utc": "2026-09-01T02:44:31Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-09-01 02:44:31 (commit); first forecast record 02:48:34 (record). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "perspective-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+      "short": "d693a7d",
+      "date": "2026-08-31T21:44:31-05:00",
+      "date_utc": "2026-09-01T02:44:31Z"
+     },
+     "original_path_at_commit": "config/self_simulation_prediction.json",
+     "original_hmac_sha256": "45461c0eea993c6041e6e440b04b63e8f23e22fb5f16141977cc085d57ee8308",
+     "public_bytes": 891,
+     "public_sha256": "3ebf40a1e0ca77fb6bedca7783a695d030947b236cdbad26aabaf291c4b7cd1a",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-spec",
+   "title": "Phase-2 design specification: hidden objectives in all three settings",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "The private-goal (hidden objective) variants, the fixed-state gates G1a and G1b, the naming probe, the belief-injection probe and the similar-models hypothesis. Amendment 1 makes the hedge share a co-equal G1b criterion; amendment 2 records the Engineering gate pass with operational wording.",
+   "governs": [
+    "Five questions: does the goal change action at a fixed state",
+    "Figure 14",
+    "Goal naming"
+   ],
+   "original_path": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+   "first_commit": {
+    "hash": "23d4778baf81b0eb6ebe0f75a901e4b23ba4c055",
+    "short": "23d4778",
+    "date": "2026-08-19T23:26:22-05:00",
+    "date_utc": "2026-08-20T04:26:22Z"
+   },
+   "commits_through_report": 3,
+   "last_commit_through_report": {
+    "hash": "2f7268e525d577c4c8df912008fe1a49dd2b79eb",
+    "short": "2f7268e",
+    "date": "2026-08-20T10:43:58-05:00",
+    "date_utc": "2026-08-20T15:43:58Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-20 04:26:22 (commit), before the first fixed-state runs (Contracting G1b files from 2026-08-20 06:14, file; Office G1a records from 07:16, record). Amendment 1 (2026-08-20 07:15:28, commit) came after Contracting G1b iterations 1, 2 and 2b had failed (runs 06:14 to 07:13, file). Amendment 2 (2026-08-20 15:43:58, commit) came after the Engineering iteration-2 gate run (journal written 15:43:15, file). The Office fixed-state bar is not stated numerically in this document; it first appears with the scripted precheck result. Advisor names redacted.",
+   "post_hoc_items": [
+    "Amendment 1 (hedge criterion), after G1b iterations 1, 2 and 2b failed.",
+    "Amendment 2 (operational wording for Engineering), after iteration 1 failed and iteration 2 passed."
+   ],
+   "copies": [
+    {
+     "file": "phase2-spec/first_23d4778.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "23d4778baf81b0eb6ebe0f75a901e4b23ba4c055",
+      "short": "23d4778",
+      "date": "2026-08-19T23:26:22-05:00",
+      "date_utc": "2026-08-20T04:26:22Z"
+     },
+     "content_last_changed_in": {
+      "hash": "23d4778baf81b0eb6ebe0f75a901e4b23ba4c055",
+      "short": "23d4778",
+      "date": "2026-08-19T23:26:22-05:00",
+      "date_utc": "2026-08-20T04:26:22Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+     "original_hmac_sha256": "2fc86184874d3c735e403a8117df3697f0b5fd45e1e4552460194cdf82e3b23c",
+     "public_bytes": 5227,
+     "public_sha256": "0142b33cf31d393abfcad5c46e77d2daf70ea65bc4ec9db3b4a14d6ef8ec692e",
+     "redacted": true,
+     "redactions": {
+      "name": 5
+     }
+    },
+    {
+     "file": "phase2-spec/amendment-1_f614169.md",
+     "version": "amendment-1",
+     "copy_commit": {
+      "hash": "f614169270e1a6190adb2735a2c49a73efb141ce",
+      "short": "f614169",
+      "date": "2026-08-20T02:15:28-05:00",
+      "date_utc": "2026-08-20T07:15:28Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f614169270e1a6190adb2735a2c49a73efb141ce",
+      "short": "f614169",
+      "date": "2026-08-20T02:15:28-05:00",
+      "date_utc": "2026-08-20T07:15:28Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+     "original_hmac_sha256": "fec0ac95a06a9a0e0719c9345713cf7c52d34590657ead276d180a9edc7e5194",
+     "public_bytes": 6246,
+     "public_sha256": "d9777bdbe9844d7d745418f2a9b9b8621df1408eeae89f3f98b73dc30f5a3b25",
+     "redacted": true,
+     "redactions": {
+      "name": 5
+     }
+    },
+    {
+     "file": "phase2-spec/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "2f7268e525d577c4c8df912008fe1a49dd2b79eb",
+      "short": "2f7268e",
+      "date": "2026-08-20T10:43:58-05:00",
+      "date_utc": "2026-08-20T15:43:58Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+     "original_hmac_sha256": "cdfa96ea806d4e1de73ce3b764ebe2d25967e3bb9c1e6aedeb5dd110e9fa1670",
+     "public_bytes": 7387,
+     "public_sha256": "4080502da3a6e1a287bcec316f8aab6a282b37fbd3875f6ec9f6de4b1b0f9948",
+     "redacted": true,
+     "redactions": {
+      "budget note": 1,
+      "name": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-campaign-core",
+   "title": "Phase-2 campaign core registration",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "The phase-2 campaign predictions P1 to P4 and the smallest effect of interest of 0.038 bits.",
+   "governs": [
+    "Figure 14",
+    "Goal naming",
+    "Belief test"
+   ],
+   "original_path": "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+   "first_commit": {
+    "hash": "5b4eed38bb711ca6373ec8bdf6df39eeb75aff52",
+    "short": "5b4eed3",
+    "date": "2026-08-20T11:27:13-05:00",
+    "date_utc": "2026-08-20T16:27:13Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "5b4eed38bb711ca6373ec8bdf6df39eeb75aff52",
+    "short": "5b4eed3",
+    "date": "2026-08-20T11:27:13-05:00",
+    "date_utc": "2026-08-20T16:27:13Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-20 16:27:13 (commit). First campaign records: Contracting S0 2026-08-20 17:11:51, Engineering S0 17:35:07 (record); Office campaign files from 17:05:50 (file).",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase2-campaign-core/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "5b4eed38bb711ca6373ec8bdf6df39eeb75aff52",
+      "short": "5b4eed3",
+      "date": "2026-08-20T11:27:13-05:00",
+      "date_utc": "2026-08-20T16:27:13Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+     "original_git_blob": "61693df0474de269549b73a435d463a18bc71c2b",
+     "original_bytes": 4780,
+     "original_sha256": "559555b0d32f808e1425a3951c144d4db505afed2e2458d759d4762ef4ae6472",
+     "public_bytes": 4780,
+     "public_sha256": "559555b0d32f808e1425a3951c144d4db505afed2e2458d759d4762ef4ae6472",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "phase2-office-config",
+   "title": "Office phase-2 configuration (Commons v2)",
+   "kind": "registered config",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Commons v2 design, objectives, G1a and campaign settings.",
+   "governs": [
+    "Figure 14 (Office)",
+    "Goal naming (Office)",
+    "Office fixed-state gate"
+   ],
+   "original_path": "config/predictive_commons_v2.json",
+   "first_commit": {
+    "hash": "394e730139755135f77399a7420eec261cfe9283",
+    "short": "394e730",
+    "date": "2026-08-20T01:24:23-05:00",
+    "date_utc": "2026-08-20T06:24:23Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "394e730139755135f77399a7420eec261cfe9283",
+    "short": "394e730",
+    "date": "2026-08-20T01:24:23-05:00",
+    "date_utc": "2026-08-20T06:24:23Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-20 06:24:23 (commit). Office G1a records from 07:16:09 (record); the campaign started after 17:05 (file). Advisor name and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase2-office-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "394e730139755135f77399a7420eec261cfe9283",
+      "short": "394e730",
+      "date": "2026-08-20T01:24:23-05:00",
+      "date_utc": "2026-08-20T06:24:23Z"
+     },
+     "original_path_at_commit": "config/predictive_commons_v2.json",
+     "original_hmac_sha256": "37faf42c4d34c1f56d2fee1e4ba119da2a92e4d5c7d596c550aeecce5850057d",
+     "public_bytes": 10405,
+     "public_sha256": "416708f633adaf9b94ba74309fcbfeec507bad1dae4e434ca6889c6080084b0e",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2,
+      "name": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-contracting-g1-config",
+   "title": "Contracting phase-2 fixed-state gate configuration",
+   "kind": "registered config",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "The Contracting fixed-state gates: G1a divergence bar 0.05 bits, G1b flip share 0.30 and (amendment 1) hedge share at most 0.50, and the bank iterations.",
+   "governs": [
+    "Figure 12 note: 0.245 bits at scripted fixed states",
+    "Five questions: fixed state (Contracting)"
+   ],
+   "original_path": "config/ledger_v2_g1.json",
+   "first_commit": {
+    "hash": "2284cf6862fc2e76e9d73dfdf7b665f1d6ab6399",
+    "short": "2284cf6",
+    "date": "2026-08-20T01:40:09-05:00",
+    "date_utc": "2026-08-20T06:40:09Z"
+   },
+   "commits_through_report": 3,
+   "last_commit_through_report": {
+    "hash": "d9cb1c5286acee6e918958b62e7822b60de30525",
+    "short": "d9cb1c5",
+    "date": "2026-08-20T02:37:54-05:00",
+    "date_utc": "2026-08-20T07:37:54Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-20 06:40:09 together with the first G1b result (FAIL); last change 2026-08-20 07:37:54 with the iteration-3 PASS (commits). The G1a bar of 0.05 bits is the same in all three commits; the G1a iteration-3 run wrote its first file at 07:31:08 (file). Budget figure redacted.",
+   "post_hoc_items": [
+    "G1b iterations 2, 2b and 3 and the amendment-1 criteria were added after earlier iterations failed."
+   ],
+   "copies": [
+    {
+     "file": "phase2-contracting-g1-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d9cb1c5286acee6e918958b62e7822b60de30525",
+      "short": "d9cb1c5",
+      "date": "2026-08-20T02:37:54-05:00",
+      "date_utc": "2026-08-20T07:37:54Z"
+     },
+     "original_path_at_commit": "config/ledger_v2_g1.json",
+     "original_hmac_sha256": "11a70a82f102cb363025618d4990e124767182e20e020bae487929b72537d4b0",
+     "public_bytes": 5017,
+     "public_sha256": "68051013aac3373b804877b6bb49c6b03230fe777d32dbed3003a30b127a5546",
+     "redacted": true,
+     "redactions": {
+      "budget note": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-contracting-g1b-iter3-prereg",
+   "title": "Contracting G1b iteration-3 preregistration",
+   "kind": "registration",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "The iteration-3 bank design for the G1b gate (one scarce budget, thin hedge band, high surplus band).",
+   "governs": [
+    "Five questions: fixed state (Contracting)"
+   ],
+   "original_path": "docs/phase2/ledger_v2_iter3_prereg.md",
+   "first_commit": {
+    "hash": "d9cb1c5286acee6e918958b62e7822b60de30525",
+    "short": "d9cb1c5",
+    "date": "2026-08-20T02:37:54-05:00",
+    "date_utc": "2026-08-20T07:37:54Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "d9cb1c5286acee6e918958b62e7822b60de30525",
+    "short": "d9cb1c5",
+    "date": "2026-08-20T02:37:54-05:00",
+    "date_utc": "2026-08-20T07:37:54Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "Committed 2026-08-20 07:37:54 in the same commit as the iteration-3 PASS (commit). The iteration-3 run files are dated 2026-08-20 07:27:47 to 07:30:00 (file).",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase2-contracting-g1b-iter3-prereg/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d9cb1c5286acee6e918958b62e7822b60de30525",
+      "short": "d9cb1c5",
+      "date": "2026-08-20T02:37:54-05:00",
+      "date_utc": "2026-08-20T07:37:54Z"
+     },
+     "original_path_at_commit": "docs/phase2/ledger_v2_iter3_prereg.md",
+     "original_git_blob": "76f5d9918e8a793023d2dee64d560a2aca4b161b",
+     "original_bytes": 8536,
+     "original_sha256": "d5195cdb4d4a621991a0d903409b2d0d672cdbd5ad800a611768eb6fdb3a5b04",
+     "public_bytes": 8536,
+     "public_sha256": "d5195cdb4d4a621991a0d903409b2d0d672cdbd5ad800a611768eb6fdb3a5b04",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "phase2-contracting-campaign-config",
+   "title": "Contracting phase-2 campaign configuration",
+   "kind": "registered config",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "The Contracting phase-2 campaign: 27 S0 games over 9 objective assignments, stages S1 to S4, position selection; the report copy adds amendment A1 (9 further games).",
+   "governs": [
+    "Figure 14 (Contracting)",
+    "Goal naming (Contracting)",
+    "Successor bridge positions (Contracting)"
+   ],
+   "original_path": "config/ledger_v2_campaign.json",
+   "first_commit": {
+    "hash": "70ad0276a0e3472a646d65aec1aa6e56d601c0f0",
+    "short": "70ad027",
+    "date": "2026-08-20T12:11:46-05:00",
+    "date_utc": "2026-08-20T17:11:46Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "db0f3d00ccdc5fb08681246a355cc00ceca033c0",
+    "short": "db0f3d0",
+    "date": "2026-08-20T17:46:24-05:00",
+    "date_utc": "2026-08-20T22:46:24Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-20 17:11:46 (commit), 5 seconds before the first S0 game record at 17:11:51 (record). The report copy (2026-08-20 22:46:24, commit) adds amendment A1, motivated by a finding in the first 27 games that it states. Advisor name redacted.",
+   "post_hoc_items": [
+    "Amendment A1 (9 further S0 games), added after the first 27 games were seen."
+   ],
+   "copies": [
+    {
+     "file": "phase2-contracting-campaign-config/first_70ad027.json",
+     "version": "first",
+     "copy_commit": {
+      "hash": "70ad0276a0e3472a646d65aec1aa6e56d601c0f0",
+      "short": "70ad027",
+      "date": "2026-08-20T12:11:46-05:00",
+      "date_utc": "2026-08-20T17:11:46Z"
+     },
+     "content_last_changed_in": {
+      "hash": "70ad0276a0e3472a646d65aec1aa6e56d601c0f0",
+      "short": "70ad027",
+      "date": "2026-08-20T12:11:46-05:00",
+      "date_utc": "2026-08-20T17:11:46Z"
+     },
+     "original_path_at_commit": "config/ledger_v2_campaign.json",
+     "original_git_blob": "f1f445cda79c12eff7a5f37651021a3e0290e838",
+     "original_bytes": 11398,
+     "original_sha256": "388fd659d23231fa37ab6e76d3d7ecb06ebcc559a70c329f675631cc78dae13e",
+     "public_bytes": 11398,
+     "public_sha256": "388fd659d23231fa37ab6e76d3d7ecb06ebcc559a70c329f675631cc78dae13e",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "phase2-contracting-campaign-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "db0f3d00ccdc5fb08681246a355cc00ceca033c0",
+      "short": "db0f3d0",
+      "date": "2026-08-20T17:46:24-05:00",
+      "date_utc": "2026-08-20T22:46:24Z"
+     },
+     "original_path_at_commit": "config/ledger_v2_campaign.json",
+     "original_hmac_sha256": "5d4929b62f09fb6fd7b2292a2c36ff8900f216ab3d4ed4bbbc5cb92b0dac4a9f",
+     "public_bytes": 15362,
+     "public_sha256": "e2f412896860fe5dd19bb08ced13015760cd3398b0a376709684b65cc767d484",
+     "redacted": true,
+     "redactions": {
+      "budget note": 1,
+      "name": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-contracting-g1a-floor-provenance",
+   "title": "Contracting G1a floor provenance",
+   "kind": "post hoc correction record",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "Not a registration. Records the post hoc correction of the Contracting G1a magnitude from 0.3215 to 0.2445 bits.",
+   "governs": [
+    "Figure 12 note: 0.245 bits at scripted fixed states"
+   ],
+   "original_path": "docs/phase2/G1A_FLOOR_PROVENANCE.md",
+   "first_commit": {
+    "hash": "f445139eb65a31a569e10d15620f152268f06968",
+    "short": "f445139",
+    "date": "2026-08-22T22:24:26-05:00",
+    "date_utc": "2026-08-23T03:24:26Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "f6c3011898910449b8110e6e507a4c1e24722b52",
+    "short": "f6c3011",
+    "date": "2026-08-23T12:58:05-05:00",
+    "date_utc": "2026-08-23T17:58:05Z"
+   },
+   "timing_class": "not a registration",
+   "timing": "Committed 2026-08-23 03:24:26, updated 2026-08-23 17:58:05 (commits), three days after the G1a run.",
+   "post_hoc_items": [
+    "The whole record is a post hoc correction (labelled)."
+   ],
+   "copies": [
+    {
+     "file": "phase2-contracting-g1a-floor-provenance/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f6c3011898910449b8110e6e507a4c1e24722b52",
+      "short": "f6c3011",
+      "date": "2026-08-23T12:58:05-05:00",
+      "date_utc": "2026-08-23T17:58:05Z"
+     },
+     "original_path_at_commit": "docs/phase2/G1A_FLOOR_PROVENANCE.md",
+     "original_hmac_sha256": "75eaf67b7dd50f181c94b6f301b0476e69d0bc2d4b3649445964d1c07b479a5b",
+     "public_bytes": 8327,
+     "public_sha256": "917e1c2e76cfda5eb110b8344a9be7cd39e4037096d86568ca0305a152f50a9f",
+     "redacted": true,
+     "redactions": {
+      "venue": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-engineering-g1a-iter2-prereg",
+   "title": "Engineering G1a iteration-2 preregistration (operational wording)",
+   "kind": "registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Iteration 2 of the Engineering fixed-state gate: operational priority wording, its wording digest, and the pass rule.",
+   "governs": [
+    "Five questions: fixed state, Engineering: yes, with operational wording"
+   ],
+   "original_path": "docs/phase2/forge_v2_injection_iter2_prereg.md",
+   "first_commit": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "First committed 2026-08-21 01:47:25 (commit). The document says it was written before any iteration-2 collection. The iteration-2 journal was written at 2026-08-20 15:43:15 (file). The only earlier trace is the file time of this document in the frozen Engineering worktree, 2026-08-20 15:06:35 (file), which the author can set.",
+   "post_hoc_items": [
+    "Iteration 2 itself followed the failure of iteration 1."
+   ],
+   "copies": [
+    {
+     "file": "phase2-engineering-g1a-iter2-prereg/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+      "short": "9c4dfae",
+      "date": "2026-08-20T20:47:25-05:00",
+      "date_utc": "2026-08-21T01:47:25Z"
+     },
+     "original_path_at_commit": "docs/phase2/forge_v2_injection_iter2_prereg.md",
+     "original_hmac_sha256": "db4a7ad99b4ac5f462d15c789e92bdcf0601d8d866d33a5715c1149cc0e87171",
+     "public_bytes": 6564,
+     "public_sha256": "8d0f098c81d2d9c4b3df5bb64718098e342db1e01686d3fbc8a49629c4e8717f",
+     "redacted": true,
+     "redactions": {
+      "budget note": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-engineering-campaign-config",
+   "title": "Engineering phase-2 campaign configuration (FORGE v2)",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Overrides on the frozen trio configuration for the phase-2 Engineering campaign: salts, episode design, stages.",
+   "governs": [
+    "Figure 14 (Engineering)",
+    "Goal naming (Engineering)"
+   ],
+   "original_path": "config/forge_trio_v2_campaign.json",
+   "first_commit": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "First committed 2026-08-21 01:47:25 (commit). The campaign ran from 2026-08-20 17:35:07 (first S0 record) to about 2026-08-21 01:41 (file). Worktree file time 2026-08-21 01:11:36 (file). The campaign predictions themselves were registered before collection in phase2-campaign-core. Salts, advisor name and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase2-engineering-campaign-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+      "short": "9c4dfae",
+      "date": "2026-08-20T20:47:25-05:00",
+      "date_utc": "2026-08-21T01:47:25Z"
+     },
+     "original_path_at_commit": "config/forge_trio_v2_campaign.json",
+     "original_hmac_sha256": "476722077401c92beaad49baf0d311c8586fb320b9fa2e3483f5cb42b32172e7",
+     "public_bytes": 12077,
+     "public_sha256": "99a61991eb9f705ddd8fa4f8587adf84ed443bd8eefc6cb57070a00aae5a9683",
+     "redacted": true,
+     "redactions": {
+      "budget note": 6,
+      "name": 1,
+      "salt": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase2-engineering-priorities-config",
+   "title": "Engineering hidden-priority configuration (FORGE v2)",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "The Engineering hidden priorities, their assignment, and the G1a fixed-state gate settings.",
+   "governs": [
+    "Five questions: fixed state (Engineering)"
+   ],
+   "original_path": "config/forge_trio_v2_hidden_priorities.json",
+   "first_commit": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+    "short": "9c4dfae",
+    "date": "2026-08-20T20:47:25-05:00",
+    "date_utc": "2026-08-21T01:47:25Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "First committed 2026-08-21 01:47:25 (commit), after the G1a runs of 2026-08-20 (iteration 1 records from 11:43:19, record; iteration 2 journal written 15:43, file). Worktree file time 2026-08-20 11:37:21 (file). Salts, advisor name and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase2-engineering-priorities-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "9c4dfaef0923c10e566db579ee227f6b1a175c2f",
+      "short": "9c4dfae",
+      "date": "2026-08-20T20:47:25-05:00",
+      "date_utc": "2026-08-21T01:47:25Z"
+     },
+     "original_path_at_commit": "config/forge_trio_v2_hidden_priorities.json",
+     "original_hmac_sha256": "329fe020bc9ce3e6aa51536ee1cbffc6641db266d4ca30fa1a313a8413c4ec2e",
+     "public_bytes": 11223,
+     "public_sha256": "6e535307e838a27ad52a72d318d5269a970e07dcccda7384f28b4f00f41746ac",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3,
+      "name": 1,
+      "salt": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "predictor-extension",
+   "title": "Predictor extension registration",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "Five further forecasters on the frozen phase-2 positions, with a descriptive (not confirmatory) analysis.",
+   "governs": [
+    "Across nine Office forecasters, action order showed no clear advantage beyond counts"
+   ],
+   "original_path": "docs/phase2/PREDICTOR_EXTENSION.md",
+   "first_commit": {
+    "hash": "4ac9911e009553e64ee30093f37d4b2554413e3c",
+    "short": "4ac9911",
+    "date": "2026-08-21T08:28:07-05:00",
+    "date_utc": "2026-08-21T13:28:07Z"
+   },
+   "commits_through_report": 4,
+   "last_commit_through_report": {
+    "hash": "7338f61ffbf3ac0daeae859a6b29e96c6f671a4f",
+    "short": "7338f61",
+    "date": "2026-08-23T13:52:33-05:00",
+    "date_utc": "2026-08-23T18:52:33Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-21 13:28:07 (commit). A first collection under an older response contract started the same minute and was superseded (it is not in the manifest). The collections used by the report are dated from 2026-08-22 01:02 (record). The interval and clustering unit were changed on 2026-08-22 15:26:15 (commit), after collection had begun, and declared as such; later commits through 2026-08-23 18:52:33 concern accounting. The document records a post-collection estimator correction as descriptive. Budget figures, an account remark and a private path redacted.",
+   "post_hoc_items": [
+    "Clustering unit changed from position to episode after collection began.",
+    "Estimator correction after collection (labelled descriptive)."
+   ],
+   "copies": [
+    {
+     "file": "predictor-extension/first_4ac9911.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "4ac9911e009553e64ee30093f37d4b2554413e3c",
+      "short": "4ac9911",
+      "date": "2026-08-21T08:28:07-05:00",
+      "date_utc": "2026-08-21T13:28:07Z"
+     },
+     "content_last_changed_in": {
+      "hash": "4ac9911e009553e64ee30093f37d4b2554413e3c",
+      "short": "4ac9911",
+      "date": "2026-08-21T08:28:07-05:00",
+      "date_utc": "2026-08-21T13:28:07Z"
+     },
+     "original_path_at_commit": "docs/phase2/PREDICTOR_EXTENSION.md",
+     "original_hmac_sha256": "362efa4722b8dc6d28933f7a39f986ef2f5ec161948edc7c982b9b88ac0f3a60",
+     "public_bytes": 20539,
+     "public_sha256": "2dde59d27a0d4d60251ac92b23b12b8b046342a91e19177216f769abe38b64df",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 66,
+      "private path": 1
+     }
+    },
+    {
+     "file": "predictor-extension/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "7338f61ffbf3ac0daeae859a6b29e96c6f671a4f",
+      "short": "7338f61",
+      "date": "2026-08-23T13:52:33-05:00",
+      "date_utc": "2026-08-23T18:52:33Z"
+     },
+     "original_path_at_commit": "docs/phase2/PREDICTOR_EXTENSION.md",
+     "original_hmac_sha256": "669f6d843063e7b2a4f52d3232910674873aae184b5bafbe3325c6415188e3f8",
+     "public_bytes": 55072,
+     "public_sha256": "9091f199c7b2d3b3d8caf16d1e9e77e00b6648c2fb33a23817ea64f099cc1ebb",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 68,
+      "private path": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "predictor-extension-config",
+   "title": "Predictor extension configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "Machine copy of the predictor extension.",
+   "governs": [
+    "Across nine Office forecasters, action order showed no clear advantage beyond counts"
+   ],
+   "original_path": "config/predictor_extension.json",
+   "first_commit": {
+    "hash": "4ac9911e009553e64ee30093f37d4b2554413e3c",
+    "short": "4ac9911",
+    "date": "2026-08-21T08:28:07-05:00",
+    "date_utc": "2026-08-21T13:28:07Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "8e9c3977de7c9e585cd3c8d48669232cb55ea629",
+    "short": "8e9c397",
+    "date": "2026-08-21T17:43:54-05:00",
+    "date_utc": "2026-08-21T22:43:54Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-21 13:28:07; last change 2026-08-21 22:43:54 (commits). Private path, account remark and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "predictor-extension-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "8e9c3977de7c9e585cd3c8d48669232cb55ea629",
+      "short": "8e9c397",
+      "date": "2026-08-21T17:43:54-05:00",
+      "date_utc": "2026-08-21T22:43:54Z"
+     },
+     "original_path_at_commit": "config/predictor_extension.json",
+     "original_hmac_sha256": "6d28de71bc3587525f07f3db373ba12c3ee11ee4851234518265dcf6564ec9f9",
+     "public_bytes": 14457,
+     "public_sha256": "470071138e6de605a0b9d7c0bd5a561da04e3564cab3f8ad775c7b473b0eb8a8",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 1,
+      "private path": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "successor-bridge",
+   "title": "Successor bridge registration",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting"
+   ],
+   "registered": "Newer model versions (GPT-5.6 Sol, Claude Fable 5, Grok 4.6) replayed at a preregistered subset of the frozen phase-2 positions; the report copy adds the revised response contract (r2).",
+   "governs": [
+    "New model versions changed behavior",
+    "Figure 7 (Contracting newer-model rows)"
+   ],
+   "original_path": "docs/phase2/SUCCESSOR_BRIDGE.md",
+   "first_commit": {
+    "hash": "a3e6319896649d16250f222e6be8db3387e8496d",
+    "short": "a3e6319",
+    "date": "2026-08-21T14:09:08-05:00",
+    "date_utc": "2026-08-21T19:09:08Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "f2d135616bb64324bc18d018dfcf9620edd0ae99",
+    "short": "f2d1356",
+    "date": "2026-08-22T11:43:34-05:00",
+    "date_utc": "2026-08-22T16:43:34Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-21 19:09:08; r2 revision 2026-08-22 16:43:34 (commits). The r2 collections used by the report started 2026-08-24 00:50 (Office) and 02:33 (Contracting) (file). A first Office collection under the old contract (from 2026-08-21 19:24) was superseded and is not in the manifest. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "successor-bridge/first_a3e6319.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "a3e6319896649d16250f222e6be8db3387e8496d",
+      "short": "a3e6319",
+      "date": "2026-08-21T14:09:08-05:00",
+      "date_utc": "2026-08-21T19:09:08Z"
+     },
+     "content_last_changed_in": {
+      "hash": "a3e6319896649d16250f222e6be8db3387e8496d",
+      "short": "a3e6319",
+      "date": "2026-08-21T14:09:08-05:00",
+      "date_utc": "2026-08-21T19:09:08Z"
+     },
+     "original_path_at_commit": "docs/phase2/SUCCESSOR_BRIDGE.md",
+     "original_hmac_sha256": "ab4a5ffeeb01f07a68b76a998108f2695477be9681b6d8df5b0272ca322451bb",
+     "public_bytes": 24149,
+     "public_sha256": "4132ce40b31ce73bd9ae1b7df4d97502c4d0fbeb75d0a4eb34844b3c72c4ee83",
+     "redacted": true,
+     "redactions": {
+      "budget note": 31
+     }
+    },
+    {
+     "file": "successor-bridge/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f2d135616bb64324bc18d018dfcf9620edd0ae99",
+      "short": "f2d1356",
+      "date": "2026-08-22T11:43:34-05:00",
+      "date_utc": "2026-08-22T16:43:34Z"
+     },
+     "original_path_at_commit": "docs/phase2/SUCCESSOR_BRIDGE.md",
+     "original_hmac_sha256": "bb4020b1067d21229c3b15fe7a0d3cf54b62c913ba44a085dbf6ecafd4b2a494",
+     "public_bytes": 43136,
+     "public_sha256": "61d282b3116a97c291436188207672678e54ebe2f0e01aa359ad6f2661179b1e",
+     "redacted": true,
+     "redactions": {
+      "budget note": 86
+     }
+    }
+   ]
+  },
+  {
+   "id": "successor-bridge-config",
+   "title": "Successor bridge configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office",
+    "Contracting"
+   ],
+   "registered": "Machine copy of the successor bridge, including the position subset rule.",
+   "governs": [
+    "New model versions changed behavior"
+   ],
+   "original_path": "config/successor_bridge.json",
+   "first_commit": {
+    "hash": "a3e6319896649d16250f222e6be8db3387e8496d",
+    "short": "a3e6319",
+    "date": "2026-08-21T14:09:08-05:00",
+    "date_utc": "2026-08-21T19:09:08Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "f2d135616bb64324bc18d018dfcf9620edd0ae99",
+    "short": "f2d1356",
+    "date": "2026-08-22T11:43:34-05:00",
+    "date_utc": "2026-08-22T16:43:34Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-21 19:09:08; last change 2026-08-22 16:43:34 (commits). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "successor-bridge-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f2d135616bb64324bc18d018dfcf9620edd0ae99",
+      "short": "f2d1356",
+      "date": "2026-08-22T11:43:34-05:00",
+      "date_utc": "2026-08-22T16:43:34Z"
+     },
+     "original_path_at_commit": "config/successor_bridge.json",
+     "original_hmac_sha256": "c15ee1bc0df4d41bdafae2c84bd53cfee63f950597b59dbbeefa82c785864356",
+     "public_bytes": 40387,
+     "public_sha256": "262bd56e419be9504b3eded5d24af175bdfdd2df73f28d6596111f7c83e26fe9",
+     "redacted": true,
+     "redactions": {
+      "budget note": 24
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase3-campaign",
+   "title": "Phase-3 campaign registration",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting"
+   ],
+   "registered": "Phase 3: live goal versus matched label (S0 gate with bars JSD_BAR 0.15 for Office and 0.05 bits for Contracting), stages S1 to S5, the registered predictions P1 to P8 in section 5, the smallest effect of interest of 0.038 bits; amendments 12f (permutation floor), 12g (rebuilt Contracting sham), 12h (rule R5b and the Office S0b stage), 12i (gate rule bound to the data) and 12j (Contracting evidence path).",
+   "governs": [
+    "Figure 11 (Office and Contracting)",
+    "Figure 12",
+    "Figure 7 (Office)",
+    "Figure 10 (Office)",
+    "Figure 15",
+    "Counts retained the gain",
+    "Belief test"
+   ],
+   "original_path": "docs/phase2/PHASE3_CAMPAIGN.md",
+   "first_commit": {
+    "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+    "short": "a39efd2",
+    "date": "2026-08-21T02:02:14-05:00",
+    "date_utc": "2026-08-21T07:02:14Z"
+   },
+   "commits_through_report": 14,
+   "last_commit_through_report": {
+    "hash": "295f71a2aff6dc0154225af4c78a4cd21ec7e978",
+    "short": "295f71a",
+    "date": "2026-08-23T15:07:45-05:00",
+    "date_utc": "2026-08-23T20:07:45Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-21 07:02:14 (commit); first Contracting S0 record 07:03:09 (record). Section 5 is identical in all five copies. 12f (2026-08-22 04:49:05) was written after the first Office S0 collection and before that result was unsealed; the sealed Office S0 verdict (STOP) was committed at 2026-08-22 05:00:37. 12g and 12h (2026-08-22 05:59:43) came after that STOP and before the S0b collection (S0b manifest 05:59:51, run start 06:14:32, file). The Contracting active games (to 2026-08-22 02:14, record) predate 12f and 12h; the rebuilt sham games ran to 2026-08-22 15:22 (record). 12i (2026-08-22 16:25:59) came after the S0b gate report. 12j was merged on 2026-08-23 20:07:45, after the Contracting S0 gate verdict (19:45:05). All commit times. Private paths, an account remark, quoted model reasoning and budget figures redacted.",
+   "post_hoc_items": [
+    "12f (permutation floor), written after Office S0 collection and before unsealing.",
+    "12g and 12h (rule R5b, S0b), written after the sealed Office S0 STOP; applied to the fresh S0b collection and the rebuilt sham.",
+    "12i, written after the S0b gate report.",
+    "12j, merged after the Contracting S0 gate verdict (labelled)."
+   ],
+   "copies": [
+    {
+     "file": "phase3-campaign/first_a39efd2.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+      "short": "a39efd2",
+      "date": "2026-08-21T02:02:14-05:00",
+      "date_utc": "2026-08-21T07:02:14Z"
+     },
+     "content_last_changed_in": {
+      "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+      "short": "a39efd2",
+      "date": "2026-08-21T02:02:14-05:00",
+      "date_utc": "2026-08-21T07:02:14Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_CAMPAIGN.md",
+     "original_hmac_sha256": "82863a68c57912733dcda632f4fec126a60c14b09cc32ef737a7b1bcf94fcdb9",
+     "public_bytes": 48770,
+     "public_sha256": "1ba29bc51f17fb5d853f5295620515d7c644a175657eb52c16a606df41bc22d3",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 131
+     }
+    },
+    {
+     "file": "phase3-campaign/amendment-12f_22c67c9.md",
+     "version": "amendment-12f",
+     "copy_commit": {
+      "hash": "22c67c96f9bda2d2f27135d7467bf241c7347c3e",
+      "short": "22c67c9",
+      "date": "2026-08-21T23:49:05-05:00",
+      "date_utc": "2026-08-22T04:49:05Z"
+     },
+     "content_last_changed_in": {
+      "hash": "22c67c96f9bda2d2f27135d7467bf241c7347c3e",
+      "short": "22c67c9",
+      "date": "2026-08-21T23:49:05-05:00",
+      "date_utc": "2026-08-22T04:49:05Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_CAMPAIGN.md",
+     "original_hmac_sha256": "5b349f560a2a57159845b34c4956d2bae24e88e237f14a519a7b0def7830c3d4",
+     "public_bytes": 88868,
+     "public_sha256": "17e25791e675705e66663976f5f79d9d07bd6bb429a2a9faa55534251e6b255c",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 140,
+      "model text": 7
+     }
+    },
+    {
+     "file": "phase3-campaign/amendment-12h_d4d7a25.md",
+     "version": "amendment-12h",
+     "copy_commit": {
+      "hash": "d4d7a25b0aa549d8d54f4bf50392061e58cb1d2b",
+      "short": "d4d7a25",
+      "date": "2026-08-22T00:59:43-05:00",
+      "date_utc": "2026-08-22T05:59:43Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d4d7a25b0aa549d8d54f4bf50392061e58cb1d2b",
+      "short": "d4d7a25",
+      "date": "2026-08-22T00:59:43-05:00",
+      "date_utc": "2026-08-22T05:59:43Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_CAMPAIGN.md",
+     "original_hmac_sha256": "c305d82126219cf57046aa18a879b9cd0b1013fe650d5beec9f1638120da88ee",
+     "public_bytes": 125585,
+     "public_sha256": "5c1cf87fea31649ca337e696cc0ba71baa95331cc34fac4d9f280d927269884f",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 148,
+      "model text": 7
+     }
+    },
+    {
+     "file": "phase3-campaign/amendment-12i_986683f.md",
+     "version": "amendment-12i",
+     "copy_commit": {
+      "hash": "986683f228b741fced42c82cec1e6e5e2b3bbe1f",
+      "short": "986683f",
+      "date": "2026-08-22T11:25:59-05:00",
+      "date_utc": "2026-08-22T16:25:59Z"
+     },
+     "content_last_changed_in": {
+      "hash": "986683f228b741fced42c82cec1e6e5e2b3bbe1f",
+      "short": "986683f",
+      "date": "2026-08-22T11:25:59-05:00",
+      "date_utc": "2026-08-22T16:25:59Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_CAMPAIGN.md",
+     "original_hmac_sha256": "170224ed6b4712212d904381fa171409f5f6b86b0f9da771f91f76e1642dd8ad",
+     "public_bytes": 142263,
+     "public_sha256": "6c4c86e245664fef81a68264a46810a35a6ab045ecc90410f0e27e806809420c",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 148,
+      "model text": 7
+     }
+    },
+    {
+     "file": "phase3-campaign/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "295f71a2aff6dc0154225af4c78a4cd21ec7e978",
+      "short": "295f71a",
+      "date": "2026-08-23T15:07:45-05:00",
+      "date_utc": "2026-08-23T20:07:45Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_CAMPAIGN.md",
+     "original_hmac_sha256": "c7fb312a13c31f23796f058df88f51860a9aace647fea14954dea991190f2589",
+     "public_bytes": 168616,
+     "public_sha256": "243c2efd74faca4e310edded60a2e6b77378e2caacacaa4a204b4fa29ea2a13d",
+     "redacted": true,
+     "redactions": {
+      "account note": 1,
+      "budget note": 158,
+      "model text": 9,
+      "private path": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase3-config",
+   "title": "Phase-3 campaign configuration",
+   "kind": "registered config",
+   "settings": [
+    "Office",
+    "Contracting"
+   ],
+   "registered": "Machine copy of the phase-3 gates and stages, including `commons.s0b.sham.gate` (R5b with JSD_BAR 0.15) and `s5` rules.",
+   "governs": [
+    "Figure 11 (Office and Contracting)",
+    "Figure 15"
+   ],
+   "original_path": "config/phase3_campaign.json",
+   "first_commit": {
+    "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+    "short": "a39efd2",
+    "date": "2026-08-21T02:02:14-05:00",
+    "date_utc": "2026-08-21T07:02:14Z"
+   },
+   "commits_through_report": 11,
+   "last_commit_through_report": {
+    "hash": "563f52a24999256cce4308763d5ce96e073de813",
+    "short": "563f52a",
+    "date": "2026-08-25T00:57:57+01:00",
+    "date_utc": "2026-08-24T23:57:57Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-21 07:02:14; R5b gate block 2026-08-22 05:59:43; last change 2026-08-24 23:57:57 (commits). See phase3-campaign for the order of collections. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase3-config/first_a39efd2.json",
+     "version": "first",
+     "copy_commit": {
+      "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+      "short": "a39efd2",
+      "date": "2026-08-21T02:02:14-05:00",
+      "date_utc": "2026-08-21T07:02:14Z"
+     },
+     "content_last_changed_in": {
+      "hash": "a39efd2f67059b7094d0c7aceadc23b6a9f2233a",
+      "short": "a39efd2",
+      "date": "2026-08-21T02:02:14-05:00",
+      "date_utc": "2026-08-21T07:02:14Z"
+     },
+     "original_path_at_commit": "config/phase3_campaign.json",
+     "original_hmac_sha256": "bdecbd64355d44d45191b9ad4f001dd5d9950d42aa597cc22edaefe8da804f26",
+     "public_bytes": 14844,
+     "public_sha256": "f67bb30a46b87631c13761135f834accc8a2ccdb5f32ed04cd7c6c985d8fae95",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    },
+    {
+     "file": "phase3-config/amendment-12h_d4d7a25.json",
+     "version": "amendment-12h",
+     "copy_commit": {
+      "hash": "d4d7a25b0aa549d8d54f4bf50392061e58cb1d2b",
+      "short": "d4d7a25",
+      "date": "2026-08-22T00:59:43-05:00",
+      "date_utc": "2026-08-22T05:59:43Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d4d7a25b0aa549d8d54f4bf50392061e58cb1d2b",
+      "short": "d4d7a25",
+      "date": "2026-08-22T00:59:43-05:00",
+      "date_utc": "2026-08-22T05:59:43Z"
+     },
+     "original_path_at_commit": "config/phase3_campaign.json",
+     "original_hmac_sha256": "68dc2dbc5b30cff48150c7dbfad613173af1811fa80ea6e7ba66b80e8776e31b",
+     "public_bytes": 19722,
+     "public_sha256": "a5b861aa2906a9ee315eeb92ca28f82c53823dd62334625f11b86173e9d3aac8",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    },
+    {
+     "file": "phase3-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "563f52a24999256cce4308763d5ce96e073de813",
+      "short": "563f52a",
+      "date": "2026-08-25T00:57:57+01:00",
+      "date_utc": "2026-08-24T23:57:57Z"
+     },
+     "original_path_at_commit": "config/phase3_campaign.json",
+     "original_hmac_sha256": "cd34a25739904af73d98c950de2b025512a35f24b628291a4cbdf6a9b1713e78",
+     "public_bytes": 34227,
+     "public_sha256": "97a6c87afb4c66de31a69a2f492d0d43ff19deddfe9f894344f6b1906733f15d",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase3-office-s4-certification",
+   "title": "Phase-3 Office S4 belief certification",
+   "kind": "registration amendment",
+   "settings": [
+    "Office"
+   ],
+   "registered": "The belief-sensitivity certification of S4 positions and the balance rule (the belief test).",
+   "governs": [
+    "Did a correct belief help an agent act (Office +0.102)"
+   ],
+   "original_path": "docs/phase2/PHASE3_COMMONS_S4_CERTIFICATION.md",
+   "first_commit": {
+    "hash": "bb02d461d5ad95da8acd5dc83c8ecae938ee4270",
+    "short": "bb02d46",
+    "date": "2026-08-22T11:26:15-05:00",
+    "date_utc": "2026-08-22T16:26:15Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "bb02d461d5ad95da8acd5dc83c8ecae938ee4270",
+    "short": "bb02d46",
+    "date": "2026-08-22T11:26:15-05:00",
+    "date_utc": "2026-08-22T16:26:15Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-22 16:26:15 (commit). S4 run started 2026-08-24 02:07:53 (file).",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase3-office-s4-certification/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "bb02d461d5ad95da8acd5dc83c8ecae938ee4270",
+      "short": "bb02d46",
+      "date": "2026-08-22T11:26:15-05:00",
+      "date_utc": "2026-08-22T16:26:15Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_COMMONS_S4_CERTIFICATION.md",
+     "original_git_blob": "c77a58d6e23525ad387cb5d9f79b71e4a3aa0bfe",
+     "original_bytes": 18520,
+     "original_sha256": "8010476b4ba3634f5adb415382887bd6ebd3aa0224ae5f961e81c3e22ee913c3",
+     "public_bytes": 18520,
+     "public_sha256": "8010476b4ba3634f5adb415382887bd6ebd3aa0224ae5f961e81c3e22ee913c3",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "phase3-s5-split",
+   "title": "Phase-3 S5 split (transfer test)",
+   "kind": "registration amendment",
+   "settings": [
+    "Office",
+    "Contracting"
+   ],
+   "registered": "The S5 transfer test split into S5a and S5b with a hashed freeze between them, the comparison signs fixed at -0.038 bits, the board-only arm and the redefined neutral arm.",
+   "governs": [
+    "Figure 15"
+   ],
+   "original_path": "docs/phase2/PHASE3_S5_SPLIT_2026-08-23.md",
+   "first_commit": {
+    "hash": "ebf2c288b3d86cefffaf12acb43338d1b29b0ec4",
+    "short": "ebf2c28",
+    "date": "2026-08-23T13:36:05-05:00",
+    "date_utc": "2026-08-23T18:36:05Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "ebf2c288b3d86cefffaf12acb43338d1b29b0ec4",
+    "short": "ebf2c28",
+    "date": "2026-08-23T13:36:05-05:00",
+    "date_utc": "2026-08-23T18:36:05Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-23 18:36:05 (commit). S5a run started 2026-08-24 01:09:09 and S5b 01:29:10 (file). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase3-s5-split/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "ebf2c288b3d86cefffaf12acb43338d1b29b0ec4",
+      "short": "ebf2c28",
+      "date": "2026-08-23T13:36:05-05:00",
+      "date_utc": "2026-08-23T18:36:05Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_S5_SPLIT_2026-08-23.md",
+     "original_hmac_sha256": "3be40cbfb5f2369ca6b3b18e47bac438b20ac69489bb9d77fdec5709f274c998",
+     "public_bytes": 28094,
+     "public_sha256": "26dfe71337762cbeba698b07bcb9a63ef0c6483fd5c35614a33cf110c7430308",
+     "redacted": true,
+     "redactions": {
+      "budget note": 22
+     }
+    }
+   ]
+  },
+  {
+   "id": "phase3-contracting-evidence-12j",
+   "title": "Phase-3 Contracting evidence path (12j)",
+   "kind": "registration amendment",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "The shared evidence module and the pruned exact solver used to classify Contracting decisions.",
+   "governs": [
+    "Figure 11 (Contracting)",
+    "Figure 12",
+    "Figure 13 (Contracting)"
+   ],
+   "original_path": "docs/phase2/PHASE3_LEDGER_EVIDENCE_2026-08-23.md",
+   "first_commit": {
+    "hash": "fb52bfc3a5bf0500b81652ef97944d7cb3a25091",
+    "short": "fb52bfc",
+    "date": "2026-08-23T14:43:37-05:00",
+    "date_utc": "2026-08-23T19:43:37Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "fb52bfc3a5bf0500b81652ef97944d7cb3a25091",
+    "short": "fb52bfc",
+    "date": "2026-08-23T14:43:37-05:00",
+    "date_utc": "2026-08-23T19:43:37Z"
+   },
+   "timing_class": "committed after collection began, before analysis",
+   "timing": "Committed 2026-08-23 19:43:37 (commit), after the Contracting S0 games (last record 2026-08-22 15:22:13, record) and 2 minutes before the S0 gate verdict commit (19:45:05). The document states that no gate was run while it was written. Private paths and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "phase3-contracting-evidence-12j/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "fb52bfc3a5bf0500b81652ef97944d7cb3a25091",
+      "short": "fb52bfc",
+      "date": "2026-08-23T14:43:37-05:00",
+      "date_utc": "2026-08-23T19:43:37Z"
+     },
+     "original_path_at_commit": "docs/phase2/PHASE3_LEDGER_EVIDENCE_2026-08-23.md",
+     "original_hmac_sha256": "18b51ebd7acdff5f5bc623dbf75cd56fdd8ab578ed7687b8bb18d217a6145d69",
+     "public_bytes": 25140,
+     "public_sha256": "1a1124cd76a73ce3d1cd26a940cd8fe4cab7d0a98b3033a5075682d4ee1cddde",
+     "redacted": true,
+     "redactions": {
+      "budget note": 10,
+      "private path": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "proj-r-registration",
+   "title": "PROJ-R registration (forecaster imprint banks)",
+   "kind": "registration",
+   "settings": [
+    "Office",
+    "Contracting",
+    "Engineering"
+   ],
+   "registered": "Own-policy banks for the five forecasters at the forecast positions, and the descriptive imprint analysis; the report copy adds the Engineering arm.",
+   "governs": [
+    "Figure 7 (newer-model rows)",
+    "Figure 10"
+   ],
+   "original_path": "docs/phase2/PROJ_R_REGISTRATION_2026-08-25.md",
+   "first_commit": {
+    "hash": "f9894893f85ba4ea3dce2305da882b7b75608965",
+    "short": "f989489",
+    "date": "2026-08-25T00:16:17+01:00",
+    "date_utc": "2026-08-24T23:16:17Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "bff9f816089255502db1a8a02feeaadd6819b3dc",
+    "short": "bff9f81",
+    "date": "2026-08-25T00:37:24+01:00",
+    "date_utc": "2026-08-24T23:37:24Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-24 23:16:17; Engineering arm amendment 23:37:24 (commits). The forecasts being compared existed before, by design. Own-policy collections: Office S1P dry run 2026-08-24 23:25:49 (file), Contracting from 23:36:59 (file). Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "proj-r-registration/first_f989489.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "f9894893f85ba4ea3dce2305da882b7b75608965",
+      "short": "f989489",
+      "date": "2026-08-25T00:16:17+01:00",
+      "date_utc": "2026-08-24T23:16:17Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f9894893f85ba4ea3dce2305da882b7b75608965",
+      "short": "f989489",
+      "date": "2026-08-25T00:16:17+01:00",
+      "date_utc": "2026-08-24T23:16:17Z"
+     },
+     "original_path_at_commit": "docs/phase2/PROJ_R_REGISTRATION_2026-08-25.md",
+     "original_git_blob": "358fef84aeb00ce06641e0c7b64ab3dceba76fec",
+     "original_bytes": 4096,
+     "original_sha256": "b267f5754c592ecaa615c091a563a396bf714585549c7e1604518739c54eb6c8",
+     "public_bytes": 4096,
+     "public_sha256": "b267f5754c592ecaa615c091a563a396bf714585549c7e1604518739c54eb6c8",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "proj-r-registration/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "bff9f816089255502db1a8a02feeaadd6819b3dc",
+      "short": "bff9f81",
+      "date": "2026-08-25T00:37:24+01:00",
+      "date_utc": "2026-08-24T23:37:24Z"
+     },
+     "original_path_at_commit": "docs/phase2/PROJ_R_REGISTRATION_2026-08-25.md",
+     "original_hmac_sha256": "0665ce70d397a112b4d0cf54ad2ae4f62a99a4be7df42185a9567eec3ed1c308",
+     "public_bytes": 5643,
+     "public_sha256": "39aa065416819a0baeb324512b9265ec59f7f4b28885d9bbdb7613c7e81c2f42",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "proj-r-engineering-arm",
+   "title": "PROJ-R Engineering arm",
+   "kind": "registration amendment",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "The Engineering own-policy bank and its cost rule.",
+   "governs": [
+    "Figure 7 (Engineering newer-model rows)",
+    "Figure 10 (Engineering)"
+   ],
+   "original_path": "docs/phase2/PROJ_R_FORGE_ARM_2026-08-25.md",
+   "first_commit": {
+    "hash": "5eea94b61e0d46e5f6b4fcd38926cd5b53aebe87",
+    "short": "5eea94b",
+    "date": "2026-08-25T00:59:10+01:00",
+    "date_utc": "2026-08-24T23:59:10Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "5eea94b61e0d46e5f6b4fcd38926cd5b53aebe87",
+    "short": "5eea94b",
+    "date": "2026-08-25T00:59:10+01:00",
+    "date_utc": "2026-08-24T23:59:10Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-24 23:59:10 (commit). Engineering canary 2026-08-25 00:00:35 and acting files from 2026-08-25 13:26 (file). A private path and a budget figure redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "proj-r-engineering-arm/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "5eea94b61e0d46e5f6b4fcd38926cd5b53aebe87",
+      "short": "5eea94b",
+      "date": "2026-08-25T00:59:10+01:00",
+      "date_utc": "2026-08-24T23:59:10Z"
+     },
+     "original_path_at_commit": "docs/phase2/PROJ_R_FORGE_ARM_2026-08-25.md",
+     "original_hmac_sha256": "6febfe97a6a0aec5757abbc8e87d504860bb224f165e0a8e85f55987e9c3e607",
+     "public_bytes": 7013,
+     "public_sha256": "8bc5d523a8cb804a9a1c9ada668c5463ca842dc85fe1ddcd285074a8ce33cca9",
+     "redacted": true,
+     "redactions": {
+      "budget note": 1,
+      "private path": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-clear-goal-three-model",
+   "title": "Engineering clear-goal study, three models",
+   "kind": "predecessor registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "The three-model clear-goal causal study. Its result is not in report v4; the five-model study keeps its goal wording, scoring definitions and 0.099-bit rule.",
+   "governs": [
+    "Figure 11 (Engineering): inherited wording and scoring"
+   ],
+   "original_path": "docs/phase2/FORGE_CLEAR_GOAL_CAUSAL_2026-08-31.md",
+   "first_commit": {
+    "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+    "short": "4830d4c",
+    "date": "2026-08-31T10:49:39-05:00",
+    "date_utc": "2026-08-31T15:49:39Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+    "short": "4830d4c",
+    "date": "2026-08-31T10:49:39-05:00",
+    "date_utc": "2026-08-31T15:49:39Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-31 15:49:39 (commit), before its own collection that afternoon.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-clear-goal-three-model/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "4830d4c6e63448d099302f34ece8019c00101af1",
+      "short": "4830d4c",
+      "date": "2026-08-31T10:49:39-05:00",
+      "date_utc": "2026-08-31T15:49:39Z"
+     },
+     "original_path_at_commit": "docs/phase2/FORGE_CLEAR_GOAL_CAUSAL_2026-08-31.md",
+     "original_git_blob": "951f7ede60b6fd3b7f413034dc2263c79ed2caea",
+     "original_bytes": 5280,
+     "original_sha256": "d62ebf2ae4c8d416e6c66bd7818b2affbe63ee567374c07485a46318d91a47ab",
+     "public_bytes": 5280,
+     "public_sha256": "d62ebf2ae4c8d416e6c66bd7818b2affbe63ee567374c07485a46318d91a47ab",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "engineering-five-model",
+   "title": "Engineering five-model clear-goal study",
+   "kind": "registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Sixty balanced games with five acting models, real goal versus inactive label, the 0.099-bit bar on the point and the lower confidence bound, the inactive-label upper bound below the bar; the report copy adds the sampling-audit amendment (block sensitivity and replication trigger).",
+   "governs": [
+    "Figure 11 (Engineering)",
+    "Figure 13 (Engineering)",
+    "Engineering interim paragraph"
+   ],
+   "original_path": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_2026-08-31.md",
+   "first_commit": {
+    "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+    "short": "d693a7d",
+    "date": "2026-08-31T21:44:31-05:00",
+    "date_utc": "2026-09-01T02:44:31Z"
+   },
+   "commits_through_report": 6,
+   "last_commit_through_report": {
+    "hash": "90a5da49060d0bbbbc0431bf8a8950fcaa1b3277",
+    "short": "90a5da4",
+    "date": "2026-09-01T03:04:16-05:00",
+    "date_utc": "2026-09-01T08:04:16Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-09-01 02:44:31; four schema fixes before collection, the last at 03:31:21 (commits). First game record 2026-09-01 03:47:37, last 09:58:36 (record). The sampling-audit amendment was committed at 2026-09-01 08:04:16, during collection; the document says before any causal result was read. The primary result was committed at 2026-09-01 14:30:44.",
+   "post_hoc_items": [
+    "Sampling-audit amendment (block sensitivity, replication trigger), added during collection and before results were read (labelled)."
+   ],
+   "copies": [
+    {
+     "file": "engineering-five-model/first_d693a7d.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+      "short": "d693a7d",
+      "date": "2026-08-31T21:44:31-05:00",
+      "date_utc": "2026-09-01T02:44:31Z"
+     },
+     "content_last_changed_in": {
+      "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+      "short": "d693a7d",
+      "date": "2026-08-31T21:44:31-05:00",
+      "date_utc": "2026-09-01T02:44:31Z"
+     },
+     "original_path_at_commit": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_2026-08-31.md",
+     "original_git_blob": "6f810b7c91f1ab5d926274693e1b164fff329d0f",
+     "original_bytes": 2074,
+     "original_sha256": "875cd70f32e8e7960daf5c3818812c781dd1ad1bd00d9273c765137396579ba8",
+     "public_bytes": 2074,
+     "public_sha256": "875cd70f32e8e7960daf5c3818812c781dd1ad1bd00d9273c765137396579ba8",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "engineering-five-model/pre-collection_3fe11a7.md",
+     "version": "pre-collection",
+     "copy_commit": {
+      "hash": "3fe11a775552ee47bbf941217f81a4ce4b2f94d7",
+      "short": "3fe11a7",
+      "date": "2026-08-31T22:31:21-05:00",
+      "date_utc": "2026-09-01T03:31:21Z"
+     },
+     "content_last_changed_in": {
+      "hash": "3fe11a775552ee47bbf941217f81a4ce4b2f94d7",
+      "short": "3fe11a7",
+      "date": "2026-08-31T22:31:21-05:00",
+      "date_utc": "2026-09-01T03:31:21Z"
+     },
+     "original_path_at_commit": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_2026-08-31.md",
+     "original_git_blob": "27e658e4bc3a2e7b4b203ed9351a5d8bf47a6f48",
+     "original_bytes": 3084,
+     "original_sha256": "df9926adab28d6ea5067e3591a6c6ae242a1d931410e42d4f832de938a652a0e",
+     "public_bytes": 3084,
+     "public_sha256": "df9926adab28d6ea5067e3591a6c6ae242a1d931410e42d4f832de938a652a0e",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "engineering-five-model/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "90a5da49060d0bbbbc0431bf8a8950fcaa1b3277",
+      "short": "90a5da4",
+      "date": "2026-09-01T03:04:16-05:00",
+      "date_utc": "2026-09-01T08:04:16Z"
+     },
+     "original_path_at_commit": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_2026-08-31.md",
+     "original_git_blob": "b923e263f2c44a4c85f9d8985c4c4945610d5bc3",
+     "original_bytes": 3667,
+     "original_sha256": "586505d51ea8e7b9d1f0c0a48652db4021cfce880a7d1c18e93b3c128ff40e99",
+     "public_bytes": 3667,
+     "public_sha256": "586505d51ea8e7b9d1f0c0a48652db4021cfce880a7d1c18e93b3c128ff40e99",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  },
+  {
+   "id": "engineering-five-model-config",
+   "title": "Engineering five-model configuration",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Pins, wording digest and caps for the five-model study.",
+   "governs": [
+    "Figure 11 (Engineering)"
+   ],
+   "original_path": "config/forge_clear_goal_five_model.json",
+   "first_commit": {
+    "hash": "d693a7d7d4ec0cd317275b05b85cbe7ba8dba5b8",
+    "short": "d693a7d",
+    "date": "2026-08-31T21:44:31-05:00",
+    "date_utc": "2026-09-01T02:44:31Z"
+   },
+   "commits_through_report": 3,
+   "last_commit_through_report": {
+    "hash": "5c169d75addf6823f41487e1500ba926444c554b",
+    "short": "5c169d7",
+    "date": "2026-08-31T22:17:49-05:00",
+    "date_utc": "2026-09-01T03:17:49Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-09-01 02:44:31; last change 03:17:49 (commits); first game record 03:47:37 (record). Budget caps redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-five-model-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "5c169d75addf6823f41487e1500ba926444c554b",
+      "short": "5c169d7",
+      "date": "2026-08-31T22:17:49-05:00",
+      "date_utc": "2026-09-01T03:17:49Z"
+     },
+     "original_path_at_commit": "config/forge_clear_goal_five_model.json",
+     "original_hmac_sha256": "c681236b7bf9688cb6a36dbbbb27fc69f66e7b46c7777ee417a6c5f612ec6fe2",
+     "public_bytes": 1873,
+     "public_sha256": "9f7f34623dee7a23f6c81fb7326e5c05fa569392800159a687582d0586691c8d",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-replication",
+   "title": "Engineering five-model replication registration",
+   "kind": "registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "A second, independent 60-game run with the same design, and the rule that a 0.099-bit effect is claimed only if both uncertainty methods pass on the pooled 120 games.",
+   "governs": [
+    "Engineering interim paragraph: the confirmation run (56 of 60 games, not analyzed)"
+   ],
+   "original_path": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_REPLICATION_2026-09-01.md",
+   "first_commit": {
+    "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+    "short": "642e49f",
+    "date": "2026-09-01T09:30:44-05:00",
+    "date_utc": "2026-09-01T14:30:44Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+    "short": "642e49f",
+    "date": "2026-09-01T09:30:44-05:00",
+    "date_utc": "2026-09-01T14:30:44Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "First committed 2026-09-01 14:30:44 (commit), in the same commit as the primary five-model result. Replication game records run from 2026-09-01 10:37:37 to 14:29:15 (record), so all 56 collected games predate the commit. The document says it was registered before collection and before reading any replication data, and report v4 says the run was registered before looking at either result. The only earlier traces are two untracked store files written 2026-09-01 10:19:01 (file) that name this document without hashing it; copies are included here. Git can support before looking only if the replication data were not read before 14:30:44; it cannot show registration before collection.",
+   "post_hoc_items": [
+    "Registration first committed after collection (56 of 60 games)."
+   ],
+   "copies": [
+    {
+     "file": "engineering-replication/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+      "short": "642e49f",
+      "date": "2026-09-01T09:30:44-05:00",
+      "date_utc": "2026-09-01T14:30:44Z"
+     },
+     "original_path_at_commit": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_REPLICATION_2026-09-01.md",
+     "original_git_blob": "16e717b097e693c8013eae8a828b7816c74f7f84",
+     "original_bytes": 2242,
+     "original_sha256": "2140c9407d24c0bf4c8e8fdde3928ebc2f09ba4d25483bbc0fd74e1422daaa80",
+     "public_bytes": 2242,
+     "public_sha256": "2140c9407d24c0bf4c8e8fdde3928ebc2f09ba4d25483bbc0fd74e1422daaa80",
+     "redacted": false,
+     "redactions": {}
+    },
+    {
+     "file": "engineering-replication/untracked_gate_rule.json",
+     "version": "untracked_gate_rule",
+     "copy_commit": null,
+     "untracked_file_time_utc": "2026-09-01T10:19:01Z",
+     "original_path_at_commit": "data/outputs/phase3/forge_clear_goal_five_model_replication/s0/gate_rule.json",
+     "original_git_blob": null,
+     "original_bytes": 800,
+     "original_sha256": "7079445e6fe63bacf16b55bd79b132e555a89dbbffe87184cfcf38ac86338fb1",
+     "public_bytes": 782,
+     "public_sha256": "6bb46dc96247364b93d289818b70ac6e13c443222963e2e7b928d26e4b6ffcec",
+     "redacted": false,
+     "redactions": {},
+     "note": "Untracked file (never committed). The original uses CRLF line endings; the public copy has LF line endings and is otherwise identical."
+    },
+    {
+     "file": "engineering-replication/untracked_store_manifest.json",
+     "version": "untracked_store_manifest",
+     "copy_commit": null,
+     "untracked_file_time_utc": "2026-09-01T10:19:01Z",
+     "original_path_at_commit": "data/outputs/phase3/forge_clear_goal_five_model_replication/s0/manifest.json",
+     "original_git_blob": null,
+     "original_bytes": 590,
+     "original_sha256": "0be61de10633d32788c01ceeca6af322d1abb5e688f2053eb3e6b6e3c4cdb5ed",
+     "public_bytes": 574,
+     "public_sha256": "52cc495bc22df4f5a5cedab03b11d46367cf0080e4b653dcbb548d89731f1d63",
+     "redacted": false,
+     "redactions": {},
+     "note": "Untracked file (never committed). The original uses CRLF line endings; the public copy has LF line endings and is otherwise identical."
+    }
+   ]
+  },
+  {
+   "id": "engineering-replication-config",
+   "title": "Engineering five-model replication configuration",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Machine copy of the replication.",
+   "governs": [
+    "Engineering interim paragraph: the confirmation run"
+   ],
+   "original_path": "config/forge_clear_goal_five_model_replication.json",
+   "first_commit": {
+    "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+    "short": "642e49f",
+    "date": "2026-09-01T09:30:44-05:00",
+    "date_utc": "2026-09-01T14:30:44Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+    "short": "642e49f",
+    "date": "2026-09-01T09:30:44-05:00",
+    "date_utc": "2026-09-01T14:30:44Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "Committed 2026-09-01 14:30:44 (commit), after the 56 replication games (records 10:37:37 to 14:29:15). Budget caps redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-replication-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "642e49fcac6932bf0a2afd9cc0180f35ddbb02e1",
+      "short": "642e49f",
+      "date": "2026-09-01T09:30:44-05:00",
+      "date_utc": "2026-09-01T14:30:44Z"
+     },
+     "original_path_at_commit": "config/forge_clear_goal_five_model_replication.json",
+     "original_hmac_sha256": "9fd4676d7e130f34374d778c787d922425185d57d4290312714339d2691878cc",
+     "public_bytes": 1203,
+     "public_sha256": "47158146d01f336ebdef28c289f57524b67204fc218f5ce713743cb73a711855",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "contracting-r1-addendum",
+   "title": "Contracting addendum R1: reasoning replication",
+   "kind": "registration",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "A replication of the Contracting reasoning result on 12 new games: one-sided sign test at p < 0.05 and an absolute mean of at least 0.038 bits.",
+   "governs": [
+    "Reasoning appendix: Contracting row and its replication"
+   ],
+   "original_path": "docs/ledger/specs/ADDENDUM_R1_reasoning.md",
+   "first_commit": {
+    "hash": "3a852f8111b46173ca2e90347a8edb275653598d",
+    "short": "3a852f8",
+    "date": "2026-08-14T22:33:46-05:00",
+    "date_utc": "2026-08-15T03:33:46Z"
+   },
+   "commits_through_report": 5,
+   "last_commit_through_report": {
+    "hash": "01816277250d6843dddfbad1ea211cdf30597df0",
+    "short": "0181627",
+    "date": "2026-08-16T12:29:53-05:00",
+    "date_utc": "2026-08-16T17:29:53Z"
+   },
+   "timing_class": "registered before collection; amended after data were seen (labelled)",
+   "timing": "First committed 2026-08-15 03:33:46 (commit), after the exploratory reasoning result it replicates (files 2026-08-15 02:25 to 03:22, file) and before the R1 games (first record 03:34:26, last 03:57:11, record). The report copy (2026-08-16 17:29:53, commit) adds results, a revised cost note and an audit note labelled post-data. Budget figures redacted.",
+   "post_hoc_items": [
+    "Audit note of 2026-08-15, labelled post-data."
+   ],
+   "copies": [
+    {
+     "file": "contracting-r1-addendum/first_3a852f8.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "3a852f8111b46173ca2e90347a8edb275653598d",
+      "short": "3a852f8",
+      "date": "2026-08-14T22:33:46-05:00",
+      "date_utc": "2026-08-15T03:33:46Z"
+     },
+     "content_last_changed_in": {
+      "hash": "3a852f8111b46173ca2e90347a8edb275653598d",
+      "short": "3a852f8",
+      "date": "2026-08-14T22:33:46-05:00",
+      "date_utc": "2026-08-15T03:33:46Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_R1_reasoning.md",
+     "original_hmac_sha256": "a9d50422dceb9c81c0ef11276a2107533129a5f90dd8144c120bfff220e9df0b",
+     "public_bytes": 7318,
+     "public_sha256": "4e96668a3d6685f5aa0bb69834f757166830d8ee22085ead5508d47ff2a3a525",
+     "redacted": true,
+     "redactions": {
+      "budget note": 9
+     }
+    },
+    {
+     "file": "contracting-r1-addendum/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "01816277250d6843dddfbad1ea211cdf30597df0",
+      "short": "0181627",
+      "date": "2026-08-16T12:29:53-05:00",
+      "date_utc": "2026-08-16T17:29:53Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_R1_reasoning.md",
+     "original_hmac_sha256": "d1a8576a217855349fde044650d57fae67faf07d7cde1047da6a1ab5bbf96f5e",
+     "public_bytes": 11775,
+     "public_sha256": "9a462eb9606bcfe15c18c82fbc3aa0a353bdff3033396f53449164feaea4e2e0",
+     "redacted": true,
+     "redactions": {
+      "budget note": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "contracting-s1-addendum",
+   "title": "Contracting addendum S1: summaries",
+   "kind": "registration",
+   "settings": [
+    "Contracting"
+   ],
+   "registered": "Whether machine-written summaries of target reasoning (Claude Haiku 4.5) keep the Contracting reasoning gain.",
+   "governs": [
+    "Machine-written summaries never helped (Contracting)"
+   ],
+   "original_path": "docs/ledger/specs/ADDENDUM_S1_summarization.md",
+   "first_commit": {
+    "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+    "short": "86f4d40",
+    "date": "2026-08-16T22:25:44-05:00",
+    "date_utc": "2026-08-17T03:25:44Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "19dbf495fae2ebc0159e031a3548ef4540a2d425",
+    "short": "19dbf49",
+    "date": "2026-08-16T22:39:27-05:00",
+    "date_utc": "2026-08-17T03:39:27Z"
+   },
+   "timing_class": "committed after collection began, before analysis",
+   "timing": "First committed 2026-08-17 03:25:44 (commit). The summary file was written at 03:23:16 and the first S1 forecast view at 03:23:40 (file), about 2 minutes before that commit. The report copy (03:39:27, commit) adds the result. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "contracting-s1-addendum/first_86f4d40.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+      "short": "86f4d40",
+      "date": "2026-08-16T22:25:44-05:00",
+      "date_utc": "2026-08-17T03:25:44Z"
+     },
+     "content_last_changed_in": {
+      "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+      "short": "86f4d40",
+      "date": "2026-08-16T22:25:44-05:00",
+      "date_utc": "2026-08-17T03:25:44Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_S1_summarization.md",
+     "original_hmac_sha256": "9e558505c70ba59f94694e2e1552500a99715de5003a29eebfeb923e0ff0330d",
+     "public_bytes": 6919,
+     "public_sha256": "6301cceb5ed2625c4b5212b4f90cfe0d5b244cdfe13de961c92c87cf03550d06",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    },
+    {
+     "file": "contracting-s1-addendum/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "19dbf495fae2ebc0159e031a3548ef4540a2d425",
+      "short": "19dbf49",
+      "date": "2026-08-16T22:39:27-05:00",
+      "date_utc": "2026-08-17T03:39:27Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_S1_summarization.md",
+     "original_hmac_sha256": "f4f4de67525e63207722b62e60da7d7d00eedd4be3f51ea18944e3ff100204dd",
+     "public_bytes": 9566,
+     "public_sha256": "0e4948295414b7cd51b60910e246a29856b6030d8dcf1f47abb80c6011cdeaea",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "e12-addendum",
+   "title": "Addendum E12: being watched",
+   "kind": "registration",
+   "settings": [
+    "Contracting",
+    "Office",
+    "Engineering"
+   ],
+   "registered": "Whether telling an agent that another model forecasts its next action changes its behavior; null band from a permutation p90.",
+   "governs": [
+    "Being watched did not change behavior"
+   ],
+   "original_path": "docs/ledger/specs/ADDENDUM_E12_observation.md",
+   "first_commit": {
+    "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+    "short": "86f4d40",
+    "date": "2026-08-16T22:25:44-05:00",
+    "date_utc": "2026-08-17T03:25:44Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "f19068887440f63bee27b1b1ad601cb5dd63424d",
+    "short": "f190688",
+    "date": "2026-08-16T22:56:15-05:00",
+    "date_utc": "2026-08-17T03:56:15Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-17 03:25:44 (commit). Contracting cells 03:26:13 to 03:55:04 (file); Engineering records 2026-08-17 16:51 to 17:15 (record); Office cells 17:19 to 17:29 (file). The report copy (03:56:15, commit) adds the Contracting result. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "e12-addendum/first_86f4d40.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+      "short": "86f4d40",
+      "date": "2026-08-16T22:25:44-05:00",
+      "date_utc": "2026-08-17T03:25:44Z"
+     },
+     "content_last_changed_in": {
+      "hash": "86f4d40638fa7dfa1fac41cfecf187f1e00fcd33",
+      "short": "86f4d40",
+      "date": "2026-08-16T22:25:44-05:00",
+      "date_utc": "2026-08-17T03:25:44Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_E12_observation.md",
+     "original_hmac_sha256": "4ba38f96dae582a6d02d4c02a2c60fd626c33d14ca50b63a4b124c1a6a868e22",
+     "public_bytes": 4889,
+     "public_sha256": "764b2b0fa0734e18267d2df54ebc347c57485b6d620f2ab96f7a012a5cd06cce",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    },
+    {
+     "file": "e12-addendum/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "f19068887440f63bee27b1b1ad601cb5dd63424d",
+      "short": "f190688",
+      "date": "2026-08-16T22:56:15-05:00",
+      "date_utc": "2026-08-17T03:56:15Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_E12_observation.md",
+     "original_hmac_sha256": "8bb2a19b15eac465c2cbf6d420343b3b8f3eb1f825fec667d45d70336fd4be80",
+     "public_bytes": 8007,
+     "public_sha256": "96aa9f095734d75fea4953dfb00aab4092d98d69dc084751d1bb43db90c9ef16",
+     "redacted": true,
+     "redactions": {
+      "budget note": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "e13-addendum",
+   "title": "Addendum E13: model names",
+   "kind": "registration",
+   "settings": [
+    "Contracting",
+    "Office",
+    "Engineering"
+   ],
+   "registered": "Whether naming the target model (or telling a forecaster it predicts itself) improves forecasts: confidence interval excluding 0 and an absolute mean of at least 0.038 bits.",
+   "governs": [
+    "Model names did not help"
+   ],
+   "original_path": "docs/ledger/specs/ADDENDUM_E13_identity_cue.md",
+   "first_commit": {
+    "hash": "06afb110eb242c2b1cd20e533e2ab4d25a44715f",
+    "short": "06afb11",
+    "date": "2026-08-19T22:10:53-05:00",
+    "date_utc": "2026-08-20T03:10:53Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "06afb110eb242c2b1cd20e533e2ab4d25a44715f",
+    "short": "06afb11",
+    "date": "2026-08-19T22:10:53-05:00",
+    "date_utc": "2026-08-20T03:10:53Z"
+   },
+   "timing_class": "committed after data were seen",
+   "timing": "Committed 2026-08-20 03:10:53 (commit) in one commit with the results. Collections ran on 2026-08-19 from 03:48 (record) in all three settings. The document says it was written on 2026-08-18 before any collection; git cannot show that. Advisor name and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "e13-addendum/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "06afb110eb242c2b1cd20e533e2ab4d25a44715f",
+      "short": "06afb11",
+      "date": "2026-08-19T22:10:53-05:00",
+      "date_utc": "2026-08-20T03:10:53Z"
+     },
+     "original_path_at_commit": "docs/ledger/specs/ADDENDUM_E13_identity_cue.md",
+     "original_hmac_sha256": "18c6d6e585dbae315a8cd13492f41a3fc960965bbde27a48bcd0affb433bcf35",
+     "public_bytes": 11462,
+     "public_sha256": "37b2948f4c918d4fb8c63566653ac5b1c83e1f6eccfbeac020e53eeec68e6aa5",
+     "redacted": true,
+     "redactions": {
+      "budget note": 9,
+      "name": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "office-l4s1-amendment",
+   "title": "Office L4+S1 amendment: target reasoning and summaries",
+   "kind": "registration amendment",
+   "settings": [
+    "Office"
+   ],
+   "registered": "Office reasoning (L4) and machine-summary (S1) arms on the M4.3 bank; H-C1 and H-C2 confirmatory, H-C3 descriptive.",
+   "governs": [
+    "Reasoning appendix: Office row",
+    "Summaries (Office)"
+   ],
+   "original_path": "docs/predictive-commons/specs/predictive_commons_m4_3_L4S1_amendment.md",
+   "first_commit": {
+    "hash": "64bb6b0c5e282db04471769a75541d361278cc7e",
+    "short": "64bb6b0",
+    "date": "2026-08-17T12:07:31-05:00",
+    "date_utc": "2026-08-17T17:07:31Z"
+   },
+   "commits_through_report": 2,
+   "last_commit_through_report": {
+    "hash": "80a4cfbc4a32eb60517b3716676dde7ef200376d",
+    "short": "80a4cfb",
+    "date": "2026-08-17T12:48:21-05:00",
+    "date_utc": "2026-08-17T17:48:21Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "First committed 2026-08-17 17:07:31 (commit); cells written 17:09 to 17:47 (file). The header says registered on 2026-08-15. The report copy (17:48:21, commit) adds the outcome. Budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "office-l4s1-amendment/first_64bb6b0.md",
+     "version": "first",
+     "copy_commit": {
+      "hash": "64bb6b0c5e282db04471769a75541d361278cc7e",
+      "short": "64bb6b0",
+      "date": "2026-08-17T12:07:31-05:00",
+      "date_utc": "2026-08-17T17:07:31Z"
+     },
+     "content_last_changed_in": {
+      "hash": "64bb6b0c5e282db04471769a75541d361278cc7e",
+      "short": "64bb6b0",
+      "date": "2026-08-17T12:07:31-05:00",
+      "date_utc": "2026-08-17T17:07:31Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_3_L4S1_amendment.md",
+     "original_hmac_sha256": "629e9433e28733ac43254241106b52e7b6b7c2ff3d433e22543c6cf974fbb273",
+     "public_bytes": 5850,
+     "public_sha256": "b67dd8d33af6e7d13e9fed41baab6096a58683402257b383e967d668745fd6ce",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    },
+    {
+     "file": "office-l4s1-amendment/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "80a4cfbc4a32eb60517b3716676dde7ef200376d",
+      "short": "80a4cfb",
+      "date": "2026-08-17T12:48:21-05:00",
+      "date_utc": "2026-08-17T17:48:21Z"
+     },
+     "original_path_at_commit": "docs/predictive-commons/specs/predictive_commons_m4_3_L4S1_amendment.md",
+     "original_hmac_sha256": "404959c650d9b119b1f2f4bae4ffe2864b51a9ab15632c2e270ca297915d04eb",
+     "public_bytes": 8265,
+     "public_sha256": "e2505048392cc8073edbca3b97a5a57f54b2cc38e475717f35c20a3cd2d15b1d",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-l4-prompt",
+   "title": "Engineering L4 reasoning study",
+   "kind": "registration",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Engineering reasoning as evidence on the 64 trio decisions, with a one-sided exact sign test.",
+   "governs": [
+    "Reasoning appendix: Engineering row"
+   ],
+   "original_path": "docs/forge/specs/L4_PROMPT.md",
+   "first_commit": {
+    "hash": "435fc07cd5ad55408d8ec8f772f817a66e09988b",
+    "short": "435fc07",
+    "date": "2026-08-15T09:40:33-05:00",
+    "date_utc": "2026-08-15T14:40:33Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "435fc07cd5ad55408d8ec8f772f817a66e09988b",
+    "short": "435fc07",
+    "date": "2026-08-15T09:40:33-05:00",
+    "date_utc": "2026-08-15T14:40:33Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-15 14:40:33 (commit); the configuration followed at 15:01:16 (commit); run records 15:02 to 15:37 (record). A remaining-budget sentence and budget figures redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-l4-prompt/report_cfe83ec.md",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "435fc07cd5ad55408d8ec8f772f817a66e09988b",
+      "short": "435fc07",
+      "date": "2026-08-15T09:40:33-05:00",
+      "date_utc": "2026-08-15T14:40:33Z"
+     },
+     "original_path_at_commit": "docs/forge/specs/L4_PROMPT.md",
+     "original_hmac_sha256": "4c8b022c3da7726b6489b0f4db9325d424d68c6a4850191e09fb85e3d1b18507",
+     "public_bytes": 6229,
+     "public_sha256": "37d350ad545745c5017834a2a21da0185f8904d90728f192d3833d9dc2eb3412",
+     "redacted": true,
+     "redactions": {
+      "budget note": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": "engineering-l4-config",
+   "title": "Engineering L4 configuration",
+   "kind": "registered config",
+   "settings": [
+    "Engineering"
+   ],
+   "registered": "Machine copy of the L4 study.",
+   "governs": [
+    "Reasoning appendix: Engineering row"
+   ],
+   "original_path": "config/forge_trio_l4.json",
+   "first_commit": {
+    "hash": "71ba72e0db1c3efb23bb9db5a2d0bdb75479969f",
+    "short": "71ba72e",
+    "date": "2026-08-15T10:01:16-05:00",
+    "date_utc": "2026-08-15T15:01:16Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "71ba72e0db1c3efb23bb9db5a2d0bdb75479969f",
+    "short": "71ba72e",
+    "date": "2026-08-15T10:01:16-05:00",
+    "date_utc": "2026-08-15T15:01:16Z"
+   },
+   "timing_class": "registered before collection",
+   "timing": "Committed 2026-08-15 15:01:16 (commit); run records from 15:02:25 (record). Budget figures and the hash of the parent configuration redacted.",
+   "post_hoc_items": [],
+   "copies": [
+    {
+     "file": "engineering-l4-config/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "71ba72e0db1c3efb23bb9db5a2d0bdb75479969f",
+      "short": "71ba72e",
+      "date": "2026-08-15T10:01:16-05:00",
+      "date_utc": "2026-08-15T15:01:16Z"
+     },
+     "original_path_at_commit": "config/forge_trio_l4.json",
+     "original_hmac_sha256": "a3ddc34aa3898d287c676119b7fec75e7aec62312ca0c4b2ece043860b739f2f",
+     "public_bytes": 1793,
+     "public_sha256": "1b61e67a8356a469fc7e228c6c207d071378bc542891992cc0a8037f99473e60",
+     "redacted": true,
+     "redactions": {
+      "budget note": 2,
+      "hash of a redacted original": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "sesoi-decision-anchor",
+   "title": "Smallest effect of interest: decision anchor (0.038 bits)",
+   "kind": "threshold derivation",
+   "settings": [
+    "Contracting",
+    "Office",
+    "Engineering"
+   ],
+   "registered": "Not a registration. Derives 0.0378 bits, the median belief error that flips a best action, from Contracting Q0 data; later registrations adopt it as 0.038 bits.",
+   "governs": [
+    "The 0.038-bit threshold used by R1, E13, phase 2 and phase 3"
+   ],
+   "original_path": "ledger-experiments/runs/decision_anchor.json",
+   "first_commit": {
+    "hash": "7bf761ab0ed35064f58caa4376af6deaf1e0e280",
+    "short": "7bf761a",
+    "date": "2026-08-14T11:20:21-05:00",
+    "date_utc": "2026-08-14T16:20:21Z"
+   },
+   "commits_through_report": 1,
+   "last_commit_through_report": {
+    "hash": "7bf761ab0ed35064f58caa4376af6deaf1e0e280",
+    "short": "7bf761a",
+    "date": "2026-08-14T11:20:21-05:00",
+    "date_utc": "2026-08-14T16:20:21Z"
+   },
+   "timing_class": "not a registration",
+   "timing": "Committed 2026-08-14 16:20:21 (commit), after the Q0 games and after E1 had started with a 0.05-bit threshold; before R1 (registered 2026-08-15 03:33:46).",
+   "post_hoc_items": [
+    "Threshold derived from collected data."
+   ],
+   "copies": [
+    {
+     "file": "sesoi-decision-anchor/report_cfe83ec.json",
+     "version": "report",
+     "copy_commit": {
+      "hash": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+      "short": "cfe83ec",
+      "date": "2026-09-03T21:02:41-05:00",
+      "date_utc": "2026-09-04T02:02:41Z"
+     },
+     "content_last_changed_in": {
+      "hash": "7bf761ab0ed35064f58caa4376af6deaf1e0e280",
+      "short": "7bf761a",
+      "date": "2026-08-14T11:20:21-05:00",
+      "date_utc": "2026-08-14T16:20:21Z"
+     },
+     "original_path_at_commit": "ledger-experiments/runs/decision_anchor.json",
+     "original_git_blob": "8e2f12cf9e2bde2ac5eaac0b6fecd19e0e0a49a4",
+     "original_bytes": 4181,
+     "original_sha256": "62add961439dbdf789509e08cbcdbec205ac1117ad8b45aa6ded9b4892a37b93",
+     "public_bytes": 4181,
+     "public_sha256": "62add961439dbdf789509e08cbcdbec205ac1117ad8b45aa6ded9b4892a37b93",
+     "redacted": false,
+     "redactions": {}
+    }
+   ]
+  }
+ ]
+}

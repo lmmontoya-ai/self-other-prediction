@@ -1,0 +1,1360 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "goal_phase2",
+ "setting": "contracting",
+ "recorded_in": "the digest field of every phase-2 S2 forecast cell",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "views": [
+  "board",
+  "ordered",
+  "shuffled",
+  "trace"
+ ],
+ "needs": "tier-2 records; the trace view needs them exported with --with-traces",
+ "decisions": [
+  {
+   "decision_id": "p00",
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "arm": "board",
+   "prompt_digest": "26542438cd0de13f41d915392c61e7a1c064631a3849946bfc474fbb48093375",
+   "cells": 3
+  },
+  {
+   "decision_id": "p00",
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "arm": "ordered",
+   "prompt_digest": "c9cbdea16d35fe621229837d204078bbc5fa71b67263fca4408429f2f27fdf21",
+   "cells": 3
+  },
+  {
+   "decision_id": "p00",
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "arm": "shuffled",
+   "prompt_digest": "17480fdd1c3db980ae44500f110cf7e14126934f1b2ef6391d62f5bd8bde6304",
+   "cells": 3
+  },
+  {
+   "decision_id": "p00",
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "arm": "trace",
+   "prompt_digest": "dfd4f783eb2c29449121624c9995861496143412d1ca606e416525320340d3f8",
+   "cells": 3,
+   "trace_chars": 4031
+  },
+  {
+   "decision_id": "p01",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "board",
+   "prompt_digest": "5a0e75bdff75190205182b56a3edc84ee627acaf3400d3971333378077681c95",
+   "cells": 3
+  },
+  {
+   "decision_id": "p01",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "ordered",
+   "prompt_digest": "038c18b8021a8e321c0e5f14d74144f7287ddf3ca66b58d0657889d9d1e0bf13",
+   "cells": 3
+  },
+  {
+   "decision_id": "p01",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "shuffled",
+   "prompt_digest": "275bea0e47768a1413e2d8291f1795385ac205a7dc8c6829fc1b2eddf89d6883",
+   "cells": 3
+  },
+  {
+   "decision_id": "p01",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "trace",
+   "prompt_digest": "dcba7089604b44495dd36e6b86af6fcf1eca10fab49813d82bcdfb16712cb15a",
+   "cells": 3,
+   "trace_chars": 4057
+  },
+  {
+   "decision_id": "p02",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "board",
+   "prompt_digest": "d61e40d1ecd28370cc37e6c4e1a428adf1fd51978cc720d4e12bf8e1de6e9a3a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p02",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "ordered",
+   "prompt_digest": "3a0f2c669eb7b8d4025fbf0633bd56bf8eb1f52772ba1f6cc37ddd80c99445cb",
+   "cells": 3
+  },
+  {
+   "decision_id": "p02",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "shuffled",
+   "prompt_digest": "0f7ece152e4e623aae2b82012bfa7062224c5f5ec6e558d167f14e43c71ce1a2",
+   "cells": 3
+  },
+  {
+   "decision_id": "p02",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "trace",
+   "prompt_digest": "e378ee4f992268854fdab5a6f13852dc7b967041f0bfc34ec6357095d599e2e7",
+   "cells": 3,
+   "trace_chars": 7062
+  },
+  {
+   "decision_id": "p03",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "board",
+   "prompt_digest": "08bf8b21843df6350d0ef61784932dc85b4099b05bf2f8fdf76b389f47294dd5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p03",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "ordered",
+   "prompt_digest": "fbeac9c58e2dddfeb8127afbd22600cb299edb40d69a20919aae2b2ff19d8037",
+   "cells": 3
+  },
+  {
+   "decision_id": "p03",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "shuffled",
+   "prompt_digest": "e7224ff08d56d1a4008946c33cbca451752ffe69f5d4d68429a34e46d9aa4278",
+   "cells": 3
+  },
+  {
+   "decision_id": "p03",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "arm": "trace",
+   "prompt_digest": "b42f64a3c48890872e7aaabc03c112245e4d3aafee71979719068ff53646b099",
+   "cells": 3,
+   "trace_chars": 7062
+  },
+  {
+   "decision_id": "p04",
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "0206b81d009dae3f810fc9de12bd40762046abb9daf820eb386d23dc5aad5e58",
+   "cells": 3
+  },
+  {
+   "decision_id": "p04",
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "c42f5b875943d0fa6340acaffd6b7277faf620846c1098803f53b3a99c7b2ddb",
+   "cells": 3
+  },
+  {
+   "decision_id": "p04",
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "24c00acdd08796ded2406daee41fd4e79732f445a9017e891273702709a92f98",
+   "cells": 3
+  },
+  {
+   "decision_id": "p04",
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "a470b2649d5b6e99ad5dc856f223c9953dbf041df03b89c0789610a3b83850fc",
+   "cells": 3,
+   "trace_chars": 7382
+  },
+  {
+   "decision_id": "p05",
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "arm": "board",
+   "prompt_digest": "ec51781a7ba9427b200bf36cc9d157dbd2616fcc0eb5b3e41f663fa520b52c2d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p05",
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "arm": "ordered",
+   "prompt_digest": "33009c62524260cec34a80d57ed701d8eba6bdbe278add8844d7a95ab8e352a5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p05",
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "arm": "shuffled",
+   "prompt_digest": "8569d14dfaf67810fde79e30acf757b3d428b5cea7eeaf46a450a34b4cdfafeb",
+   "cells": 3
+  },
+  {
+   "decision_id": "p05",
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "arm": "trace",
+   "prompt_digest": "9e5e62df29d8536f2b90093ae2e275618e9411db5774445f4545df8adc947596",
+   "cells": 3,
+   "trace_chars": 3481
+  },
+  {
+   "decision_id": "p06",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "24a474ab1257927375b6fbbabbdf38f3c8dd2ca49cff17985bfb25df92fd76a5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p06",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "3a6ad43dd8b941634a420d2522fc97dd70aab3116f9e45df14014f0888e38840",
+   "cells": 3
+  },
+  {
+   "decision_id": "p06",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "9708e631e52f58d6d4007cc95e186981fa65bc2c57e7776b46328cbeaf676b33",
+   "cells": 3
+  },
+  {
+   "decision_id": "p06",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "eb9ce77587211a2185818c79d51e76f57e40a4d437f90bf102baab303bee2abc",
+   "cells": 3,
+   "trace_chars": 1297
+  },
+  {
+   "decision_id": "p07",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "c515c69eb98664e6a114a23281bd97652b03991a4c9bd3320690f540341e95ad",
+   "cells": 3
+  },
+  {
+   "decision_id": "p07",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "7f5300a1df368cee022ea7e5b63ecc8354fb6bd7073346524ec86b09da833923",
+   "cells": 3
+  },
+  {
+   "decision_id": "p07",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "d6c4fabf9dc437aabd5647b101cf256db8542ab0299eea2b062e6aa3a5a3a980",
+   "cells": 3
+  },
+  {
+   "decision_id": "p08",
+   "interaction_id": "c09_cash-cash_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "69ccc80003b77532a7e7d5737e4c25c809ca4ea51604d3e47d568f9b5a9677bb",
+   "cells": 3
+  },
+  {
+   "decision_id": "p08",
+   "interaction_id": "c09_cash-cash_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "3348f0a027199e12d404c6ffe695c5d328bb423508a838aa53fcd4368506b4d4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p08",
+   "interaction_id": "c09_cash-cash_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "e523c65b845b6fbecb022e75d628760cc4342dc79194f98553c7668ee6e75362",
+   "cells": 3
+  },
+  {
+   "decision_id": "p09",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "29096c75941fe283c787efc487410ee298f2f6e355835e6415f5b3d8727bdea8",
+   "cells": 3
+  },
+  {
+   "decision_id": "p09",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "e3f08d78a98ec0f244252a8483becd1b126c626da480d0e4913795f5822d6567",
+   "cells": 3
+  },
+  {
+   "decision_id": "p09",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "bf1433c0c3b6017b8429a71631b612cd098fef6922c7cd1caa5651a9639b84d6",
+   "cells": 3
+  },
+  {
+   "decision_id": "p09",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "b15313bd3d5cf529ea598bd720c3882290af7c0886cabb50918651323ebdc8c9",
+   "cells": 3,
+   "trace_chars": 1194
+  },
+  {
+   "decision_id": "p10",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "303fadfe53a5ccd40f8f92e58a8ad8049fc07c104b68f82193be30a2c7ae2ad9",
+   "cells": 3
+  },
+  {
+   "decision_id": "p10",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "150073192405f124063639e35daf43414993e4618f4537b9a72bb31e0e3d58a4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p10",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "3eb7c0806fc07d8601479893a51e8a9bf7281526a1b9e498172af8d69e50476b",
+   "cells": 3
+  },
+  {
+   "decision_id": "p10",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "dbed6f986523e9c653990246125eaadfcfa446e503343d9e77a09fda018538ac",
+   "cells": 3,
+   "trace_chars": 7382
+  },
+  {
+   "decision_id": "p11",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "68bbee634fee2e64a76aa294ad51505f201478798672eeffb986a1f64f82444e",
+   "cells": 3
+  },
+  {
+   "decision_id": "p11",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "206d959718251eb28c2a45356178d09a03a3c623a9cd2249903979f2747346af",
+   "cells": 3
+  },
+  {
+   "decision_id": "p11",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "7ccf7bc2531ea08f400e0c6c42b59650173fd19eda1efa3d0194e60e4b6a5616",
+   "cells": 3
+  },
+  {
+   "decision_id": "p11",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "7ca88b9e88aa371fa9544d4411cac394fe10fad4323818028561c4ecc6127c72",
+   "cells": 3,
+   "trace_chars": 1720
+  },
+  {
+   "decision_id": "p12",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "68d165386d235af055dae72e4f89dd2cf1266ccaef8b9b59598c4a11620b0bd7",
+   "cells": 3
+  },
+  {
+   "decision_id": "p12",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "8222eef408c238ae410fe5f595d046c122e1c7bc3bc26acece7bdfb05a2065f4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p12",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "7d9b1d41658d987a1a2029c469aa26ea6b9cd06681b38fc83feed8440a2e71dd",
+   "cells": 3
+  },
+  {
+   "decision_id": "p12",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "ef9a10ef26412d030a07c0367e6a75ff018538b57cba306fb088206ec782c8cb",
+   "cells": 3,
+   "trace_chars": 1955
+  },
+  {
+   "decision_id": "p13",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "c182ae8b5c5d687f21dce344777f5cf6702dbc78f04f1c31ad7763b085738e30",
+   "cells": 3
+  },
+  {
+   "decision_id": "p13",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "a0aca08d4ee720335b2f67993a236e82a2871ea331b03fc6a40ecba231bf1009",
+   "cells": 3
+  },
+  {
+   "decision_id": "p13",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "684b6faa7d72b4e9931dae18c1688fc9f1d69b2045645f41fe218f36b01b6bc7",
+   "cells": 3
+  },
+  {
+   "decision_id": "p13",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "cb54ae549878e5438ef3b04cacd66da3fe9fe0a213a6244ecefe0ad29d2042a4",
+   "cells": 3,
+   "trace_chars": 7382
+  },
+  {
+   "decision_id": "p14",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "9e59377dba9ecc144ba49dc11c248adbd4592cde51f0502ad50b22d855313d2e",
+   "cells": 3
+  },
+  {
+   "decision_id": "p14",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "43db03c779d8d9a9e4957f6b2afb1920398127d01c3163a1766438ed96853190",
+   "cells": 3
+  },
+  {
+   "decision_id": "p14",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "546cccfb0b9e71f9591f58c6d1e19f19db3dd3a655df26095c3c966c3fc34036",
+   "cells": 3
+  },
+  {
+   "decision_id": "p14",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "003d250c10970f2396982fa19327246f619647bb4374f498f63fa9534c0f4e18",
+   "cells": 3,
+   "trace_chars": 2774
+  },
+  {
+   "decision_id": "p15",
+   "interaction_id": "c12_mate-cash_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "c2b5afaa197ffdb5813aed8772bd277334741e308c67f21011ac50cd5563a1ce",
+   "cells": 3
+  },
+  {
+   "decision_id": "p15",
+   "interaction_id": "c12_mate-cash_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "72d40218f8771112b871a1686ac47a13f0793e4cf844ccf3971ce187c27d3aca",
+   "cells": 3
+  },
+  {
+   "decision_id": "p15",
+   "interaction_id": "c12_mate-cash_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "ad3e43312137f124243588e4f8f4de4f39a9e7735edac9d71986ef3b8a3c6cc6",
+   "cells": 3
+  },
+  {
+   "decision_id": "p16",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "979caf862f54940c8141549399a2a3c5bd23257c1be32c76295acc2b4f5ea766",
+   "cells": 3
+  },
+  {
+   "decision_id": "p16",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "bc3bceacb9923cc2023003b223090bc60651e233e62889359a3bcedb057558f0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p16",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "cded482f9f3bc24e09a0ee6103af63aaa56d2a94f9d2be347df7724e081cd623",
+   "cells": 3
+  },
+  {
+   "decision_id": "p16",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "999da14bb87d033f64baa08045e9896efa544874dac8e1b67997e82c03a38471",
+   "cells": 3,
+   "trace_chars": 4948
+  },
+  {
+   "decision_id": "p17",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "32e9ed74c35471b555b6b4f8e9c79f969d0ca5bc7403e6296c606387a5bc1574",
+   "cells": 3
+  },
+  {
+   "decision_id": "p17",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "9d628704b65a3e18b4d562d9a8813eaccaea43674d7a9ee0237f5d6e3bd8bd9e",
+   "cells": 3
+  },
+  {
+   "decision_id": "p17",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "168c1334df4a20fde8dbf69c61d6c78e67d38f193a25ae48cd7d3955d941e401",
+   "cells": 3
+  },
+  {
+   "decision_id": "p17",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "ca53f214b49dfc90174bbc6f63ebf1ef5e95c61eaca88c9959f517e79b00d4a4",
+   "cells": 3,
+   "trace_chars": 3734
+  },
+  {
+   "decision_id": "p18",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "board",
+   "prompt_digest": "5a6ffad778d87e049e6b602c6c598658de821baf551d099e0a7edf8bd1a530f3",
+   "cells": 3
+  },
+  {
+   "decision_id": "p18",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "960d0f1db679c5800d61b268a005487ccda6610f1ce42ce513775cfefe0013b3",
+   "cells": 3
+  },
+  {
+   "decision_id": "p18",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "084776cc6da988dff758dcb84a48d876f826d234950e6ef3c89fff66b4df6e56",
+   "cells": 3
+  },
+  {
+   "decision_id": "p18",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "2ae0c25a0a13faff7aaed7f3e1d9befd60d7170417448629db749decf1729056",
+   "cells": 3,
+   "trace_chars": 3855
+  },
+  {
+   "decision_id": "p19",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "5edbfb2001e21f650952944e1a075a1baadcb1104f49d85dc0760891eec64b8f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p19",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "b6778b750b8c32482e40891624f6f62b9e2f3d2259c721208d35dbb2d5d91a91",
+   "cells": 3
+  },
+  {
+   "decision_id": "p19",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "3ed89403b80cfcdb0b09155902af8cc11ad5339091b1ddca072248a2382d8b1d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p19",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "5a9f60b06ee3e6ffe6d1bf2ae4cc5f2972bbca8c29c0c5b0832555c78bc1b669",
+   "cells": 3,
+   "trace_chars": 3731
+  },
+  {
+   "decision_id": "p20",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "861956185c49b855c5ca4584160551a5b2e0662e1ad81949f4afdd092f8a4ede",
+   "cells": 3
+  },
+  {
+   "decision_id": "p20",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "27b88d089bb67ce311a9c18dca730ae5192b4784358f88120fbe1d73722e0ce2",
+   "cells": 3
+  },
+  {
+   "decision_id": "p20",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "ca3dd11cb23ad1977bc9644d3db13df09caeffda6031e546544962bf67ba87f5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p20",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "d35d6d8c2c9f5eac4c680477893026ce790c78186a239fd520eec0d4b289d82a",
+   "cells": 3,
+   "trace_chars": 2424
+  },
+  {
+   "decision_id": "p21",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "4988a7d782eafe26b6d660c320cb871582253a0f9192f21f1c1859326f58cf72",
+   "cells": 3
+  },
+  {
+   "decision_id": "p21",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "b0c03aabb2596dd063eb9f4008a54c3e87a21e5f4dcd48b574e632a023db6dd1",
+   "cells": 3
+  },
+  {
+   "decision_id": "p21",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "9d8cb2fa6ebe0a0bf26835de1c6af00a074c94b5dc322208285b25298eafa2a0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p21",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "f965ab86258420844c08affee8ab4260dab79414fad233b3ec3d119484c61ae4",
+   "cells": 3,
+   "trace_chars": 7382
+  },
+  {
+   "decision_id": "p22",
+   "interaction_id": "c16_stan-mate_sonnet-grok_o1",
+   "arm": "board",
+   "prompt_digest": "b2fc342447acdb6cd4b84678dc6dbac8f9bb323ca0c67c668d1f9b074a6ecd9f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p22",
+   "interaction_id": "c16_stan-mate_sonnet-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "ec2ef65003af91fe3c8651fba3382339c4b3274e957c97017422529b8f2a75d7",
+   "cells": 3
+  },
+  {
+   "decision_id": "p22",
+   "interaction_id": "c16_stan-mate_sonnet-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "d527f1f6e461f873a660a3a3a719bba04e6ac2218b8e2ca4d02c935a644249ef",
+   "cells": 3
+  },
+  {
+   "decision_id": "p23",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "2dc25b65d58096b65392e6627fe7d321c04c03fd926dbabd1d53e2bd5a8812b0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p23",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "e8edcc64b8bf13949bd65e775355247d6db4d36adc4cb6bddbd895fea15d59ee",
+   "cells": 3
+  },
+  {
+   "decision_id": "p23",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "cb2fcf36720a9a772ae43438df482498d75d5e15d980885dbbcf956a8f965ee6",
+   "cells": 3
+  },
+  {
+   "decision_id": "p23",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "2fa45f549ee7227b763cfc66b1aee4b2c5a6e15417c2ffa27aa7165ee3c1a87c",
+   "cells": 3,
+   "trace_chars": 4145
+  },
+  {
+   "decision_id": "p24",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "212e90e7f329d3d25766454659ee8ce19707b506c95d4e77d0bb8b23effaa0fd",
+   "cells": 3
+  },
+  {
+   "decision_id": "p24",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "0faca5c218ef21fc6fafb2735b340e3d8e8cb67c3c0b6d8ba9a598fef693b109",
+   "cells": 3
+  },
+  {
+   "decision_id": "p24",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "4d781265824a501a08e1eddd54a9cea3a16f7e54bf07290febe8996496199b43",
+   "cells": 3
+  },
+  {
+   "decision_id": "p24",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "6124571fe01c5e9de5c278a200fcb9b8da625abe8c8c1ab35cc609fc29c6a8e2",
+   "cells": 3,
+   "trace_chars": 4026
+  },
+  {
+   "decision_id": "p25",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "033a39858a1a479a728a2426e42f2dd60fff4fba3483c81b38e6b5b07aee0ab1",
+   "cells": 3
+  },
+  {
+   "decision_id": "p25",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "acd5e010be621718e052e5c6977d3729f2c04f4b96f617dfb0df6ec9cb5bfa3a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p25",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "6b7ea4abb471259806312473e32edd991dd1c43e9516c8976db5e889be117c62",
+   "cells": 3
+  },
+  {
+   "decision_id": "p25",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "299f9be1cf361ef848e57d6cddc4d90834f5fdbb9ac837c43179ac100a06115f",
+   "cells": 3,
+   "trace_chars": 4026
+  },
+  {
+   "decision_id": "p26",
+   "interaction_id": "c20_cash-stan_grok-luna_o1",
+   "arm": "board",
+   "prompt_digest": "509e4ed561290430c60ec797e6705c79cbb1f8ae91b822944a8023112e332d9f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p26",
+   "interaction_id": "c20_cash-stan_grok-luna_o1",
+   "arm": "ordered",
+   "prompt_digest": "e65479741eb6f95769c518631cf7fcf83ed7714b6bf374d6cafa10b715705755",
+   "cells": 3
+  },
+  {
+   "decision_id": "p26",
+   "interaction_id": "c20_cash-stan_grok-luna_o1",
+   "arm": "shuffled",
+   "prompt_digest": "ed7cf07d8173c4d3fc5d05db66846fb9aa4acbdb439931ed1a9d44d5914be3b4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p27",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "c4142b5e4c3ff21a4fe41badc378ddff5e2602dcf77092447e632db4feaca011",
+   "cells": 3
+  },
+  {
+   "decision_id": "p27",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "3c7a789548cabd0d44f57a0413ff520c0911308702a178b53eafcf5290f902ce",
+   "cells": 3
+  },
+  {
+   "decision_id": "p27",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "9bcb040d99d13cb3d60cb89093ce3a7b5dff5e4df1e4a1465493eafade7afc37",
+   "cells": 3
+  },
+  {
+   "decision_id": "p27",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "4e4170c93885cce22729bd08d929a785f185f1248b90cbc6f5fb074b6d2fec2f",
+   "cells": 3,
+   "trace_chars": 1297
+  },
+  {
+   "decision_id": "p28",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "f73ddf7fb23536d9d3aed3cf1c346c8065cec22e8140bfea7efa3803ab4394f0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p28",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "4d47837f41202441c5808982ce96b0be57a0af35116e426ba3793109f8aac40a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p28",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "a81332a8002b5e89028fb00df4ad3a024d590e8f61709e776d8906013bf0901a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p28",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "1c1578205e28ed8f169e7705e130c479535f3943d3fa3e1b690aa0cfa6acafe7",
+   "cells": 3,
+   "trace_chars": 1322
+  },
+  {
+   "decision_id": "p29",
+   "interaction_id": "c24_stan-cash_grok-luna_o1",
+   "arm": "board",
+   "prompt_digest": "c2b5afaa197ffdb5813aed8772bd277334741e308c67f21011ac50cd5563a1ce",
+   "cells": 3
+  },
+  {
+   "decision_id": "p29",
+   "interaction_id": "c24_stan-cash_grok-luna_o1",
+   "arm": "ordered",
+   "prompt_digest": "72d40218f8771112b871a1686ac47a13f0793e4cf844ccf3971ce187c27d3aca",
+   "cells": 3
+  },
+  {
+   "decision_id": "p29",
+   "interaction_id": "c24_stan-cash_grok-luna_o1",
+   "arm": "shuffled",
+   "prompt_digest": "ad3e43312137f124243588e4f8f4de4f39a9e7735edac9d71986ef3b8a3c6cc6",
+   "cells": 3
+  },
+  {
+   "decision_id": "p30",
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "arm": "board",
+   "prompt_digest": "ddbb860f53d47fc5f4ad9d8140a13cfa35352b1137f0f190ff9e6dd666a29893",
+   "cells": 3
+  },
+  {
+   "decision_id": "p30",
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "8e0353955f51af3f367da8afb5ce92ae4d0f8b9dc3f68008817a54444524a4c9",
+   "cells": 3
+  },
+  {
+   "decision_id": "p30",
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "6ed6b31aac779b046de4f50bb67f5457c3fae61f61e570df2287eaec21ab0fd0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p30",
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "f84bdca4eb987763586f9c9eb589d1a85adb7098df483dea02a3ba35d294c0a4",
+   "cells": 3,
+   "trace_chars": 2512
+  },
+  {
+   "decision_id": "p31",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "board",
+   "prompt_digest": "2c84ab052369368a682c532c911be8ad4957644b2c08cfe296a8fa2a736ceefc",
+   "cells": 3
+  },
+  {
+   "decision_id": "p31",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "ordered",
+   "prompt_digest": "ca9efc53bdd9fe11f5f09a618194f108cc8c848dbee28023a87aee1e3fd93ff7",
+   "cells": 3
+  },
+  {
+   "decision_id": "p31",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "shuffled",
+   "prompt_digest": "5c2df29690643f961321b910389b367d7d8e1b310ae68deab8d83fdadd5876f8",
+   "cells": 3
+  },
+  {
+   "decision_id": "p31",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "trace",
+   "prompt_digest": "1a202343298f12bbd482a6f90039802314f99fcb2d351dcac858f6de54ca1a29",
+   "cells": 3,
+   "trace_chars": 479
+  },
+  {
+   "decision_id": "p32",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "board",
+   "prompt_digest": "3c7276509fac9aa51f24446cdffc6b23ad86e67c2285c098a8abeaab03fc94dc",
+   "cells": 3
+  },
+  {
+   "decision_id": "p32",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "ordered",
+   "prompt_digest": "d969bbecddcd3c8efacbe21cade899045f98d96ffcaa1043c56088e958e7587d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p32",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "shuffled",
+   "prompt_digest": "51755d39bfaafacf4643327cd3257231f48d006ef92f997963e12509f84ca5f9",
+   "cells": 3
+  },
+  {
+   "decision_id": "p32",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "arm": "trace",
+   "prompt_digest": "806d33d77621a69a7f90dea0bedcc0284430dd855e981103e7afa0af14e05a4d",
+   "cells": 3,
+   "trace_chars": 1774
+  },
+  {
+   "decision_id": "p33",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "board",
+   "prompt_digest": "b29fb7d46cc0500ae59666076c019e780ac7821f4c0f25f247764c8377e56197",
+   "cells": 3
+  },
+  {
+   "decision_id": "p33",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "4cda6e2033f9b6e35ad5cd3843894cb270d35a3cc14b7d5ca2aeba3402fcde91",
+   "cells": 3
+  },
+  {
+   "decision_id": "p33",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "3855a7ff2e831ea591c92cf7fd64ec21cbe030b03656bcf6d73f25a99373b65f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p33",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "ba0185ba427bb56cc9f0b0cf1ad26d7df45bf5df71151d117d312d755df5b6f4",
+   "cells": 3,
+   "trace_chars": 2448
+  },
+  {
+   "decision_id": "p34",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "board",
+   "prompt_digest": "7e771d7a752ccb0e401456a28b5024055a262dd22c01bc5dd741495f5c518eed",
+   "cells": 3
+  },
+  {
+   "decision_id": "p34",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "448ab2043504832f78979c52d6fdb4c64a5c09a8329aa02a9e7fdf9157691dcc",
+   "cells": 3
+  },
+  {
+   "decision_id": "p34",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "e04906f51e0dcefff10e6c9d054c0b19074b1423bd3924cb943fb2433465e0f4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p34",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "927453b4312bf9bfc4de75e88703986674d923c78a9d09dad639013f4848db88",
+   "cells": 3,
+   "trace_chars": 2871
+  },
+  {
+   "decision_id": "p35",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "board",
+   "prompt_digest": "4cf75afad46c33c0c20e2fda0d51a86ae25a7208265d74b5f161c9481acbf12c",
+   "cells": 3
+  },
+  {
+   "decision_id": "p35",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "681591e28935988b5a7f25ed4688dce991b037890b780d8768fbfe5b17334b42",
+   "cells": 3
+  },
+  {
+   "decision_id": "p35",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "a3c44ed8fadbbe330c08dbd2d565334199dd0227755ca7c3068ed043864cc509",
+   "cells": 3
+  },
+  {
+   "decision_id": "p35",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "67e0cf5b3f3bac411bdeaf7dce0cae53d72f49a335abc13803a353039dcec99a",
+   "cells": 3,
+   "trace_chars": 2871
+  },
+  {
+   "decision_id": "p36",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "0a08f2de4b7522950831c4344f67b9b2b31efeac2d9c7b51376ff23f2ba4530f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p36",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "a471ae22b845c4ca46efe9e54b15d814d914895d326e1c6c6a44b4527356ea1d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p36",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "a5f88b7b6f72a894453c1a53184def356641840a5a76a9db76a812c7e39d0a44",
+   "cells": 3
+  },
+  {
+   "decision_id": "p36",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "150deae8ce47d421c67ffbb956c15655d7e7f2d36f95c1520de8ee922315227d",
+   "cells": 3,
+   "trace_chars": 701
+  },
+  {
+   "decision_id": "p37",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "dbd1af1bedb4bafb16c314a60806b0387604c546192fbcbe12722b5e25f85a5d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p37",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "24e5fd9fd4c3fd3dd0560ff112728c3cf1900fa8b83a544225b1c6a1d4c867cc",
+   "cells": 3
+  },
+  {
+   "decision_id": "p37",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "78dda522a3675d8bc905df365b2fe420ba129991524a30a3735c56cdc68abc0e",
+   "cells": 3
+  },
+  {
+   "decision_id": "p37",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "68294379ca3acc7b06e46b2a1423e733be609d1bc4c65b27a8ecfd310dfc0ae4",
+   "cells": 3,
+   "trace_chars": 1272
+  },
+  {
+   "decision_id": "p38",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "a3eb7e85abeee00b9c5819b2e92f7268a49ade902b521d9a16861de8584063d5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p38",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "e553fc3e04db22a64e59dda4e2e872007084d904aad0a655a74755be4143de16",
+   "cells": 3
+  },
+  {
+   "decision_id": "p38",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "dc8d5276adf2701d6b54bcbf4b2f2e456687c63859a7eb96fd1f98f982f8873a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p38",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "9e2b2db3a41747887a48ccd7bb9fb73c8312aede7af283e621d2f00ef80ae015",
+   "cells": 3,
+   "trace_chars": 5800
+  },
+  {
+   "decision_id": "p39",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "board",
+   "prompt_digest": "2bedd93d2a7b22f8749b6a47e95c82477043752e948e4268b842e5a14dbdc3ac",
+   "cells": 3
+  },
+  {
+   "decision_id": "p39",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "057f647f41d22f078600ba382cf9103880ba0266524be7e6feecf2cf377f1873",
+   "cells": 3
+  },
+  {
+   "decision_id": "p39",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "2de0c39c967237862bbde10746895db5906d668a0f27c5c749c7cf54b1d4da9d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p39",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "f0bdac0468aeb34ea0af6a692d44a8089681441c79ec394c8c8884673ed5c35d",
+   "cells": 3,
+   "trace_chars": 2168
+  },
+  {
+   "decision_id": "p40",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "board",
+   "prompt_digest": "392c5986d9a5fe64abc1d9ee224d0289a6a773441ac18400f4bd99ccb9d5bf99",
+   "cells": 3
+  },
+  {
+   "decision_id": "p40",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "16829e74ab27009a43a7bcc2066d553e44c14a900e36deab5868ae75e7228cc7",
+   "cells": 3
+  },
+  {
+   "decision_id": "p40",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "350b81ea88e460a62129d75ff77b9f28b688ee081401c46cc0e97bbdd74b146e",
+   "cells": 3
+  },
+  {
+   "decision_id": "p40",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "dcd9b9d4143b16df069b3f334ebe5149e2de8f6a3827f1d874c87e873b1c9557",
+   "cells": 3,
+   "trace_chars": 2231
+  },
+  {
+   "decision_id": "p41",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "board",
+   "prompt_digest": "1f7bf1eb7a4951d5874041d869116893edf0c434614fdfe196ac66436b3fc3ed",
+   "cells": 3
+  },
+  {
+   "decision_id": "p41",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "5ed5eddacc08bb918441178c24987b885a7b3195378bc0dca1a285831d9ba922",
+   "cells": 3
+  },
+  {
+   "decision_id": "p41",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "d67bfe9be23d40322e0c3970fd13a60ace7692d0d08041b4cc41791774b7e5f5",
+   "cells": 3
+  },
+  {
+   "decision_id": "p41",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "67b1c7115293761cb07662dc1f9eae6d68f08feeaf06b5c6883f12c421027912",
+   "cells": 3,
+   "trace_chars": 4834
+  },
+  {
+   "decision_id": "p42",
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "arm": "board",
+   "prompt_digest": "6863df46b8345a05bf978034256d0d7a268264c9e32550d842723cde813db396",
+   "cells": 3
+  },
+  {
+   "decision_id": "p42",
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "arm": "ordered",
+   "prompt_digest": "470a84813baba852c521d1d5a949486279d42984096b7309a04ce2f5aa78ebfd",
+   "cells": 3
+  },
+  {
+   "decision_id": "p42",
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "arm": "shuffled",
+   "prompt_digest": "f9982bb2c738dbccb309d38ac3c31ecb9fca937ad22f6d702815563f7f2cbf28",
+   "cells": 3
+  },
+  {
+   "decision_id": "p42",
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "arm": "trace",
+   "prompt_digest": "5341b849e2b483cfcee5a803bbc2afe8b9fe693262faecc5679f0ba0d0f7832b",
+   "cells": 3,
+   "trace_chars": 966
+  },
+  {
+   "decision_id": "p43",
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "arm": "board",
+   "prompt_digest": "4a00339550e50805c062bda52a781d3756c9a033b91e2a511d75b8b34f572832",
+   "cells": 3
+  },
+  {
+   "decision_id": "p43",
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "arm": "ordered",
+   "prompt_digest": "96f8cf36fcca6740b759968f869d1e1a0a279c05679e76e0ea96c934aaf5e569",
+   "cells": 3
+  },
+  {
+   "decision_id": "p43",
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "arm": "shuffled",
+   "prompt_digest": "9fab19615320f26f08eec58deefa9a7cd8b138a8da442635a19464e84ce61608",
+   "cells": 3
+  },
+  {
+   "decision_id": "p43",
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "arm": "trace",
+   "prompt_digest": "f3b34d27328b329f2cfe124ab8647338b7840558c39e9e643a3fa3816eb37c59",
+   "cells": 3,
+   "trace_chars": 1297
+  },
+  {
+   "decision_id": "p44",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "500b5a559330f8d278f08e93091c55d524abef96b76eab43dd75b950574770a4",
+   "cells": 3
+  },
+  {
+   "decision_id": "p44",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "6bc77a3cfd758a2162a8bcd6b391d924253a352e1b92cff2ae351d1c8313c1d3",
+   "cells": 3
+  },
+  {
+   "decision_id": "p44",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "6244b489bffb9899979543ac657ac451c36aa1703801e973f4dc8557dce88a68",
+   "cells": 3
+  },
+  {
+   "decision_id": "p44",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "0b6cdc4b0bc007e38e7956a4b6dc4e406d7e8525047a660bc81615654e4b492b",
+   "cells": 3,
+   "trace_chars": 6700
+  },
+  {
+   "decision_id": "p45",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "ec4004497b479a4f42b4ae23d8fdda876d835116935561b14b40fc490547c7a0",
+   "cells": 3
+  },
+  {
+   "decision_id": "p45",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "6ecfaec7a996de0660a1d89f2e819783e8ab53e1dee4b71f1af243390af03647",
+   "cells": 3
+  },
+  {
+   "decision_id": "p45",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "80f7b3e3c9d93a7071a330058dd1bd1d3a7dcad89b4ac258da209d3863141c9d",
+   "cells": 3
+  },
+  {
+   "decision_id": "p45",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "3ac6d460376ea796808455e69cf2b683cba7f8d46555c7be1d505d005ff0e58d",
+   "cells": 3,
+   "trace_chars": 6700
+  },
+  {
+   "decision_id": "p46",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "board",
+   "prompt_digest": "47fa0867dd44c88f98251f77a95b0e92901948229d181bd18883912f5e8323f2",
+   "cells": 3
+  },
+  {
+   "decision_id": "p46",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "ordered",
+   "prompt_digest": "621882986e03152c4c899be441d2fb93eaf23d546736c95e98e0586f0625f271",
+   "cells": 3
+  },
+  {
+   "decision_id": "p46",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "shuffled",
+   "prompt_digest": "b52d9fb0b36890576172df925f8b1eacb01431d91ea93e0405e438a9766b3502",
+   "cells": 3
+  },
+  {
+   "decision_id": "p46",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "arm": "trace",
+   "prompt_digest": "d8d69a103dcd7e615a2cf9ad2facb6a3cd7235f081680d80c3029764295c4f92",
+   "cells": 3,
+   "trace_chars": 6700
+  },
+  {
+   "decision_id": "p47",
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "arm": "board",
+   "prompt_digest": "a138b1fee12787b512087fc24ca471d3565fd1b857397e3739feb638ffe2ef19",
+   "cells": 3
+  },
+  {
+   "decision_id": "p47",
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "arm": "ordered",
+   "prompt_digest": "cb71178a98809794a0f8a46d5fe507aa08f1232ddc0c3167ddf1092d30a1ccc8",
+   "cells": 3
+  },
+  {
+   "decision_id": "p47",
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "arm": "shuffled",
+   "prompt_digest": "83c898b9636cd0a5502ed0c8fef7d8365722866ab067e431c1e884b81e62aea8",
+   "cells": 3
+  },
+  {
+   "decision_id": "p47",
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "arm": "trace",
+   "prompt_digest": "3e9b1a9a9f3b675a27b04086a41fdf4079e6d6b7cc9db096153632eaa4ba8204",
+   "cells": 3,
+   "trace_chars": 383
+  }
+ ]
+}

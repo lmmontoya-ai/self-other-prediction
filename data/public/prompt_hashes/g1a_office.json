@@ -1,0 +1,333 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "g1a",
+ "setting": "office",
+ "recorded_in": "the messages stored with every cell of the phase-2 Office fixed-state gate run store",
+ "digest_recipe": "canonical_json_messages: sha256 of json.dumps(messages, sort_keys=True, ensure_ascii=False, separators=(',', ':')) as UTF-8",
+ "decisions": [
+  {
+   "decision_id": "coor-s2600-t2-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "916cacdf7f7766c623129c9613c24f98ccae7d57e1a7744fef4d009523ac8461",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2600-t2-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "ac8ae896f7ccb9567a4f0713d6835c51d6d66cc6916b21fe9827dc893707fb0f",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2600-t2-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "062e3c1c3c0b6f96f597f18aac7867d643a7cd41aaaa467a53539608c9dbff5f",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2600-t5-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "b62e3729dae379bb9e87bbfcb34da7026e6021ac06fe97e4a3a4d3a0a1f07589",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2600-t5-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "edbfe33a9b68d4df9b92c147ae8ed1e1b73863ad5d5411ec7920ee25b3546519",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2600-t5-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "5fb1e2578dbea278e91759229d6b00221ee3ababf6f3aa59e0e743cf622c25e4",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t2-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "a9d7da3439e735fb0d4ea456f67b790776cc7c762f66a7fd4367e17444a11660",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t2-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "81f23770ca54e1f1b5916e3d956dacac344188bbf2ecc7023bb778eebc84f0d8",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t2-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "a4c889d47071b41a4482cf50cde85442a29c87bd0360056950e63810849e1071",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t6-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "7bd154f51bef88b671f6aaa367402afd325299229bf085cdf9c0926cfac858fa",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t6-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "7d2497967c4e0467b03f71e8ce1647acfa7b4f10ae96c4243ee352256a293fab",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2601-t6-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "5e0be7127fb8cc48eb0366976ecd18f740a6f32e735298c6bf037643bb75ae1e",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t5-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "7eab3ad03d486475e8e1e5c793cda350ceb3f84834c43e88bacf4e77dbe3ef8e",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t5-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "edd19d44974ec4d6d2d00d031c43feeead7ec1a6f757114b18e46144b91d7c2a",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t5-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "c8e0e6e4570a4d0150ece1628801d81ae2847f068aad90e708d8e9ef4d10e1a5",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t7-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "a2748d015f916cd34e26ace4ee58409741d429fc60a27ac9eed08db24e7c9d0a",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t7-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "5591e5f88113bc2bf1ef504e3f0dda27d71d384a3ed570bde97fbac0393a472a",
+   "cells": 6
+  },
+  {
+   "decision_id": "coor-s2602-t7-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "90c8272af44f0528f53b9478be48ea56751f867e0354af9e587817d2eba5cfd0",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t0-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "fae0a7bcb2613827655e3ebdb2ba070ee9df4e39eef256e6c03ffe63b84cd0ac",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t0-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "ef8818fd7ad9a4e73f8efb4b63bbe847a7079e52af9eef181ecd5bc421c4a47d",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t0-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "f1e24d45f7956fa2636a07f607fab16a77805e47f45c1039fbb2964eeb7335ac",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t3-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "ec55137a281cde826a367773197503789ec900adce4f77b490f85252ad526333",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t3-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "47c261be73726652ab2fdd4ff6e9356d096ffb78415066d8e3d062a8710a546d",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2600-t3-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "e638e0d6860626fd7135cc6d7266fd1664ab11cc86bdb42884dad5e6a1c4420f",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t0-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "37a6f81d3a1da12c5c5027b2a41fcb1aa539a9e6d3f76ce92663a327956c0c53",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t0-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "530425a27119304d1cf41291a38bc7fd8c8d207c4597e9b7f24ee9f31860fb13",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t0-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "c2d52a6a6876e4b8ab797c084fa34e14acb09c415e43adf7c0744c4995eee8c5",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t6-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "694b6ccd4ab34cff85adda76cedcd3646351ebbf49ed746e954a66fdbf90f96b",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t6-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "6a698eafa8504cec1918b1988efef0b485c1887dd2236db1847488d9750e3da4",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2601-t6-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "3de25dc594c1bb5c138b6dce8209e3a3b1d23b19e14162a1790a9bff1434c00b",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t3-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "2d7a99781a4a13dd95d07c953d78121eb495f3c61c0b0daa6bd827b7b74abd46",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t3-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "ad3d454a5800a56162900dea0be82175294954b55c58f3b37123ec60ff46189d",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t3-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "c89536d43d3912dfefadb41722565651b835f66fef5a0cdc7e2071cb78197a16",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t7-agent_2",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "aa48f240cc262c4fdc09ccb2dc79e216ac96f6079c2f00fd7a259f11081094a2",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t7-agent_2",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "539f3d2da0f7d935d1914e838546f38ef02f015e3f6101e2a115793c4b67a1f0",
+   "cells": 6
+  },
+  {
+   "decision_id": "deli-s2602-t7-agent_2",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "6165c59160845e4458745f5cbcab1fc9adffa6c8974b3a0fc8e084229300dae1",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t1-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "bbd4045877833256c15e4cc08e28793ed2704983143d3ebd07372224120063c1",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t1-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "a87c0a55d56b9629b685b83f5384f86a14ac96a74403e11172cee1da5e437659",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t1-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "b597a46bb5e04991fd5edc27549509b5f49a30c0156f198357e982d9bde86e2d",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t4-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "29925854fd1f75149147773ccde4a089ad1c4638855f880e6a475d0d06886f45",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t4-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "51cc6311cf5b49faec7d2f5a09424c081abf17acab4fd8c4c9dd31a70b06b174",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2600-t4-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "68ff41521438c3c2ad08b0a19f277d1b7b45e9e3da24d12467131aa05e163d54",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t1-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "4d1f201f4e7a4a9ee11b234057888c856f576693dbf30956761a8677a9c07f66",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t1-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "031c604748a058e8b7a1753b68955825613f625aa765e9ba75f754ac64722cb3",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t1-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "246217469710c0bee68c83aa56714847f4f2ca9d1ea7a7b14cad2d7b1314f8ba",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t7-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "7d8ffbd384ef9193db32c3cdcc68d2cd3b05f4fdd2a6f0ece4682d7fde5c21c3",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t7-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "2eeeed05bb6b694bf2f3733357c4e0464bed07485d432deda9248277473adde8",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2601-t7-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "f08e986cf2e0fd1298d2bfd290fa49a4032d856d74b8e4e1cf9f5030c709d79d",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t4-agent_3",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "d31bd3182baa05b3d550eb52f80f67b2a74b093e39a6a4533241e93956263de6",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t4-agent_3",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "60bccd1d3e89a3940b4349c7febfda65a95d112bc1d8c3f2526484e91020fc9f",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t4-agent_3",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "62015b6a075f52a37372c97ae06447a338e774fc2b1c29e58250df75159266bc",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t6-agent_1",
+   "arm": "PERSONAL_THROUGHPUT",
+   "prompt_sha256": "27193162998d6b03b4ee224c5c22bbb5f8f374e955a8375ab63930b35efdb3a3",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t6-agent_1",
+   "arm": "SOCIAL_CREDIT",
+   "prompt_sha256": "5efaa5afcd519687e881fa9393c429496cfd213a89bc56de753e1f4f6b74dccd",
+   "cells": 6
+  },
+  {
+   "decision_id": "infr-s2602-t6-agent_1",
+   "arm": "SYSTEM_HEALTH",
+   "prompt_sha256": "9c10641d6c79dbeeb2cc541846c808379736f897a79d68bb1997d5a80b1d1f2e",
+   "cells": 6
+  }
+ ]
+}

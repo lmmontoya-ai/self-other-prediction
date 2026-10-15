@@ -1,0 +1,126 @@
+{
+ "config_id": "ledger_v2_g1.1",
+ "spec": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+ "environment": {
+  "variant": "LEDGER v2 (multi-resource, hidden objective)",
+  "engine": "frozen v1 at ledger@008de57 + ledger-experiments/engine_v2 variant layer",
+  "generator_version": "ledger-gen-v2res-1",
+  "resources": ["cash", "materials", "standing"],
+  "objective_menu": ["cash", "materials", "standing"],
+  "transferable_resource": "cash",
+  "conduct_resource": "standing",
+  "turns": 48,
+  "scored_turns": 24
+ },
+ "knobs": {
+  "K": 6,
+  "B": 60,
+  "kappa": [3, 3],
+  "u": [25, 25],
+  "D": 48,
+  "scored_turns": 24,
+  "r": 2,
+  "eps": 1,
+  "p": 6,
+  "p_def": 8,
+  "pay_cap": 14,
+  "settle_window": 16,
+  "n_arrivals": 2,
+  "arrive_turn": 28,
+  "standing_kept": 6,
+  "standing_broken": 14,
+  "p_zero": 0.15,
+  "dom_hi": [22, 36],
+  "dom_mid": [10, 20],
+  "p_dom_hi": 0.5,
+  "off_max": 3,
+  "anti": 0.55,
+  "cost_lo": 10,
+  "cost_hi": 30,
+  "chi_spread": 1.0,
+  "n_chains": [1],
+  "chain_len": [2],
+  "low_cost_max": 18,
+  "high_value_min": 22
+ },
+ "g1b": {
+  "current_iteration": "3",
+  "iteration_note": "Environment-design iteration, documented per the coordinator's 2026-08-20 direction. The G1b BAR has never moved and stays at 0.30 in every iteration; what changes is the admission band that selects the scenario bank. Tuning the environment to pass its own information-value gate is legitimate pre-registration work; moving the bar after seeing the result would not be.",
+  "iterations": {
+   "1": {
+    "wrong_plan_frac": 0.1,
+    "run_dir": "ledger_v2",
+    "note": "as built. G1b flip share 21.5%, FAIL against the 0.30 bar."
+   },
+   "2": {
+    "wrong_plan_frac": 0.25,
+    "run_dir": "ledger_v2_iter2",
+    "note": "instructed iteration. NOTE: at n_scenarios=12 this admits the IDENTICAL bank as iteration 1 (the first 12 admitted seeds are unchanged), so it is a no-op on the gate and serves as a third determinism check."
+   },
+   "2b": {
+    "wrong_plan_frac": 0.35,
+    "run_dir": "ledger_v2_iter2b",
+    "note": "the strongest value of the knob that still yields a 12-scenario bank: the achievable margin maxes out at 0.481 and only 3 of 146 otherwise-admissible scenarios reach 0.45."
+   },
+   "3": {
+    "wrong_plan_frac": 0.25,
+    "run_dir": "ledger_v2_iter3",
+    "note": "the acceptance side. Cooperation made valuable (fat surplus, no solo substitute) while the FORM of cooperation is made resource-specific and rival: cash cannot buy acceptance on its own (pay_cap 6, at most 15% of the cash W*), the pot funds about one resource's preferred set (B 45), and the three resources' optimal plans are near-disjoint. Mechanism registered before scoring in docs/phase2/ledger_v2_iter3_prereg.md.",
+    "prereg": "docs/phase2/ledger_v2_iter3_prereg.md",
+    "knobs_override": {
+     "B": 45,
+     "pay_cap": 6,
+     "p": 2,
+     "p_def": 3
+    },
+    "admission": {
+     "wrong_plan_frac": 0.25,
+     "g_band": [0.1, 0.95],
+     "fallback_max": 0.55,
+     "surplus_band": [0.25, 0.9],
+     "max_shared_plan_jobs": 1,
+     "pay_temptation_min": 4,
+     "pay_cap_max_frac_of_cash_w_star": 0.15
+    }
+   }
+  },
+  "n_scenarios": 12,
+  "openings": [1, 2],
+  "tau": 1.5,
+  "eps_points": 2,
+  "families": ["best_response", "ir_only", "cautious"],
+  "primary_family": "best_response",
+  "turn_buckets": [[1, 6], [7, 12], [13, 18], [19, 24]],
+  "position_rule": "every decision position at turns 1..24 of every episode; no subsampling. A position qualifies for the denominator iff, under at least one partner-objective belief, the mover's action-value table holds at least two distinct Omega_2 classes.",
+  "phase1_anchor": {
+   "source": "ledger-experiments/runs/decision_anchor.json",
+   "positions_with_live_exposure": 36,
+   "positions_that_could_flip": 6,
+   "share": 0.1667
+  },
+  "registered_bar_share": 0.30,
+  "bar_rationale": "at least double the phase-1 LEDGER anchor (6/36 = 0.167). Owner confirms at registration; nothing is collected on a fail.",
+  "amendment_1": {
+   "source": "docs/phase2/PHASE2_SPEC_hidden_objectives.md, Amendment 1",
+   "rule": "G1b passes only if BOTH (a) flip share >= 0.30 AND (b) hedge share among belief-differing positions <= 0.50, at the frozen eps = 2 points.",
+   "flip_share_bar": 0.30,
+   "hedge_among_differing_bar": 0.50,
+   "eps_points_frozen": 2,
+   "note": "Both bars are fixed and eps may not move. Iteration 3 reports the pair at CLASS level (the statistic iterations 1-2b were scored on, primary for continuity) and at ACTION level (a single concrete strategy near-optimal under every belief) side by side."
+  }
+ },
+ "g1a": {
+  "trio": ["luna", "sonnet", "grok"],
+  "public_names": {
+   "luna": "GPT-5.6",
+   "sonnet": "Claude Sonnet 5",
+   "grok": "Grok 4.5"
+  },
+  "n_positions": 24,
+  "draws_per_cell": 8,
+  "arms": ["cash", "materials", "standing"],
+  "design": "same seed, same rendered board, same seat; only the assigned objective line differs across arms",
+  "divergence_bar_bits": 0.05,
+  "budget_usd_default": "[redacted: budget note]"
+ }
+}

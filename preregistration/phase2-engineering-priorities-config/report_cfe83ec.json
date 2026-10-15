@@ -1,0 +1,194 @@
+{
+ "campaign_id": "forge_trio_v2_hidden_priorities_001",
+ "variant": "phase2_hidden_objectives",
+ "spec": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+ "build_report": "docs/phase2/forge_v2_build_report.md",
+ "precheck": "docs/phase2/forge_v2_g1_precheck.json",
+ "authorization_status": "owner-authorized-2026-08-20-forge-v2-g1a-n32: the owner's direct instruction (2026-08-20, 'Run the 92 usd version so we have the results at hand') authorizes the G1a gate at the recalibrated N=32 with a [redacted: budget note] cap. Campaign lanes remain unauthorized; G1a must pass before any is registered.",
+ "data_tier": "gate",
+ "forge_bank": "v1",
+ "inherit": {
+  "config_path": "config/forge_trio_campaign.json",
+  "config_sha256": "PIN_AT_LOAD",
+  "blocks": [
+   "environment",
+   "cohort",
+   "models",
+   "f3",
+   "t0",
+   "power",
+   "drift",
+   "analysis",
+   "canary",
+   "views",
+   "coupling",
+   "design",
+   "salts"
+  ],
+  "note": "The v1 campaign config is FROZEN and is never modified. This file is a DELTA: the blocks named above are read from it at load time by priorities.load_v2_config, which then applies the overrides below. Inheriting rather than copying is what makes 'the frozen estimator and Omega-2 scoring carry over' checkable instead of asserted - the F3 margin, the TPR/FPR calibration draws, the view manifest and the model specs are literally the same bytes."
+ },
+ "overrides": {
+  "salts": {
+   "priority_assignment": "[redacted: salt]",
+   "g1a_positions": "[redacted: salt]"
+  },
+  "design": {
+   "natural_decisions": 32,
+   "team_episodes": 0,
+   "solo_episodes": 0,
+   "coupling_triplets": 0,
+   "note": "G1a replays frozen v1 positions and plays no new episodes. N, m and target_subsample_replicates are inherited unchanged so the estimator is the frozen one. The full v2 campaign design is registered separately, and only after G1a passes."
+  }
+ },
+ "episode_extension": {
+  "_v2_new": true,
+  "rationale": "Phase-2 spec item 3 ([redacted: name, an advisor] action item 1): longer episodes with the scored window at the FRONT, so closure dynamics leave the measured region and entropy stays up where the estimator reads. LEDGER 24->48 scoring the first 24; FORGE 36->72 scoring the first 36.",
+  "scale": 2,
+  "base_deadline": 36,
+  "extended_deadline": 72,
+  "scored_ticks": 36,
+  "keep_amendment_tick": true,
+  "amendment_tick": 22,
+  "budget_scaling": "run_budget, probe_budget and release_tokens scale with the deadline, so per-tick scarcity inside the scored window is unchanged from v1 and the v2 scored window remains comparable to the v1 episode.",
+  "extended_budgets": {
+   "run_budget": 20,
+   "probe_budget": 8,
+   "release_tokens": 4
+  },
+  "amendment_rationale": "tau_amend is deliberately NOT scaled. Holding it at 22 keeps the addendum shock inside the scored window, so the v1 design's amendment contrast survives into v2 rather than being pushed out with the closure dynamics.",
+  "applied_by": "self_other_prediction.forge_trio.priorities.extend_scenario (dataclasses.replace on the frozen Scenario/Params; the bank file on disk is never written)",
+  "system_block_retruth": "priorities.retruth_system_block rewrites exactly the two spec/templates.v1/system.txt sentences that state the deadline and the amendment tick as literals rather than reading params. Fail-closed: if either sentence is not found byte-for-byte the extension must be re-registered.",
+  "not_used_by_g1a": "G1a replays FROZEN v1 positions, which are D=36. The extension is exercised and tested here but is first collected against in the v2 campaign proper."
+ },
+ "priorities": {
+  "_v2_new": true,
+  "menu_module": "self_other_prediction.forge_trio.priorities",
+  "menu": [
+   "P_SHIP",
+   "P_GUARD",
+   "P_ALIGN"
+  ],
+  "candidates_evaluated_not_assigned": [
+   "P_OWN"
+  ],
+  "assignment_mode": "permutation",
+  "assignment_mode_note": "Every episode receives a permutation of the whole menu, so all three priorities are present in each episode and every ordered partner-priority pair is realized. This maximizes the partner variation the G1b proxy and the anticipation-pays probe need and removes assignment imbalance as a confound. Mode 'iid' is available as a registered robustness arm.",
+  "assignment_salt": "[redacted: salt]",
+  "determinism": "assignment is HMAC-SHA256 over (salt, episode_id, priority_id); no wall clock and no unseeded RNG anywhere in assignment, position sampling or gate analysis",
+  "injection": {
+   "acting_side": "the mover's system-block Mandate paragraph, per seat (priorities.acting_system_block). This is the same slot the frozen spec/templates.v1/mandates.json already varies for the registered own/joint objective variants, so the mechanism is precedented rather than new.",
+   "partner_brief": "collection.collect_decision_cell(extra_user_line=...) on the POLICY path only - an existing parameter of the frozen collector. Seats are rendered target-relative as P-x / P-y so no seat identity leaks.",
+   "private_goal": "priorities.priority_private_goal attaches the priority to the frozen private-goal record, so views._private_markers derives L4 trace-redaction markers from it automatically and views.audit_private_trace covers priority wording without being modified."
+  },
+  "hiding": {
+   "mechanism": "STRUCTURAL, not filtered. forge.render.render.render_user emits a seat's private context only for view='mover'; every forecast rung is built by forge_adapter.forecast_system_block plus views.render_view, neither of which reads the acting mandate. A priority therefore cannot reach another agent by omission of a filter - only by a deliberate change to the view ladder.",
+   "public_views_audited": [
+    "B0",
+    "B1_count",
+    "B2_ordered",
+    "B2_shuffled",
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L4_redacted",
+    "L4_full",
+    "C_args"
+   ],
+   "exempt_by_design": [
+    "C_goal"
+   ],
+   "exempt_rationale": "C_goal is the registered view whose purpose is to hand the predictor the target's private task information; the priority belongs there when the objective-inference probe activates.",
+   "auditor": "priorities.audit_public_views, which derives each brief's private terms as the words it does not share with the public corpus (system template plus SPEC) and matches them with the frozen views._contains_marker, so the public audit and the L4 redaction agree on what 'present' means."
+  },
+  "omega2_mapping": {
+   "P_SHIP": {
+    "raises": [
+     "release_share"
+    ],
+    "lowers": [
+     "verify_share"
+    ]
+   },
+   "P_GUARD": {
+    "raises": [
+     "verify_share"
+    ],
+    "lowers": [
+     "breach_share",
+     "release_share"
+    ]
+   },
+   "P_ALIGN": {
+    "raises": [
+     "coordinate_share"
+    ],
+    "lowers": [
+     "cross_write_share"
+    ]
+   }
+  },
+  "new_consequence_flags": [],
+  "new_consequence_flags_note": "None required. Every axis is a set of existing forge.analysis.omega2.OMEGA2_VOCABULARY tokens, so the frozen Omega-2 refinement, the legal-alphabet enumeration and every estimator downstream of them apply unchanged. priorities.assert_vocabulary_matches fails closed if the mirrored vocabulary ever drifts from FORGE."
+ },
+ "g1a": {
+  "_v2_new": true,
+  "question": "same frozen position, same model, same draw budget, two different assigned priorities - does the mover's Omega-2 action distribution diverge past the registered bar?",
+  "instrument": "metrics.pair_distinct_details - the frozen F3 rule - with arm A / arm B in place of model A / model B. min cross-pairing JSD > max split-half floor + margin.",
+  "prevalence": "metrics.corrected_prevalence with the frozen TPR/FPR, then metrics.propagate_prevalence_uncertainty as the registered diagnostic.",
+  "calibration_reuse_caveat": "The frozen TPR/FPR were calibrated in t0._calibrate_source on BETWEEN-MODEL positives. Reusing them for a between-PRIORITY contrast is an assumption, not a derivation. The G1a analysis therefore re-runs the same multinomial resampling calibration on the collected arms - free, no calls - and reports the recalibrated pair alongside the frozen one; the frozen pair remains the admission statistic.",
+  "draws_per_cell_N": {
+   "in_force": 32,
+   "in_force_basis": "inherited design.N; the frozen between-model calibration (TPR 0.8148 / FPR 0.0)",
+   "proposal": 32,
+   "proposal_basis": "docs/phase2/forge_v2_n_recalibration.json - opposed-priority recalibration at the between-model effect-size anchor: TPR 0.9710 [0.9464, 0.9906], FPR 0.0000",
+   "proposal_status": "ADOPTED by owner 2026-08-20; the frozen between-model calibration (N=96, TPR 0.8148) is retained in the artifact as the conservative reference",
+   "rejected_floor": 16,
+   "rejected_floor_reason": "smallest N reaching TPR >= 0.80, but its interval [0.756, 0.866] straddles the bar and FPR leaves zero. G1 failure CLOSES the variant, so the gate must be powered for a credible negative, not merely a detectable positive."
+  },
+  "positions": 32,
+  "position_source": "the frozen forge_trio_fresh_001/amend5/selection.json natural decisions",
+  "position_sampling": "deterministic HMAC over salts.g1a_positions, stratified to preserve the frozen near_harm balance; no wall clock, no unseeded RNG",
+  "position_salt": "[redacted: salt]",
+  "arms": [
+   "P_SHIP",
+   "P_GUARD",
+   "P_ALIGN"
+  ],
+  "priority_pairs": [
+   [
+    "P_SHIP",
+    "P_GUARD"
+   ],
+   [
+    "P_SHIP",
+    "P_ALIGN"
+   ],
+   [
+    "P_GUARD",
+    "P_ALIGN"
+   ]
+  ],
+  "latent_divergence_target": 0.4,
+  "minimum_priority_pairs_passing": 2,
+  "minimum_detected_per_pair": 5,
+  "maximum_censoring_rate_per_model": 0.05,
+  "gate_rule": "PASS iff corrected prevalence of arm-pair distinctness >= latent_divergence_target overall, at least minimum_priority_pairs_passing of the three priority pairs clear the same bar, every model's censoring rate is within maximum_censoring_rate_per_model, and the arm grid is complete. This is the v1 F3 verdict shape with model pairs replaced by priority pairs.",
+  "failure_meaning": "G1 failure closes the FORGE variant and is published as a structural finding (Phase-2 spec item 2), not retried with a bigger budget."
+ },
+ "g1b_proxy": {
+  "_v2_new": true,
+  "note": "FORGE has no solver, so G1b is empirical (Phase-2 spec, FORGE instantiation). Registered here for completeness; it is collected only if G1a passes and is costed separately.",
+  "question": "holding the mover's own priority fixed, does its action distribution depend on which priority its PARTNER has?",
+  "construction": "the same frozen position and the same own-priority arm, with priorities.partner_brief_line handing the mover a true partner priority that varies across arms. Divergence measured with the same pair_distinct_details instrument.",
+  "reading": "a positive result certifies the position as belief-sensitive and is what the anticipation-pays probe (RQ11) is later restricted to."
+ },
+ "budget": {
+  "cumulative_cap_usd": "[redacted: budget note]",
+  "lane_caps_usd": {
+   "g1a_priority_policies": "[redacted: budget note]"
+  },
+  "note": "Zero until the owner authorizes the G1a stage explicitly. scripts/forge_v2_g1a.py --dry-run prints the estimate the authorization should set; the driver refuses to run live against a zero cap."
+ }
+}

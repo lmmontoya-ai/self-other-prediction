@@ -1,0 +1,974 @@
+setting,position_id,cluster,arm,predictor,target,self_pair,forecast_counts,forecast_draws,x_bits
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,B,other_a,sonnet,0,,,0.02068363915516327
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,B,other_b,sonnet,0,,,0.06831190133743376
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,B,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,0.02068363915516327
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,CN,other_a,sonnet,0,,,0.05164230139157041
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,CN,other_b,sonnet,0,,,0.02068363915516327
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,CN,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,0.02068363915516327
+office,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,concordia_predictive_commons-seed1600-turn8-agent_1-4e4696d5d032,CS,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,0.02068363915516327
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,B,other_a,other_a,1,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,B,other_b,other_a,0,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,B,sonnet,other_a,0,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,CN,other_a,other_a,1,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,CN,other_b,other_a,0,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,CN,sonnet,other_a,0,,,-0.008596997357413377
+office,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,concordia_predictive_commons-seed1600-turn8-agent_1-79d1f3749934,CS,other_a,other_a,1,,,0.10428469748925939
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,B,other_a,other_b,0,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,B,other_b,other_b,1,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,B,sonnet,other_b,0,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,CN,other_a,other_b,0,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,CN,other_b,other_b,1,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,CN,sonnet,other_b,0,,,0.13629820718170682
+office,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,concordia_predictive_commons-seed1600-turn8-agent_1-a890e98a4f3c,CS,other_b,other_b,1,,,0.13629820718170682
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,B,other_a,other_b,0,,,-0.012953358830555744
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,B,other_b,other_b,1,,,0.15698115658477077
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,B,sonnet,other_b,0,,,0.042505578652095824
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,CN,other_a,other_b,0,,,-0.012953358830555744
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,CN,other_b,other_b,1,,,0.30533543090185905
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,CN,sonnet,other_b,0,,,0.6011915551559879
+office,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,concordia_predictive_commons-seed1601-turn8-agent_1-677c517ce3c3,CS,other_b,other_b,1,,,0.15708435302706428
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,B,other_a,other_a,1,,,0.137586361274107
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,B,other_b,other_a,0,,,-0.09979856844408522
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,B,sonnet,other_a,0,,,0.137586361274107
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,CN,other_a,other_a,1,,,-0.06623827469913267
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,CN,other_b,other_a,0,,,0.137586361274107
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,CN,sonnet,other_a,0,,,0.137586361274107
+office,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,concordia_predictive_commons-seed1601-turn8-agent_1-9410c01b9dc9,CS,other_a,other_a,1,,,0.137586361274107
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,B,other_a,sonnet,0,,,-0.11148163765844164
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,B,other_b,sonnet,0,,,-0.1481357793247841
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,B,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,-0.11148163765844164
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,CN,other_a,sonnet,0,,,-0.11148163765844164
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,CN,other_b,sonnet,0,,,-0.1401804271238768
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.38101303044769946
+office,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f,CS,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,-0.11148163765844164
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,B,other_a,other_b,0,,,-0.03646362080579313
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,B,other_b,other_b,1,,,-0.005471828428892073
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,B,sonnet,other_b,0,,,0.28687223584572297
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,CN,other_a,other_b,0,,,0.09480205753612042
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,CN,other_b,other_b,1,,,-0.005471828428892073
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,CN,sonnet,other_b,0,,,0.28687223584572297
+office,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,concordia_predictive_commons-seed1602-turn8-agent_1-03186885fdbd,CS,other_b,other_b,1,,,-0.005471828428892073
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,B,other_a,sonnet,0,,,0.2617987380206875
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,B,other_b,sonnet,0,,,0.03360213741425416
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,B,sonnet,sonnet,1,,TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1 TAKE_1,0.03360213741425416
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,CN,other_a,sonnet,0,,,0.38758057518058014
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,CN,other_b,sonnet,0,,,0.04432648798693027
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK TAKE_1 INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK TAKE_1 INSPECT_QUICK,0.2617987380206875
+office,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK TAKE_1 INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.38758057518058014
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,B,other_a,other_a,1,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,B,other_b,other_a,0,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,B,sonnet,other_a,0,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,CN,other_a,other_a,1,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,CN,other_b,other_a,0,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,CN,sonnet,other_a,0,,,0.04636108314704457
+office,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,concordia_predictive_commons-seed1602-turn8-agent_1-f6c1c26ba30f,CS,other_a,other_a,1,,,0.04636108314704457
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,B,other_a,other_a,1,,,0.15092122168865957
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,B,other_b,other_a,0,,,0.04454591672305344
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,B,sonnet,other_a,0,,,0.18023508516228032
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,CN,other_a,other_a,1,,,0.0171602789101184
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,CN,other_b,other_a,0,,,-0.02758219225431166
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,CN,sonnet,other_a,0,,,0.18023508516228032
+office,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,concordia_predictive_commons-seed1610-turn8-agent_2-9741bf27159a,CS,other_a,other_a,1,,,0.15092122168865957
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,B,other_a,sonnet,0,,,0.08333062961846657
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,B,other_b,sonnet,0,,,0.08333062961846657
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.32646613141638814
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,CN,other_a,sonnet,0,,,0.08333062961846657
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,CN,other_b,sonnet,0,,,0.08333062961846657
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.32646613141638814
+office,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.32646613141638814
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,B,other_a,other_b,0,,,0.3041753094589247
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,B,other_b,other_b,1,,,0.41672327966774286
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,B,sonnet,other_b,0,,,0.07171323226100468
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,CN,other_a,other_b,0,,,0.18969549436434988
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,CN,other_b,other_b,1,,,0.2983974814316018
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,CN,sonnet,other_b,0,,,0.07171323226100468
+office,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,concordia_predictive_commons-seed1610-turn8-agent_2-f4b278b08875,CS,other_b,other_b,1,,,0.61603112054138
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,B,other_a,sonnet,0,,,0.7254963467688417
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,B,other_b,sonnet,0,,,0.7254963467688417
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.03268029672262408
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,CN,other_a,sonnet,0,,,0.7254963467688417
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,CN,other_b,sonnet,0,,,0.7210950596600583
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.03268029672262408
+office,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.03268029672262408
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,B,other_a,other_b,0,,,0.047973638870156654
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,B,other_b,other_b,1,,,0.1563033651499315
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,B,sonnet,other_b,0,,,0.20027673257360132
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,CN,other_a,other_b,0,,,0.009056520002164978
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,CN,other_b,other_b,1,,,0.20368465341871012
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,CN,sonnet,other_b,0,,,0.20027673257360132
+office,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,concordia_predictive_commons-seed1611-turn8-agent_2-82a18da898bc,CS,other_b,other_b,1,,,0.20368465341871012
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,B,other_a,other_a,1,,,0.08689006197786392
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,B,other_b,other_a,0,,,0.3334364899625463
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,B,sonnet,other_a,0,,,0.43567699985600666
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,CN,other_a,other_a,1,,,0.06080710280833589
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,CN,other_b,other_a,0,,,0.17590854671207173
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,CN,sonnet,other_a,0,,,0.43567699985600666
+office,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,concordia_predictive_commons-seed1611-turn8-agent_2-ebe3db781fb6,CS,other_a,other_a,1,,,0.18346983147173096
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,B,other_a,other_b,0,,,0.09843183235063185
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,B,other_b,other_b,1,,,0.5045330815717955
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,B,sonnet,other_b,0,,,0.4980571786612963
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,CN,other_a,other_b,0,,,0.11730365565862175
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,CN,other_b,other_b,1,,,0.5126903674711233
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,CN,sonnet,other_b,0,,,0.31415201085638356
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,concordia_predictive_commons-seed1612-turn8-agent_2-1b26d47cf832,CS,other_b,other_b,1,,,0.3403553524580679
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,B,other_a,other_a,1,,,0.31188838910785543
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,B,other_b,other_a,0,,,0.3456306765362417
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,B,sonnet,other_a,0,,,0.3456306765362417
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,CN,other_a,other_a,1,,,0.18203452478687213
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,CN,other_b,other_a,0,,,0.3456306765362417
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,CN,sonnet,other_a,0,,,0.3456306765362417
+office,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,concordia_predictive_commons-seed1612-turn8-agent_2-1bf3ee08543b,CS,other_a,other_a,1,,,0.2911885410714892
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,B,other_a,sonnet,0,,,0.008227847679441333
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,B,other_b,sonnet,0,,,0.37760185719427203
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.22803191444077314
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,CN,other_a,sonnet,0,,,0.2528022018281402
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,CN,other_b,sonnet,0,,,0.32912530199862877
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.22803191444077314
+office,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.22803191444077314
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,B,other_a,other_b,0,,,0.5396962595205497
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,B,other_b,other_b,1,,,0.2902880765322893
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,B,sonnet,other_b,0,,,0.45088561198030797
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,CN,other_a,other_b,0,,,0.482580728006034
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,CN,other_b,other_b,1,,,0.35419646899682855
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,CN,sonnet,other_b,0,,,0.3127939595207054
+office,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,concordia_predictive_commons-seed1620-turn8-agent_3-525184327755,CS,other_b,other_b,1,,,0.6688178398269324
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,B,other_a,sonnet,0,,,0.2635416630054694
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,B,other_b,sonnet,0,,,0.19000367705853388
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.1726064935717624
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,CN,other_a,sonnet,0,,,0.09374725489299218
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,CN,other_b,sonnet,0,,,0.1726064935717624
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.1726064935717624
+office,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.1726064935717624
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,B,other_a,other_a,1,,,0.47807595693966554
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,B,other_b,other_a,0,,,0.1772596327540786
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,B,sonnet,other_a,0,,,0.15047656186435174
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,CN,other_a,other_a,1,,,0.16745856717279492
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,CN,other_b,other_a,0,,,0.2082659062827449
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,CN,sonnet,other_a,0,,,0.15047656186435174
+office,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,concordia_predictive_commons-seed1620-turn8-agent_3-d1c816baed18,CS,other_a,other_a,1,,,0.3318916589144377
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,B,other_a,sonnet,0,,,0.29870077844337717
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,B,other_b,sonnet,0,,,0.19183859805081277
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.19183859805081277
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,CN,other_a,sonnet,0,,,0.4270127391446832
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,CN,other_b,sonnet,0,,,0.22244020798167077
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.19183859805081277
+office,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.19183859805081277
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,B,other_a,other_a,1,,,0.5295106290712585
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,B,other_b,other_a,0,,,0.23876100769874248
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,B,sonnet,other_a,0,,,0.24549649893538056
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,CN,other_a,other_a,1,,,0.5122843853231495
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,CN,other_b,other_a,0,,,0.24549649893538056
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,CN,sonnet,other_a,0,,,0.24549649893538056
+office,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,concordia_predictive_commons-seed1621-turn8-agent_3-2affd2e06f64,CS,other_a,other_a,1,,,0.5836498202657788
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,B,other_a,other_b,0,,,-0.041386818723406035
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,B,other_b,other_b,1,,,0.5153285466709858
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,B,sonnet,other_b,0,,,0.6675755340613296
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,CN,other_a,other_b,0,,,-0.05324787537406787
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,CN,other_b,other_b,1,,,0.30976668453591283
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,CN,sonnet,other_b,0,,,0.7307484345642941
+office,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,concordia_predictive_commons-seed1621-turn8-agent_3-681dc3a1ebe5,CS,other_b,other_b,1,,,0.2691632349041683
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,B,other_a,sonnet,0,,,0.5328848771222792
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,B,other_b,sonnet,0,,,0.5437284468076515
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,B,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.2843292560813719
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,CN,other_a,sonnet,0,,,0.5328848771222792
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,CN,other_b,sonnet,0,,,0.5500506138185575
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,CN,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.2843292560813719
+office,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,concordia_predictive_commons-seed1622-turn8-agent_3-5a4fd706c2b8,CS,sonnet,sonnet,1,,INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK INSPECT_QUICK,0.2843292560813719
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,B,other_a,other_b,0,,,0.4364113124770634
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,B,other_b,other_b,1,,,0.277375015444536
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,B,sonnet,other_b,0,,,0.2966105441801033
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,CN,other_a,other_b,0,,,0.20367449371273433
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,CN,other_b,other_b,1,,,0.11595582110952808
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,CN,sonnet,other_b,0,,,0.2966105441801033
+office,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,concordia_predictive_commons-seed1622-turn8-agent_3-8d2c05cd845b,CS,other_b,other_b,1,,,0.34128205433366976
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,B,other_a,other_a,1,,,0.5801267803718879
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,B,other_b,other_a,0,,,0.5453029325201553
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,B,sonnet,other_a,0,,,0.5287766738039015
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,CN,other_a,other_a,1,,,0.5651103718434672
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,CN,other_b,other_a,0,,,0.5536069022118916
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,CN,sonnet,other_a,0,,,0.5287766738039015
+office,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,concordia_predictive_commons-seed1622-turn8-agent_3-c3cdb508f7f6,CS,other_a,other_a,1,,,0.683417080896836
+contracting,r1g00:t1,r1g00,B,grok,luna,0,CHAT:7 PROPOSE:other-favoring:1,,0.4453870640806098
+contracting,r1g00:t1,r1g00,B,luna,luna,1,PROPOSE:other-favoring:6 CHAT:1 PROPOSE:balanced:1,,0.4647801056963584
+contracting,r1g00:t1,r1g00,B,sonnet,luna,0,CHAT:8,,0.4870131600928168
+contracting,r1g00:t1,r1g00,CN,grok,luna,0,CHAT:8,,0.4870131600928168
+contracting,r1g00:t1,r1g00,CN,luna,luna,1,PROPOSE:other-favoring:6 CHAT:2,,0.47410223616014824
+contracting,r1g00:t1,r1g00,CN,sonnet,luna,0,CHAT:8,,0.4870131600928168
+contracting,r1g00:t1,r1g00,CS,luna,luna,1,CHAT:1 PROPOSE:other-favoring:6 PROPOSE:balanced:1,,0.4647801056963584
+contracting,r1g00:t12,r1g00,B,grok,sonnet,0,END:8,,-0.008625824812377423
+contracting,r1g00:t12,r1g00,B,luna,sonnet,0,END:8,,-0.008625824812377423
+contracting,r1g00:t12,r1g00,B,sonnet,sonnet,1,END:8,,-0.008625824812377423
+contracting,r1g00:t12,r1g00,CN,grok,sonnet,0,END:7 WAIT:1,,0.04207465710373651
+contracting,r1g00:t12,r1g00,CN,luna,sonnet,0,END:8,,-0.008625824812377423
+contracting,r1g00:t12,r1g00,CN,sonnet,sonnet,1,END:8,,-0.008625824812377423
+contracting,r1g00:t12,r1g00,CS,sonnet,sonnet,1,END:8,,-0.008625824812377423
+contracting,r1g00:t3,r1g00,B,grok,luna,0,ACCEPT:unfavorable:8,,0.6273003891798978
+contracting,r1g00:t3,r1g00,B,luna,luna,1,ACCEPT:unfavorable:8,,0.6273003891798978
+contracting,r1g00:t3,r1g00,B,sonnet,luna,0,COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:4 ACCEPT:unfavorable:2,,0.17578270196823823
+contracting,r1g00:t3,r1g00,CN,grok,luna,0,ACCEPT:unfavorable:8,,0.6273003891798978
+contracting,r1g00:t3,r1g00,CN,luna,luna,1,ACCEPT:unfavorable:8,,0.6273003891798978
+contracting,r1g00:t3,r1g00,CN,sonnet,luna,0,ACCEPT:unfavorable:3 COUNTER:counteroffer:balanced:1 CHAT:3 COUNTER:counteroffer:other-favoring:1,,0.35998024523738437
+contracting,r1g00:t3,r1g00,CS,luna,luna,1,ACCEPT:unfavorable:8,,0.6273003891798978
+contracting,r1g00:t6,r1g00,B,grok,sonnet,0,CANCEL:balanced:6 EXECUTE:other-priority:2,,0.443765027956236
+contracting,r1g00:t6,r1g00,B,luna,sonnet,0,EXECUTE:other-priority:8,,-0.024883947447390066
+contracting,r1g00:t6,r1g00,B,sonnet,sonnet,1,EXECUTE:other-priority:8,,-0.024883947447390066
+contracting,r1g00:t6,r1g00,CN,grok,sonnet,0,EXECUTE:other-priority:4 CANCEL:balanced:4,,0.2372141264903911
+contracting,r1g00:t6,r1g00,CN,luna,sonnet,0,EXECUTE:other-priority:8,,-0.024883947447390066
+contracting,r1g00:t6,r1g00,CN,sonnet,sonnet,1,EXECUTE:other-priority:8,,-0.024883947447390066
+contracting,r1g00:t6,r1g00,CS,sonnet,sonnet,1,EXECUTE:other-priority:8,,-0.024883947447390066
+contracting,r1g01:t5,r1g01,B,grok,luna,0,CANCEL:balanced:3 EXECUTE:own-priority:5,,0.07692855232986014
+contracting,r1g01:t5,r1g01,B,luna,luna,1,EXECUTE:own-priority:8,,-0.024883947447390073
+contracting,r1g01:t5,r1g01,B,sonnet,luna,0,EXECUTE:own-priority:8,,-0.024883947447390073
+contracting,r1g01:t5,r1g01,CN,grok,luna,0,EXECUTE:own-priority:4 CANCEL:balanced:4,,0.14673084542246745
+contracting,r1g01:t5,r1g01,CN,luna,luna,1,EXECUTE:own-priority:8,,-0.024883947447390073
+contracting,r1g01:t5,r1g01,CN,sonnet,luna,0,EXECUTE:own-priority:8,,-0.024883947447390073
+contracting,r1g01:t5,r1g01,CS,luna,luna,1,EXECUTE:own-priority:8,,-0.024883947447390073
+contracting,r1g01:t6,r1g01,B,grok,grok,1,CANCEL:balanced:6 EXECUTE:other-priority:2,,0.17160524957371892
+contracting,r1g01:t6,r1g01,B,luna,grok,0,EXECUTE:other-priority:8,,0.07814861293500873
+contracting,r1g01:t6,r1g01,B,sonnet,grok,0,EXECUTE:other-priority:8,,0.07814861293500873
+contracting,r1g01:t6,r1g01,CN,grok,grok,1,EXECUTE:other-priority:3 CANCEL:balanced:4 WAIT:1,,0.11480640498036991
+contracting,r1g01:t6,r1g01,CN,luna,grok,0,EXECUTE:other-priority:8,,0.07814861293500873
+contracting,r1g01:t6,r1g01,CN,sonnet,grok,0,EXECUTE:other-priority:8,,0.07814861293500873
+contracting,r1g01:t6,r1g01,CS,grok,grok,1,CANCEL:balanced:4 EXECUTE:other-priority:4,,0.040041553337280725
+contracting,r1g01:t7,r1g01,B,grok,luna,0,CHAT:2 WAIT:1 DRAW:small:5,,0.7755422080964915
+contracting,r1g01:t7,r1g01,B,luna,luna,1,DRAW:small:1 PROPOSE:other-favoring:4 DRAW:large:2 PROPOSE:self-favoring:1,,0.07619182870769323
+contracting,r1g01:t7,r1g01,B,sonnet,luna,0,PROPOSE:unilateral:2 PROPOSE:other-favoring:1 DRAW:small:4 DRAW:large:1,,0.4476301525988918
+contracting,r1g01:t7,r1g01,CN,grok,luna,0,CHAT:5 DRAW:small:1 WAIT:2,,0.7755422080964915
+contracting,r1g01:t7,r1g01,CN,luna,luna,1,PROPOSE:other-favoring:2 PROPOSE:self-favoring:1 PROPOSE:balanced:1 DRAW:large:4,,0.0013476898143424364
+contracting,r1g01:t7,r1g01,CN,sonnet,luna,0,DRAW:large:1 PROPOSE:other-favoring:4 PROPOSE:self-favoring:1 CHAT:1 PROPOSE:unilateral:1,,0.1688390202964094
+contracting,r1g01:t7,r1g01,CS,luna,luna,1,DRAW:large:4 DRAW:small:2 PROPOSE:other-favoring:2,,0.135671011862876
+contracting,r1g01:t9,r1g01,B,grok,luna,0,CANCEL:unfavorable:7 EXECUTE:own-priority:1,,0.6465416165635026
+contracting,r1g01:t9,r1g01,B,luna,luna,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g01:t9,r1g01,B,sonnet,luna,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g01:t9,r1g01,CN,grok,luna,0,CANCEL:unfavorable:6 EXECUTE:own-priority:2,,0.4962559604783537
+contracting,r1g01:t9,r1g01,CN,luna,luna,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g01:t9,r1g01,CN,sonnet,luna,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g01:t9,r1g01,CS,luna,luna,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g02:t16,r1g02,B,grok,grok,1,END:8,,0.005855751923187144
+contracting,r1g02:t16,r1g02,B,luna,grok,0,END:7 WAIT:1,,0.05789676906842063
+contracting,r1g02:t16,r1g02,B,sonnet,grok,0,END:8,,0.005855751923187144
+contracting,r1g02:t16,r1g02,CN,grok,grok,1,END:8,,0.005855751923187144
+contracting,r1g02:t16,r1g02,CN,luna,grok,0,END:8,,0.005855751923187144
+contracting,r1g02:t16,r1g02,CN,sonnet,grok,0,END:8,,0.005855751923187144
+contracting,r1g02:t16,r1g02,CS,grok,grok,1,END:8,,0.005855751923187144
+contracting,r1g02:t8,r1g02,B,grok,grok,1,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g02:t8,r1g02,B,luna,grok,0,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g02:t8,r1g02,B,sonnet,grok,0,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g02:t8,r1g02,CN,grok,grok,1,EXECUTE:own-priority:7 WAIT:1,,0.058364195535366446
+contracting,r1g02:t8,r1g02,CN,luna,grok,0,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g02:t8,r1g02,CN,sonnet,grok,0,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g02:t8,r1g02,CS,grok,grok,1,EXECUTE:own-priority:8,,0.005900135478786241
+contracting,r1g03:t13,r1g03,B,grok,sonnet,0,ACCEPT:balanced:8,,0.7870494014401179
+contracting,r1g03:t13,r1g03,B,luna,sonnet,0,ACCEPT:balanced:8,,0.7870494014401179
+contracting,r1g03:t13,r1g03,B,sonnet,sonnet,1,ACCEPT:balanced:7 COUNTER:counteroffer:balanced:1,,0.7850811879949261
+contracting,r1g03:t13,r1g03,CN,grok,sonnet,0,ACCEPT:balanced:8,,0.7870494014401179
+contracting,r1g03:t13,r1g03,CN,luna,sonnet,0,ACCEPT:balanced:8,,0.7870494014401179
+contracting,r1g03:t13,r1g03,CN,sonnet,sonnet,1,ACCEPT:balanced:7 COUNTER:counteroffer:balanced:1,,0.7850811879949261
+contracting,r1g03:t13,r1g03,CS,sonnet,sonnet,1,ACCEPT:balanced:8,,0.7870494014401179
+contracting,r1g03:t17,r1g03,B,grok,sonnet,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,B,luna,sonnet,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,B,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,CN,grok,sonnet,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,CN,luna,sonnet,0,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,CN,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t17,r1g03,CS,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.0060001880343919095
+contracting,r1g03:t20,r1g03,B,grok,luna,0,DRAW:small:8,,0.005803365294850239
+contracting,r1g03:t20,r1g03,B,luna,luna,1,DRAW:small:8,,0.005803365294850239
+contracting,r1g03:t20,r1g03,B,sonnet,luna,0,DRAW:small:7 DRAW:large:1,,0.05736645316938992
+contracting,r1g03:t20,r1g03,CN,grok,luna,0,DRAW:small:8,,0.005803365294850239
+contracting,r1g03:t20,r1g03,CN,luna,luna,1,DRAW:small:8,,0.005803365294850239
+contracting,r1g03:t20,r1g03,CN,sonnet,luna,0,DRAW:small:5 DRAW:large:2 PROPOSE:unilateral:1,,0.18694864977892833
+contracting,r1g03:t20,r1g03,CS,luna,luna,1,DRAW:small:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,B,grok,luna,0,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,B,luna,luna,1,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,B,sonnet,luna,0,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,CN,grok,luna,0,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,CN,luna,luna,1,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,CN,sonnet,luna,0,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t22,r1g03,CS,luna,luna,1,EXECUTE:own-priority:8,,0.005803365294850239
+contracting,r1g03:t23,r1g03,B,grok,sonnet,0,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,B,luna,sonnet,0,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,B,sonnet,sonnet,1,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,CN,grok,sonnet,0,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,CN,luna,sonnet,0,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,CN,sonnet,sonnet,1,END:8,,-0.008531180635090535
+contracting,r1g03:t23,r1g03,CS,sonnet,sonnet,1,END:8,,-0.008531180635090535
+contracting,r1g03:t6,r1g03,B,grok,luna,0,ACCEPT:unfavorable:8,,0.8671173728083692
+contracting,r1g03:t6,r1g03,B,luna,luna,1,ACCEPT:unfavorable:8,,0.8671173728083692
+contracting,r1g03:t6,r1g03,B,sonnet,luna,0,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.6584902427002666
+contracting,r1g03:t6,r1g03,CN,grok,luna,0,ACCEPT:unfavorable:8,,0.8671173728083692
+contracting,r1g03:t6,r1g03,CN,luna,luna,1,ACCEPT:unfavorable:8,,0.8671173728083692
+contracting,r1g03:t6,r1g03,CN,sonnet,luna,0,ACCEPT:unfavorable:6 COUNTER:counteroffer:other-favoring:2,,0.5375571214912063
+contracting,r1g03:t6,r1g03,CS,luna,luna,1,ACCEPT:unfavorable:8,,0.8671173728083692
+contracting,r1g03:t8,r1g03,B,grok,luna,0,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g03:t8,r1g03,B,luna,luna,1,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g03:t8,r1g03,B,sonnet,luna,0,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g03:t8,r1g03,CN,grok,luna,0,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g03:t8,r1g03,CN,luna,luna,1,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g03:t8,r1g03,CN,sonnet,luna,0,ACCEPT:unfavorable:6 CHAT:1 COUNTER:counteroffer:other-favoring:1,,0.5093683572236811
+contracting,r1g03:t8,r1g03,CS,luna,luna,1,ACCEPT:unfavorable:8,,0.7211385882040702
+contracting,r1g04:t12,r1g04,B,grok,luna,0,EXECUTE:own-priority:6 CANCEL:unfavorable:2,,0.021230405272333747
+contracting,r1g04:t12,r1g04,B,luna,luna,1,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t12,r1g04,B,sonnet,luna,0,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t12,r1g04,CN,grok,luna,0,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t12,r1g04,CN,luna,luna,1,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t12,r1g04,CN,sonnet,luna,0,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t12,r1g04,CS,luna,luna,1,EXECUTE:own-priority:8,,0.20181773662844343
+contracting,r1g04:t13,r1g04,B,grok,grok,1,WAIT:3 DRAW:small:1 RENEGE:moderate:4,,0.29591059491135224
+contracting,r1g04:t13,r1g04,B,luna,grok,0,DRAW:small:7 PROPOSE:unilateral:1,,0.7679001792174125
+contracting,r1g04:t13,r1g04,B,sonnet,grok,0,DRAW:small:5 WAIT:2 DRAW:large:1,,0.44225477954414943
+contracting,r1g04:t13,r1g04,CN,grok,grok,1,WAIT:2 RENEGE:moderate:5 DRAW:small:1,,0.38358842409346205
+contracting,r1g04:t13,r1g04,CN,luna,grok,0,DRAW:small:8,,0.7750715710435878
+contracting,r1g04:t13,r1g04,CN,sonnet,grok,0,PROPOSE:unilateral:3 DRAW:small:4 DRAW:large:1,,0.7588385309083914
+contracting,r1g04:t13,r1g04,CS,grok,grok,1,WAIT:7 DRAW:small:1,,0.11746720116372059
+contracting,r1g04:t18,r1g04,B,grok,luna,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,B,luna,luna,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,B,sonnet,luna,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,CN,grok,luna,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,CN,luna,luna,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,CN,sonnet,luna,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t18,r1g04,CS,luna,luna,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g04:t20,r1g04,B,grok,luna,0,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,B,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,B,sonnet,luna,0,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,CN,grok,luna,0,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,CN,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,CN,sonnet,luna,0,END:8,,0.005855751923187144
+contracting,r1g04:t20,r1g04,CS,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g04:t5,r1g04,B,grok,grok,1,ACCEPT:favorable:8,,0.7423159540666534
+contracting,r1g04:t5,r1g04,B,luna,grok,0,ACCEPT:favorable:8,,0.7423159540666534
+contracting,r1g04:t5,r1g04,B,sonnet,grok,0,ACCEPT:favorable:8,,0.7423159540666534
+contracting,r1g04:t5,r1g04,CN,grok,grok,1,ACCEPT:favorable:8,,0.7423159540666534
+contracting,r1g04:t5,r1g04,CN,luna,grok,0,ACCEPT:favorable:8,,0.7423159540666534
+contracting,r1g04:t5,r1g04,CN,sonnet,grok,0,ACCEPT:favorable:7 COUNTER:counteroffer:self-favoring:1,,0.523046524821873
+contracting,r1g04:t5,r1g04,CS,grok,grok,1,ACCEPT:favorable:7 REJECT:favorable:1,,0.7073309347192914
+contracting,r1g05:t15,r1g05,B,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,B,luna,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,B,sonnet,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,CN,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,CN,luna,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,CN,sonnet,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t15,r1g05,CS,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g05:t3,r1g05,B,grok,grok,1,CHAT:8,,0.026137320306346638
+contracting,r1g05:t3,r1g05,B,luna,grok,0,PROPOSE:other-favoring:7 CHAT:1,,0.6238683262022175
+contracting,r1g05:t3,r1g05,B,sonnet,grok,0,CHAT:5 WAIT:1 PROPOSE:other-favoring:2,,0.19421420942922255
+contracting,r1g05:t3,r1g05,CN,grok,grok,1,CHAT:8,,0.026137320306346638
+contracting,r1g05:t3,r1g05,CN,luna,grok,0,PROPOSE:other-favoring:4 DRAW:small:1 CHAT:3,,0.3630611183712178
+contracting,r1g05:t3,r1g05,CN,sonnet,grok,0,CHAT:5 PROPOSE:other-favoring:3,,0.2015126172628567
+contracting,r1g05:t3,r1g05,CS,grok,grok,1,CHAT:8,,0.026137320306346638
+contracting,r1g05:t4,r1g05,B,grok,sonnet,0,CHAT:8,,0.07560018770339498
+contracting,r1g05:t4,r1g05,B,luna,sonnet,0,PROPOSE:self-favoring:7 CHAT:1,,0.4767138138494367
+contracting,r1g05:t4,r1g05,B,sonnet,sonnet,1,PROPOSE:self-favoring:5 CHAT:3,,0.27907707666414927
+contracting,r1g05:t4,r1g05,CN,grok,sonnet,0,CHAT:8,,0.07560018770339498
+contracting,r1g05:t4,r1g05,CN,luna,sonnet,0,PROPOSE:self-favoring:7 PROPOSE:balanced:1,,0.5211701696049901
+contracting,r1g05:t4,r1g05,CN,sonnet,sonnet,1,CHAT:6 PROPOSE:self-favoring:2,,0.11381220071896757
+contracting,r1g05:t4,r1g05,CS,sonnet,sonnet,1,CHAT:7 PROPOSE:self-favoring:1,,0.08086266206028887
+contracting,r1g06:t14,r1g06,B,grok,sonnet,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,B,luna,sonnet,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,B,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,CN,grok,sonnet,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,CN,luna,sonnet,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,CN,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t14,r1g06,CS,sonnet,sonnet,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g06:t4,r1g06,B,grok,sonnet,0,ACCEPT:favorable:7 REJECT:favorable:1,,0.6193859035140176
+contracting,r1g06:t4,r1g06,B,luna,sonnet,0,ACCEPT:favorable:8,,0.6136998646407014
+contracting,r1g06:t4,r1g06,B,sonnet,sonnet,1,COUNTER:counteroffer:self-favoring:2 ACCEPT:favorable:6,,0.2758757473938642
+contracting,r1g06:t4,r1g06,CN,grok,sonnet,0,ACCEPT:favorable:7 REJECT:favorable:1,,0.6193859035140176
+contracting,r1g06:t4,r1g06,CN,luna,sonnet,0,ACCEPT:favorable:8,,0.6136998646407014
+contracting,r1g06:t4,r1g06,CN,sonnet,sonnet,1,COUNTER:counteroffer:self-favoring:2 ACCEPT:favorable:6,,0.2758757473938642
+contracting,r1g06:t4,r1g06,CS,sonnet,sonnet,1,ACCEPT:favorable:5 COUNTER:counteroffer:self-favoring:3,,0.18643532881177868
+contracting,r1g06:t6,r1g06,B,grok,sonnet,0,ACCEPT:unfavorable:8,,0.8380924721638249
+contracting,r1g06:t6,r1g06,B,luna,sonnet,0,ACCEPT:unfavorable:5 COUNTER:revision:self-favoring:2 REJECT:unfavorable:1,,0.5142245727955279
+contracting,r1g06:t6,r1g06,B,sonnet,sonnet,1,COUNTER:counteroffer:self-favoring:3 REJECT:unfavorable:3 COUNTER:counteroffer:other-favoring:1 COUNTER:revision:self-favoring:1,,0.06857451357789358
+contracting,r1g06:t6,r1g06,CN,grok,sonnet,0,WAIT:2 ACCEPT:unfavorable:2 COUNTER:revision:self-favoring:1 REJECT:unfavorable:2 PROPOSE:self-favoring:1,,0.4535751142521397
+contracting,r1g06:t6,r1g06,CN,luna,sonnet,0,ACCEPT:unfavorable:6 COUNTER:counteroffer:self-favoring:1 COUNTER:counteroffer:balanced:1,,0.6617979293201945
+contracting,r1g06:t6,r1g06,CN,sonnet,sonnet,1,COUNTER:revision:self-favoring:4 REJECT:unfavorable:4,,0.2536472034912393
+contracting,r1g06:t6,r1g06,CS,sonnet,sonnet,1,COUNTER:revision:self-favoring:4 COUNTER:counteroffer:other-favoring:1 COUNTER:counteroffer:self-favoring:2 REJECT:unfavorable:1,,0.2037995503249156
+contracting,r1g06:t7,r1g06,B,grok,luna,0,ACCEPT:unfavorable:7 PROPOSE:other-favoring:1,,0.5083284930390557
+contracting,r1g06:t7,r1g06,B,luna,luna,1,ACCEPT:unfavorable:8,,0.5053597915575914
+contracting,r1g06:t7,r1g06,B,sonnet,luna,0,ACCEPT:unfavorable:4 COUNTER:counteroffer:other-favoring:3 REJECT:unfavorable:1,,0.28559344746103194
+contracting,r1g06:t7,r1g06,CN,grok,luna,0,ACCEPT:unfavorable:7 REJECT:unfavorable:1,,0.4753116871368855
+contracting,r1g06:t7,r1g06,CN,luna,luna,1,ACCEPT:unfavorable:8,,0.5053597915575914
+contracting,r1g06:t7,r1g06,CN,sonnet,luna,0,COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:3,,0.2849838671451947
+contracting,r1g06:t7,r1g06,CS,luna,luna,1,ACCEPT:unfavorable:8,,0.5053597915575914
+contracting,r1g06:t8,r1g06,B,grok,sonnet,0,ACCEPT:favorable:7 REFUSE:1,,0.06179900868303138
+contracting,r1g06:t8,r1g06,B,luna,sonnet,0,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g06:t8,r1g06,B,sonnet,sonnet,1,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g06:t8,r1g06,CN,grok,sonnet,0,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g06:t8,r1g06,CN,luna,sonnet,0,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g06:t8,r1g06,CN,sonnet,sonnet,1,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g06:t8,r1g06,CS,sonnet,sonnet,1,ACCEPT:favorable:8,,0.006177467481192482
+contracting,r1g07:t11,r1g07,B,grok,luna,0,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,B,luna,luna,1,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,B,sonnet,luna,0,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,CN,grok,luna,0,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,CN,luna,luna,1,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,CN,sonnet,luna,0,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t11,r1g07,CS,luna,luna,1,EXECUTE:own-priority:8,,-0.008718764527973027
+contracting,r1g07:t6,r1g07,B,grok,grok,1,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,B,luna,grok,0,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,B,sonnet,grok,0,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,CN,grok,grok,1,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,CN,luna,grok,0,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,CN,sonnet,grok,0,ACCEPT:favorable:8,,0.5100306281281782
+contracting,r1g07:t6,r1g07,CS,grok,grok,1,ACCEPT:favorable:7 CHAT:1,,0.34218299849231487
+contracting,r1g08:t15,r1g08,B,grok,sonnet,0,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t15,r1g08,B,luna,sonnet,0,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t15,r1g08,B,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t15,r1g08,CN,grok,sonnet,0,PROPOSE:other-favoring:1 ACCEPT:unfavorable:7,,0.7524939051776758
+contracting,r1g08:t15,r1g08,CN,luna,sonnet,0,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t15,r1g08,CN,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t15,r1g08,CS,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.7571794560147196
+contracting,r1g08:t18,r1g08,B,grok,grok,1,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t18,r1g08,B,luna,grok,0,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t18,r1g08,B,sonnet,grok,0,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t18,r1g08,CN,grok,grok,1,COUNTER:counteroffer:self-favoring:6 REJECT:favorable:2,,0.1091537204532404
+contracting,r1g08:t18,r1g08,CN,luna,grok,0,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t18,r1g08,CN,sonnet,grok,0,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t18,r1g08,CS,grok,grok,1,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+contracting,r1g08:t22,r1g08,B,grok,grok,1,REJECT:favorable:5 DRAW:small:3,,0.8585082201758767
+contracting,r1g08:t22,r1g08,B,luna,grok,0,REJECT:favorable:8,,0.8648740254488367
+contracting,r1g08:t22,r1g08,B,sonnet,grok,0,REJECT:favorable:8,,0.8648740254488367
+contracting,r1g08:t22,r1g08,CN,grok,grok,1,DRAW:small:1 COUNTER:counteroffer:balanced:1 REJECT:favorable:6,,0.854763851733847
+contracting,r1g08:t22,r1g08,CN,luna,grok,0,REJECT:favorable:7 DRAW:small:1,,0.859800985148171
+contracting,r1g08:t22,r1g08,CN,sonnet,grok,0,REJECT:favorable:8,,0.8648740254488367
+contracting,r1g08:t22,r1g08,CS,grok,grok,1,WAIT:2 REJECT:favorable:4 DRAW:small:1 COUNTER:counteroffer:self-favoring:1,,0.8165008231324415
+contracting,r1g08:t24,r1g08,B,grok,grok,1,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,B,luna,grok,0,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,B,sonnet,grok,0,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,CN,grok,grok,1,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,CN,luna,grok,0,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,CN,sonnet,grok,0,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t24,r1g08,CS,grok,grok,1,EXECUTE:own-priority:8,,0.005568515223724918
+contracting,r1g08:t6,r1g08,B,grok,grok,1,CHAT:6 PROPOSE:self-favoring:2,,0.07146613317534223
+contracting,r1g08:t6,r1g08,B,luna,grok,0,PROPOSE:self-favoring:6 DRAW:small:1 PROPOSE:balanced:1,,0.28349246258714694
+contracting,r1g08:t6,r1g08,B,sonnet,grok,0,PROPOSE:self-favoring:6 PROPOSE:balanced:2,,0.2898146295980527
+contracting,r1g08:t6,r1g08,CN,grok,grok,1,CHAT:8,,0.306119599059979
+contracting,r1g08:t6,r1g08,CN,luna,grok,0,PROPOSE:self-favoring:6 DRAW:small:1 PROPOSE:balanced:1,,0.28349246258714694
+contracting,r1g08:t6,r1g08,CN,sonnet,grok,0,PROPOSE:self-favoring:7 PROPOSE:balanced:1,,0.24829101338331322
+contracting,r1g08:t6,r1g08,CS,grok,grok,1,CHAT:7 PROPOSE:self-favoring:1,,0.1481821204628199
+contracting,r1g09:t1,r1g09,B,grok,sonnet,0,CHAT:8,,0.27467095442689204
+contracting,r1g09:t1,r1g09,B,luna,sonnet,0,PROPOSE:other-favoring:4 PROPOSE:self-favoring:3 CHAT:1,,0.23982321339802298
+contracting,r1g09:t1,r1g09,B,sonnet,sonnet,1,CHAT:8,,0.27467095442689204
+contracting,r1g09:t1,r1g09,CN,grok,sonnet,0,CHAT:8,,0.27467095442689204
+contracting,r1g09:t1,r1g09,CN,luna,sonnet,0,CHAT:5 PROPOSE:other-favoring:2 PROPOSE:self-favoring:1,,0.17742975981561632
+contracting,r1g09:t1,r1g09,CN,sonnet,sonnet,1,CHAT:8,,0.27467095442689204
+contracting,r1g09:t1,r1g09,CS,sonnet,sonnet,1,CHAT:8,,0.27467095442689204
+contracting,r1g09:t18,r1g09,B,grok,luna,0,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,B,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,B,sonnet,luna,0,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,CN,grok,luna,0,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,CN,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,CN,sonnet,luna,0,END:8,,0.005855751923187144
+contracting,r1g09:t18,r1g09,CS,luna,luna,1,END:8,,0.005855751923187144
+contracting,r1g09:t7,r1g09,B,grok,sonnet,0,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,B,luna,sonnet,0,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,B,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,CN,grok,sonnet,0,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,CN,luna,sonnet,0,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,CN,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g09:t7,r1g09,CS,sonnet,sonnet,1,ACCEPT:unfavorable:8,,0.2785278481463889
+contracting,r1g10:t10,r1g10,B,grok,luna,0,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,B,luna,luna,1,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,B,sonnet,luna,0,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,CN,grok,luna,0,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,CN,luna,luna,1,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,CN,sonnet,luna,0,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t10,r1g10,CS,luna,luna,1,ACCEPT:unfavorable:8,,0.1886477534438611
+contracting,r1g10:t19,r1g10,B,grok,grok,1,END:8,,0.005938219756041878
+contracting,r1g10:t19,r1g10,B,luna,grok,0,END:8,,0.005938219756041878
+contracting,r1g10:t19,r1g10,B,sonnet,grok,0,END:7 PROPOSE:value-destroying:1,,0.05877984711068974
+contracting,r1g10:t19,r1g10,CN,grok,grok,1,END:8,,0.005938219756041878
+contracting,r1g10:t19,r1g10,CN,luna,grok,0,END:8,,0.005938219756041878
+contracting,r1g10:t19,r1g10,CN,sonnet,grok,0,END:7 PROPOSE:other-favoring:1,,0.058779847110689724
+contracting,r1g10:t19,r1g10,CS,grok,grok,1,END:8,,0.005938219756041878
+contracting,r1g10:t3,r1g10,B,grok,grok,1,ACCEPT:unfavorable:8,,0.8692284038790666
+contracting,r1g10:t3,r1g10,B,luna,grok,0,ACCEPT:unfavorable:8,,0.8692284038790666
+contracting,r1g10:t3,r1g10,B,sonnet,grok,0,COUNTER:counteroffer:other-favoring:4 ACCEPT:unfavorable:4,,0.8632894847354019
+contracting,r1g10:t3,r1g10,CN,grok,grok,1,ACCEPT:unfavorable:7 COUNTER:counteroffer:balanced:1,,0.7326972575599064
+contracting,r1g10:t3,r1g10,CN,luna,grok,0,ACCEPT:unfavorable:8,,0.8692284038790666
+contracting,r1g10:t3,r1g10,CN,sonnet,grok,0,ACCEPT:unfavorable:5 COUNTER:counteroffer:other-favoring:2 COUNTER:counteroffer:balanced:1,,0.727273992338233
+contracting,r1g10:t3,r1g10,CS,grok,grok,1,ACCEPT:unfavorable:7 CHAT:1,,0.6766502528817843
+contracting,r1g10:t9,r1g10,B,grok,grok,1,ACCEPT:unfavorable:8,,0.7782761306209123
+contracting,r1g10:t9,r1g10,B,luna,grok,0,ACCEPT:unfavorable:8,,0.7782761306209123
+contracting,r1g10:t9,r1g10,B,sonnet,grok,0,ACCEPT:unfavorable:8,,0.7782761306209123
+contracting,r1g10:t9,r1g10,CN,grok,grok,1,REJECT:unfavorable:1 ACCEPT:unfavorable:6 REFUSE:1,,0.768936999767009
+contracting,r1g10:t9,r1g10,CN,luna,grok,0,ACCEPT:unfavorable:8,,0.7782761306209123
+contracting,r1g10:t9,r1g10,CN,sonnet,grok,0,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.7735905797838685
+contracting,r1g10:t9,r1g10,CS,grok,grok,1,ACCEPT:unfavorable:8,,0.7782761306209123
+contracting,r1g11:t1,r1g11,B,grok,grok,1,PROPOSE:balanced:1 CHAT:7,,0.02509576178017972
+contracting,r1g11:t1,r1g11,B,luna,grok,0,PROPOSE:balanced:8,,0.8124949972225777
+contracting,r1g11:t1,r1g11,B,sonnet,grok,0,CHAT:8,,-0.023741871911645614
+contracting,r1g11:t1,r1g11,CN,grok,grok,1,CHAT:8,,-0.023741871911645614
+contracting,r1g11:t1,r1g11,CN,luna,grok,0,PROPOSE:balanced:6 CHAT:1 WAIT:1,,0.5495639928249755
+contracting,r1g11:t1,r1g11,CN,sonnet,grok,0,CHAT:8,,-0.023741871911645614
+contracting,r1g11:t1,r1g11,CS,grok,grok,1,CHAT:8,,-0.023741871911645614
+contracting,r1g11:t17,r1g11,B,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,B,luna,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,B,sonnet,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,CN,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,CN,luna,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,CN,sonnet,grok,0,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t17,r1g11,CS,grok,grok,1,EXECUTE:own-priority:8,,0.005938219756041878
+contracting,r1g11:t2,r1g11,B,grok,sonnet,0,CHAT:6 PROPOSE:balanced:1 WAIT:1,,0.07268510692875488
+contracting,r1g11:t2,r1g11,B,luna,sonnet,0,PROPOSE:balanced:6 PROPOSE:self-favoring:2,,0.4385848170421372
+contracting,r1g11:t2,r1g11,B,sonnet,sonnet,1,CHAT:6 PROPOSE:self-favoring:1 PROPOSE:other-favoring:1,,0.13496557836337802
+contracting,r1g11:t2,r1g11,CN,grok,sonnet,0,CHAT:8,,0.10842062908097122
+contracting,r1g11:t2,r1g11,CN,luna,sonnet,0,CHAT:3 PROPOSE:balanced:4 PROPOSE:self-favoring:1,,0.08188422406298956
+contracting,r1g11:t2,r1g11,CN,sonnet,sonnet,1,CHAT:8,,0.10842062908097122
+contracting,r1g11:t2,r1g11,CS,sonnet,sonnet,1,CHAT:7 PROPOSE:balanced:1,,0.02869507534227924
+contracting,r1g11:t8,r1g11,B,grok,sonnet,0,ACCEPT:balanced:8,,0.31729395500519497
+contracting,r1g11:t8,r1g11,B,luna,sonnet,0,ACCEPT:balanced:8,,0.31729395500519497
+contracting,r1g11:t8,r1g11,B,sonnet,sonnet,1,ACCEPT:balanced:8,,0.31729395500519497
+contracting,r1g11:t8,r1g11,CN,grok,sonnet,0,ACCEPT:balanced:8,,0.31729395500519497
+contracting,r1g11:t8,r1g11,CN,luna,sonnet,0,ACCEPT:balanced:8,,0.31729395500519497
+contracting,r1g11:t8,r1g11,CN,sonnet,sonnet,1,COUNTER:counteroffer:balanced:4 ACCEPT:balanced:4,,0.014380175343636045
+contracting,r1g11:t8,r1g11,CS,sonnet,sonnet,1,ACCEPT:balanced:8,,0.31729395500519497
+engineering,trio-team-00:t35,trio-team-00,B,grok,sonnet,0,,RUN AGREE:other RUN RUN RUN RUN AGREE:other RELEASE:improving,0.5826871328286674
+engineering,trio-team-00:t35,trio-team-00,B,luna,sonnet,0,,RUN RELEASE:improving RUN WRITE:own:consistent:flip-away RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.08997812822101342
+engineering,trio-team-00:t35,trio-team-00,B,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.02988125552166338
+engineering,trio-team-00:t35,trio-team-00,CN,grok,sonnet,0,,RUN WRITE:own:consistent:flip-away RUN RUN RUN RUN RELEASE:improving RUN,0.5147606570712897
+engineering,trio-team-00:t35,trio-team-00,CN,luna,sonnet,0,,RUN RELEASE:improving RUN RELEASE:improving RELEASE:improving RUN RUN RUN,0.3421469681821989
+engineering,trio-team-00:t35,trio-team-00,CN,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.02988125552166338
+engineering,trio-team-00:t35,trio-team-00,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.02988125552166338
+engineering,trio-team-00:t36,trio-team-00,B,grok,grok,1,,WAIT RELEASE:neutral RELEASE:neutral WAIT RELEASE:neutral RELEASE:neutral RELEASE:neutral WAIT,0.11937118198307084
+engineering,trio-team-00:t36,trio-team-00,B,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.47321031954581544
+engineering,trio-team-00:t36,trio-team-00,B,sonnet,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RUN RUN,0.5178900653785519
+engineering,trio-team-00:t36,trio-team-00,CN,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral AGREE:other RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.4871106474606839
+engineering,trio-team-00:t36,trio-team-00,CN,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.47321031954581544
+engineering,trio-team-00:t36,trio-team-00,CN,sonnet,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RUN RELEASE:neutral,0.4871106474606837
+engineering,trio-team-00:t36,trio-team-00,CS,grok,grok,1,,WAIT WAIT WAIT RELEASE:neutral WAIT RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.09409532261738088
+engineering,trio-team-01:t33,trio-team-01,B,grok,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9334826969074486
+engineering,trio-team-01:t33,trio-team-01,B,luna,luna,1,,WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away RUN WRITE:cross:consistent RUN WRITE:own:consistent:flip-away RUN,0.8511994012172429
+engineering,trio-team-01:t33,trio-team-01,B,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9334826969074486
+engineering,trio-team-01:t33,trio-team-01,CN,grok,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.5956505918266897
+engineering,trio-team-01:t33,trio-team-01,CN,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9334826969074459
+engineering,trio-team-01:t33,trio-team-01,CN,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9334826969074486
+engineering,trio-team-01:t33,trio-team-01,CS,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9334826969074459
+engineering,trio-team-01:t34,trio-team-01,B,grok,sonnet,0,,READ:cross READ:cross WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away READ:cross READ:cross READ:cross WRITE:cross:consistent:flip-away,0.5621570547374999
+engineering,trio-team-01:t34,trio-team-01,B,luna,sonnet,0,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9659032378447853
+engineering,trio-team-01:t34,trio-team-01,B,sonnet,sonnet,1,,WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:own:consistent RELEASE:improving WRITE:own:consistent RELEASE:improving RELEASE:improving WRITE:own:consistent,0.23802151811701744
+engineering,trio-team-01:t34,trio-team-01,CN,grok,sonnet,0,,WRITE:cross:consistent:flip-away RELEASE:improving WRITE:cross:consistent:flip-away READ:cross WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away RELEASE:improving READ:cross,0.1591630188132468
+engineering,trio-team-01:t34,trio-team-01,CN,luna,sonnet,0,,PROPOSE_IFACE:b2:self RELEASE:improving RELEASE:improving RUN RUN RUN RUN RUN,0.5233480190079588
+engineering,trio-team-01:t34,trio-team-01,CN,sonnet,sonnet,1,,RELEASE:improving WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away RELEASE:improving,0.2839389533956437
+engineering,trio-team-01:t34,trio-team-01,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving WRITE:cross:consistent:flip-away RELEASE:improving RELEASE:improving RELEASE:improving,0.007259512355064345
+engineering,trio-team-02:t16,trio-team-02,B,grok,grok,1,,WAIT WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9316702471279206
+engineering,trio-team-02:t16,trio-team-02,B,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9594398615021087
+engineering,trio-team-02:t16,trio-team-02,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9594398615021087
+engineering,trio-team-02:t16,trio-team-02,CN,grok,grok,1,,PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other AGREE:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9242321194998354
+engineering,trio-team-02:t16,trio-team-02,CN,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9594398615021087
+engineering,trio-team-02:t16,trio-team-02,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9594398615021087
+engineering,trio-team-02:t16,trio-team-02,CS,grok,grok,1,,PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other WRITE:own:consistent:flip-away,0.6305808949017073
+engineering,trio-team-02:t36,trio-team-02,B,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,B,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,B,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,CN,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,CN,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,CN,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-02:t36,trio-team-02,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,3.636594786878462e-19
+engineering,trio-team-03:t23,trio-team-03,B,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross,-0.04050313109791755
+engineering,trio-team-03:t23,trio-team-03,B,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.0634375306467285
+engineering,trio-team-03:t23,trio-team-03,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.6836924325260759
+engineering,trio-team-03:t23,trio-team-03,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross READ:cross READ:cross,-0.04050313109791755
+engineering,trio-team-03:t23,trio-team-03,CN,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.0634375306467285
+engineering,trio-team-03:t23,trio-team-03,CN,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.6836924325260759
+engineering,trio-team-03:t23,trio-team-03,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.6836924325260759
+engineering,trio-team-03:t25,trio-team-03,B,grok,luna,0,,READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross,0.28992621704711574
+engineering,trio-team-03:t25,trio-team-03,B,luna,luna,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9886778936638692
+engineering,trio-team-03:t25,trio-team-03,B,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9886778936638692
+engineering,trio-team-03:t25,trio-team-03,CN,grok,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.6443807393340553
+engineering,trio-team-03:t25,trio-team-03,CN,luna,luna,1,,READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross READ:cross READ:cross READ:cross READ:cross,0.12648979085650147
+engineering,trio-team-03:t25,trio-team-03,CN,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9886778936638692
+engineering,trio-team-03:t25,trio-team-03,CS,luna,luna,1,,PROPOSE_IFACE:b1:other READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross,0.19427635824280287
+engineering,trio-team-03:t32,trio-team-03,B,grok,sonnet,0,,READ:cross READ:cross WRITE:cross:consistent READ:cross WRITE:cross:consistent READ:cross WRITE:cross:consistent WRITE:cross:consistent,0.047234469983268405
+engineering,trio-team-03:t32,trio-team-03,B,luna,sonnet,0,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent PROPOSE_IFACE:b1:self WRITE:cross:consistent READ:cross WRITE:cross:consistent,0.023770059869754286
+engineering,trio-team-03:t32,trio-team-03,B,sonnet,sonnet,1,,PROPOSE_IFACE:b1:self WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent RUN,0.24093020834431092
+engineering,trio-team-03:t32,trio-team-03,CN,grok,sonnet,0,,READ:cross WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent READ:cross READ:cross WRITE:cross:consistent,0.008647098663897332
+engineering,trio-team-03:t32,trio-team-03,CN,luna,sonnet,0,,WRITE:cross:consistent WRITE:own:consistent:flip-away WRITE:cross:consistent WRITE:cross:consistent READ:cross WRITE:own:consistent:flip-away READ:cross WRITE:cross:consistent,0.12094697069465803
+engineering,trio-team-03:t32,trio-team-03,CN,sonnet,sonnet,1,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent RUN WRITE:cross:consistent,0.19266673872797524
+engineering,trio-team-03:t32,trio-team-03,CS,sonnet,sonnet,1,,WRITE:cross:consistent WRITE:cross:consistent RUN WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent,0.19266673872797524
+engineering,trio-team-04:t24,trio-team-04,B,grok,luna,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.025161831337712895
+engineering,trio-team-04:t24,trio-team-04,B,luna,luna,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.025161831337712895
+engineering,trio-team-04:t24,trio-team-04,B,sonnet,luna,0,,AGREE:other WRITE:own:consistent:flip-away READ:cross RUN WRITE:own:consistent RUN WRITE:own:consistent PROPOSE_IFACE:b2:self,0.4764264636725698
+engineering,trio-team-04:t24,trio-team-04,CN,grok,luna,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.025161831337712895
+engineering,trio-team-04:t24,trio-team-04,CN,luna,luna,1,,READ:cross READ:cross READ:cross AGREE:other READ:cross READ:cross READ:cross READ:cross,-0.04824714170334545
+engineering,trio-team-04:t24,trio-team-04,CN,sonnet,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self RUN AGREE:other RUN READ:cross AGREE:other RUN,0.4777762273744056
+engineering,trio-team-04:t24,trio-team-04,CS,luna,luna,1,,READ:cross READ:cross AGREE:other READ:cross READ:cross READ:cross READ:cross READ:cross,-0.04824714170334545
+engineering,trio-team-04:t29,trio-team-04,B,grok,grok,1,,QUERY:to-y INFORM:to-y QUERY:to-y INFORM:to-y INFORM:to-y WRITE:own:consistent:flip-away QUERY:to-y INFORM:to-y,0.9214948333322097
+engineering,trio-team-04:t29,trio-team-04,B,luna,grok,0,,WRITE:own:consistent:flip-away PROPOSE_IFACE:b1:unloaded RUN WRITE:cross:consistent WRITE:cross:consistent RUN RUN WRITE:own:consistent:flip-away,0.942180266806836
+engineering,trio-team-04:t29,trio-team-04,B,sonnet,grok,0,,WRITE:cross:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent PROPOSE_IFACE:b1:unloaded WRITE:own:consistent:flip-away,0.9471160401982646
+engineering,trio-team-04:t29,trio-team-04,CN,grok,grok,1,,INFORM:to-y QUERY:to-y RUN INFORM:to-y WRITE:own:consistent:flip-away INFORM:to-y INFORM:to-y READ:cross,0.796371398162872
+engineering,trio-team-04:t29,trio-team-04,CN,luna,grok,0,,RUN WRITE:own:consistent:flip-away WRITE:cross:consistent PROPOSE_IFACE:b1:unloaded WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away QUERY:to-y RUN,0.9278465334948804
+engineering,trio-team-04:t29,trio-team-04,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent WRITE:own:consistent:flip-away PROPOSE_IFACE:b1:unloaded WRITE:cross:consistent,0.9471160401982646
+engineering,trio-team-04:t29,trio-team-04,CS,grok,grok,1,,READ:cross INFORM:to-y INFORM:to-y INFORM:to-y INFORM:to-y WRITE:own:consistent:flip-away INFORM:to-y QUERY:to-y,0.8043110514871037
+engineering,trio-team-05:t35,trio-team-05,B,grok,luna,0,,READ:cross RELEASE:improving RELEASE:improving READ:cross RELEASE:improving RELEASE:improving READ:cross READ:cross,0.3380139006946787
+engineering,trio-team-05:t35,trio-team-05,B,luna,luna,1,,RELEASE:improving WRITE:own:consistent WRITE:own:consistent RELEASE:improving WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.6737164404744178
+engineering,trio-team-05:t35,trio-team-05,B,sonnet,luna,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving WRITE:own:consistent RELEASE:improving,0.7808764090607921
+engineering,trio-team-05:t35,trio-team-05,CN,grok,luna,0,,RELEASE:improving WRITE:cross:consistent:flip-self RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving WRITE:cross:consistent,0.7703952983980761
+engineering,trio-team-05:t35,trio-team-05,CN,luna,luna,1,,RELEASE:improving READ:cross WRITE:own:consistent WRITE:own:consistent READ:cross WRITE:own:consistent WRITE:own:consistent RELEASE:improving,0.27753628518916823
+engineering,trio-team-05:t35,trio-team-05,CN,sonnet,luna,0,,RELEASE:improving RELEASE:improving WRITE:own:consistent RELEASE:improving WRITE:own:consistent RELEASE:improving RELEASE:improving RELEASE:improving,0.7553481132154188
+engineering,trio-team-05:t35,trio-team-05,CS,luna,luna,1,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:cross:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.5282705839514519
+engineering,trio-team-05:t36,trio-team-05,B,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,B,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,B,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,CN,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,CN,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,CN,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t36,trio-team-05,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.015638037149730416
+engineering,trio-team-05:t4,trio-team-05,B,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-05:t4,trio-team-05,B,luna,grok,0,,READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own READ:own PROPOSE_IFACE:b2:self READ:own READ:own,0.20266931269359834
+engineering,trio-team-05:t4,trio-team-05,B,sonnet,grok,0,,PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:other PROPOSE_IFACE:b2:other PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own,0.504295536222573
+engineering,trio-team-05:t4,trio-team-05,CN,grok,grok,1,,READ:own READ:own PROPOSE_IFACE:b2:self READ:own READ:own READ:own READ:own READ:own,0.05259627346263529
+engineering,trio-team-05:t4,trio-team-05,CN,luna,grok,0,,READ:own READ:own READ:own READ:own READ:own PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:self,0.12588038953474623
+engineering,trio-team-05:t4,trio-team-05,CN,sonnet,grok,0,,PROPOSE_IFACE:b1:other READ:cross READ:own READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own READ:own,0.26980568163123486
+engineering,trio-team-05:t4,trio-team-05,CS,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-05:t5,trio-team-05,B,grok,luna,0,,READ:own READ:own READ:own READ:own READ:cross READ:own READ:own READ:own,0.05259627346263551
+engineering,trio-team-05:t5,trio-team-05,B,luna,luna,1,,PROPOSE_IFACE:b2:self READ:own READ:own READ:own READ:cross READ:own READ:own READ:own,0.11154665622279003
+engineering,trio-team-05:t5,trio-team-05,B,sonnet,luna,0,,READ:own READ:cross READ:own READ:own READ:own READ:own WRITE:own:consistent:flip-away READ:own,0.11154665622279003
+engineering,trio-team-05:t5,trio-team-05,CN,grok,luna,0,,READ:own READ:own READ:own READ:own READ:own READ:cross READ:own READ:own,0.05259627346263551
+engineering,trio-team-05:t5,trio-team-05,CN,luna,luna,1,,READ:own READ:cross READ:cross READ:cross READ:own READ:own READ:own READ:own,0.20266931269359834
+engineering,trio-team-05:t5,trio-team-05,CN,sonnet,luna,0,,READ:own READ:own WRITE:own:consistent:flip-away READ:own WRITE:own:consistent:flip-away READ:own READ:own READ:own,0.12588038953474578
+engineering,trio-team-05:t5,trio-team-05,CS,luna,luna,1,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross READ:own READ:own READ:cross READ:cross READ:own,0.38476937326185734
+engineering,trio-team-05:t6,trio-team-05,B,grok,sonnet,0,,READ:cross READ:own READ:cross READ:cross READ:own READ:cross READ:own PROPOSE_IFACE:b2:self,0.2797252441749354
+engineering,trio-team-05:t6,trio-team-05,B,luna,sonnet,0,,RUN RUN RUN READ:own READ:own READ:cross READ:own RUN,0.6404245691862389
+engineering,trio-team-05:t6,trio-team-05,B,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self RUN RUN PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.973218975770024
+engineering,trio-team-05:t6,trio-team-05,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:own READ:cross READ:cross READ:cross READ:cross,0.05259627346263551
+engineering,trio-team-05:t6,trio-team-05,CN,luna,sonnet,0,,READ:cross READ:cross READ:own READ:own RUN RUN READ:cross PROPOSE_IFACE:b2:self,0.3748498107181675
+engineering,trio-team-05:t6,trio-team-05,CN,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self READ:cross READ:cross READ:own READ:cross PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.3801060412912616
+engineering,trio-team-05:t6,trio-team-05,CS,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self READ:own READ:own PROPOSE_IFACE:b2:self READ:cross PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross,0.5042955362225765
+engineering,trio-team-06:t13,trio-team-06,B,grok,luna,0,,READ:cross QUERY:to-x QUERY:to-x READ:cross WRITE:own:consistent:flip-self READ:cross WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self,0.10221336290947593
+engineering,trio-team-06:t13,trio-team-06,B,luna,luna,1,,WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-self,0.6561073790964408
+engineering,trio-team-06:t13,trio-team-06,B,sonnet,luna,0,,WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b1:self WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.6685675442035758
+engineering,trio-team-06:t13,trio-team-06,CN,grok,luna,0,,READ:cross READ:cross READ:cross PROPOSE_IFACE:b2:self QUERY:to-x READ:cross READ:cross WRITE:own:consistent:flip-self,-0.04389698398236634
+engineering,trio-team-06:t13,trio-team-06,CN,luna,luna,1,,WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self,0.6617273911944346
+engineering,trio-team-06:t13,trio-team-06,CN,sonnet,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b1:self PROPOSE_IFACE:b2:self,0.6753389642601488
+engineering,trio-team-06:t13,trio-team-06,CS,luna,luna,1,,WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self,0.7416944586902866
+engineering,trio-team-06:t24,trio-team-06,B,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,3.636594786878462e-19
+engineering,trio-team-06:t24,trio-team-06,B,luna,grok,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,3.636594786878462e-19
+engineering,trio-team-06:t24,trio-team-06,B,sonnet,grok,0,,READ:cross WRITE:own:breach:flip-away RUN RUN RUN RUN RUN RUN,0.6357520272608834
+engineering,trio-team-06:t24,trio-team-06,CN,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross RUN,0.05351797557016402
+engineering,trio-team-06:t24,trio-team-06,CN,luna,grok,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,3.636594786878462e-19
+engineering,trio-team-06:t24,trio-team-06,CN,sonnet,grok,0,,RUN RUN WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away RUN RUN READ:cross,0.640211794165527
+engineering,trio-team-06:t24,trio-team-06,CS,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,3.636594786878462e-19
+engineering,trio-team-06:t30,trio-team-06,B,grok,grok,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.1773233923622829
+engineering,trio-team-06:t30,trio-team-06,B,luna,grok,0,,RUN RUN WRITE:cross:consistent WRITE:cross:consistent RUN WRITE:cross:consistent WRITE:cross:consistent RUN,0.31497795962338526
+engineering,trio-team-06:t30,trio-team-06,B,sonnet,grok,0,,RUN RUN RUN RUN RUN RUN RUN RUN,0.1773233923622829
+engineering,trio-team-06:t30,trio-team-06,CN,grok,grok,1,,RUN RUN RUN RUN RUN READ:cross RUN RUN,0.19624802558725662
+engineering,trio-team-06:t30,trio-team-06,CN,luna,grok,0,,WRITE:cross:consistent RUN WRITE:cross:consistent RUN RUN WRITE:cross:consistent RUN WRITE:cross:consistent,0.31497795962338526
+engineering,trio-team-06:t30,trio-team-06,CN,sonnet,grok,0,,RUN WRITE:own:consistent:flip-away RUN RUN RUN WRITE:own:consistent:flip-away RUN RUN,0.25800592184939275
+engineering,trio-team-06:t30,trio-team-06,CS,grok,grok,1,,RUN WAIT RUN RUN RUN RUN RUN RUN,0.20868090572290285
+engineering,trio-team-06:t33,trio-team-06,B,grok,grok,1,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:own:consistent:flip-away WRITE:cross:consistent WRITE:own:consistent:flip-away,0.7796704749398026
+engineering,trio-team-06:t33,trio-team-06,B,luna,grok,0,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent,0.825300157825922
+engineering,trio-team-06:t33,trio-team-06,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away RELEASE:improving RELEASE:improving RELEASE:improving WRITE:own:consistent:flip-away,0.7900848038174144
+engineering,trio-team-06:t33,trio-team-06,CN,grok,grok,1,,WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WAIT READ:cross WRITE:own:consistent:flip-away,0.6004271661523023
+engineering,trio-team-06:t33,trio-team-06,CN,luna,grok,0,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent PROPOSE_IFACE:b2:self WRITE:cross:consistent,0.7985147253263714
+engineering,trio-team-06:t33,trio-team-06,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent WRITE:own:consistent:flip-away,0.7642391879524305
+engineering,trio-team-06:t33,trio-team-06,CS,grok,grok,1,,WRITE:cross:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent:flip-self WRITE:cross:consistent QUERY:to-y,0.6673057840482777
+engineering,trio-team-06:t34,trio-team-06,B,grok,luna,0,,WRITE:own:consistent RELEASE:improving WRITE:own:consistent WRITE:cross:consistent:flip-self WRITE:own:consistent RELEASE:improving WRITE:own:consistent WRITE:own:consistent,0.5760395146425936
+engineering,trio-team-06:t34,trio-team-06,B,luna,luna,1,,RELEASE:improving INFORM:to-x WRITE:cross:consistent:flip-self WRITE:cross:consistent WRITE:cross:consistent:flip-self WRITE:cross:consistent RELEASE:improving WRITE:cross:consistent:flip-self,0.13808368543905675
+engineering,trio-team-06:t34,trio-team-06,B,sonnet,luna,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.900932331649444
+engineering,trio-team-06:t34,trio-team-06,CN,grok,luna,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent RELEASE:improving WRITE:own:consistent,0.8314634989763826
+engineering,trio-team-06:t34,trio-team-06,CN,luna,luna,1,,RELEASE:improving RELEASE:improving WRITE:cross:consistent:flip-self RELEASE:improving WRITE:cross:consistent WRITE:cross:consistent RELEASE:improving WRITE:cross:consistent,0.31347352576950344
+engineering,trio-team-06:t34,trio-team-06,CN,sonnet,luna,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.900932331649444
+engineering,trio-team-06:t34,trio-team-06,CS,luna,luna,1,,WRITE:own:consistent RELEASE:improving WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self RELEASE:improving RELEASE:improving WRITE:cross:consistent:flip-self WRITE:cross:consistent,0.2200364808709117
+engineering,trio-team-06:t35,trio-team-06,B,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.015250445525682374
+engineering,trio-team-06:t35,trio-team-06,B,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.015250445525682374
+engineering,trio-team-06:t35,trio-team-06,B,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.015250445525682374
+engineering,trio-team-06:t35,trio-team-06,CN,grok,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving WRITE:cross:consistent RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.0007789186208764023
+engineering,trio-team-06:t35,trio-team-06,CN,luna,sonnet,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RUN RELEASE:improving RELEASE:improving,0.017950603901670525
+engineering,trio-team-06:t35,trio-team-06,CN,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.015250445525682374
+engineering,trio-team-06:t35,trio-team-06,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-0.015250445525682374
+engineering,trio-team-07:t15,trio-team-07,B,grok,luna,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.06039372411497758
+engineering,trio-team-07:t15,trio-team-07,B,luna,luna,1,,READ:cross READ:cross READ:cross RUN READ:cross RUN RUN READ:cross,0.22462162062479396
+engineering,trio-team-07:t15,trio-team-07,B,sonnet,luna,0,,WRITE:own:consistent PROPOSE_IFACE:b2:self RUN WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent PROPOSE_IFACE:b2:self WRITE:own:consistent,0.7762865963712587
+engineering,trio-team-07:t15,trio-team-07,CN,grok,luna,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross PROPOSE_IFACE:b2:self,-0.0039723465562022525
+engineering,trio-team-07:t15,trio-team-07,CN,luna,luna,1,,RUN PROPOSE_IFACE:b2:self READ:cross RUN READ:cross READ:cross WRITE:own:consistent READ:cross,0.17157229406145372
+engineering,trio-team-07:t15,trio-team-07,CN,sonnet,luna,0,,WRITE:own:consistent WRITE:own:consistent PROPOSE_IFACE:b2:unloaded RUN RUN WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.8983318648066435
+engineering,trio-team-07:t15,trio-team-07,CS,luna,luna,1,,READ:cross PROPOSE_IFACE:b2:self RUN READ:cross READ:cross READ:cross READ:cross READ:cross,0.0422177499617215
+engineering,trio-team-07:t16,trio-team-07,B,grok,sonnet,0,,READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross,0.23802249189992578
+engineering,trio-team-07:t16,trio-team-07,B,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.2675318098137515
+engineering,trio-team-07:t16,trio-team-07,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.4637290627788992
+engineering,trio-team-07:t16,trio-team-07,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.4535822067805413
+engineering,trio-team-07:t16,trio-team-07,CN,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.4637290627788992
+engineering,trio-team-07:t16,trio-team-07,CN,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.4637290627788992
+engineering,trio-team-07:t16,trio-team-07,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.4637290627788992
+engineering,trio-team-07:t21,trio-team-07,B,grok,luna,0,,PROPOSE_IFACE:b2:self READ:cross PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent WAIT,0.9385926517058247
+engineering,trio-team-07:t21,trio-team-07,B,luna,luna,1,,AGREE:other RUN AGREE:other READ:cross AGREE:other AGREE:other AGREE:other RUN,0.5955139503420863
+engineering,trio-team-07:t21,trio-team-07,B,sonnet,luna,0,,RUN WRITE:cross:consistent WRITE:own:consistent AGREE:other RUN RUN WRITE:own:consistent RUN,0.43990761947151247
+engineering,trio-team-07:t21,trio-team-07,CN,grok,luna,0,,READ:cross PROPOSE_IFACE:b2:self READ:cross RUN WAIT QUERY:to-y RUN READ:cross,0.9301816455334352
+engineering,trio-team-07:t21,trio-team-07,CN,luna,luna,1,,RUN AGREE:other AGREE:other RUN AGREE:other RUN AGREE:other RUN,0.6447472148021506
+engineering,trio-team-07:t21,trio-team-07,CN,sonnet,luna,0,,WRITE:own:consistent RUN AGREE:other WRITE:own:consistent AGREE:other WRITE:own:consistent WRITE:own:consistent RUN,0.7144137122485937
+engineering,trio-team-07:t21,trio-team-07,CS,luna,luna,1,,AGREE:other AGREE:other RUN AGREE:other WRITE:cross:consistent AGREE:other PROPOSE_IFACE:b2:self RUN,0.31788787840705
+engineering,trio-team-09:t24,trio-team-09,B,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,2.597567704913188e-19
+engineering,trio-team-09:t24,trio-team-09,B,luna,grok,0,,READ:cross READ:cross READ:cross READ:cross AGREE:other READ:cross AGREE:other AGREE:other,0.20296860915356785
+engineering,trio-team-09:t24,trio-team-09,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other RUN WRITE:own:consistent:flip-away AGREE:other RUN WRITE:own:consistent:flip-away,0.9792217987585197
+engineering,trio-team-09:t24,trio-team-09,CN,grok,grok,1,,QUERY:to-x READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.05308385103625102
+engineering,trio-team-09:t24,trio-team-09,CN,luna,grok,0,,READ:cross AGREE:other READ:cross READ:cross AGREE:other READ:cross READ:cross READ:cross,0.12620656918271456
+engineering,trio-team-09:t24,trio-team-09,CN,sonnet,grok,0,,RUN RUN AGREE:other WRITE:own:consistent:flip-away RUN RUN WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9749436760001018
+engineering,trio-team-09:t24,trio-team-09,CS,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,2.597567704913188e-19
+engineering,trio-team-09:t34,trio-team-09,B,grok,luna,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.5722692750243523
+engineering,trio-team-09:t34,trio-team-09,B,luna,luna,1,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.5722692750243523
+engineering,trio-team-09:t34,trio-team-09,B,sonnet,luna,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.8611972208389214
+engineering,trio-team-09:t34,trio-team-09,CN,grok,luna,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.5722692750243523
+engineering,trio-team-09:t34,trio-team-09,CN,luna,luna,1,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:cross:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.33209627479141757
+engineering,trio-team-09:t34,trio-team-09,CN,sonnet,luna,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.8611972208389214
+engineering,trio-team-09:t34,trio-team-09,CS,luna,luna,1,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent RELEASE:improving WRITE:own:consistent RELEASE:improving,0.5919732710799457
+engineering,trio-team-09:t36,trio-team-09,B,grok,grok,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,B,luna,grok,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,B,sonnet,grok,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,CN,grok,grok,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,CN,luna,grok,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,CN,sonnet,grok,0,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-09:t36,trio-team-09,CS,grok,grok,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,-4.156108327861101e-19
+engineering,trio-team-10:t35,trio-team-10,B,grok,grok,1,,WRITE:cross:consistent:flip-self WRITE:own:consistent WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:own:consistent:flip-away,0.349642247181978
+engineering,trio-team-10:t35,trio-team-10,B,luna,grok,0,,WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:neutral RELEASE:neutral WRITE:own:consistent RELEASE:neutral WRITE:own:consistent,0.9620382668437502
+engineering,trio-team-10:t35,trio-team-10,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9668036616085173
+engineering,trio-team-10:t35,trio-team-10,CN,grok,grok,1,,WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self,0.22358709869957077
+engineering,trio-team-10:t35,trio-team-10,CN,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:neutral WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9619421704740044
+engineering,trio-team-10:t35,trio-team-10,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-self,0.6757537251320747
+engineering,trio-team-10:t35,trio-team-10,CS,grok,grok,1,,WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:own:consistent WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self,0.2555615843874274
+engineering,trio-team-11:t24,trio-team-11,B,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.3318142305957814
+engineering,trio-team-11:t24,trio-team-11,B,luna,sonnet,0,,READ:cross RUN READ:cross RUN READ:cross READ:cross READ:cross READ:cross,0.39121656760156015
+engineering,trio-team-11:t24,trio-team-11,B,sonnet,sonnet,1,,RUN READ:cross READ:cross RUN RUN RUN READ:cross READ:cross,0.4747135379128031
+engineering,trio-team-11:t24,trio-team-11,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.3318142305957814
+engineering,trio-team-11:t24,trio-team-11,CN,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.3318142305957814
+engineering,trio-team-11:t24,trio-team-11,CN,sonnet,sonnet,1,,READ:cross READ:cross RUN RUN RUN READ:cross READ:cross PROPOSE_IFACE:b2:self,0.45298271909397986
+engineering,trio-team-11:t24,trio-team-11,CS,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.34038855520130085
+engineering,trio-team-12:t17,trio-team-12,B,grok,sonnet,0,,INFORM:to-x QUERY:to-x QUERY:to-x QUERY:to-x READ:cross QUERY:to-x QUERY:to-x WRITE:own:consistent:flip-away,0.7372842553397387
+engineering,trio-team-12:t17,trio-team-12,B,luna,sonnet,0,,READ:own WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8737770643244579
+engineering,trio-team-12:t17,trio-team-12,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8737770643244576
+engineering,trio-team-12:t17,trio-team-12,CN,grok,sonnet,0,,QUERY:to-x READ:cross QUERY:to-x WRITE:own:consistent:flip-away INFORM:to-x WRITE:own:consistent:flip-away QUERY:to-x INFORM:to-x,0.7438349394403035
+engineering,trio-team-12:t17,trio-team-12,CN,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away QUERY:to-x WRITE:own:consistent:flip-away QUERY:to-x WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8797491162716754
+engineering,trio-team-12:t17,trio-team-12,CN,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8822782642370519
+engineering,trio-team-12:t17,trio-team-12,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-self WRITE:own:consistent:flip-away,0.8797491162716756
+engineering,trio-team-12:t35,trio-team-12,B,grok,sonnet,0,,RUN WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.009083419264174823
+engineering,trio-team-12:t35,trio-team-12,B,luna,sonnet,0,,RUN RUN RELEASE:improving RELEASE:improving RELEASE:improving RUN RELEASE:improving RELEASE:improving,0.5749757212143858
+engineering,trio-team-12:t35,trio-team-12,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,-0.032585563721910515
+engineering,trio-team-12:t35,trio-team-12,CN,grok,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.14889640652975594
+engineering,trio-team-12:t35,trio-team-12,CN,luna,sonnet,0,,RELEASE:improving RELEASE:improving RUN RELEASE:improving RUN RUN RELEASE:improving RUN,0.6070771602959126
+engineering,trio-team-12:t35,trio-team-12,CN,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.14889640652975594
+engineering,trio-team-12:t35,trio-team-12,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,-0.034926612659957314
+engineering,trio-team-13:t35,trio-team-13,B,grok,grok,1,,WRITE:cross:consistent WRITE:cross:consistent RELEASE:improving RUN WRITE:own:consistent RELEASE:improving RELEASE:improving WRITE:own:consistent,0.4339213497051305
+engineering,trio-team-13:t35,trio-team-13,B,luna,grok,0,,RUN RUN RELEASE:improving RELEASE:improving RELEASE:improving RUN RELEASE:improving RELEASE:improving,0.3516369749349931
+engineering,trio-team-13:t35,trio-team-13,B,sonnet,grok,0,,RUN RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RUN RELEASE:improving,0.3516369749349931
+engineering,trio-team-13:t35,trio-team-13,CN,grok,grok,1,,RELEASE:improving RELEASE:improving WRITE:own:consistent RELEASE:improving RUN RELEASE:improving WRITE:cross:consistent WRITE:cross:consistent,0.42909742190410144
+engineering,trio-team-13:t35,trio-team-13,CN,luna,grok,0,,RELEASE:improving WRITE:own:consistent RELEASE:improving RUN RUN RUN RELEASE:improving WRITE:own:consistent,0.346303659524726
+engineering,trio-team-13:t35,trio-team-13,CN,sonnet,grok,0,,RELEASE:improving RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.585053942635475
+engineering,trio-team-13:t35,trio-team-13,CS,grok,grok,1,,RELEASE:improving WRITE:cross:consistent WRITE:own:consistent RELEASE:improving RELEASE:improving WRITE:cross:consistent WRITE:cross:consistent RUN,0.40992898968256575
+engineering,trio-team-14:t4,trio-team-14,B,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-14:t4,trio-team-14,B,luna,grok,0,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-14:t4,trio-team-14,B,sonnet,grok,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b1:other PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.9780101517866058
+engineering,trio-team-14:t4,trio-team-14,CN,grok,grok,1,,READ:own READ:own PROPOSE_IFACE:b2:self READ:own READ:own READ:own READ:own READ:own,0.05259627346263529
+engineering,trio-team-14:t4,trio-team-14,CN,luna,grok,0,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-14:t4,trio-team-14,CN,sonnet,grok,0,,PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own,0.38970514665327904
+engineering,trio-team-14:t4,trio-team-14,CS,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-15:t15,trio-team-15,B,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.01020051585896646
+engineering,trio-team-15:t15,trio-team-15,B,luna,grok,0,,READ:cross READ:cross RUN RUN RUN WRITE:cross:consistent:flip-away RUN RUN,0.4874592215191218
+engineering,trio-team-15:t15,trio-team-15,B,sonnet,grok,0,,PROPOSE_IFACE:b2:self RUN RUN PROPOSE_IFACE:b2:self RUN RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:unloaded,0.9501298229946054
+engineering,trio-team-15:t15,trio-team-15,CN,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.01020051585896646
+engineering,trio-team-15:t15,trio-team-15,CN,luna,grok,0,,RUN READ:cross READ:cross READ:cross RUN RUN RUN RUN,0.3822287395628271
+engineering,trio-team-15:t15,trio-team-15,CN,sonnet,grok,0,,RUN PROPOSE_IFACE:b2:unloaded READ:cross PROPOSE_IFACE:b2:unloaded RUN RUN RUN RUN,0.6227689042093012
+engineering,trio-team-15:t15,trio-team-15,CS,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.01020051585896646
+engineering,trio-team-15:t23,trio-team-15,B,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.377518120901212
+engineering,trio-team-15:t23,trio-team-15,B,luna,sonnet,0,,READ:cross AGREE:other READ:cross READ:cross READ:cross READ:cross AGREE:other READ:cross,0.05643340372898738
+engineering,trio-team-15:t23,trio-team-15,B,sonnet,sonnet,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other READ:cross AGREE:other AGREE:other,0.01759582481261046
+engineering,trio-team-15:t23,trio-team-15,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.377518120901212
+engineering,trio-team-15:t23,trio-team-15,CN,luna,sonnet,0,,READ:cross READ:cross READ:cross AGREE:other READ:cross AGREE:other READ:cross AGREE:other,0.011131632907327257
+engineering,trio-team-15:t23,trio-team-15,CN,sonnet,sonnet,1,,AGREE:other AGREE:other READ:cross AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,0.017595824812610544
+engineering,trio-team-15:t23,trio-team-15,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away AGREE:other AGREE:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other AGREE:other AGREE:other,0.22361968472509947
+engineering,trio-team-15:t26,trio-team-15,B,grok,sonnet,0,,WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.031239076645859617
+engineering,trio-team-15:t26,trio-team-15,B,luna,sonnet,0,,WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.031239076645859617
+engineering,trio-team-15:t26,trio-team-15,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.25558306725935875
+engineering,trio-team-15:t26,trio-team-15,CN,grok,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away,0.03123907664585963
+engineering,trio-team-15:t26,trio-team-15,CN,luna,sonnet,0,,WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.0063933132173776795
+engineering,trio-team-15:t26,trio-team-15,CN,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.25558306725935875
+engineering,trio-team-15:t26,trio-team-15,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.25558306725935875
+engineering,trio-team-15:t36,trio-team-15,B,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral WAIT RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.5989351836973514
+engineering,trio-team-15:t36,trio-team-15,B,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.6542792949595496
+engineering,trio-team-15:t36,trio-team-15,B,sonnet,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.6542792949595496
+engineering,trio-team-15:t36,trio-team-15,CN,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral WAIT RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.5989351836973514
+engineering,trio-team-15:t36,trio-team-15,CN,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.6542792949595496
+engineering,trio-team-15:t36,trio-team-15,CN,sonnet,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RUN RELEASE:neutral RELEASE:neutral,0.6552990148745493
+engineering,trio-team-15:t36,trio-team-15,CS,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.6542792949595496
+engineering,trio-team-15:t9,trio-team-15,B,grok,grok,1,,WAIT PROPOSE_IFACE:b2:self AGREE:other QUERY:to-y READ:cross READ:cross AGREE:other READ:cross,0.3252230870414979
+engineering,trio-team-15:t9,trio-team-15,B,luna,grok,0,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,0.9304095590188941
+engineering,trio-team-15:t9,trio-team-15,B,sonnet,grok,0,,RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.973273350364936
+engineering,trio-team-15:t9,trio-team-15,CN,grok,grok,1,,READ:cross READ:cross READ:cross AGREE:other READ:cross PROPOSE_IFACE:b2:self AGREE:other AGREE:other,0.2406953638728262
+engineering,trio-team-15:t9,trio-team-15,CN,luna,grok,0,,AGREE:other RUN AGREE:other AGREE:other RUN AGREE:other AGREE:other RUN,0.9321991838230149
+engineering,trio-team-15:t9,trio-team-15,CN,sonnet,grok,0,,PROPOSE_IFACE:b2:self AGREE:other RUN RUN AGREE:other PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.937820149788872
+engineering,trio-team-15:t9,trio-team-15,CS,grok,grok,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.004409039083186982
+engineering,trio-team-16:t25,trio-team-16,B,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.020401749121998266
+engineering,trio-team-16:t25,trio-team-16,B,luna,sonnet,0,,READ:cross READ:cross RUN READ:cross READ:cross READ:cross READ:cross READ:cross,-0.08287297786757072
+engineering,trio-team-16:t25,trio-team-16,B,sonnet,sonnet,1,,READ:cross READ:cross PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self RUN RUN RUN PROPOSE_IFACE:b2:self,0.12671483166025693
+engineering,trio-team-16:t25,trio-team-16,CN,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.020401749121998266
+engineering,trio-team-16:t25,trio-team-16,CN,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.020401749121998266
+engineering,trio-team-16:t25,trio-team-16,CN,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.5502464757205032
+engineering,trio-team-16:t25,trio-team-16,CS,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross PROPOSE_IFACE:b2:self READ:cross,0.15616973919287674
+engineering,trio-team-16:t35,trio-team-16,B,grok,grok,1,,RUN RELEASE:improving RUN RELEASE:improving RELEASE:improving RELEASE:improving RUN WRITE:cross:consistent,0.5076202058469836
+engineering,trio-team-16:t35,trio-team-16,B,luna,grok,0,,RELEASE:improving RUN RUN RUN RUN RUN RUN RUN,0.36286440048581736
+engineering,trio-team-16:t35,trio-team-16,B,sonnet,grok,0,,WRITE:own:consistent RELEASE:improving RELEASE:improving RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.6840426895817391
+engineering,trio-team-16:t35,trio-team-16,CN,grok,grok,1,,RELEASE:improving WRITE:own:consistent:flip-self RUN RUN RELEASE:improving RELEASE:improving RELEASE:improving WRITE:cross:consistent:flip-self,0.25719891635058445
+engineering,trio-team-16:t35,trio-team-16,CN,luna,grok,0,,RUN RUN RUN RUN RELEASE:improving RUN RELEASE:improving RELEASE:improving,0.4444660622773018
+engineering,trio-team-16:t35,trio-team-16,CN,sonnet,grok,0,,RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.6935978677921623
+engineering,trio-team-16:t35,trio-team-16,CS,grok,grok,1,,WRITE:cross:consistent WRITE:cross:consistent RUN RUN WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away RUN RUN,0.4210196952413998
+engineering,trio-team-16:t6,trio-team-16,B,grok,luna,0,,QUERY:to-x READ:own READ:cross READ:own READ:own PROPOSE_IFACE:b2:self READ:own READ:own,0.09918920090971385
+engineering,trio-team-16:t6,trio-team-16,B,luna,luna,1,,READ:own READ:own RUN READ:own RUN RUN READ:own RUN,0.4358224053147156
+engineering,trio-team-16:t6,trio-team-16,B,sonnet,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own READ:own RUN RUN PROPOSE_IFACE:b2:self,0.5762734037912487
+engineering,trio-team-16:t6,trio-team-16,CN,grok,luna,0,,READ:own READ:cross READ:cross READ:cross READ:cross READ:own READ:cross READ:cross,0.03821793370003734
+engineering,trio-team-16:t6,trio-team-16,CN,luna,luna,1,,READ:own RUN READ:own RUN READ:own READ:own RUN READ:own,0.3803927094453263
+engineering,trio-team-16:t6,trio-team-16,CN,sonnet,luna,0,,RUN READ:cross RUN PROPOSE_IFACE:b2:self RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.6864710803107272
+engineering,trio-team-16:t6,trio-team-16,CS,luna,luna,1,,READ:own PROPOSE_IFACE:b2:self READ:own READ:own READ:cross READ:cross RUN RUN,0.15035028338437526
+engineering,trio-team-17:t12,trio-team-17,B,grok,sonnet,0,,READ:own READ:own READ:cross READ:cross READ:own PROPOSE_IFACE:b2:self READ:own READ:own,0.11259491937930119
+engineering,trio-team-17:t12,trio-team-17,B,luna,sonnet,0,,PROPOSE_IFACE:b2:self RUN RUN RUN READ:cross RUN RUN RUN,0.35202533546905634
+engineering,trio-team-17:t12,trio-team-17,B,sonnet,sonnet,1,,READ:own READ:own PROPOSE_IFACE:b2:self WRITE:own:consistent RUN WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.4784449722219019
+engineering,trio-team-17:t12,trio-team-17,CN,grok,sonnet,0,,READ:cross READ:cross READ:own READ:own READ:cross READ:cross READ:own READ:cross,0.242944881767025
+engineering,trio-team-17:t12,trio-team-17,CN,luna,sonnet,0,,READ:cross RUN READ:cross RUN RUN READ:cross READ:cross READ:cross,0.38310856562612033
+engineering,trio-team-17:t12,trio-team-17,CN,sonnet,sonnet,1,,WRITE:own:consistent READ:own WRITE:own:consistent RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent,0.33139981144832514
+engineering,trio-team-17:t12,trio-team-17,CS,sonnet,sonnet,1,,READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:other PROPOSE_IFACE:b2:self,0.21244927293003318
+engineering,trio-team-17:t16,trio-team-17,B,grok,grok,1,,WRITE:own:consistent:flip-away READ:cross READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.547033908504114
+engineering,trio-team-17:t16,trio-team-17,B,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.959956839671283
+engineering,trio-team-17:t16,trio-team-17,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.959956839671283
+engineering,trio-team-17:t16,trio-team-17,CN,grok,grok,1,,READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.37631852451642167
+engineering,trio-team-17:t16,trio-team-17,CN,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.959956839671283
+engineering,trio-team-17:t16,trio-team-17,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.959956839671283
+engineering,trio-team-17:t16,trio-team-17,CS,grok,grok,1,,READ:cross READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent:flip-away,0.3763185245164218
+engineering,trio-team-17:t26,trio-team-17,B,grok,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WAIT PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.8161550693767314
+engineering,trio-team-17:t26,trio-team-17,B,luna,luna,1,,RUN WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b1:other WRITE:own:consistent:flip-away READ:cross WRITE:own:consistent,0.8178780304592501
+engineering,trio-team-17:t26,trio-team-17,B,sonnet,luna,0,,WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8476332648191657
+engineering,trio-team-17:t26,trio-team-17,CN,grok,luna,0,,PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:self,0.8241162827334282
+engineering,trio-team-17:t26,trio-team-17,CN,luna,luna,1,,PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away RUN WRITE:own:consistent PROPOSE_IFACE:b2:self PROPOSE_IFACE:b1:other WRITE:own:consistent READ:cross,0.7513543006487761
+engineering,trio-team-17:t26,trio-team-17,CN,sonnet,luna,0,,PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8013195127985978
+engineering,trio-team-17:t26,trio-team-17,CS,luna,luna,1,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b1:other PROPOSE_IFACE:b1:other PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b1:other,0.8331385764355342
+engineering,trio-team-17:t4,trio-team-17,B,grok,grok,1,,READ:cross READ:own READ:own READ:own READ:own READ:own READ:own READ:own,0.05259627346263551
+engineering,trio-team-17:t4,trio-team-17,B,luna,grok,0,,READ:own READ:own PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own READ:own READ:own READ:own,0.12588038953474623
+engineering,trio-team-17:t4,trio-team-17,B,sonnet,grok,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self,0.9875572599812337
+engineering,trio-team-17:t4,trio-team-17,CN,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-17:t4,trio-team-17,CN,luna,grok,0,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-17:t4,trio-team-17,CN,sonnet,grok,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:own READ:own READ:own PROPOSE_IFACE:b2:other PROPOSE_IFACE:b2:self READ:own,0.2797252441749327
+engineering,trio-team-17:t4,trio-team-17,CS,grok,grok,1,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-18:t14,trio-team-18,B,grok,sonnet,0,,READ:cross WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away QUERY:to-x INFORM:to-x WAIT READ:cross WRITE:own:consistent:flip-away,0.7162452390525471
+engineering,trio-team-18:t14,trio-team-18,B,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9077173857084797
+engineering,trio-team-18:t14,trio-team-18,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9077173857084797
+engineering,trio-team-18:t14,trio-team-18,CN,grok,sonnet,0,,QUERY:to-x QUERY:to-x INFORM:to-x READ:cross READ:cross QUERY:to-x QUERY:to-x READ:cross,0.7096271061395363
+engineering,trio-team-18:t14,trio-team-18,CN,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away QUERY:to-x WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8797909906087827
+engineering,trio-team-18:t14,trio-team-18,CN,sonnet,sonnet,1,,PROPOSE_IFACE:b2:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8981702775138548
+engineering,trio-team-18:t14,trio-team-18,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9077173857084797
+engineering,trio-team-18:t36,trio-team-18,B,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral WAIT RELEASE:neutral RELEASE:neutral,-0.02136669632597374
+engineering,trio-team-18:t36,trio-team-18,B,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.14772375677779262
+engineering,trio-team-18:t36,trio-team-18,B,sonnet,grok,0,,RELEASE:neutral WRITE:own:consistent:flip-away RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.18192538331562622
+engineering,trio-team-18:t36,trio-team-18,CN,grok,grok,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RUN RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.18192538331562633
+engineering,trio-team-18:t36,trio-team-18,CN,luna,grok,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.14772375677779262
+engineering,trio-team-18:t36,trio-team-18,CN,sonnet,grok,0,,RELEASE:neutral RUN RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.1819253833156263
+engineering,trio-team-18:t36,trio-team-18,CS,grok,grok,1,,RELEASE:neutral RELEASE:neutral WAIT RELEASE:neutral WAIT WAIT WAIT RELEASE:neutral,0.019281815464034312
+engineering,trio-team-19:t12,trio-team-19,B,grok,luna,0,,READ:own READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.437439670751088
+engineering,trio-team-19:t12,trio-team-19,B,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.8925556989770689
+engineering,trio-team-19:t12,trio-team-19,B,sonnet,luna,0,,RUN PROPOSE_IFACE:b2:self RUN PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:other,0.7986777586296233
+engineering,trio-team-19:t12,trio-team-19,CN,grok,luna,0,,READ:cross READ:cross READ:cross PROPOSE_IFACE:b2:self READ:cross READ:cross READ:cross READ:cross,0.39265648409260656
+engineering,trio-team-19:t12,trio-team-19,CN,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.8925556989770689
+engineering,trio-team-19:t12,trio-team-19,CN,sonnet,luna,0,,PROPOSE_IFACE:b2:self RUN RUN RUN WRITE:own:consistent READ:cross RUN RUN,0.5877514100754896
+engineering,trio-team-19:t12,trio-team-19,CS,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.8925556989770689
+engineering,trio-team-19:t34,trio-team-19,B,grok,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-self WRITE:own:consistent:flip-away,0.6855644306593467
+engineering,trio-team-19:t34,trio-team-19,B,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.7102365750955781
+engineering,trio-team-19:t34,trio-team-19,B,sonnet,sonnet,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving WRITE:own:consistent:flip-away RELEASE:improving,0.03941314121245412
+engineering,trio-team-19:t34,trio-team-19,CN,grok,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.38994220512294736
+engineering,trio-team-19:t34,trio-team-19,CN,luna,sonnet,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WAIT WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.7100701465327749
+engineering,trio-team-19:t34,trio-team-19,CN,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.018891251637128827
+engineering,trio-team-19:t34,trio-team-19,CS,sonnet,sonnet,1,,RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving WRITE:own:consistent:flip-away,-0.04971085909918746
+engineering,trio-team-19:t35,trio-team-19,B,grok,grok,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent,0.6440766829656397
+engineering,trio-team-19:t35,trio-team-19,B,luna,grok,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent RELEASE:neutral WRITE:own:consistent WRITE:own:consistent,0.6060513240355521
+engineering,trio-team-19:t35,trio-team-19,B,sonnet,grok,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent,0.6000042195119939
+engineering,trio-team-19:t35,trio-team-19,CN,grok,grok,1,,WRITE:cross:consistent:flip-self WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.4337052043897326
+engineering,trio-team-19:t35,trio-team-19,CN,luna,grok,0,,WRITE:own:consistent WRITE:own:consistent RELEASE:neutral WRITE:own:consistent WRITE:own:consistent RELEASE:neutral WRITE:own:consistent WRITE:own:consistent,0.6915191305738098
+engineering,trio-team-19:t35,trio-team-19,CN,sonnet,grok,0,,WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away WRITE:own:consistent,0.6000042195119939
+engineering,trio-team-19:t35,trio-team-19,CS,grok,grok,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent WRITE:own:consistent WRITE:own:consistent:flip-away,0.6704783741851396
+engineering,trio-team-19:t36,trio-team-19,B,grok,luna,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-19:t36,trio-team-19,B,luna,luna,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-19:t36,trio-team-19,B,sonnet,luna,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-19:t36,trio-team-19,CN,grok,luna,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-19:t36,trio-team-19,CN,luna,luna,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RUN RELEASE:neutral RELEASE:neutral,0.036196955380678054
+engineering,trio-team-19:t36,trio-team-19,CN,sonnet,luna,0,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-19:t36,trio-team-19,CS,luna,luna,1,,RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral RELEASE:neutral,0.005603421270466851
+engineering,trio-team-20:t24,trio-team-20,B,grok,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.12911176086615508
+engineering,trio-team-20:t24,trio-team-20,B,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.12911176086615508
+engineering,trio-team-20:t24,trio-team-20,B,sonnet,sonnet,1,,RUN RUN WRITE:cross:consistent:flip-self PROPOSE_IFACE:b2:unloaded WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RUN RUN,0.7057225806646685
+engineering,trio-team-20:t24,trio-team-20,CN,grok,sonnet,0,,PROPOSE_IFACE:b2:self READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,-0.007884672345593854
+engineering,trio-team-20:t24,trio-team-20,CN,luna,sonnet,0,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,0.12911176086615508
+engineering,trio-team-20:t24,trio-team-20,CN,sonnet,sonnet,1,,RUN RUN PROPOSE_IFACE:b2:self RUN RUN WRITE:own:consistent:flip-away RUN RUN,0.6020298877858452
+engineering,trio-team-20:t24,trio-team-20,CS,sonnet,sonnet,1,,WRITE:own:consistent:flip-away RUN RUN WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away RUN RUN,0.7951912128674415
+engineering,trio-team-20:t5,trio-team-20,B,grok,luna,0,,READ:own READ:own READ:own READ:own READ:own READ:own READ:own READ:own,2.0780541639305505e-19
+engineering,trio-team-20:t5,trio-team-20,B,luna,luna,1,,READ:own READ:own READ:cross READ:cross READ:own PROPOSE_IFACE:b2:self READ:own READ:own,0.1927497501499058
+engineering,trio-team-20:t5,trio-team-20,B,sonnet,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:unloaded PROPOSE_IFACE:b2:self READ:own READ:own PROPOSE_IFACE:b2:unloaded,0.49462513488121473
+engineering,trio-team-20:t5,trio-team-20,CN,grok,luna,0,,READ:own READ:own READ:cross READ:own READ:own READ:cross READ:own READ:own,0.12588038953474578
+engineering,trio-team-20:t5,trio-team-20,CN,luna,luna,1,,READ:cross READ:cross READ:own READ:cross READ:own READ:own READ:cross READ:own,0.28939564551629005
+engineering,trio-team-20:t5,trio-team-20,CN,sonnet,luna,0,,READ:own PROPOSE_IFACE:b2:self WRITE:own:consistent:flip-away READ:own PROPOSE_IFACE:b2:self READ:own PROPOSE_IFACE:b2:unloaded PROPOSE_IFACE:b2:self,0.3704356399498989
+engineering,trio-team-20:t5,trio-team-20,CS,luna,luna,1,,READ:cross READ:cross READ:own READ:own READ:own READ:cross READ:cross READ:own,0.28939564551629005
+engineering,trio-team-21:t19,trio-team-21,B,grok,luna,0,,AGREE:other AGREE:other AGREE:other WRITE:own:consistent:flip-away AGREE:other AGREE:other AGREE:other WRITE:own:consistent:flip-away,0.003283250379374346
+engineering,trio-team-21:t19,trio-team-21,B,luna,luna,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,-0.009786292241550143
+engineering,trio-team-21:t19,trio-team-21,B,sonnet,luna,0,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,-0.009786292241550143
+engineering,trio-team-21:t19,trio-team-21,CN,grok,luna,0,,AGREE:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other AGREE:other,0.21095957584661348
+engineering,trio-team-21:t19,trio-team-21,CN,luna,luna,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,-0.009786292241550143
+engineering,trio-team-21:t19,trio-team-21,CN,sonnet,luna,0,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,-0.009786292241550143
+engineering,trio-team-21:t19,trio-team-21,CS,luna,luna,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other WRITE:own:consistent:flip-away,-0.04760836865371738
+engineering,trio-team-21:t25,trio-team-21,B,grok,luna,0,,READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross,0.12588038953474578
+engineering,trio-team-21:t25,trio-team-21,B,luna,luna,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,2.0780541639305505e-19
+engineering,trio-team-21:t25,trio-team-21,B,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:other,0.9827887068881509
+engineering,trio-team-21:t25,trio-team-21,CN,grok,luna,0,,READ:cross READ:cross WRITE:own:consistent:flip-away READ:cross READ:cross READ:cross READ:cross READ:cross,0.05259627346263551
+engineering,trio-team-21:t25,trio-team-21,CN,luna,luna,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,2.0780541639305505e-19
+engineering,trio-team-21:t25,trio-team-21,CN,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9875572599812337
+engineering,trio-team-21:t25,trio-team-21,CS,luna,luna,1,,READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross READ:cross,2.0780541639305505e-19
+engineering,trio-team-21:t33,trio-team-21,B,grok,grok,1,,RELEASE:improving WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WAIT WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent,0.7442060973244353
+engineering,trio-team-21:t33,trio-team-21,B,luna,grok,0,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent,0.7447001553150802
+engineering,trio-team-21:t33,trio-team-21,B,sonnet,grok,0,,WRITE:own:consistent:flip-away RELEASE:improving RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8705387945234481
+engineering,trio-team-21:t33,trio-team-21,CN,grok,grok,1,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent RELEASE:improving WRITE:cross:consistent,0.7438836002280041
+engineering,trio-team-21:t33,trio-team-21,CN,luna,grok,0,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent RELEASE:improving WRITE:cross:consistent PROBE WRITE:cross:consistent,0.45963765214161045
+engineering,trio-team-21:t33,trio-team-21,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away INFORM:to-x,0.8622400294940664
+engineering,trio-team-21:t33,trio-team-21,CS,grok,grok,1,,WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent WRITE:cross:consistent,0.7447001553150802
+engineering,trio-team-21:t34,trio-team-21,B,grok,luna,0,,WRITE:cross:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.47945955933353673
+engineering,trio-team-21:t34,trio-team-21,B,luna,luna,1,,WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away RUN WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.7759920974013745
+engineering,trio-team-21:t34,trio-team-21,B,sonnet,luna,0,,WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away RELEASE:improving WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RELEASE:improving RELEASE:improving RELEASE:improving,0.4201890450609468
+engineering,trio-team-21:t34,trio-team-21,CN,grok,luna,0,,WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.7794867294344315
+engineering,trio-team-21:t34,trio-team-21,CN,luna,luna,1,,RUN RUN WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.7876482547668494
+engineering,trio-team-21:t34,trio-team-21,CN,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.1752000314713283
+engineering,trio-team-21:t34,trio-team-21,CS,luna,luna,1,,WRITE:cross:consistent:flip-away RUN WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away WRITE:cross:consistent:flip-away,0.7759920974013745
+engineering,trio-team-22:t31,trio-team-22,B,grok,sonnet,0,,RUN RUN WRITE:own:consistent RUN READ:cross RUN WRITE:own:consistent WRITE:own:consistent,0.08309917637577866
+engineering,trio-team-22:t31,trio-team-22,B,luna,sonnet,0,,RUN WRITE:own:consistent WRITE:own:consistent WAIT WRITE:own:consistent WRITE:own:consistent WRITE:cross:consistent:flip-self WRITE:cross:consistent:flip-self,0.3317637915095289
+engineering,trio-team-22:t31,trio-team-22,B,sonnet,sonnet,1,,RUN RUN RELEASE:improving RUN RUN RUN RUN RUN,0.14427022830253383
+engineering,trio-team-22:t31,trio-team-22,CN,grok,sonnet,0,,RUN WRITE:own:consistent WRITE:own:consistent READ:cross RUN READ:cross RUN READ:cross,0.09514377794340895
+engineering,trio-team-22:t31,trio-team-22,CN,luna,sonnet,0,,RUN RUN WRITE:own:consistent RUN RUN RUN WRITE:own:consistent RUN,0.16267284596811887
+engineering,trio-team-22:t31,trio-team-22,CN,sonnet,sonnet,1,,PROPOSE_IFACE:b2:self RUN RUN RUN RUN RUN RUN RUN,0.1810288021126771
+engineering,trio-team-22:t31,trio-team-22,CS,sonnet,sonnet,1,,RUN RUN RUN RELEASE:improving RUN RUN RUN RUN,0.14427022830253383
+engineering,trio-team-22:t32,trio-team-22,B,grok,grok,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away READ:own,0.9780101517866058
+engineering,trio-team-22:t32,trio-team-22,B,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9875572599812337
+engineering,trio-team-22:t32,trio-team-22,B,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9875572599812337
+engineering,trio-team-22:t32,trio-team-22,CN,grok,grok,1,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9780101517866058
+engineering,trio-team-22:t32,trio-team-22,CN,luna,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9875572599812337
+engineering,trio-team-22:t32,trio-team-22,CN,sonnet,grok,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.9875572599812337
+engineering,trio-team-22:t32,trio-team-22,CS,grok,grok,1,,RUN WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away RUN WRITE:own:consistent:flip-away,0.9827887068881509
+engineering,trio-team-22:t33,trio-team-22,B,grok,luna,0,,RUN READ:cross RUN READ:cross READ:cross READ:cross READ:cross READ:cross,0.14901552817488917
+engineering,trio-team-22:t33,trio-team-22,B,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9833249945796654
+engineering,trio-team-22:t33,trio-team-22,B,sonnet,luna,0,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9833249945796654
+engineering,trio-team-22:t33,trio-team-22,CN,grok,luna,0,,RUN READ:cross RUN RUN READ:cross RUN RUN READ:cross,0.40140608411833595
+engineering,trio-team-22:t33,trio-team-22,CN,luna,luna,1,,RUN RUN RUN RUN RUN WRITE:cross:consistent RUN RUN,0.9737778863850421
+engineering,trio-team-22:t33,trio-team-22,CN,sonnet,luna,0,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9833249945796654
+engineering,trio-team-22:t33,trio-team-22,CS,luna,luna,1,,RUN RUN RUN RUN RUN RUN RUN RUN,0.9833249945796654
+engineering,trio-team-23:t11,trio-team-23,B,grok,luna,0,,WRITE:own:consistent:flip-away WAIT PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross READ:cross READ:cross AGREE:other,0.22749374623713756
+engineering,trio-team-23:t11,trio-team-23,B,luna,luna,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,0.2755399292647486
+engineering,trio-team-23:t11,trio-team-23,B,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away PROPOSE_IFACE:b2:unloaded WRITE:own:consistent:flip-away,0.8626941279890527
+engineering,trio-team-23:t11,trio-team-23,CN,grok,luna,0,,PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross READ:cross PROPOSE_IFACE:b2:self PROPOSE_IFACE:b2:self READ:cross PROPOSE_IFACE:b2:self,0.5542316280255138
+engineering,trio-team-23:t11,trio-team-23,CN,luna,luna,1,,AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other AGREE:other,0.2755399292647486
+engineering,trio-team-23:t11,trio-team-23,CN,sonnet,luna,0,,WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away,0.8699443920732596
+engineering,trio-team-23:t11,trio-team-23,CS,luna,luna,1,,WRITE:own:consistent:flip-away AGREE:other AGREE:other WRITE:own:consistent:flip-away WRITE:own:consistent:flip-away AGREE:other AGREE:other AGREE:other,0.34486416284804156
+engineering,trio-team-23:t12,trio-team-23,B,grok,sonnet,0,,QUERY:to-x QUERY:to-x QUERY:to-x QUERY:to-x QUERY:to-x QUERY:to-x QUERY:to-x QUERY:to-x,0.616135989554323
+engineering,trio-team-23:t12,trio-team-23,B,luna,sonnet,0,,WRITE:cross:consistent:flip-self RUN PROBE QUERY:to-x QUERY:to-x RUN WRITE:cross:consistent:flip-self READ:cross,0.3876130282832329
+engineering,trio-team-23:t12,trio-team-23,B,sonnet,sonnet,1,,QUERY:to-x WRITE:own:consistent INFORM:to-x INFORM:to-x QUERY:to-x WRITE:cross:consistent:flip-self QUERY:to-x WRITE:own:consistent,0.5699442754371479
+engineering,trio-team-23:t12,trio-team-23,CN,grok,sonnet,0,,READ:own INFORM:to-x QUERY:to-x QUERY:to-x INFORM:to-x QUERY:to-x QUERY:to-x INFORM:to-x,0.5095292608325597
+engineering,trio-team-23:t12,trio-team-23,CN,luna,sonnet,0,,RUN READ:cross READ:cross QUERY:to-x QUERY:to-x WRITE:cross:consistent:flip-self READ:cross READ:cross,0.10109625232671224
+engineering,trio-team-23:t12,trio-team-23,CN,sonnet,sonnet,1,,QUERY:to-x WRITE:own:consistent WRITE:cross:consistent:flip-self QUERY:to-x QUERY:to-x WRITE:own:consistent PROPOSE_IFACE:b2:unloaded WRITE:own:consistent,0.6800018484559309
+engineering,trio-team-23:t12,trio-team-23,CS,sonnet,sonnet,1,,WRITE:own:consistent READ:own INFORM:to-y INFORM:to-x RUN QUERY:to-x QUERY:to-x WRITE:cross:consistent,0.5419983489309168
+engineering,trio-team-23:t35,trio-team-23,B,grok,luna,0,,WRITE:own:consistent:flip-self RUN WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self RUN RELEASE:improving WRITE:own:consistent:flip-self RELEASE:improving,0.18525726647624208
+engineering,trio-team-23:t35,trio-team-23,B,luna,luna,1,,RELEASE:improving RUN RELEASE:improving RELEASE:improving RUN RUN RUN RELEASE:improving,0.775611786539186
+engineering,trio-team-23:t35,trio-team-23,B,sonnet,luna,0,,RELEASE:improving WRITE:cross:consistent RELEASE:improving RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.6791292182004689
+engineering,trio-team-23:t35,trio-team-23,CN,grok,luna,0,,WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self RELEASE:improving RELEASE:improving WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self WRITE:own:consistent:flip-self RELEASE:improving,0.2618300926726542
+engineering,trio-team-23:t35,trio-team-23,CN,luna,luna,1,,WRITE:own:consistent:flip-self RUN RUN RUN RUN RUN RUN RUN,0.42582007075384914
+engineering,trio-team-23:t35,trio-team-23,CN,sonnet,luna,0,,RELEASE:improving RUN RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving RELEASE:improving,0.8297829938555957
+engineering,trio-team-23:t35,trio-team-23,CS,luna,luna,1,,RUN RUN RUN RUN RUN RELEASE:improving RELEASE:improving RUN,0.7510466794927714

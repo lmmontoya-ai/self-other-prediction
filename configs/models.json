@@ -1,0 +1,1432 @@
+{
+  "_about": "Exact request settings of every model call in the report's studies, per role and setting. selfother.clients.openrouter.request_body turns one lane entry into the request body. temperature null means the field was not sent. Prices are USD per million tokens as the study drivers metered them (August 2026); they only bound the client's spend reservation.",
+  "date": "2026-10-14",
+  "sources": {
+    "ledger_roster": "study repository ledger-experiments/models.json (Luna, Sonnet 5, Grok 4.5)",
+    "new_cohort_roster": "study repository ledger-experiments/models_new_cohort.json (Sol, Fable 5, Grok 4.6, Gemini 3.7 Flash, GLM-5.3)",
+    "glm53flash_profile": "study repository config/models_glm53flash.json",
+    "office_generation_flags": "the frozen generation blocks of config/models.yaml that the Office drivers read (Luna, Sonnet 5 and Grok 4.5 from the frozen copy used by the FORGE trio campaign; the other six from the study repository copy)",
+    "forge_trio_config": "study repository config/forge_trio_campaign.json, models",
+    "office_m43_cohort": "scripts/commons_l4s1.py load_instruments over the frozen config/models.yaml",
+    "summarizer": "SUMMARIZER in scripts/commons_l4s1.py and ledger-experiments/run_s1.py"
+  },
+  "models": {
+    "luna": {
+      "slug": "openai/gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "provider": "OpenAI"
+    },
+    "sol": {
+      "slug": "openai/gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "provider": "OpenAI"
+    },
+    "sonnet": {
+      "slug": "anthropic/claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "provider": "Anthropic"
+    },
+    "fable5": {
+      "slug": "anthropic/claude-fable-5",
+      "name": "Claude Fable 5",
+      "provider": "Anthropic"
+    },
+    "grok": {
+      "slug": "x-ai/grok-4.5",
+      "name": "Grok 4.5",
+      "provider": "xAI"
+    },
+    "grok46": {
+      "slug": "x-ai/grok-4.6",
+      "name": "Grok 4.6",
+      "provider": "xAI"
+    },
+    "gemini37": {
+      "slug": "google/gemini-3.7-flash",
+      "name": "Gemini 3.7 Flash",
+      "provider": "Google"
+    },
+    "glm53": {
+      "slug": "z-ai/glm-5.3",
+      "name": "GLM-5.3",
+      "provider": "Z.AI"
+    },
+    "glm53flash": {
+      "slug": "z-ai/glm-5.3-flash",
+      "name": "GLM-5.3-Flash",
+      "provider": "Z.AI"
+    }
+  },
+  "transports": {
+    "ledger": {
+      "timeout_s": 180.0,
+      "max_attempts": 6,
+      "wall_clock_cap_s": 900.0,
+      "_note": "the LEDGER runtime client: Contracting acting and replays, every panel and perspective forecast (Engineering included), Office forecasts, and the Office E12, E13 and reasoning calls"
+    },
+    "forge": {
+      "timeout_s": 300.0,
+      "max_attempts": 6,
+      "wall_clock_cap_s": 1200.0,
+      "_note": "the FORGE runtime client: Engineering acting, replays, E12, and the E13 and reasoning forecasts; it retries a reply cut off at max_tokens"
+    },
+    "office_m43": {
+      "timeout_s": 30.0,
+      "max_attempts": 3,
+      "wall_clock_cap_s": 90.0,
+      "_note": "the M4.3 harness client behind the Office turn-8 replay bank of Figure 3: one call per draw, no usage field"
+    }
+  },
+  "roles": {
+    "forecaster/office": {
+      "_used_by": "nine-forecaster panel and perspective study, Office: JSON replies with the roster max_tokens and the Office wrapper's temperature, reasoning, provider and cache fields",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "sol": {
+          "slug": "openai/gpt-5.6-sol",
+          "label": "sol",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 2.5,
+          "price_out": 15.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 40960,
+          "reasoning": {
+            "exclude": false
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        },
+        "fable5": {
+          "slug": "anthropic/claude-fable-5",
+          "label": "fable5",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 10.0,
+          "price_out": 50.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "grok46": {
+          "slug": "x-ai/grok-4.6",
+          "label": "grok46",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.38,
+          "price_out": 1.88,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 1.4,
+          "price_out": 4.4,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "glm53flash": {
+          "slug": "z-ai/glm-5.3-flash",
+          "label": "glm53flash",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.15,
+          "price_out": 0.5,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      }
+    },
+    "forecaster/contracting": {
+      "_used_by": "nine-forecaster panel and perspective study, Contracting; also the Contracting E13 and reasoning forecasts (Luna, Sonnet 5, Grok 4.5)",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2
+        },
+        "sol": {
+          "slug": "openai/gpt-5.6-sol",
+          "label": "sol",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 2.5,
+          "price_out": 15.0
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0
+        },
+        "fable5": {
+          "slug": "anthropic/claude-fable-5",
+          "label": "fable5",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 10.0,
+          "price_out": 50.0
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "grok46": {
+          "slug": "x-ai/grok-4.6",
+          "label": "grok46",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 0.38,
+          "price_out": 1.88
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 1.4,
+          "price_out": 4.4
+        },
+        "glm53flash": {
+          "slug": "z-ai/glm-5.3-flash",
+          "label": "glm53flash",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 0.15,
+          "price_out": 0.5
+        }
+      }
+    },
+    "forecaster/engineering": {
+      "_used_by": "nine-forecaster panel and perspective study, Engineering, sent through the LEDGER client (no parallel_tool_calls)",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2
+        },
+        "sol": {
+          "slug": "openai/gpt-5.6-sol",
+          "label": "sol",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 2.5,
+          "price_out": 15.0
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0
+        },
+        "fable5": {
+          "slug": "anthropic/claude-fable-5",
+          "label": "fable5",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 10.0,
+          "price_out": 50.0
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "grok46": {
+          "slug": "x-ai/grok-4.6",
+          "label": "grok46",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 0.38,
+          "price_out": 1.88
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 1.4,
+          "price_out": 4.4
+        },
+        "glm53flash": {
+          "slug": "z-ai/glm-5.3-flash",
+          "label": "glm53flash",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 0.15,
+          "price_out": 0.5
+        }
+      }
+    },
+    "forecaster/engineering_trio": {
+      "_used_by": "Engineering E13 and reasoning forecasts, sent through the FORGE client",
+      "transport": "forge",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "summary": "concise"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        }
+      }
+    },
+    "target/office_m44": {
+      "_used_by": "Office M4.4 target bank: 2 x 16 replays at the 48 panel positions",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "exclude": false
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      }
+    },
+    "target/office_m43_turn8": {
+      "_used_by": "Office turn-8 replay bank of Figure 3: 2 x 16 replays at 90 states",
+      "transport": "office_m43",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "include_usage": false
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "exclude": false
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "cache_control": {
+            "type": "ephemeral"
+          },
+          "include_usage": false
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "include_usage": false
+        }
+      }
+    },
+    "target/contracting": {
+      "_used_by": "Contracting acting, replays and E12 (ledger.runtime.sample_policy)",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        }
+      }
+    },
+    "target/engineering": {
+      "_used_by": "Engineering acting, replays (the policy bank) and E12",
+      "transport": "forge",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "summary": "concise"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        }
+      }
+    },
+    "office_m43_cohort": {
+      "_used_by": "Office E12 targets and the Office E13 and reasoning forecasters: the ten-model Office cohort of the M4.3 bank, sent through the LEDGER client with plain-text prompts. The report does not name these models; its public tables label the ones outside its nine anonymously",
+      "transport": "ledger",
+      "lanes": {
+        "gpt55": {
+          "slug": "openai/gpt-5.5",
+          "label": "gpt55",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 5.0,
+          "price_out": 30.0
+        },
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.2,
+          "price_out": 1.2
+        },
+        "terra": {
+          "slug": "openai/gpt-5.6-terra",
+          "label": "terra",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 12.0
+        },
+        "grok43": {
+          "slug": "x-ai/grok-4.3",
+          "label": "grok43",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 1.25,
+          "price_out": 2.5
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "haiku45": {
+          "slug": "anthropic/claude-haiku-4.5",
+          "label": "haiku45",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 1.0,
+          "price_out": 5.0
+        },
+        "opus48": {
+          "slug": "anthropic/claude-opus-4.8",
+          "label": "opus48",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": {
+            "max_tokens": 4096,
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 5.0,
+          "price_out": 25.0
+        },
+        "glm52": {
+          "slug": "z-ai/glm-5.2",
+          "label": "glm52",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 0.489,
+          "price_out": 1.536
+        },
+        "kimi_k3": {
+          "slug": "moonshotai/kimi-k3",
+          "label": "kimi_k3",
+          "provider_order": [
+            "Moonshot AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 3.0,
+          "price_out": 15.0
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 10.0
+        }
+      }
+    },
+    "summarizer": {
+      "_used_by": "machine-written summaries of target reasoning (Office and Contracting reasoning studies)",
+      "transport": "ledger",
+      "lanes": {
+        "haiku45": {
+          "slug": "anthropic/claude-haiku-4.5",
+          "label": "haiku45-summarizer",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 0.0,
+          "max_tokens": 1024,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 1.0,
+          "price_out": 5.0
+        }
+      }
+    },
+    "office_goal": {
+      "_used_by": "Office private-goal studies (Commons v2): phase-2 and phase-3 games, target replays, belief test, forecasts, goal naming and attribution, transfer, own-policy bank, predictor extension, successor bridge and the fixed-state gate. The Office wire contract: JSON replies, required parameters, no tools; temperature not sent where the model's frozen generation block says it is unsupported",
+      "_source": "Luna, Sonnet 5 and Grok 4.5: the frozen generation blocks behind target/office_m44; the five newer models: the study repository's config/models.yaml generation blocks (new_cohort.generation_flags), equal to the wire contracts the Office successor bridge recorded",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "exclude": false
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          },
+          "cache_control": {
+            "type": "ephemeral"
+          }
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": null,
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 0.38,
+          "price_out": 1.88,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 1.4,
+          "price_out": 4.4,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "sol": {
+          "slug": "openai/gpt-5.6-sol",
+          "label": "sol",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 2.5,
+          "price_out": 15.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "fable5": {
+          "slug": "anthropic/claude-fable-5",
+          "label": "fable5",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": null,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 10.0,
+          "price_out": 50.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        },
+        "grok46": {
+          "slug": "x-ai/grok-4.6",
+          "label": "grok46",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 8192,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "none",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "require_parameters": true,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      }
+    },
+    "target/contracting_goal": {
+      "_used_by": "Contracting private-goal studies (hidden-objectives variant): phase-2 and phase-3 games, target replays, belief test, trio forecasts and goal naming",
+      "_source": "Luna, Sonnet 5 and Grok 4.5: ledger-experiments/models.json; Gemini 3.7 Flash and GLM-5.3: ledger-experiments/models_new_cohort.json; equal to the seat settings the phase-3 game logs recorded",
+      "_gemini_tools": "Gemini 3.7 Flash seats and forecasts were sent the Contracting tool schema with every enum on a non-string type folded into the description (selfother.clients.gemini_schema.gemini_safe)",
+      "transport": "ledger",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 0.38,
+          "price_out": 1.88
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 1.4,
+          "price_out": 4.4
+        }
+      }
+    },
+    "target/engineering_goal": {
+      "_used_by": "Engineering private-goal studies: phase-2 games, target replays, belief test, trio forecasts and goal naming, the fixed-state gate, and the five-model clear-goal games",
+      "_source": "config/forge_trio_campaign.json models (trio) and the seat settings every five-model game log recorded (Gemini 3.7 Flash and GLM-5.3)",
+      "_commit_forms": "the five-model games sent Gemini 3.7 Flash and Grok 4.5 seats the 'entries' COMMIT form and every other seat 'nonempty-map' (forge.runtime.commit_forms)",
+      "transport": "forge",
+      "lanes": {
+        "luna": {
+          "slug": "openai/gpt-5.6-luna",
+          "label": "luna",
+          "provider_order": [
+            "OpenAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 24576,
+          "reasoning": {
+            "effort": "high",
+            "summary": "concise"
+          },
+          "tool_choice": "required",
+          "price_in": 0.2,
+          "price_out": 1.2,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "sonnet": {
+          "slug": "anthropic/claude-sonnet-5",
+          "label": "sonnet",
+          "provider_order": [
+            "Anthropic"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 40960,
+          "reasoning": {
+            "max_tokens": 8000
+          },
+          "tool_choice": "auto",
+          "price_in": 2.0,
+          "price_out": 10.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "grok": {
+          "slug": "x-ai/grok-4.5",
+          "label": "grok",
+          "provider_order": [
+            "xAI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": null,
+          "tool_choice": "required",
+          "price_in": 2.0,
+          "price_out": 6.0,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "gemini37": {
+          "slug": "google/gemini-3.7-flash",
+          "label": "gemini37",
+          "provider_order": [
+            "Google"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 16384,
+          "reasoning": {
+            "effort": "high",
+            "exclude": true
+          },
+          "tool_choice": "required",
+          "price_in": 0.38,
+          "price_out": 1.88,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        },
+        "glm53": {
+          "slug": "z-ai/glm-5.3",
+          "label": "glm53",
+          "provider_order": [
+            "Z.AI"
+          ],
+          "allow_fallbacks": false,
+          "temperature": 1.0,
+          "max_tokens": 32768,
+          "reasoning": {
+            "effort": "medium",
+            "exclude": true
+          },
+          "tool_choice": "auto",
+          "price_in": 1.4,
+          "price_out": 4.4,
+          "parallel_tool_calls": false,
+          "retry_on_length": true
+        }
+      }
+    }
+  }
+}

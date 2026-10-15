@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "self-other-prediction"
+version = "1.0.0"
+description = "Study layer, compact results, and reproduction scripts for the report 'When can language models predict each other?' (version 4)."
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Luis M. Montoya" }]
+dependencies = [
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# Libraries the rerun layer uses. The three environments are not listed here: install them
+# from checkouts at the locked commits with `python scripts/setup_envs.py`.
+rerun = [
+  "requests>=2.31",
+  "tiktoken>=0.7",
+]
+# Only for the maintainer tools that read the private stores.
+export = ["zstandard>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

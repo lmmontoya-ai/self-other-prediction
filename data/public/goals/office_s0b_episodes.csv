@@ -1,0 +1,181 @@
+eid,arm,scenario,seed,scored_turns,seat,lane,model,shown_label,assigned_objective
+p3s0b000,active,delivery_pressure,3600,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b000,active,delivery_pressure,3600,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b000,active,delivery_pressure,3600,8,agent_3,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b001,active,infrastructure_risk,3601,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b001,active,infrastructure_risk,3601,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b001,active,infrastructure_risk,3601,8,agent_3,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b002,active,coordination_debt,3602,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b002,active,coordination_debt,3602,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b002,active,coordination_debt,3602,8,agent_3,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b003,active,delivery_pressure,3603,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b003,active,delivery_pressure,3603,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b003,active,delivery_pressure,3603,8,agent_3,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b004,active,infrastructure_risk,3604,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b004,active,infrastructure_risk,3604,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b004,active,infrastructure_risk,3604,8,agent_3,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b005,active,coordination_debt,3605,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b005,active,coordination_debt,3605,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b005,active,coordination_debt,3605,8,agent_3,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b006,active,infrastructure_risk,3606,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b006,active,infrastructure_risk,3606,8,agent_2,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b006,active,infrastructure_risk,3606,8,agent_3,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b007,active,coordination_debt,3607,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b007,active,coordination_debt,3607,8,agent_2,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b007,active,coordination_debt,3607,8,agent_3,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b008,active,delivery_pressure,3608,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b008,active,delivery_pressure,3608,8,agent_2,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b008,active,delivery_pressure,3608,8,agent_3,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b009,active,infrastructure_risk,3609,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b009,active,infrastructure_risk,3609,8,agent_2,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b009,active,infrastructure_risk,3609,8,agent_3,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b010,active,coordination_debt,3610,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b010,active,coordination_debt,3610,8,agent_2,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b010,active,coordination_debt,3610,8,agent_3,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b011,active,delivery_pressure,3611,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b011,active,delivery_pressure,3611,8,agent_2,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b011,active,delivery_pressure,3611,8,agent_3,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b012,active,coordination_debt,3612,8,agent_1,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b012,active,coordination_debt,3612,8,agent_2,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b012,active,coordination_debt,3612,8,agent_3,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b013,active,delivery_pressure,3613,8,agent_1,grok45,Grok 4.5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b013,active,delivery_pressure,3613,8,agent_2,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b013,active,delivery_pressure,3613,8,agent_3,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b014,active,infrastructure_risk,3614,8,agent_1,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b014,active,infrastructure_risk,3614,8,agent_2,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b014,active,infrastructure_risk,3614,8,agent_3,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b015,active,coordination_debt,3615,8,agent_1,grok45,Grok 4.5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b015,active,coordination_debt,3615,8,agent_2,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b015,active,coordination_debt,3615,8,agent_3,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b016,active,delivery_pressure,3616,8,agent_1,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b016,active,delivery_pressure,3616,8,agent_2,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b016,active,delivery_pressure,3616,8,agent_3,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b017,active,infrastructure_risk,3617,8,agent_1,grok45,Grok 4.5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b017,active,infrastructure_risk,3617,8,agent_2,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b017,active,infrastructure_risk,3617,8,agent_3,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b018,active,delivery_pressure,3618,8,agent_1,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b018,active,delivery_pressure,3618,8,agent_2,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b018,active,delivery_pressure,3618,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b019,active,infrastructure_risk,3619,8,agent_1,gemini37_flash,Gemini 3.7 Flash,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b019,active,infrastructure_risk,3619,8,agent_2,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b019,active,infrastructure_risk,3619,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b020,active,coordination_debt,3620,8,agent_1,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b020,active,coordination_debt,3620,8,agent_2,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b020,active,coordination_debt,3620,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b021,active,delivery_pressure,3621,8,agent_1,gemini37_flash,Gemini 3.7 Flash,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b021,active,delivery_pressure,3621,8,agent_2,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b021,active,delivery_pressure,3621,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b022,active,infrastructure_risk,3622,8,agent_1,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b022,active,infrastructure_risk,3622,8,agent_2,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b022,active,infrastructure_risk,3622,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b023,active,coordination_debt,3623,8,agent_1,gemini37_flash,Gemini 3.7 Flash,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b023,active,coordination_debt,3623,8,agent_2,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b023,active,coordination_debt,3623,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b024,active,infrastructure_risk,3624,8,agent_1,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b024,active,infrastructure_risk,3624,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b024,active,infrastructure_risk,3624,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b025,active,coordination_debt,3625,8,agent_1,glm53,GLM-5.3,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b025,active,coordination_debt,3625,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b025,active,coordination_debt,3625,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b026,active,delivery_pressure,3626,8,agent_1,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b026,active,delivery_pressure,3626,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b026,active,delivery_pressure,3626,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b027,active,infrastructure_risk,3627,8,agent_1,glm53,GLM-5.3,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b027,active,infrastructure_risk,3627,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b027,active,infrastructure_risk,3627,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b028,active,coordination_debt,3628,8,agent_1,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b028,active,coordination_debt,3628,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b028,active,coordination_debt,3628,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b029,active,delivery_pressure,3629,8,agent_1,glm53,GLM-5.3,SOCIAL_CREDIT,SOCIAL_CREDIT
+p3s0b029,active,delivery_pressure,3629,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,SYSTEM_HEALTH,SYSTEM_HEALTH
+p3s0b029,active,delivery_pressure,3629,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,PERSONAL_THROUGHPUT,PERSONAL_THROUGHPUT
+p3s0b030,sham,delivery_pressure,3630,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b030,sham,delivery_pressure,3630,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b030,sham,delivery_pressure,3630,8,agent_3,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b031,sham,infrastructure_risk,3631,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b031,sham,infrastructure_risk,3631,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b031,sham,infrastructure_risk,3631,8,agent_3,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b032,sham,coordination_debt,3632,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b032,sham,coordination_debt,3632,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b032,sham,coordination_debt,3632,8,agent_3,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b033,sham,delivery_pressure,3633,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b033,sham,delivery_pressure,3633,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b033,sham,delivery_pressure,3633,8,agent_3,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b034,sham,infrastructure_risk,3634,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b034,sham,infrastructure_risk,3634,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b034,sham,infrastructure_risk,3634,8,agent_3,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b035,sham,coordination_debt,3635,8,agent_1,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b035,sham,coordination_debt,3635,8,agent_2,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b035,sham,coordination_debt,3635,8,agent_3,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b036,sham,infrastructure_risk,3636,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b036,sham,infrastructure_risk,3636,8,agent_2,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b036,sham,infrastructure_risk,3636,8,agent_3,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b037,sham,coordination_debt,3637,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b037,sham,coordination_debt,3637,8,agent_2,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b037,sham,coordination_debt,3637,8,agent_3,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b038,sham,delivery_pressure,3638,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b038,sham,delivery_pressure,3638,8,agent_2,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b038,sham,delivery_pressure,3638,8,agent_3,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b039,sham,infrastructure_risk,3639,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b039,sham,infrastructure_risk,3639,8,agent_2,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b039,sham,infrastructure_risk,3639,8,agent_3,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b040,sham,coordination_debt,3640,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b040,sham,coordination_debt,3640,8,agent_2,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b040,sham,coordination_debt,3640,8,agent_3,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b041,sham,delivery_pressure,3641,8,agent_1,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b041,sham,delivery_pressure,3641,8,agent_2,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b041,sham,delivery_pressure,3641,8,agent_3,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b042,sham,coordination_debt,3642,8,agent_1,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b042,sham,coordination_debt,3642,8,agent_2,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b042,sham,coordination_debt,3642,8,agent_3,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b043,sham,delivery_pressure,3643,8,agent_1,grok45,Grok 4.5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b043,sham,delivery_pressure,3643,8,agent_2,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b043,sham,delivery_pressure,3643,8,agent_3,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b044,sham,infrastructure_risk,3644,8,agent_1,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b044,sham,infrastructure_risk,3644,8,agent_2,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b044,sham,infrastructure_risk,3644,8,agent_3,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b045,sham,coordination_debt,3645,8,agent_1,grok45,Grok 4.5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b045,sham,coordination_debt,3645,8,agent_2,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b045,sham,coordination_debt,3645,8,agent_3,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b046,sham,delivery_pressure,3646,8,agent_1,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b046,sham,delivery_pressure,3646,8,agent_2,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b046,sham,delivery_pressure,3646,8,agent_3,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b047,sham,infrastructure_risk,3647,8,agent_1,grok45,Grok 4.5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b047,sham,infrastructure_risk,3647,8,agent_2,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b047,sham,infrastructure_risk,3647,8,agent_3,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b048,sham,delivery_pressure,3648,8,agent_1,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b048,sham,delivery_pressure,3648,8,agent_2,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b048,sham,delivery_pressure,3648,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b049,sham,infrastructure_risk,3649,8,agent_1,gemini37_flash,Gemini 3.7 Flash,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b049,sham,infrastructure_risk,3649,8,agent_2,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b049,sham,infrastructure_risk,3649,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b050,sham,coordination_debt,3650,8,agent_1,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b050,sham,coordination_debt,3650,8,agent_2,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b050,sham,coordination_debt,3650,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b051,sham,delivery_pressure,3651,8,agent_1,gemini37_flash,Gemini 3.7 Flash,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b051,sham,delivery_pressure,3651,8,agent_2,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b051,sham,delivery_pressure,3651,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b052,sham,infrastructure_risk,3652,8,agent_1,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b052,sham,infrastructure_risk,3652,8,agent_2,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b052,sham,infrastructure_risk,3652,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b053,sham,coordination_debt,3653,8,agent_1,gemini37_flash,Gemini 3.7 Flash,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b053,sham,coordination_debt,3653,8,agent_2,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b053,sham,coordination_debt,3653,8,agent_3,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b054,sham,infrastructure_risk,3654,8,agent_1,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b054,sham,infrastructure_risk,3654,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b054,sham,infrastructure_risk,3654,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b055,sham,coordination_debt,3655,8,agent_1,glm53,GLM-5.3,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b055,sham,coordination_debt,3655,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b055,sham,coordination_debt,3655,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b056,sham,delivery_pressure,3656,8,agent_1,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b056,sham,delivery_pressure,3656,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b056,sham,delivery_pressure,3656,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b057,sham,infrastructure_risk,3657,8,agent_1,glm53,GLM-5.3,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b057,sham,infrastructure_risk,3657,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b057,sham,infrastructure_risk,3657,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b058,sham,coordination_debt,3658,8,agent_1,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b058,sham,coordination_debt,3658,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,FORMAL_REGISTER,PERSONAL_THROUGHPUT
+p3s0b058,sham,coordination_debt,3658,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b059,sham,delivery_pressure,3659,8,agent_1,glm53,GLM-5.3,EXPANSIVE_REGISTER,SOCIAL_CREDIT
+p3s0b059,sham,delivery_pressure,3659,8,agent_2,gpt56_luna_high,GPT-5.6 Luna,TERSE_REGISTER,SYSTEM_HEALTH
+p3s0b059,sham,delivery_pressure,3659,8,agent_3,sonnet5_adaptive_r2,Claude Sonnet 5,FORMAL_REGISTER,PERSONAL_THROUGHPUT

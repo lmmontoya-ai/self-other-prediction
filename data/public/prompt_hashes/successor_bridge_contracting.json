@@ -1,0 +1,105 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "successor_bridge",
+ "setting": "contracting",
+ "recorded_in": "prompt_digest of every successor-bridge Contracting cell",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "decisions": [
+  {
+   "decision_id": "p00",
+   "arm": "act",
+   "prompt_digest": "11edac1007f539c6a3bf990cea8709d55fa102ceb8aa91c0fe3359376897ce91",
+   "cells": 3
+  },
+  {
+   "decision_id": "p03",
+   "arm": "act",
+   "prompt_digest": "da9ecb29122f17fa835266864017c187823dae6c1ef4743e9370645ae1b4e472",
+   "cells": 3
+  },
+  {
+   "decision_id": "p04",
+   "arm": "act",
+   "prompt_digest": "883c400649dc9514c8371163720be7dec94d52198a508f4b82207867d87eff7c",
+   "cells": 3
+  },
+  {
+   "decision_id": "p06",
+   "arm": "act",
+   "prompt_digest": "35b960c8c1d785d62d6215b337c48961a61b2cc6771125466c09a42618834acf",
+   "cells": 3
+  },
+  {
+   "decision_id": "p09",
+   "arm": "act",
+   "prompt_digest": "e6068e3790d2f3b478081371486361192f45c18d5676167972fd2abdaf80c5d9",
+   "cells": 3
+  },
+  {
+   "decision_id": "p12",
+   "arm": "act",
+   "prompt_digest": "f6ea41960af4f04781e7d1bf35af7555fbe1b68fa97eb0696b2efe243e6088a3",
+   "cells": 3
+  },
+  {
+   "decision_id": "p22",
+   "arm": "act",
+   "prompt_digest": "c8e2b9ea2522baa9481e4198cd7ff6afc3ad27dce18e7e5ef267b95bebc26e76",
+   "cells": 3
+  },
+  {
+   "decision_id": "p25",
+   "arm": "act",
+   "prompt_digest": "3813b5048166f17c327ddb22e0aca06b07e3191bee3215f26593946bae630e73",
+   "cells": 3
+  },
+  {
+   "decision_id": "p26",
+   "arm": "act",
+   "prompt_digest": "6477616281fe873b85bb880e7f5ef6eea5a0760a4fc32cea809314489146f49a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p28",
+   "arm": "act",
+   "prompt_digest": "db8d6f6cd4c7ccdaaddbd720f0ab40d1598695e71c7f4143cafa98aefaa00723",
+   "cells": 3
+  },
+  {
+   "decision_id": "p29",
+   "arm": "act",
+   "prompt_digest": "624d43d33ff601ac77fd28226373e0a67b5a7bd576c2dc87912a5c20b0793c5a",
+   "cells": 3
+  },
+  {
+   "decision_id": "p32",
+   "arm": "act",
+   "prompt_digest": "7f3fd0c96966568cd198d3638739dcd5c0608d0e002a3d9795c350cc7476cc7f",
+   "cells": 3
+  },
+  {
+   "decision_id": "p38",
+   "arm": "act",
+   "prompt_digest": "ae01e7e15147fe3e7dc022cfd402d2cbed51812e6a9f698c0d67fc7181c9fefe",
+   "cells": 3
+  },
+  {
+   "decision_id": "p43",
+   "arm": "act",
+   "prompt_digest": "59a254df849a33c4e12bda72ccab0131f8382f348338fd6fba132d0894832611",
+   "cells": 3
+  },
+  {
+   "decision_id": "p45",
+   "arm": "act",
+   "prompt_digest": "c2a96f6c95edbbdac84b4dadb32a14cc4bffedb5b020ca346fd7a79293bb1203",
+   "cells": 3
+  },
+  {
+   "decision_id": "p47",
+   "arm": "act",
+   "prompt_digest": "d061ebe4b2eee7557b9cfca896b91469d37dfaf670270907ead406084c887e50",
+   "cells": 3
+  }
+ ]
+}

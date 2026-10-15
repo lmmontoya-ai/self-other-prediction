@@ -1,0 +1,4 @@
+setting,gate,iteration,verdict,quantity,value,ci95_low,ci95_high,bar,positions,cells,pairs_tested,pairs_clearing_bar
+Office,phase-2 fixed-state gate (G1a),1,PASS,"mean excess over replicate floor, bits",0.847714,0.8275,0.8663,0.15,18,324,,
+Engineering,phase-2 fixed-state gate (G1a),1,FAIL,calibrated share of observations where a goal pair separated by at least 0.099 bits,0.3068181818181818,,,0.4,,96,1,0
+Engineering,phase-2 fixed-state gate (G1a),2,PASS,calibrated share of observations where a goal pair separated by at least 0.099 bits,1.0,,,0.4,,144,3,3

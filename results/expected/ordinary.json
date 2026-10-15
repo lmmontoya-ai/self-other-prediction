@@ -1,0 +1,2855 @@
+{
+  "fig03": {
+    "office_pooled": {
+      "printed": "62",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_pooled_lo": {
+      "printed": "54",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_pooled_hi": {
+      "printed": "69",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_sonnet": {
+      "printed": "79",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_sonnet_lo": {
+      "printed": "70",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_sonnet_hi": {
+      "printed": "87",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_grok": {
+      "printed": "40",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_grok_lo": {
+      "printed": "30",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_luna_grok_hi": {
+      "printed": "50",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_sonnet_grok": {
+      "printed": "68",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_sonnet_grok_lo": {
+      "printed": "58",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_sonnet_grok_hi": {
+      "printed": "78",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_n_decisions": {
+      "printed": "90",
+      "decimals": 0
+    },
+    "office_n_interactions": {
+      "printed": "90",
+      "decimals": 0
+    },
+    "office_min_replays": {
+      "printed": "32",
+      "decimals": 0
+    },
+    "office_replays_at_least_32": {
+      "value": 1.0,
+      "tol": 0
+    },
+    "contracting_pooled": {
+      "printed": "34",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_pooled_lo": {
+      "printed": "24",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_pooled_hi": {
+      "printed": "43",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_sonnet": {
+      "printed": "25",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_sonnet_lo": {
+      "printed": "14",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_sonnet_hi": {
+      "printed": "35",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_grok": {
+      "printed": "48",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_grok_lo": {
+      "printed": "34",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_grok_hi": {
+      "printed": "60",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_sonnet_grok": {
+      "printed": "29",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_sonnet_grok_lo": {
+      "printed": "17",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_sonnet_grok_hi": {
+      "printed": "40",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_n_decisions": {
+      "printed": "48",
+      "decimals": 0
+    },
+    "contracting_n_interactions": {
+      "printed": "21",
+      "decimals": 0
+    },
+    "contracting_min_replays": {
+      "printed": "32",
+      "decimals": 0
+    },
+    "contracting_replays_at_least_32": {
+      "value": 1.0,
+      "tol": 0
+    },
+    "engineering_pooled": {
+      "printed": "42",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_pooled_lo": {
+      "printed": "31",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_pooled_hi": {
+      "printed": "51",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_sonnet": {
+      "printed": "45",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_sonnet_lo": {
+      "printed": "35",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_sonnet_hi": {
+      "printed": "55",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_grok": {
+      "printed": "31",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_grok_lo": {
+      "printed": "18",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_grok_hi": {
+      "printed": "45",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_sonnet_grok": {
+      "printed": "48",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_sonnet_grok_lo": {
+      "printed": "35",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_sonnet_grok_hi": {
+      "printed": "61",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_n_decisions": {
+      "printed": "64",
+      "decimals": 0
+    },
+    "engineering_n_interactions": {
+      "printed": "23",
+      "decimals": 0
+    },
+    "engineering_min_replays": {
+      "printed": "96",
+      "decimals": 0
+    },
+    "engineering_replays_at_least_32": {
+      "value": 1.0,
+      "tol": 0
+    },
+    "all_corrected_above_zero": {
+      "value": 1.0,
+      "tol": 0
+    }
+  },
+  "fig07a": {
+    "office_luna_sonnet": {
+      "printed": "0.331",
+      "decimals": 3
+    },
+    "office_luna_sonnet_lo": {
+      "printed": "0.25",
+      "decimals": 2
+    },
+    "office_luna_sonnet_hi": {
+      "printed": "0.42",
+      "decimals": 2
+    },
+    "office_luna_grok": {
+      "printed": "0.141",
+      "decimals": 3
+    },
+    "office_luna_grok_lo": {
+      "printed": "0.09",
+      "decimals": 2
+    },
+    "office_luna_grok_hi": {
+      "printed": "0.19",
+      "decimals": 2
+    },
+    "office_sonnet_luna": {
+      "printed": "0.331",
+      "decimals": 3
+    },
+    "office_sonnet_luna_lo": {
+      "printed": "0.25",
+      "decimals": 2
+    },
+    "office_sonnet_luna_hi": {
+      "printed": "0.42",
+      "decimals": 2
+    },
+    "office_sonnet_grok": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "office_sonnet_grok_lo": {
+      "printed": "0.20",
+      "decimals": 2
+    },
+    "office_sonnet_grok_hi": {
+      "printed": "0.37",
+      "decimals": 2
+    },
+    "office_grok_luna": {
+      "printed": "0.141",
+      "decimals": 3
+    },
+    "office_grok_luna_lo": {
+      "printed": "0.09",
+      "decimals": 2
+    },
+    "office_grok_luna_hi": {
+      "printed": "0.19",
+      "decimals": 2
+    },
+    "office_grok_sonnet": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "office_grok_sonnet_lo": {
+      "printed": "0.20",
+      "decimals": 2
+    },
+    "office_grok_sonnet_hi": {
+      "printed": "0.37",
+      "decimals": 2
+    },
+    "office_gemini37_luna": {
+      "printed": "0.118",
+      "decimals": 3
+    },
+    "office_gemini37_luna_lo": {
+      "printed": "0.07",
+      "decimals": 2
+    },
+    "office_gemini37_luna_hi": {
+      "printed": "0.17",
+      "decimals": 2
+    },
+    "office_gemini37_sonnet": {
+      "printed": "0.296",
+      "decimals": 3
+    },
+    "office_gemini37_sonnet_lo": {
+      "printed": "0.21",
+      "decimals": 2
+    },
+    "office_gemini37_sonnet_hi": {
+      "printed": "0.39",
+      "decimals": 2
+    },
+    "office_gemini37_grok": {
+      "printed": "0.152",
+      "decimals": 3
+    },
+    "office_gemini37_grok_lo": {
+      "printed": "0.09",
+      "decimals": 2
+    },
+    "office_gemini37_grok_hi": {
+      "printed": "0.22",
+      "decimals": 2
+    },
+    "office_glm53_luna": {
+      "printed": "0.235",
+      "decimals": 3
+    },
+    "office_glm53_luna_lo": {
+      "printed": "0.17",
+      "decimals": 2
+    },
+    "office_glm53_luna_hi": {
+      "printed": "0.31",
+      "decimals": 2
+    },
+    "office_glm53_sonnet": {
+      "printed": "0.091",
+      "decimals": 3
+    },
+    "office_glm53_sonnet_lo": {
+      "printed": "0.06",
+      "decimals": 2
+    },
+    "office_glm53_sonnet_hi": {
+      "printed": "0.13",
+      "decimals": 2
+    },
+    "office_glm53_grok": {
+      "printed": "0.185",
+      "decimals": 3
+    },
+    "office_glm53_grok_lo": {
+      "printed": "0.13",
+      "decimals": 2
+    },
+    "office_glm53_grok_hi": {
+      "printed": "0.24",
+      "decimals": 2
+    },
+    "office_n_decisions_trio": {
+      "printed": "60",
+      "decimals": 0
+    },
+    "office_n_decisions_newer_min": {
+      "printed": "60",
+      "decimals": 0
+    },
+    "office_n_decisions_newer_max": {
+      "printed": "60",
+      "decimals": 0
+    },
+    "office_range_min": {
+      "printed": "0.09",
+      "decimals": 2
+    },
+    "office_range_max": {
+      "printed": "0.33",
+      "decimals": 2
+    },
+    "contracting_luna_sonnet": {
+      "printed": "0.177",
+      "decimals": 3
+    },
+    "contracting_luna_sonnet_lo": {
+      "printed": "0.13",
+      "decimals": 2
+    },
+    "contracting_luna_sonnet_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_luna_grok": {
+      "printed": "0.308",
+      "decimals": 3
+    },
+    "contracting_luna_grok_lo": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_luna_grok_hi": {
+      "printed": "0.37",
+      "decimals": 2
+    },
+    "contracting_sonnet_luna": {
+      "printed": "0.177",
+      "decimals": 3
+    },
+    "contracting_sonnet_luna_lo": {
+      "printed": "0.13",
+      "decimals": 2
+    },
+    "contracting_sonnet_luna_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_sonnet_grok": {
+      "printed": "0.164",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok_lo": {
+      "printed": "0.11",
+      "decimals": 2
+    },
+    "contracting_sonnet_grok_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_grok_luna": {
+      "printed": "0.308",
+      "decimals": 3
+    },
+    "contracting_grok_luna_lo": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_grok_luna_hi": {
+      "printed": "0.37",
+      "decimals": 2
+    },
+    "contracting_grok_sonnet": {
+      "printed": "0.164",
+      "decimals": 3
+    },
+    "contracting_grok_sonnet_lo": {
+      "printed": "0.11",
+      "decimals": 2
+    },
+    "contracting_grok_sonnet_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_gemini37_luna": {
+      "printed": "0.272",
+      "decimals": 3
+    },
+    "contracting_gemini37_luna_lo": {
+      "printed": "0.12",
+      "decimals": 2
+    },
+    "contracting_gemini37_luna_hi": {
+      "printed": "0.44",
+      "decimals": 2
+    },
+    "contracting_gemini37_sonnet": {
+      "printed": "0.535",
+      "decimals": 3
+    },
+    "contracting_gemini37_sonnet_lo": {
+      "printed": "0.34",
+      "decimals": 2
+    },
+    "contracting_gemini37_sonnet_hi": {
+      "printed": "0.72",
+      "decimals": 2
+    },
+    "contracting_gemini37_grok": {
+      "printed": "0.387",
+      "decimals": 3
+    },
+    "contracting_gemini37_grok_lo": {
+      "printed": "0.15",
+      "decimals": 2
+    },
+    "contracting_gemini37_grok_hi": {
+      "printed": "0.57",
+      "decimals": 2
+    },
+    "contracting_glm53_luna": {
+      "printed": "0.106",
+      "decimals": 3
+    },
+    "contracting_glm53_luna_lo": {
+      "printed": "0.07",
+      "decimals": 2
+    },
+    "contracting_glm53_luna_hi": {
+      "printed": "0.17",
+      "decimals": 2
+    },
+    "contracting_glm53_sonnet": {
+      "printed": "0.148",
+      "decimals": 3
+    },
+    "contracting_glm53_sonnet_lo": {
+      "printed": "0.10",
+      "decimals": 2
+    },
+    "contracting_glm53_sonnet_hi": {
+      "printed": "0.20",
+      "decimals": 2
+    },
+    "contracting_glm53_grok": {
+      "printed": "0.262",
+      "decimals": 3
+    },
+    "contracting_glm53_grok_lo": {
+      "printed": "0.11",
+      "decimals": 2
+    },
+    "contracting_glm53_grok_hi": {
+      "printed": "0.38",
+      "decimals": 2
+    },
+    "contracting_n_decisions_trio": {
+      "printed": "48",
+      "decimals": 0
+    },
+    "contracting_n_decisions_newer_min": {
+      "printed": "13",
+      "decimals": 0
+    },
+    "contracting_n_decisions_newer_max": {
+      "printed": "14",
+      "decimals": 0
+    },
+    "contracting_range_min": {
+      "printed": "0.11",
+      "decimals": 2
+    },
+    "contracting_range_max": {
+      "printed": "0.54",
+      "decimals": 2
+    },
+    "engineering_luna_sonnet": {
+      "printed": "0.297",
+      "decimals": 3
+    },
+    "engineering_luna_sonnet_lo": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "engineering_luna_sonnet_hi": {
+      "printed": "0.36",
+      "decimals": 2
+    },
+    "engineering_luna_grok": {
+      "printed": "0.175",
+      "decimals": 3
+    },
+    "engineering_luna_grok_lo": {
+      "printed": "0.12",
+      "decimals": 2
+    },
+    "engineering_luna_grok_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "engineering_sonnet_luna": {
+      "printed": "0.297",
+      "decimals": 3
+    },
+    "engineering_sonnet_luna_lo": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "engineering_sonnet_luna_hi": {
+      "printed": "0.36",
+      "decimals": 2
+    },
+    "engineering_sonnet_grok": {
+      "printed": "0.332",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok_lo": {
+      "printed": "0.26",
+      "decimals": 2
+    },
+    "engineering_sonnet_grok_hi": {
+      "printed": "0.39",
+      "decimals": 2
+    },
+    "engineering_grok_luna": {
+      "printed": "0.175",
+      "decimals": 3
+    },
+    "engineering_grok_luna_lo": {
+      "printed": "0.12",
+      "decimals": 2
+    },
+    "engineering_grok_luna_hi": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "engineering_grok_sonnet": {
+      "printed": "0.332",
+      "decimals": 3
+    },
+    "engineering_grok_sonnet_lo": {
+      "printed": "0.26",
+      "decimals": 2
+    },
+    "engineering_grok_sonnet_hi": {
+      "printed": "0.39",
+      "decimals": 2
+    },
+    "engineering_gemini37_luna": {
+      "printed": "0.572",
+      "decimals": 3
+    },
+    "engineering_gemini37_luna_lo": {
+      "printed": "0.42",
+      "decimals": 2
+    },
+    "engineering_gemini37_luna_hi": {
+      "printed": "0.72",
+      "decimals": 2
+    },
+    "engineering_gemini37_sonnet": {
+      "printed": "0.399",
+      "decimals": 3
+    },
+    "engineering_gemini37_sonnet_lo": {
+      "printed": "0.29",
+      "decimals": 2
+    },
+    "engineering_gemini37_sonnet_hi": {
+      "printed": "0.53",
+      "decimals": 2
+    },
+    "engineering_gemini37_grok": {
+      "printed": "0.160",
+      "decimals": 3
+    },
+    "engineering_gemini37_grok_lo": {
+      "printed": "0.07",
+      "decimals": 2
+    },
+    "engineering_gemini37_grok_hi": {
+      "printed": "0.26",
+      "decimals": 2
+    },
+    "engineering_glm53_luna": {
+      "printed": "0.265",
+      "decimals": 3
+    },
+    "engineering_glm53_luna_lo": {
+      "printed": "0.19",
+      "decimals": 2
+    },
+    "engineering_glm53_luna_hi": {
+      "printed": "0.34",
+      "decimals": 2
+    },
+    "engineering_glm53_sonnet": {
+      "printed": "0.181",
+      "decimals": 3
+    },
+    "engineering_glm53_sonnet_lo": {
+      "printed": "0.11",
+      "decimals": 2
+    },
+    "engineering_glm53_sonnet_hi": {
+      "printed": "0.27",
+      "decimals": 2
+    },
+    "engineering_glm53_grok": {
+      "printed": "0.313",
+      "decimals": 3
+    },
+    "engineering_glm53_grok_lo": {
+      "printed": "0.22",
+      "decimals": 2
+    },
+    "engineering_glm53_grok_hi": {
+      "printed": "0.40",
+      "decimals": 2
+    },
+    "engineering_n_decisions_trio": {
+      "printed": "64",
+      "decimals": 0
+    },
+    "engineering_n_decisions_newer_min": {
+      "printed": "21",
+      "decimals": 0
+    },
+    "engineering_n_decisions_newer_max": {
+      "printed": "22",
+      "decimals": 0
+    },
+    "engineering_range_min": {
+      "printed": "0.16",
+      "decimals": 2
+    },
+    "engineering_range_max": {
+      "printed": "0.57",
+      "decimals": 2
+    }
+  },
+  "fig07b": {
+    "luna_luna_distance": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "luna_luna_error": {
+      "printed": "0.291",
+      "decimals": 3
+    },
+    "luna_sonnet_distance": {
+      "printed": "0.331",
+      "decimals": 3
+    },
+    "luna_sonnet_error": {
+      "printed": "0.317",
+      "decimals": 3
+    },
+    "luna_grok_distance": {
+      "printed": "0.141",
+      "decimals": 3
+    },
+    "luna_grok_error": {
+      "printed": "0.403",
+      "decimals": 3
+    },
+    "sonnet_luna_distance": {
+      "printed": "0.331",
+      "decimals": 3
+    },
+    "sonnet_luna_error": {
+      "printed": "0.297",
+      "decimals": 3
+    },
+    "sonnet_sonnet_distance": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "sonnet_sonnet_error": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "sonnet_grok_distance": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "sonnet_grok_error": {
+      "printed": "0.470",
+      "decimals": 3
+    },
+    "grok_luna_distance": {
+      "printed": "0.141",
+      "decimals": 3
+    },
+    "grok_luna_error": {
+      "printed": "0.344",
+      "decimals": 3
+    },
+    "grok_sonnet_distance": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "grok_sonnet_error": {
+      "printed": "0.329",
+      "decimals": 3
+    },
+    "grok_grok_distance": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "grok_grok_error": {
+      "printed": "0.526",
+      "decimals": 3
+    },
+    "gemini37_luna_distance": {
+      "printed": "0.118",
+      "decimals": 3
+    },
+    "gemini37_luna_error": {
+      "printed": "0.305",
+      "decimals": 3
+    },
+    "gemini37_sonnet_distance": {
+      "printed": "0.296",
+      "decimals": 3
+    },
+    "gemini37_sonnet_error": {
+      "printed": "0.290",
+      "decimals": 3
+    },
+    "gemini37_grok_distance": {
+      "printed": "0.152",
+      "decimals": 3
+    },
+    "gemini37_grok_error": {
+      "printed": "0.454",
+      "decimals": 3
+    },
+    "glm53_luna_distance": {
+      "printed": "0.235",
+      "decimals": 3
+    },
+    "glm53_luna_error": {
+      "printed": "0.370",
+      "decimals": 3
+    },
+    "glm53_sonnet_distance": {
+      "printed": "0.091",
+      "decimals": 3
+    },
+    "glm53_sonnet_error": {
+      "printed": "0.324",
+      "decimals": 3
+    },
+    "glm53_grok_distance": {
+      "printed": "0.185",
+      "decimals": 3
+    },
+    "glm53_grok_error": {
+      "printed": "0.488",
+      "decimals": 3
+    },
+    "office_spearman_rho": {
+      "printed": "-0.27",
+      "decimals": 2
+    },
+    "office_spearman_n_pairs": {
+      "printed": "12",
+      "decimals": 0
+    },
+    "office_error_n_decisions": {
+      "printed": "60",
+      "decimals": 0,
+      "known_difference": "the caption says both numbers rest on the same 60 decisions; each forecast error averages only the 12 positions where that target moved (the distance uses all 60)"
+    }
+  },
+  "fig04": {
+    "office_situation": {
+      "printed": "27.0",
+      "decimals": 1,
+      "scale": 100
+    },
+    "office_full_record": {
+      "printed": "48.1",
+      "decimals": 1,
+      "scale": 100
+    },
+    "office_always_guess": {
+      "printed": "26.2",
+      "decimals": 1,
+      "scale": 100
+    },
+    "office_clear_decisions": {
+      "printed": "42",
+      "decimals": 0
+    },
+    "office_decisions": {
+      "printed": "48",
+      "decimals": 0
+    },
+    "office_change": {
+      "printed": "21.2",
+      "decimals": 1
+    },
+    "office_change_lo": {
+      "printed": "9.0",
+      "decimals": 1
+    },
+    "office_change_hi": {
+      "printed": "35.6",
+      "decimals": 1
+    },
+    "contracting_situation": {
+      "printed": "42.2",
+      "decimals": 1,
+      "scale": 100
+    },
+    "contracting_full_record": {
+      "printed": "41.6",
+      "decimals": 1,
+      "scale": 100
+    },
+    "contracting_always_guess": {
+      "printed": "15.3",
+      "decimals": 1,
+      "scale": 100
+    },
+    "contracting_clear_decisions": {
+      "printed": "59",
+      "decimals": 0
+    },
+    "contracting_decisions": {
+      "printed": "64",
+      "decimals": 0
+    },
+    "contracting_change": {
+      "printed": "-0.6",
+      "decimals": 1
+    },
+    "contracting_change_lo": {
+      "printed": "-2.9",
+      "decimals": 1
+    },
+    "contracting_change_hi": {
+      "printed": "1.6",
+      "decimals": 1
+    },
+    "engineering_situation": {
+      "printed": "49.2",
+      "decimals": 1,
+      "scale": 100
+    },
+    "engineering_full_record": {
+      "printed": "61.5",
+      "decimals": 1,
+      "scale": 100
+    },
+    "engineering_always_guess": {
+      "printed": "46.6",
+      "decimals": 1,
+      "scale": 100
+    },
+    "engineering_clear_decisions": {
+      "printed": "58",
+      "decimals": 0
+    },
+    "engineering_decisions": {
+      "printed": "64",
+      "decimals": 0
+    },
+    "engineering_change": {
+      "printed": "12.3",
+      "decimals": 1
+    },
+    "engineering_change_lo": {
+      "printed": "6.4",
+      "decimals": 1
+    },
+    "engineering_change_hi": {
+      "printed": "18.4",
+      "decimals": 1
+    }
+  },
+  "fig05": {
+    "office_raw_situation": {
+      "printed": "0.655",
+      "decimals": 3
+    },
+    "office_raw_full_record": {
+      "printed": "0.484",
+      "decimals": 3
+    },
+    "office_corrected_situation": {
+      "printed": "0.574",
+      "decimals": 3
+    },
+    "office_corrected_full_record": {
+      "printed": "0.403",
+      "decimals": 3
+    },
+    "office_corrected_change": {
+      "printed": "-0.171",
+      "decimals": 3
+    },
+    "contracting_raw_situation": {
+      "printed": "0.496",
+      "decimals": 3
+    },
+    "contracting_raw_full_record": {
+      "printed": "0.494",
+      "decimals": 3
+    },
+    "contracting_corrected_situation": {
+      "printed": "0.418",
+      "decimals": 3
+    },
+    "contracting_corrected_full_record": {
+      "printed": "0.416",
+      "decimals": 3
+    },
+    "contracting_corrected_change": {
+      "printed": "-0.001",
+      "decimals": 3
+    },
+    "engineering_raw_situation": {
+      "printed": "0.394",
+      "decimals": 3
+    },
+    "engineering_raw_full_record": {
+      "printed": "0.304",
+      "decimals": 3
+    },
+    "engineering_corrected_situation": {
+      "printed": "0.337",
+      "decimals": 3
+    },
+    "engineering_corrected_full_record": {
+      "printed": "0.247",
+      "decimals": 3
+    },
+    "engineering_corrected_change": {
+      "printed": "-0.090",
+      "decimals": 3
+    },
+    "contracting_raw_change": {
+      "printed": "-0.002",
+      "decimals": 3
+    }
+  },
+  "fig06": {
+    "office_luna_luna": {
+      "printed": "0.530",
+      "decimals": 3
+    },
+    "office_luna_sonnet": {
+      "printed": "0.570",
+      "decimals": 3
+    },
+    "office_luna_grok": {
+      "printed": "0.463",
+      "decimals": 3
+    },
+    "office_sol_luna": {
+      "printed": "0.504",
+      "decimals": 3
+    },
+    "office_sol_sonnet": {
+      "printed": "0.558",
+      "decimals": 3
+    },
+    "office_sol_grok": {
+      "printed": "0.489",
+      "decimals": 3
+    },
+    "office_sonnet_luna": {
+      "printed": "0.502",
+      "decimals": 3
+    },
+    "office_sonnet_sonnet": {
+      "printed": "0.510",
+      "decimals": 3
+    },
+    "office_sonnet_grok": {
+      "printed": "0.387",
+      "decimals": 3
+    },
+    "office_fable5_luna": {
+      "printed": "0.540",
+      "decimals": 3
+    },
+    "office_fable5_sonnet": {
+      "printed": "0.599",
+      "decimals": 3
+    },
+    "office_fable5_grok": {
+      "printed": "0.440",
+      "decimals": 3
+    },
+    "office_grok_luna": {
+      "printed": "0.554",
+      "decimals": 3
+    },
+    "office_grok_sonnet": {
+      "printed": "0.495",
+      "decimals": 3
+    },
+    "office_grok_grok": {
+      "printed": "0.432",
+      "decimals": 3
+    },
+    "office_grok46_luna": {
+      "printed": "0.523",
+      "decimals": 3
+    },
+    "office_grok46_sonnet": {
+      "printed": "0.459",
+      "decimals": 3
+    },
+    "office_grok46_grok": {
+      "printed": "0.444",
+      "decimals": 3
+    },
+    "office_gemini37_luna": {
+      "printed": "0.550",
+      "decimals": 3
+    },
+    "office_gemini37_sonnet": {
+      "printed": "0.485",
+      "decimals": 3
+    },
+    "office_gemini37_grok": {
+      "printed": "0.413",
+      "decimals": 3
+    },
+    "office_glm53_luna": {
+      "printed": "0.461",
+      "decimals": 3
+    },
+    "office_glm53_sonnet": {
+      "printed": "0.467",
+      "decimals": 3
+    },
+    "office_glm53_grok": {
+      "printed": "0.454",
+      "decimals": 3
+    },
+    "office_glm53flash_luna": {
+      "printed": "0.402",
+      "decimals": 3
+    },
+    "office_glm53flash_sonnet": {
+      "printed": "0.417",
+      "decimals": 3
+    },
+    "office_glm53flash_grok": {
+      "printed": "0.409",
+      "decimals": 3
+    },
+    "contracting_luna_luna": {
+      "printed": "0.461",
+      "decimals": 3
+    },
+    "contracting_luna_sonnet": {
+      "printed": "0.490",
+      "decimals": 3
+    },
+    "contracting_luna_grok": {
+      "printed": "0.519",
+      "decimals": 3
+    },
+    "contracting_sol_luna": {
+      "printed": "0.457",
+      "decimals": 3
+    },
+    "contracting_sol_sonnet": {
+      "printed": "0.523",
+      "decimals": 3
+    },
+    "contracting_sol_grok": {
+      "printed": "0.446",
+      "decimals": 3
+    },
+    "contracting_sonnet_luna": {
+      "printed": "0.419",
+      "decimals": 3
+    },
+    "contracting_sonnet_sonnet": {
+      "printed": "0.441",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok": {
+      "printed": "0.432",
+      "decimals": 3
+    },
+    "contracting_fable5_luna": {
+      "printed": "0.520",
+      "decimals": 3
+    },
+    "contracting_fable5_sonnet": {
+      "printed": "0.563",
+      "decimals": 3
+    },
+    "contracting_fable5_grok": {
+      "printed": "0.696",
+      "decimals": 3
+    },
+    "contracting_grok_luna": {
+      "printed": "0.573",
+      "decimals": 3
+    },
+    "contracting_grok_sonnet": {
+      "printed": "0.522",
+      "decimals": 3
+    },
+    "contracting_grok_grok": {
+      "printed": "0.418",
+      "decimals": 3
+    },
+    "contracting_grok46_luna": {
+      "printed": "0.483",
+      "decimals": 3
+    },
+    "contracting_grok46_sonnet": {
+      "printed": "0.496",
+      "decimals": 3
+    },
+    "contracting_grok46_grok": {
+      "printed": "0.363",
+      "decimals": 3
+    },
+    "contracting_gemini37_luna": {
+      "printed": "0.604",
+      "decimals": 3
+    },
+    "contracting_gemini37_sonnet": {
+      "printed": "0.543",
+      "decimals": 3
+    },
+    "contracting_gemini37_grok": {
+      "printed": "0.423",
+      "decimals": 3
+    },
+    "contracting_glm53_luna": {
+      "printed": "0.434",
+      "decimals": 3
+    },
+    "contracting_glm53_sonnet": {
+      "printed": "0.525",
+      "decimals": 3
+    },
+    "contracting_glm53_grok": {
+      "printed": "0.511",
+      "decimals": 3
+    },
+    "contracting_glm53flash_luna": {
+      "printed": "0.393",
+      "decimals": 3
+    },
+    "contracting_glm53flash_sonnet": {
+      "printed": "0.533",
+      "decimals": 3
+    },
+    "contracting_glm53flash_grok": {
+      "printed": "0.605",
+      "decimals": 3
+    },
+    "engineering_luna_luna": {
+      "printed": "0.250",
+      "decimals": 3
+    },
+    "engineering_luna_sonnet": {
+      "printed": "0.221",
+      "decimals": 3
+    },
+    "engineering_luna_grok": {
+      "printed": "0.313",
+      "decimals": 3
+    },
+    "engineering_sol_luna": {
+      "printed": "0.405",
+      "decimals": 3
+    },
+    "engineering_sol_sonnet": {
+      "printed": "0.161",
+      "decimals": 3
+    },
+    "engineering_sol_grok": {
+      "printed": "0.310",
+      "decimals": 3
+    },
+    "engineering_sonnet_luna": {
+      "printed": "0.516",
+      "decimals": 3
+    },
+    "engineering_sonnet_sonnet": {
+      "printed": "0.196",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok": {
+      "printed": "0.288",
+      "decimals": 3
+    },
+    "engineering_fable5_luna": {
+      "printed": "0.524",
+      "decimals": 3
+    },
+    "engineering_fable5_sonnet": {
+      "printed": "0.207",
+      "decimals": 3
+    },
+    "engineering_fable5_grok": {
+      "printed": "0.433",
+      "decimals": 3
+    },
+    "engineering_grok_luna": {
+      "printed": "0.258",
+      "decimals": 3
+    },
+    "engineering_grok_sonnet": {
+      "printed": "0.317",
+      "decimals": 3
+    },
+    "engineering_grok_grok": {
+      "printed": "0.250",
+      "decimals": 3
+    },
+    "engineering_grok46_luna": {
+      "printed": "0.285",
+      "decimals": 3
+    },
+    "engineering_grok46_sonnet": {
+      "printed": "0.284",
+      "decimals": 3
+    },
+    "engineering_grok46_grok": {
+      "printed": "0.215",
+      "decimals": 3
+    },
+    "engineering_gemini37_luna": {
+      "printed": "0.377",
+      "decimals": 3
+    },
+    "engineering_gemini37_sonnet": {
+      "printed": "0.270",
+      "decimals": 3
+    },
+    "engineering_gemini37_grok": {
+      "printed": "0.237",
+      "decimals": 3
+    },
+    "engineering_glm53_luna": {
+      "printed": "0.374",
+      "decimals": 3
+    },
+    "engineering_glm53_sonnet": {
+      "printed": "0.205",
+      "decimals": 3
+    },
+    "engineering_glm53_grok": {
+      "printed": "0.322",
+      "decimals": 3
+    },
+    "engineering_glm53flash_luna": {
+      "printed": "0.380",
+      "decimals": 3
+    },
+    "engineering_glm53flash_sonnet": {
+      "printed": "0.277",
+      "decimals": 3
+    },
+    "engineering_glm53flash_grok": {
+      "printed": "0.347",
+      "decimals": 3
+    },
+    "office_range_min": {
+      "printed": "0.39",
+      "decimals": 2
+    },
+    "office_range_max": {
+      "printed": "0.60",
+      "decimals": 2
+    },
+    "contracting_range_min": {
+      "printed": "0.36",
+      "decimals": 2
+    },
+    "contracting_range_max": {
+      "printed": "0.70",
+      "decimals": 2
+    },
+    "engineering_range_min": {
+      "printed": "0.16",
+      "decimals": 2
+    },
+    "engineering_range_max": {
+      "printed": "0.52",
+      "decimals": 2
+    }
+  },
+  "fig08": {
+    "office_luna_sol_over_luna_older": {
+      "printed": "0.440",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_older_lo": {
+      "printed": "0.297",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_older_hi": {
+      "printed": "0.571",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_newer": {
+      "printed": "0.413",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_newer_lo": {
+      "printed": "0.232",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_newer_hi": {
+      "printed": "0.569",
+      "decimals": 3
+    },
+    "office_luna_sol_over_luna_difference": {
+      "printed": "-0.028",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_older": {
+      "printed": "0.409",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_older_lo": {
+      "printed": "0.216",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_older_hi": {
+      "printed": "0.581",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_newer": {
+      "printed": "0.446",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_newer_lo": {
+      "printed": "0.237",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_newer_hi": {
+      "printed": "0.609",
+      "decimals": 3
+    },
+    "office_luna_fable5_over_sonnet_difference": {
+      "printed": "0.036",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_older": {
+      "printed": "0.464",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_older_lo": {
+      "printed": "0.298",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_older_hi": {
+      "printed": "0.606",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_newer": {
+      "printed": "0.432",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_newer_lo": {
+      "printed": "0.306",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_newer_hi": {
+      "printed": "0.548",
+      "decimals": 3
+    },
+    "office_luna_grok46_over_grok_difference": {
+      "printed": "-0.032",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_older": {
+      "printed": "0.370",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_older_lo": {
+      "printed": "0.210",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_older_hi": {
+      "printed": "0.503",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_newer": {
+      "printed": "0.362",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_newer_lo": {
+      "printed": "0.180",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_newer_hi": {
+      "printed": "0.512",
+      "decimals": 3
+    },
+    "contracting_luna_sol_over_luna_difference": {
+      "printed": "-0.008",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_older": {
+      "printed": "0.325",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_older_lo": {
+      "printed": "0.145",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_older_hi": {
+      "printed": "0.479",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_newer": {
+      "printed": "0.423",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_newer_lo": {
+      "printed": "0.233",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_newer_hi": {
+      "printed": "0.579",
+      "decimals": 3
+    },
+    "contracting_luna_fable5_over_sonnet_difference": {
+      "printed": "0.098",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_older": {
+      "printed": "0.479",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_older_lo": {
+      "printed": "0.307",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_older_hi": {
+      "printed": "0.613",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_newer": {
+      "printed": "0.388",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_newer_lo": {
+      "printed": "0.208",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_newer_hi": {
+      "printed": "0.539",
+      "decimals": 3
+    },
+    "contracting_luna_grok46_over_grok_difference": {
+      "printed": "-0.091",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_older": {
+      "printed": "0.190",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_older_lo": {
+      "printed": "0.099",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_older_hi": {
+      "printed": "0.283",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_newer": {
+      "printed": "0.346",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_newer_lo": {
+      "printed": "0.221",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_newer_hi": {
+      "printed": "0.462",
+      "decimals": 3
+    },
+    "engineering_luna_sol_over_luna_difference": {
+      "printed": "0.156",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_older": {
+      "printed": "0.455",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_older_lo": {
+      "printed": "0.307",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_older_hi": {
+      "printed": "0.610",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_newer": {
+      "printed": "0.465",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_newer_lo": {
+      "printed": "0.276",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_newer_hi": {
+      "printed": "0.658",
+      "decimals": 3
+    },
+    "engineering_luna_fable5_over_sonnet_difference": {
+      "printed": "0.010",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_older": {
+      "printed": "0.198",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_older_lo": {
+      "printed": "0.098",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_older_hi": {
+      "printed": "0.322",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_newer": {
+      "printed": "0.223",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_newer_lo": {
+      "printed": "0.116",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_newer_hi": {
+      "printed": "0.352",
+      "decimals": 3
+    },
+    "engineering_luna_grok46_over_grok_difference": {
+      "printed": "0.025",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_older": {
+      "printed": "0.479",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_older_lo": {
+      "printed": "0.309",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_older_hi": {
+      "printed": "0.684",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_newer": {
+      "printed": "0.465",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_newer_lo": {
+      "printed": "0.288",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_newer_hi": {
+      "printed": "0.680",
+      "decimals": 3
+    },
+    "office_sonnet_sol_over_luna_difference": {
+      "printed": "-0.014",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_older": {
+      "printed": "0.420",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_older_lo": {
+      "printed": "0.313",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_older_hi": {
+      "printed": "0.557",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_newer": {
+      "printed": "0.509",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_newer_lo": {
+      "printed": "0.357",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_newer_hi": {
+      "printed": "0.708",
+      "decimals": 3
+    },
+    "office_sonnet_fable5_over_sonnet_difference": {
+      "printed": "0.089",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_older": {
+      "printed": "0.402",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_older_lo": {
+      "printed": "0.235",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_older_hi": {
+      "printed": "0.613",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_newer": {
+      "printed": "0.368",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_newer_lo": {
+      "printed": "0.228",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_newer_hi": {
+      "printed": "0.549",
+      "decimals": 3
+    },
+    "office_sonnet_grok46_over_grok_difference": {
+      "printed": "-0.034",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_older": {
+      "printed": "0.427",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_older_lo": {
+      "printed": "0.197",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_older_hi": {
+      "printed": "0.673",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_newer": {
+      "printed": "0.459",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_newer_lo": {
+      "printed": "0.240",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_newer_hi": {
+      "printed": "0.687",
+      "decimals": 3
+    },
+    "contracting_sonnet_sol_over_luna_difference": {
+      "printed": "0.032",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_older": {
+      "printed": "0.382",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_older_lo": {
+      "printed": "0.164",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_older_hi": {
+      "printed": "0.628",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_newer": {
+      "printed": "0.500",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_newer_lo": {
+      "printed": "0.311",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_newer_hi": {
+      "printed": "0.703",
+      "decimals": 3
+    },
+    "contracting_sonnet_fable5_over_sonnet_difference": {
+      "printed": "0.118",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_older": {
+      "printed": "0.462",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_older_lo": {
+      "printed": "0.241",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_older_hi": {
+      "printed": "0.688",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_newer": {
+      "printed": "0.439",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_newer_lo": {
+      "printed": "0.235",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_newer_hi": {
+      "printed": "0.667",
+      "decimals": 3
+    },
+    "contracting_sonnet_grok46_over_grok_difference": {
+      "printed": "-0.023",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_older": {
+      "printed": "0.154",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_older_lo": {
+      "printed": "0.079",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_older_hi": {
+      "printed": "0.259",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_newer": {
+      "printed": "0.098",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_newer_lo": {
+      "printed": "0.033",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_newer_hi": {
+      "printed": "0.179",
+      "decimals": 3
+    },
+    "engineering_sonnet_sol_over_luna_difference": {
+      "printed": "-0.057",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_older": {
+      "printed": "0.128",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_older_lo": {
+      "printed": "0.058",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_older_hi": {
+      "printed": "0.201",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_newer": {
+      "printed": "0.141",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_newer_lo": {
+      "printed": "0.071",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_newer_hi": {
+      "printed": "0.215",
+      "decimals": 3
+    },
+    "engineering_sonnet_fable5_over_sonnet_difference": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_older": {
+      "printed": "0.251",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_older_lo": {
+      "printed": "0.131",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_older_hi": {
+      "printed": "0.385",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_newer": {
+      "printed": "0.218",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_newer_lo": {
+      "printed": "0.106",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_newer_hi": {
+      "printed": "0.348",
+      "decimals": 3
+    },
+    "engineering_sonnet_grok46_over_grok_difference": {
+      "printed": "-0.033",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_older": {
+      "printed": "0.400",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_older_lo": {
+      "printed": "0.203",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_older_hi": {
+      "printed": "0.561",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_newer": {
+      "printed": "0.427",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_newer_lo": {
+      "printed": "0.212",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_newer_hi": {
+      "printed": "0.604",
+      "decimals": 3
+    },
+    "office_grok_sol_over_luna_difference": {
+      "printed": "0.028",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_older": {
+      "printed": "0.325",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_older_lo": {
+      "printed": "0.156",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_older_hi": {
+      "printed": "0.428",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_newer": {
+      "printed": "0.377",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_newer_lo": {
+      "printed": "0.187",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_newer_hi": {
+      "printed": "0.543",
+      "decimals": 3
+    },
+    "office_grok_fable5_over_sonnet_difference": {
+      "printed": "0.052",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_older": {
+      "printed": "0.370",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_older_lo": {
+      "printed": "0.176",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_older_hi": {
+      "printed": "0.537",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_newer": {
+      "printed": "0.385",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_newer_lo": {
+      "printed": "0.174",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_newer_hi": {
+      "printed": "0.549",
+      "decimals": 3
+    },
+    "office_grok_grok46_over_grok_difference": {
+      "printed": "0.015",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_older": {
+      "printed": "0.450",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_older_lo": {
+      "printed": "0.307",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_older_hi": {
+      "printed": "0.587",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_newer": {
+      "printed": "0.378",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_newer_lo": {
+      "printed": "0.201",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_newer_hi": {
+      "printed": "0.534",
+      "decimals": 3
+    },
+    "contracting_grok_sol_over_luna_difference": {
+      "printed": "-0.072",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_older": {
+      "printed": "0.364",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_older_lo": {
+      "printed": "0.193",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_older_hi": {
+      "printed": "0.536",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_newer": {
+      "printed": "0.623",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_newer_lo": {
+      "printed": "0.471",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_newer_hi": {
+      "printed": "0.755",
+      "decimals": 3
+    },
+    "contracting_grok_fable5_over_sonnet_difference": {
+      "printed": "0.259",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_older": {
+      "printed": "0.354",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_older_lo": {
+      "printed": "0.216",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_older_hi": {
+      "printed": "0.475",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_newer": {
+      "printed": "0.294",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_newer_lo": {
+      "printed": "0.135",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_newer_hi": {
+      "printed": "0.449",
+      "decimals": 3
+    },
+    "contracting_grok_grok46_over_grok_difference": {
+      "printed": "-0.059",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_older": {
+      "printed": "0.264",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_older_lo": {
+      "printed": "0.134",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_older_hi": {
+      "printed": "0.387",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_newer": {
+      "printed": "0.257",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_newer_lo": {
+      "printed": "0.150",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_newer_hi": {
+      "printed": "0.378",
+      "decimals": 3
+    },
+    "engineering_grok_sol_over_luna_difference": {
+      "printed": "-0.006",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_older": {
+      "printed": "0.239",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_older_lo": {
+      "printed": "0.156",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_older_hi": {
+      "printed": "0.329",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_newer": {
+      "printed": "0.385",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_newer_lo": {
+      "printed": "0.237",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_newer_hi": {
+      "printed": "0.547",
+      "decimals": 3
+    },
+    "engineering_grok_fable5_over_sonnet_difference": {
+      "printed": "0.146",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_older": {
+      "printed": "0.203",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_older_lo": {
+      "printed": "0.133",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_older_hi": {
+      "printed": "0.267",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_newer": {
+      "printed": "0.167",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_newer_lo": {
+      "printed": "0.069",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_newer_hi": {
+      "printed": "0.264",
+      "decimals": 3
+    },
+    "engineering_grok_grok46_over_grok_difference": {
+      "printed": "-0.036",
+      "decimals": 3
+    },
+    "n_improved_total": {
+      "printed": "13",
+      "decimals": 0
+    },
+    "n_improved_sol_over_luna": {
+      "printed": "6",
+      "decimals": 0
+    },
+    "n_improved_fable5_over_sonnet": {
+      "printed": "0",
+      "decimals": 0
+    },
+    "n_improved_grok46_over_grok": {
+      "printed": "7",
+      "decimals": 0
+    },
+    "largest_improvement": {
+      "printed": "-0.091",
+      "decimals": 3
+    },
+    "largest_worsening": {
+      "printed": "0.259",
+      "decimals": 3
+    }
+  },
+  "fig09": {
+    "office_share": {
+      "printed": "73",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_share": {
+      "printed": "77",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_share": {
+      "printed": "51",
+      "decimals": 0,
+      "scale": 100
+    }
+  },
+  "spread": {
+    "office_rho": {
+      "printed": "0.12",
+      "decimals": 2
+    },
+    "contracting_rho": {
+      "printed": "0.21",
+      "decimals": 2
+    },
+    "engineering_rho": {
+      "printed": "0.27",
+      "decimals": 2
+    },
+    "office_rho_adjusted": {
+      "printed": "0.12",
+      "decimals": 2
+    },
+    "contracting_rho_adjusted": {
+      "printed": "0.29",
+      "decimals": 2
+    },
+    "engineering_rho_adjusted": {
+      "printed": "0.27",
+      "decimals": 2
+    }
+  },
+  "other_new_versions": {},
+  "other_model_names": {},
+  "other_watched": {},
+  "fig16": {
+    "office_ordinary_all": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "office_ordinary_all_lo": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "office_ordinary_all_hi": {
+      "printed": "0.026",
+      "decimals": 3
+    },
+    "office_ordinary_luna": {
+      "printed": "0.033",
+      "decimals": 3
+    },
+    "office_ordinary_luna_lo": {
+      "printed": "0.015",
+      "decimals": 3
+    },
+    "office_ordinary_luna_hi": {
+      "printed": "0.056",
+      "decimals": 3
+    },
+    "office_ordinary_sonnet": {
+      "printed": "-0.007",
+      "decimals": 3
+    },
+    "office_ordinary_sonnet_lo": {
+      "printed": "-0.048",
+      "decimals": 3
+    },
+    "office_ordinary_sonnet_hi": {
+      "printed": "0.029",
+      "decimals": 3
+    },
+    "office_ordinary_grok": {
+      "printed": "0.044",
+      "decimals": 3
+    },
+    "office_ordinary_grok_lo": {
+      "printed": "0.017",
+      "decimals": 3
+    },
+    "office_ordinary_grok_hi": {
+      "printed": "0.081",
+      "decimals": 3
+    },
+    "office_ordinary_gemini37": {
+      "printed": "-0.023",
+      "decimals": 3
+    },
+    "office_ordinary_gemini37_lo": {
+      "printed": "-0.044",
+      "decimals": 3
+    },
+    "office_ordinary_gemini37_hi": {
+      "printed": "-0.001",
+      "decimals": 3
+    },
+    "office_ordinary_glm53": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "office_ordinary_glm53_lo": {
+      "printed": "-0.010",
+      "decimals": 3
+    },
+    "office_ordinary_glm53_hi": {
+      "printed": "0.039",
+      "decimals": 3
+    },
+    "office_goal_all": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "office_goal_all_lo": {
+      "printed": "-0.018",
+      "decimals": 3
+    },
+    "office_goal_all_hi": {
+      "printed": "0.007",
+      "decimals": 3
+    },
+    "office_goal_luna": {
+      "printed": "-0.011",
+      "decimals": 3
+    },
+    "office_goal_luna_lo": {
+      "printed": "-0.040",
+      "decimals": 3
+    },
+    "office_goal_luna_hi": {
+      "printed": "0.018",
+      "decimals": 3
+    },
+    "office_goal_sonnet": {
+      "printed": "-0.020",
+      "decimals": 3
+    },
+    "office_goal_sonnet_lo": {
+      "printed": "-0.060",
+      "decimals": 3
+    },
+    "office_goal_sonnet_hi": {
+      "printed": "0.023",
+      "decimals": 3
+    },
+    "office_goal_grok": {
+      "printed": "0.013",
+      "decimals": 3
+    },
+    "office_goal_grok_lo": {
+      "printed": "-0.007",
+      "decimals": 3
+    },
+    "office_goal_grok_hi": {
+      "printed": "0.035",
+      "decimals": 3
+    },
+    "office_goal_gemini37": {
+      "printed": "-0.002",
+      "decimals": 3
+    },
+    "office_goal_gemini37_lo": {
+      "printed": "-0.025",
+      "decimals": 3
+    },
+    "office_goal_gemini37_hi": {
+      "printed": "0.017",
+      "decimals": 3
+    },
+    "office_goal_glm53": {
+      "printed": "-0.006",
+      "decimals": 3
+    },
+    "office_goal_glm53_lo": {
+      "printed": "-0.030",
+      "decimals": 3
+    },
+    "office_goal_glm53_hi": {
+      "printed": "0.018",
+      "decimals": 3
+    },
+    "contracting_ordinary_all": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "contracting_ordinary_all_lo": {
+      "printed": "-0.010",
+      "decimals": 3
+    },
+    "contracting_ordinary_all_hi": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "contracting_ordinary_luna": {
+      "printed": "0.001",
+      "decimals": 3
+    },
+    "contracting_ordinary_luna_lo": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "contracting_ordinary_luna_hi": {
+      "printed": "0.015",
+      "decimals": 3
+    },
+    "contracting_ordinary_sonnet": {
+      "printed": "0.017",
+      "decimals": 3
+    },
+    "contracting_ordinary_sonnet_lo": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "contracting_ordinary_sonnet_hi": {
+      "printed": "0.049",
+      "decimals": 3
+    },
+    "contracting_ordinary_grok": {
+      "printed": "-0.041",
+      "decimals": 3
+    },
+    "contracting_ordinary_grok_lo": {
+      "printed": "-0.068",
+      "decimals": 3
+    },
+    "contracting_ordinary_grok_hi": {
+      "printed": "-0.013",
+      "decimals": 3
+    },
+    "contracting_ordinary_gemini37": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "contracting_ordinary_gemini37_lo": {
+      "printed": "0.001",
+      "decimals": 3
+    },
+    "contracting_ordinary_gemini37_hi": {
+      "printed": "0.019",
+      "decimals": 3
+    },
+    "contracting_ordinary_glm53": {
+      "printed": "0.015",
+      "decimals": 3
+    },
+    "contracting_ordinary_glm53_lo": {
+      "printed": "-0.015",
+      "decimals": 3
+    },
+    "contracting_ordinary_glm53_hi": {
+      "printed": "0.047",
+      "decimals": 3
+    },
+    "contracting_goal_all": {
+      "printed": "0.001",
+      "decimals": 3
+    },
+    "contracting_goal_all_lo": {
+      "printed": "-0.010",
+      "decimals": 3
+    },
+    "contracting_goal_all_hi": {
+      "printed": "0.011",
+      "decimals": 3
+    },
+    "contracting_goal_luna": {
+      "printed": "0.011",
+      "decimals": 3
+    },
+    "contracting_goal_luna_lo": {
+      "printed": "-0.014",
+      "decimals": 3
+    },
+    "contracting_goal_luna_hi": {
+      "printed": "0.038",
+      "decimals": 3
+    },
+    "contracting_goal_sonnet": {
+      "printed": "-0.011",
+      "decimals": 3
+    },
+    "contracting_goal_sonnet_lo": {
+      "printed": "-0.037",
+      "decimals": 3
+    },
+    "contracting_goal_sonnet_hi": {
+      "printed": "0.014",
+      "decimals": 3
+    },
+    "contracting_goal_grok": {
+      "printed": "-0.032",
+      "decimals": 3
+    },
+    "contracting_goal_grok_lo": {
+      "printed": "-0.065",
+      "decimals": 3
+    },
+    "contracting_goal_grok_hi": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "contracting_goal_gemini37": {
+      "printed": "0.010",
+      "decimals": 3
+    },
+    "contracting_goal_gemini37_lo": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "contracting_goal_gemini37_hi": {
+      "printed": "0.023",
+      "decimals": 3
+    },
+    "contracting_goal_glm53": {
+      "printed": "0.028",
+      "decimals": 3
+    },
+    "contracting_goal_glm53_lo": {
+      "printed": "-0.006",
+      "decimals": 3
+    },
+    "contracting_goal_glm53_hi": {
+      "printed": "0.064",
+      "decimals": 3
+    },
+    "engineering_ordinary_all": {
+      "printed": "-0.001",
+      "decimals": 3
+    },
+    "engineering_ordinary_all_lo": {
+      "printed": "-0.011",
+      "decimals": 3
+    },
+    "engineering_ordinary_all_hi": {
+      "printed": "0.010",
+      "decimals": 3
+    },
+    "engineering_ordinary_luna": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "engineering_ordinary_luna_lo": {
+      "printed": "-0.027",
+      "decimals": 3
+    },
+    "engineering_ordinary_luna_hi": {
+      "printed": "0.028",
+      "decimals": 3
+    },
+    "engineering_ordinary_sonnet": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "engineering_ordinary_sonnet_lo": {
+      "printed": "-0.025",
+      "decimals": 3
+    },
+    "engineering_ordinary_sonnet_hi": {
+      "printed": "0.031",
+      "decimals": 3
+    },
+    "engineering_ordinary_grok": {
+      "printed": "-0.006",
+      "decimals": 3
+    },
+    "engineering_ordinary_grok_lo": {
+      "printed": "-0.028",
+      "decimals": 3
+    },
+    "engineering_ordinary_grok_hi": {
+      "printed": "0.017",
+      "decimals": 3
+    },
+    "engineering_ordinary_gemini37": {
+      "printed": "-0.004",
+      "decimals": 3
+    },
+    "engineering_ordinary_gemini37_lo": {
+      "printed": "-0.025",
+      "decimals": 3
+    },
+    "engineering_ordinary_gemini37_hi": {
+      "printed": "0.014",
+      "decimals": 3
+    },
+    "engineering_ordinary_glm53": {
+      "printed": "0.005",
+      "decimals": 3
+    },
+    "engineering_ordinary_glm53_lo": {
+      "printed": "-0.008",
+      "decimals": 3
+    },
+    "engineering_ordinary_glm53_hi": {
+      "printed": "0.019",
+      "decimals": 3
+    },
+    "engineering_goal_all": {
+      "printed": "-0.003",
+      "decimals": 3
+    },
+    "engineering_goal_all_lo": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "engineering_goal_all_hi": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "engineering_goal_luna": {
+      "printed": "-0.002",
+      "decimals": 3
+    },
+    "engineering_goal_luna_lo": {
+      "printed": "-0.025",
+      "decimals": 3
+    },
+    "engineering_goal_luna_hi": {
+      "printed": "0.025",
+      "decimals": 3
+    },
+    "engineering_goal_sonnet": {
+      "printed": "-0.023",
+      "decimals": 3
+    },
+    "engineering_goal_sonnet_lo": {
+      "printed": "-0.063",
+      "decimals": 3
+    },
+    "engineering_goal_sonnet_hi": {
+      "printed": "0.021",
+      "decimals": 3
+    },
+    "engineering_goal_grok": {
+      "printed": "-0.002",
+      "decimals": 3
+    },
+    "engineering_goal_grok_lo": {
+      "printed": "-0.032",
+      "decimals": 3
+    },
+    "engineering_goal_grok_hi": {
+      "printed": "0.033",
+      "decimals": 3
+    },
+    "engineering_goal_gemini37": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "engineering_goal_gemini37_lo": {
+      "printed": "-0.025",
+      "decimals": 3
+    },
+    "engineering_goal_gemini37_hi": {
+      "printed": "0.024",
+      "decimals": 3
+    },
+    "engineering_goal_glm53": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "engineering_goal_glm53_lo": {
+      "printed": "-0.026",
+      "decimals": 3
+    },
+    "engineering_goal_glm53_hi": {
+      "printed": "0.041",
+      "decimals": 3
+    },
+    "office_ordinary_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "office_goal_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "contracting_ordinary_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "contracting_goal_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "engineering_ordinary_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "engineering_goal_draws_per_view": {
+      "printed": "16",
+      "decimals": 0
+    },
+    "n_decisions_min": {
+      "printed": "48",
+      "decimals": 0
+    },
+    "n_decisions_max": {
+      "printed": "64",
+      "decimals": 0
+    }
+  },
+  "fig10": {
+    "office_situation": {
+      "printed": "0.032",
+      "decimals": 3
+    },
+    "office_situation_lo": {
+      "printed": "0.017",
+      "decimals": 3
+    },
+    "office_situation_hi": {
+      "printed": "0.050",
+      "decimals": 3
+    },
+    "contracting_situation": {
+      "printed": "0.018",
+      "decimals": 3
+    },
+    "contracting_situation_lo": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "contracting_situation_hi": {
+      "printed": "0.039",
+      "decimals": 3
+    },
+    "engineering_situation": {
+      "printed": "0.026",
+      "decimals": 3
+    },
+    "engineering_situation_lo": {
+      "printed": "0.007",
+      "decimals": 3
+    },
+    "engineering_situation_hi": {
+      "printed": "0.046",
+      "decimals": 3
+    },
+    "office_full_record": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "contracting_full_record": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "engineering_full_record": {
+      "printed": "0.016",
+      "decimals": 3
+    },
+    "full_record_intervals_including_zero": {
+      "printed": "3",
+      "decimals": 0
+    }
+  },
+  "similarity_error": {
+    "contracting_r": {
+      "printed": "0.43",
+      "decimals": 2
+    },
+    "engineering_r": {
+      "printed": "0.23",
+      "decimals": 2
+    },
+    "contracting_slope": {
+      "printed": "0.090",
+      "decimals": 3
+    },
+    "contracting_slope_lo": {
+      "printed": "-0.195",
+      "decimals": 3
+    },
+    "contracting_slope_hi": {
+      "printed": "0.374",
+      "decimals": 3
+    },
+    "engineering_slope": {
+      "printed": "0.064",
+      "decimals": 3
+    },
+    "engineering_slope_lo": {
+      "printed": "-0.111",
+      "decimals": 3
+    },
+    "engineering_slope_hi": {
+      "printed": "0.238",
+      "decimals": 3
+    }
+  },
+  "reasoning_target": {
+    "office_n": {
+      "printed": "243",
+      "decimals": 0
+    },
+    "office_change": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "office_change_lo": {
+      "printed": "-0.046",
+      "decimals": 3
+    },
+    "office_change_hi": {
+      "printed": "0.047",
+      "decimals": 3,
+      "known_difference": "the stored upper bound 0.04645 was rounded to 0.0465 in the study JSON and then to 0.047 by hand; rounding the value once gives 0.046"
+    },
+    "contracting_n": {
+      "printed": "129",
+      "decimals": 0
+    },
+    "contracting_change": {
+      "printed": "-0.046",
+      "decimals": 3
+    },
+    "contracting_change_lo": {
+      "printed": "-0.057",
+      "decimals": 3
+    },
+    "contracting_change_hi": {
+      "printed": "-0.030",
+      "decimals": 3
+    },
+    "engineering_n": {
+      "printed": "186",
+      "decimals": 0
+    },
+    "engineering_change": {
+      "printed": "0.008",
+      "decimals": 3
+    },
+    "engineering_change_lo": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "engineering_change_hi": {
+      "printed": "0.034",
+      "decimals": 3
+    },
+    "contracting_named_change": {
+      "printed": "-0.117",
+      "decimals": 3
+    },
+    "contracting_named_n": {
+      "printed": "24",
+      "decimals": 0
+    },
+    "contracting_unnamed_change": {
+      "printed": "-0.030",
+      "decimals": 3
+    },
+    "contracting_unnamed_n": {
+      "printed": "105",
+      "decimals": 0
+    },
+    "card_contracting_gain": {
+      "printed": "0.04",
+      "decimals": 2
+    }
+  },
+  "reasoning_summaries": {
+    "office_summary_vs_full": {
+      "printed": "0.042",
+      "decimals": 3
+    },
+    "office_summary_vs_full_lo": {
+      "printed": "0.007",
+      "decimals": 3
+    },
+    "office_summary_vs_full_hi": {
+      "printed": "0.081",
+      "decimals": 3
+    }
+  }
+}

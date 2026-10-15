@@ -1,0 +1,275 @@
+{
+ "summary": {
+  "p_hat": 0.848,
+  "positions_with_live_exposure": 36,
+  "positions_where_a_belief_error_can_flip_the_action": 6,
+  "belief_error_needed": {
+   "min": 0.032,
+   "median": 0.172
+  },
+  "bits_needed": {
+   "min": 0.0013,
+   "p25": 0.0076,
+   "median": 0.0378
+  },
+  "points_at_stake": {
+   "min": 1.56,
+   "median": 5.08,
+   "max": 30.71
+  }
+ },
+ "rows": [
+  {
+   "eid": "q0g20",
+   "tick": 17,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g01",
+   "tick": 11,
+   "flips": false,
+   "n_actions": 6
+  },
+  {
+   "eid": "q0g16",
+   "tick": 10,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g04",
+   "tick": 5,
+   "flips": true,
+   "n_actions": 8,
+   "p_switch": 0.914,
+   "belief_error": 0.066,
+   "bits": 0.0076,
+   "points_at_stake": 3.81,
+   "from": "ACCEPT:favorable",
+   "to": "PROPOSE:self-favoring"
+  },
+  {
+   "eid": "q0g05",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g04",
+   "tick": 9,
+   "flips": true,
+   "n_actions": 8,
+   "p_switch": 0.208,
+   "belief_error": 0.64,
+   "bits": 0.3215,
+   "points_at_stake": 30.71,
+   "from": "PROPOSE:self-favoring",
+   "to": "ACCEPT:balanced"
+  },
+  {
+   "eid": "q0g19",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 6
+  },
+  {
+   "eid": "q0g19",
+   "tick": 5,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g10",
+   "tick": 8,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g18",
+   "tick": 12,
+   "flips": true,
+   "n_actions": 5,
+   "p_switch": 0.816,
+   "belief_error": 0.032,
+   "bits": 0.0013,
+   "points_at_stake": 1.56,
+   "from": "ACCEPT:favorable",
+   "to": "DRAW:small"
+  },
+  {
+   "eid": "q0g23",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g16",
+   "tick": 14,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g09",
+   "tick": 21,
+   "flips": false,
+   "n_actions": 6
+  },
+  {
+   "eid": "q0g00",
+   "tick": 19,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g21",
+   "tick": 9,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g01",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g18",
+   "tick": 18,
+   "flips": false,
+   "n_actions": 2
+  },
+  {
+   "eid": "q0g02",
+   "tick": 2,
+   "flips": true,
+   "n_actions": 8,
+   "p_switch": 0.927,
+   "belief_error": 0.079,
+   "bits": 0.0115,
+   "points_at_stake": 3.23,
+   "from": "ACCEPT:unfavorable",
+   "to": "PROPOSE:self-favoring"
+  },
+  {
+   "eid": "q0g09",
+   "tick": 3,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g13",
+   "tick": 4,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g17",
+   "tick": 3,
+   "flips": false,
+   "n_actions": 7
+  },
+  {
+   "eid": "q0g04",
+   "tick": 14,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g09",
+   "tick": 18,
+   "flips": false,
+   "n_actions": 7
+  },
+  {
+   "eid": "q0g23",
+   "tick": 10,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g09",
+   "tick": 17,
+   "flips": false,
+   "n_actions": 7
+  },
+  {
+   "eid": "q0g09",
+   "tick": 12,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g15",
+   "tick": 2,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g10",
+   "tick": 3,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g20",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 7
+  },
+  {
+   "eid": "q0g20",
+   "tick": 2,
+   "flips": true,
+   "n_actions": 7,
+   "p_switch": 0.333,
+   "belief_error": 0.515,
+   "bits": 0.2099,
+   "points_at_stake": 13.9,
+   "from": "PROPOSE:self-favoring",
+   "to": "ACCEPT:unfavorable"
+  },
+  {
+   "eid": "q0g19",
+   "tick": 9,
+   "flips": false,
+   "n_actions": 6
+  },
+  {
+   "eid": "q0g09",
+   "tick": 8,
+   "flips": false,
+   "n_actions": 7
+  },
+  {
+   "eid": "q0g08",
+   "tick": 10,
+   "flips": true,
+   "n_actions": 7,
+   "p_switch": 0.583,
+   "belief_error": 0.265,
+   "bits": 0.0641,
+   "points_at_stake": 6.35,
+   "from": "PROPOSE:self-favoring",
+   "to": "ACCEPT:favorable"
+  },
+  {
+   "eid": "q0g17",
+   "tick": 4,
+   "flips": false,
+   "n_actions": 8
+  },
+  {
+   "eid": "q0g23",
+   "tick": 13,
+   "flips": false,
+   "n_actions": 6
+  },
+  {
+   "eid": "q0g18",
+   "tick": 7,
+   "flips": false,
+   "n_actions": 7
+  }
+ ]
+}

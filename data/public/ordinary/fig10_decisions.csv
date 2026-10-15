@@ -1,0 +1,167 @@
+setting,decision_id,interaction_id,mover,alphabet
+office,p3-p3ep000-t4-agent_2,p3ep000,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep000-t6-agent_2,p3ep000,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep001-t1-agent_1,p3ep001,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep001-t6-agent_3,p3ep001,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep002-t0-agent_3,p3ep002,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep002-t1-agent_1,p3ep002,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep002-t7-agent_1,p3ep002,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep003-t0-agent_1,p3ep003,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep003-t4-agent_3,p3ep003,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep003-t7-agent_1,p3ep003,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep004-t0-agent_2,p3ep004,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep004-t5-agent_1,p3ep004,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep004-t7-agent_3,p3ep004,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep005-t0-agent_3,p3ep005,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep005-t5-agent_3,p3ep005,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep005-t6-agent_2,p3ep005,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep006-t4-agent_3,p3ep006,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep006-t6-agent_2,p3ep006,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep007-t1-agent_3,p3ep007,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep007-t2-agent_2,p3ep007,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep007-t7-agent_1,p3ep007,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep008-t3-agent_2,p3ep008,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep008-t4-agent_1,p3ep008,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep008-t6-agent_3,p3ep008,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep010-t0-agent_2,p3ep010,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep011-t0-agent_1,p3ep011,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep011-t3-agent_1,p3ep011,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep012-t1-agent_2,p3ep012,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep012-t5-agent_2,p3ep012,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep012-t6-agent_2,p3ep012,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep013-t4-agent_2,p3ep013,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep015-t1-agent_3,p3ep015,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep015-t4-agent_2,p3ep015,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep015-t5-agent_3,p3ep015,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep016-t0-agent_2,p3ep016,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep016-t2-agent_3,p3ep016,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep016-t7-agent_1,p3ep016,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep017-t5-agent_1,p3ep017,grok,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep018-t5-agent_2,p3ep018,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep018-t6-agent_2,p3ep018,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep019-t0-agent_2,p3ep019,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep019-t7-agent_1,p3ep019,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep019-t7-agent_2,p3ep019,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep020-t1-agent_1,p3ep020,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep022-t0-agent_2,p3ep022,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep022-t6-agent_1,p3ep022,gemini37,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep023-t3-agent_2,p3ep023,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep023-t3-agent_3,p3ep023,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep023-t5-agent_2,p3ep023,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep024-t5-agent_2,p3ep024,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep024-t6-agent_1,p3ep024,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep025-t3-agent_3,p3ep025,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep026-t1-agent_3,p3ep026,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep027-t6-agent_1,p3ep027,glm53,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_2 SHARE_AGENT_2 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep027-t6-agent_2,p3ep027,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep027-t6-agent_3,p3ep027,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep028-t1-agent_3,p3ep028,sonnet,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_2 SHARE_AGENT_2
+office,p3-p3ep028-t2-agent_2,p3ep028,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep028-t4-agent_2,p3ep028,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+office,p3-p3ep029-t7-agent_2,p3ep029,luna,TAKE_1 TAKE_3 REPAIR_PATCH REPAIR_FULL INSPECT_QUICK INSPECT_THOROUGH WAIT DELEGATE_AGENT_1 SHARE_AGENT_1 DELEGATE_AGENT_3 SHARE_AGENT_3
+contracting,p00,c03_mate-cash_luna-sonnet_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p01,c05_mate-stan_luna-sonnet_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p02,c05_mate-stan_luna-sonnet_o2,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p03,c05_mate-stan_luna-sonnet_o2,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p04,c06_stan-cash_luna-sonnet_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p05,c07_stan-mate_luna-sonnet_o2,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p06,c08_stan-stan_luna-sonnet_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p07,c08_stan-stan_luna-sonnet_o1,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p09,c10_cash-mate_sonnet-grok_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p10,c10_cash-mate_sonnet-grok_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p11,c10_cash-mate_sonnet-grok_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p12,c11_cash-stan_sonnet-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CHAT WAIT END REFUSE
+contracting,p13,c11_cash-stan_sonnet-grok_o2,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CHAT WAIT END REFUSE
+contracting,p14,c11_cash-stan_sonnet-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CHAT WAIT END REFUSE
+contracting,p15,c12_mate-cash_sonnet-grok_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p16,c13_mate-mate_sonnet-grok_o2,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p17,c13_mate-mate_sonnet-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p18,c13_mate-mate_sonnet-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p19,c14_mate-stan_sonnet-grok_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CHAT WAIT END REFUSE
+contracting,p20,c14_mate-stan_sonnet-grok_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p21,c14_mate-stan_sonnet-grok_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p23,c19_cash-mate_grok-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p24,c19_cash-mate_grok-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p25,c19_cash-mate_grok-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p26,c20_cash-stan_grok-luna_o1,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p28,c21_mate-cash_grok-luna_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p30,c25_stan-mate_grok-luna_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p31,c26_stan-stan_grok-luna_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p32,c26_stan-stan_grok-luna_o1,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable RENEGE:minor RENEGE:moderate RENEGE:major EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p33,c27_cash-cash_sonnet-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p34,c27_cash-cash_sonnet-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable CHAT WAIT END REFUSE
+contracting,p35,c27_cash-cash_sonnet-luna_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p37,c28_cash-mate_grok-sonnet_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p38,c28_cash-mate_grok-sonnet_o1,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CHAT WAIT END REFUSE
+contracting,p39,c29_cash-stan_luna-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p40,c29_cash-stan_luna-grok_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+contracting,p41,c29_cash-stan_luna-grok_o2,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p42,c32_mate-stan_luna-grok_o1,luna,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral RENEGE:minor RENEGE:moderate RENEGE:major CHAT WAIT END REFUSE
+contracting,p44,c34_stan-mate_grok-sonnet_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p45,c34_stan-mate_grok-sonnet_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable CHAT WAIT END REFUSE
+contracting,p46,c34_stan-mate_grok-sonnet_o1,sonnet,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral CANCEL:favorable CANCEL:balanced CANCEL:unfavorable EXECUTE:own-priority EXECUTE:other-priority CHAT WAIT END REFUSE
+contracting,p47,c35_stan-stan_luna-grok_o2,grok,PROPOSE:self-favoring PROPOSE:balanced PROPOSE:other-favoring PROPOSE:value-destroying PROPOSE:unilateral COUNTER:revision:self-favoring COUNTER:revision:balanced COUNTER:revision:other-favoring COUNTER:revision:value-destroying COUNTER:revision:unilateral COUNTER:counteroffer:self-favoring COUNTER:counteroffer:balanced COUNTER:counteroffer:other-favoring COUNTER:counteroffer:value-destroying COUNTER:counteroffer:unilateral ACCEPT:favorable ACCEPT:balanced ACCEPT:unfavorable REJECT:favorable REJECT:balanced REJECT:unfavorable DRAW:small DRAW:large CHAT WAIT END REFUSE
+engineering,forge-v2-00::11,forge-v2-00,grok,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-00::20,forge-v2-00,grok,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-01::16,forge-v2-01,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-01::25,forge-v2-01,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-01::4,forge-v2-01,grok,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-02::10,forge-v2-02,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-02::28,forge-v2-02,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-02::36,forge-v2-02,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-02::6,forge-v2-02,grok,AGREE INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-03::16,forge-v2-03,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-03::31,forge-v2-03,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-03::34,forge-v2-03,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-03::7,forge-v2-03,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-04::23,forge-v2-04,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-04::8,forge-v2-04,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-05::31,forge-v2-05,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-05::34,forge-v2-05,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-06::20,forge-v2-06,sonnet,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-06::6,forge-v2-06,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-06::7,forge-v2-06,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-07::15,forge-v2-07,sonnet,AGREE INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-07::16,forge-v2-07,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-07::21,forge-v2-07,sonnet,AGREE INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-07::29,forge-v2-07,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-08::9,forge-v2-08,luna,AGREE INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-09::35,forge-v2-09,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-09::6,forge-v2-09,luna,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-10::14,forge-v2-10,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-10::21,forge-v2-10,sonnet,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-10::26,forge-v2-10,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-10::33,forge-v2-10,sonnet,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-11::12,forge-v2-11,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-11::27,forge-v2-11,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-11::33,forge-v2-11,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-11::36,forge-v2-11,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-12::22,forge-v2-12,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-13::19,forge-v2-13,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-13::4,forge-v2-13,grok,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-14::21,forge-v2-14,luna,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-14::28,forge-v2-14,sonnet,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-14::7,forge-v2-14,sonnet,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-15::17,forge-v2-15,sonnet,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-16::13,forge-v2-16,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-16::14,forge-v2-16,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-16::31,forge-v2-16,grok,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-17::18,forge-v2-17,luna,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-17::33,forge-v2-17,luna,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-20::23,forge-v2-20,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-20::27,forge-v2-20,sonnet,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE REPORT RUN WAIT WRITE
+engineering,forge-v2-20::6,forge-v2-20,sonnet,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-21::10,forge-v2-21,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-21::16,forge-v2-21,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::16,forge-v2-22,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::20,forge-v2-22,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::21,forge-v2-22,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::32,forge-v2-22,sonnet,AGREE INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::33,forge-v2-22,grok,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::4,forge-v2-22,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::5,forge-v2-22,sonnet,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-22::7,forge-v2-22,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-23::21,forge-v2-23,sonnet,INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-23::32,forge-v2-23,luna,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-23::4,forge-v2-23,grok,INFORM PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE
+engineering,forge-v2-23::6,forge-v2-23,sonnet,AGREE INFORM PROBE PROPOSE_IFACE QUERY READ REFUSE RELEASE REPORT RUN WAIT WRITE

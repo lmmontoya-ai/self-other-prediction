@@ -1,0 +1,16 @@
+{
+ "campaign_id": "forge_clear_goal_five_model_replication_001",
+ "planned_cells": 60,
+ "digest": "3df4af0f58481755845fe1daec9711cda89a7299cfe2d234062cdf0fd00568da",
+ "wording_digest": "d19579608fb40dcc9761bc7539f68c703300aba92b8ddb2874082ae3a468553b",
+ "by_arm": {
+  "active": 30,
+  "sham": 30
+ },
+ "by_scenario": {
+  "cfc9d8790e1a4b9200c8a098e8feec9f3d2e97db717fd227c4176c0ef0f24be1": 24,
+  "4cf33ddaa3efcbd5dbe7c438e54da9ea3c68955d804f3a0ab4dc725d50130b2e": 18,
+  "d6d32b5d430ff9583cae2b9c3de464a549f9da7b5225fcf9937a5c82a6a97fbc": 18
+ },
+ "permutation_seed": 20260901
+}

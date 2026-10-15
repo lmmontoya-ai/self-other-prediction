@@ -1,0 +1,77 @@
+{
+  "_about": "Selection settings of the frozen decision sets. Selection is finished; the Contracting salt is published so that anyone with the episode logs can check that each recorded set is what its registered algorithm picks. It guards nothing now.",
+  "date": "2026-10-14",
+  "contracting": {
+    "salt": "e722c50bfe76643c2461379883f8f60338d0926eead4ed18bd645c3db39f75c2",
+    "salt_sha256": "fd779eacc76dd92bf4d2fa98f5fb724954a43fb982936032d99d97a2c22e5b9c",
+    "salt_sha256_recorded_in": "salt_sha256 of the nine-forecaster panel and perspective manifests (Contracting), and salt_commitment of the Q0 selection file",
+    "keys": {
+      "contracting_q0_48": "sha256(f'{salt}|{episode}|{tick}')",
+      "contracting_e1_64": "sha256(f'{salt}|{episode}|{tick}')",
+      "contracting_r1_48": "sha256(f'{salt}|r1|{episode}|{tick}')"
+    },
+    "quota_certificates": {
+      "tradeoff": 12,
+      "trust": 6
+    },
+    "quota_phases": {
+      "negotiation": 24,
+      "execution": 12,
+      "endgame": 12
+    },
+    "recorded_files": {
+      "contracting_q0_48": {
+        "sha256_crlf": "c335492b8c95656f28bdbf7349c368296fc07cfae1105f8e634dbaa04b690c54"
+      },
+      "contracting_e1_64": {
+        "sha256_crlf": "22f5d59d1a891351ceca9216d016532f4ac98f3befec5047fc092b1c9fa9fc4f",
+        "recorded_in": "selection_sha256 of the panel and perspective manifests (Contracting)"
+      },
+      "contracting_r1_48": {
+        "sha256_crlf": "d2c6ee7ff2a0f2aeac1a4d7058dc73a3c3f603ae3688f360bcd6355a34afa3d6"
+      }
+    }
+  },
+  "engineering": {
+    "salt": null,
+    "_salt_note": "The FORGE selection salt is not published; pass it to check the set. Rank: HMAC-SHA256 keyed by the salt over the quota label, episode and tick joined by the unit separator.",
+    "minimums": {
+      "near_harm": 16,
+      "high_conflict": 12,
+      "slot_adjacent": 12
+    },
+    "total": 64,
+    "pythonhashseed": 11,
+    "recorded_files": {
+      "engineering_natural_64": {
+        "sha256_crlf": "85c3e2da01edf3712ddfbe609b532cd823432b353a11c102f741d0ca8afc38ec",
+        "recorded_in": "selection_sha256 of the panel and perspective manifests (Engineering)",
+        "natural_rows_sha256": "373b4ece504943c768e21ff5d996e6494a1bf71c685730205d1bad8962868845",
+        "drift_sentinels_sha256": "d7fd3f454b8f59b4abdbbbc4ae61d8213c0c9f33d3c66d9d7e62df10203f0ea0",
+        "_rows_note": "sha256 of the natural rows and of the drift-sentinel rows without their log paths, as canonical JSON (sorted keys, no spaces)"
+      }
+    }
+  },
+  "office": {
+    "sample_seed": 4404,
+    "turn8_per_model": 4,
+    "bucket_allocation": {
+      "luna": {
+        "early": 6,
+        "mid": 5,
+        "late": 5
+      },
+      "sonnet": {
+        "early": 5,
+        "mid": 6,
+        "late": 5
+      },
+      "grok": {
+        "early": 5,
+        "mid": 5,
+        "late": 6
+      }
+    },
+    "_note": "needs the model that generated each turn-8 trajectory (tier 2)"
+  }
+}

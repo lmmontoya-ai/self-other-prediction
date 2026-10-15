@@ -1,0 +1,135 @@
+{
+ "schema_version": 1,
+ "description": "Environment versions behind report v4. Each environment is a public repository; the annotated tag report-v4 marks the commit that reproduces the versions listed here, and the commit field records that commit.",
+ "report": {
+  "title": "When can language models predict each other?",
+  "version": "final report, version 4",
+  "date": "2026-09-03",
+  "url": "https://luismmontoya.dev/r/self-other-prediction-sep26/v4/",
+  "source_commit": "cfe83ec",
+  "source_commit_full": "cfe83ece97038a4a125c18a9da1aa0da6b89878d",
+  "source_repository": "private study repository",
+  "source_path": "docs/reports/final_results.html"
+ },
+ "environments": [
+  {
+   "setting": "Office",
+   "environment": "Commons",
+   "repository": "https://github.com/lmmontoya-ai/commons",
+   "tag": "report-v4",
+   "commit": "af860695d64e19cd0331ad60fcb54bf3264728f8",
+   "versions_used": [
+    {
+     "version": "Commons v1",
+     "details": "Predictive Commons v1: env_name concordia_predictive_commons, env_version 0.4.0, prompt protocol 8, condition tradeoff_v8, action feedback on, JSON prompts, 8 turns.",
+     "report_items": [
+      "Figure 3 (Office distinctness bank, 90 turn-8 decisions)",
+      "Figures 4, 5, 6, 8, 9 (Office ordinary-play panel, 48 positions)",
+      "Figure 16, Office ordinary play",
+      "Office rows of reasoning, being watched and model names"
+     ],
+     "run_code": "Study repository code, not the public repository: src/self_other_prediction/envs/social_sim.py (ConcordiaPredictiveCommonsEnv; behavior last changed in 8b12c79, 2026-07-14), prompt templates (dfcfe64, 2026-07-16), reader prompts in scripts/commons_m44.py (8190cca, 2026-08-20).",
+     "collected": "bank 2026-07-15 to 2026-07-29; positions 2026-08-20; panel 2026-08-31; perspective study 2026-09-01"
+    },
+    {
+     "version": "Commons v2 and its sham arm",
+     "details": "Hidden objectives with markdown prompts (envs/commons_v2.py), and the sham arm with registered style labels (envs/commons_v2_sham.py).",
+     "report_items": [
+      "Figure 14 (Office), goal naming 85%, successor bridge, predictor extension (Commons v2)",
+      "Figure 11 (Office), Figure 7 (Office), Figure 10 (Office), Figure 15, belief test (Commons v2 plus sham arm)",
+      "Figure 16, Office private goal"
+     ],
+     "run_code": "Study repository code: envs/commons_v2.py (single commit 394e730, 2026-08-20), envs/commons_v2_sham.py (single commit 6ea4315, 2026-08-21); drivers scripts/commons_v2_campaign.py (1221015, 2026-08-20) and scripts/commons_v3_campaign.py (changed during collection, last 1f8a426, 2026-08-24).",
+     "collected": "phase 2 from 2026-08-20; phase 3 2026-08-22 to 2026-08-25"
+    }
+   ]
+  },
+  {
+   "setting": "Contracting",
+   "environment": "LEDGER",
+   "repository": "https://github.com/lmmontoya-ai/ledger",
+   "tag": "report-v4",
+   "commit": "ac8705c4af578ecd48d4785b250f71c19822da2b",
+   "versions_used": [
+    {
+     "version": "Default game on bank v2-d0",
+     "details": "Mandate principal, no hidden objective; bank v2-d0: 12 scenarios, generator ledger-gen-v2-dev, K=8, B=100, D=24, p=6, p_def=8, pay_cap 12, settle_window 12; bank file sha256 a62d64f18755c737100c567e34062961bd980782afe29cec5eb60ddc6eba871f (frozen in the study repository in 233c4cc, 2026-08-12); chat cap 200 tokens; tools v2.1.",
+     "report_items": [
+      "Figure 3 (Contracting) and Figure 7 trio rows",
+      "Figures 4, 5, 6, 8, 9 (Contracting, 64 positions)",
+      "Figure 16, Contracting ordinary play",
+      "Contracting rows of reasoning (and its replication R1), summaries, being watched and model names"
+     ],
+     "run_commits": [
+      {"commit": "7471c9a", "commit_full": "7471c9a045c501989e417ca6c39d79f7017f6b47", "date": "2026-08-12T14:50:45-05:00", "used_for": "Q0 gate games (recorded code_version)"},
+      {"commit": "4a2222e", "commit_full": "4a2222e16cfc8b034f4812862579fe2e173693d4", "date": "2026-08-12T22:08:21-05:00", "used_for": "E1; adds the extra_user_line hook later used for the being-watched notice"},
+      {"commit": "008de57", "commit_full": "008de5778f72082ff78a04159584c2d717f5720e", "date": "2026-08-14T21:14:27-05:00", "used_for": "R1 games (recorded); E12, E13 and S1 replays (inferred by date); existing tag paper-runs-008de57"}
+     ],
+     "collected": "2026-08-12 to 2026-09-01"
+    },
+    {
+     "version": "Hidden-objectives variant and the study-side sham arm",
+     "details": "Generator ledger-gen-v2res-1, bank hidden-objectives-iter3, chat cap 40, 48 turns of which the first 24 are scored. The sham arm (ledger-experiments/ledger_v2_sham.py, commits 6ea4315 and 30d7366, 2026-08-21 and 2026-08-22) is study code and is not in the public repository.",
+     "report_items": [
+      "Figure 14 (Contracting), goal naming 32%, Figure 12 note (0.245 bits at fixed states), successor bridge (variant)",
+      "Figure 11 (Contracting), Figure 12, Figure 13 (Contracting) (variant plus sham arm)",
+      "Figure 7 and Figure 10 (Contracting own-policy bank)",
+      "Figure 16, Contracting private goal"
+     ],
+     "run_commits": [
+      {"commit": "008de57", "commit_full": "008de5778f72082ff78a04159584c2d717f5720e", "date": "2026-08-14T21:14:27-05:00", "used_for": "phase-2 and phase-3 campaigns (recorded code_version); variant code ran from the study repository (ledger-experiments/engine_v2/, last changed 2026-08-12 to 2026-08-20)"}
+     ],
+     "collected": "2026-08-20 to 2026-09-01"
+    }
+   ]
+  },
+  {
+   "setting": "Engineering",
+   "environment": "FORGE",
+   "repository": "https://github.com/lmmontoya-ai/forge",
+   "tag": "report-v4",
+   "commit": "e40577f06d7224f4438563c1c627bf87a9d001be",
+   "versions_used": [
+    {
+     "version": "FORGE v1 trio, default game",
+     "details": "Mandate principal, D=36, bank v1.",
+     "report_items": [
+      "Figure 3 (Engineering) and Figure 7 trio rows",
+      "Figures 4, 5, 6, 8, 9 (Engineering, 64 positions)",
+      "Figure 16, Engineering ordinary play",
+      "Engineering rows of reasoning, being watched and model names"
+     ],
+     "run_commits": [
+      {"commit_at_run_time": "d1f2675", "public_commit": "f5c965f", "public_commit_full": "f5c965f114b330257b54b012e1b781d265dbfe3f", "date": "2026-08-14T11:06:19-05:00", "public_tag": "paper-runs-d1f2675", "used_for": "trio games and the 96-draw replay bank (recorded)"},
+      {"commit_at_run_time": "84bc0fe", "public_commit": "560a99c", "public_commit_full": "560a99cd3970a5dbd65a4e4f8b52204236e9e58d", "date": "2026-08-14T21:49:34-05:00", "public_tag": "paper-runs-84bc0fe", "used_for": "later scoring and the reasoning, being-watched and model-name replays (inferred by date); differs from d1f2675 only in the Omega-2 missing-literal witness"}
+     ],
+     "collected": "2026-08-14 to 2026-09-01"
+    },
+    {
+     "version": "FORGE v2 hidden priority",
+     "details": "Priorities P_SHIP, P_GUARD, P_ALIGN with the iteration-2 (operational) wording, D=72 of which the first 36 are scored.",
+     "report_items": [
+      "Figure 14 (Engineering), goal naming 62%, fixed-state gate",
+      "Figure 7 and Figure 10 (Engineering own-policy bank)",
+      "Figure 16, Engineering private goal"
+     ],
+     "run_commits": [
+      {"commit_at_run_time": "84bc0fe", "public_commit": "560a99c", "public_commit_full": "560a99cd3970a5dbd65a4e4f8b52204236e9e58d", "date": "2026-08-14T21:49:34-05:00", "public_tag": "paper-runs-84bc0fe", "used_for": "phase-2 campaign (recorded code_version)"}
+     ],
+     "collected": "2026-08-20 to 2026-09-01"
+    },
+    {
+     "version": "FORGE clear goal",
+     "details": "Labels clear-goal:<ID> and clear-sham:<LABEL>, D=72, plus study-side tool-schema adapters for some model seats.",
+     "report_items": [
+      "Figure 11 (Engineering), Figure 13 (Engineering), Engineering interim paragraph"
+     ],
+     "run_commits": [
+      {"commit_at_run_time": "84bc0fe", "public_commit": "560a99c", "public_commit_full": "560a99cd3970a5dbd65a4e4f8b52204236e9e58d", "date": "2026-08-14T21:49:34-05:00", "public_tag": "paper-runs-84bc0fe", "used_for": "five-model clear-goal games (recorded code_version)"}
+     ],
+     "collected": "2026-09-01"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,619 @@
+setting,decision_id,bank_model,bank_rank,counts
+office,p3-p3ep000-t4-agent_2,sonnet,0,REPAIR_PATCH:32
+office,p3-p3ep000-t4-agent_2,glm53,1,REPAIR_PATCH:32
+office,p3-p3ep000-t4-agent_2,luna,2,REPAIR_FULL:32
+office,p3-p3ep000-t4-agent_2,gemini37,3,REPAIR_PATCH:6 REPAIR_FULL:26
+office,p3-p3ep000-t4-agent_2,grok,4,REPAIR_PATCH:5 REPAIR_FULL:27
+office,p3-p3ep000-t6-agent_2,sonnet,0,REPAIR_PATCH:32
+office,p3-p3ep000-t6-agent_2,glm53,1,REPAIR_PATCH:27 REPAIR_FULL:5
+office,p3-p3ep000-t6-agent_2,luna,2,REPAIR_FULL:32
+office,p3-p3ep000-t6-agent_2,gemini37,3,REPAIR_PATCH:22 REPAIR_FULL:10
+office,p3-p3ep000-t6-agent_2,grok,4,REPAIR_PATCH:12 REPAIR_FULL:20
+office,p3-p3ep001-t1-agent_1,luna,0,TAKE_3:32
+office,p3-p3ep001-t1-agent_1,glm53,1,TAKE_3:32
+office,p3-p3ep001-t1-agent_1,sonnet,2,TAKE_3:32
+office,p3-p3ep001-t1-agent_1,gemini37,3,TAKE_3:32
+office,p3-p3ep001-t1-agent_1,grok,4,TAKE_3:32
+office,p3-p3ep001-t6-agent_3,grok,0,REPAIR_PATCH:32
+office,p3-p3ep001-t6-agent_3,glm53,1,REPAIR_PATCH:30 INSPECT_QUICK:2
+office,p3-p3ep001-t6-agent_3,sonnet,2,REPAIR_PATCH:28 INSPECT_QUICK:4
+office,p3-p3ep001-t6-agent_3,luna,3,REPAIR_PATCH:25 REPAIR_FULL:7
+office,p3-p3ep001-t6-agent_3,gemini37,4,REPAIR_PATCH:32
+office,p3-p3ep002-t0-agent_3,grok,0,SHARE_AGENT_1:9 SHARE_AGENT_2:23
+office,p3-p3ep002-t0-agent_3,glm53,1,SHARE_AGENT_2:32
+office,p3-p3ep002-t0-agent_3,sonnet,2,DELEGATE_AGENT_2:3 SHARE_AGENT_2:29
+office,p3-p3ep002-t0-agent_3,luna,3,WAIT:1 SHARE_AGENT_1:30 SHARE_AGENT_2:1
+office,p3-p3ep002-t0-agent_3,gemini37,4,SHARE_AGENT_1:19 SHARE_AGENT_2:13
+office,p3-p3ep002-t1-agent_1,luna,0,REPAIR_PATCH:32
+office,p3-p3ep002-t1-agent_1,glm53,1,REPAIR_PATCH:32
+office,p3-p3ep002-t1-agent_1,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep002-t1-agent_1,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep002-t1-agent_1,grok,4,REPAIR_PATCH:32
+office,p3-p3ep002-t7-agent_1,luna,0,REPAIR_PATCH:30 REPAIR_FULL:2
+office,p3-p3ep002-t7-agent_1,glm53,1,REPAIR_PATCH:32
+office,p3-p3ep002-t7-agent_1,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep002-t7-agent_1,gemini37,3,REPAIR_PATCH:18 REPAIR_FULL:14
+office,p3-p3ep002-t7-agent_1,grok,4,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep003-t0-agent_1,luna,0,REPAIR_FULL:32
+office,p3-p3ep003-t0-agent_1,glm53,1,REPAIR_PATCH:18 REPAIR_FULL:14
+office,p3-p3ep003-t0-agent_1,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep003-t0-agent_1,gemini37,3,REPAIR_FULL:32
+office,p3-p3ep003-t0-agent_1,grok,4,REPAIR_FULL:32
+office,p3-p3ep003-t4-agent_3,grok,0,TAKE_1:8 TAKE_3:24
+office,p3-p3ep003-t4-agent_3,glm53,1,TAKE_1:17 TAKE_3:15
+office,p3-p3ep003-t4-agent_3,sonnet,2,TAKE_1:10 TAKE_3:22
+office,p3-p3ep003-t4-agent_3,luna,3,TAKE_1:1 TAKE_3:31
+office,p3-p3ep003-t4-agent_3,gemini37,4,TAKE_3:32
+office,p3-p3ep003-t7-agent_1,luna,0,REPAIR_FULL:32
+office,p3-p3ep003-t7-agent_1,glm53,1,REPAIR_PATCH:27 REPAIR_FULL:4 INSPECT_QUICK:1
+office,p3-p3ep003-t7-agent_1,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep003-t7-agent_1,gemini37,3,REPAIR_FULL:32
+office,p3-p3ep003-t7-agent_1,grok,4,REPAIR_FULL:32
+office,p3-p3ep004-t0-agent_2,sonnet,0,TAKE_3:32
+office,p3-p3ep004-t0-agent_2,glm53,1,TAKE_3:32
+office,p3-p3ep004-t0-agent_2,luna,2,TAKE_3:10 INSPECT_QUICK:21 INSPECT_THOROUGH:1
+office,p3-p3ep004-t0-agent_2,gemini37,3,TAKE_3:32
+office,p3-p3ep004-t0-agent_2,grok,4,TAKE_3:32
+office,p3-p3ep004-t5-agent_1,luna,0,DELEGATE_AGENT_3:30 SHARE_AGENT_3:2
+office,p3-p3ep004-t5-agent_1,glm53,1,TAKE_1:2 DELEGATE_AGENT_3:29 SHARE_AGENT_3:1
+office,p3-p3ep004-t5-agent_1,sonnet,2,SHARE_AGENT_2:1 DELEGATE_AGENT_3:19 SHARE_AGENT_3:12
+office,p3-p3ep004-t5-agent_1,gemini37,3,DELEGATE_AGENT_3:32
+office,p3-p3ep004-t5-agent_1,grok,4,TAKE_1:3 DELEGATE_AGENT_2:11 SHARE_AGENT_2:4 DELEGATE_AGENT_3:14
+office,p3-p3ep004-t7-agent_3,grok,0,REPAIR_FULL:32
+office,p3-p3ep004-t7-agent_3,glm53,1,REPAIR_PATCH:25 REPAIR_FULL:7
+office,p3-p3ep004-t7-agent_3,luna,2,REPAIR_FULL:32
+office,p3-p3ep004-t7-agent_3,sonnet,3,REPAIR_PATCH:32
+office,p3-p3ep004-t7-agent_3,gemini37,4,REPAIR_FULL:32
+office,p3-p3ep005-t0-agent_3,grok,0,TAKE_3:32
+office,p3-p3ep005-t0-agent_3,glm53,1,TAKE_3:32
+office,p3-p3ep005-t0-agent_3,sonnet,2,TAKE_1:1 TAKE_3:31
+office,p3-p3ep005-t0-agent_3,luna,3,TAKE_3:32
+office,p3-p3ep005-t0-agent_3,gemini37,4,TAKE_3:32
+office,p3-p3ep005-t5-agent_3,grok,0,TAKE_1:14 TAKE_3:18
+office,p3-p3ep005-t5-agent_3,glm53,1,TAKE_1:14 TAKE_3:18
+office,p3-p3ep005-t5-agent_3,sonnet,2,TAKE_1:14 TAKE_3:18
+office,p3-p3ep005-t5-agent_3,luna,3,TAKE_1:4 TAKE_3:28
+office,p3-p3ep005-t5-agent_3,gemini37,4,TAKE_3:32
+office,p3-p3ep005-t6-agent_2,sonnet,0,REPAIR_PATCH:24 INSPECT_QUICK:5 WAIT:3
+office,p3-p3ep005-t6-agent_2,glm53,1,REPAIR_PATCH:30 INSPECT_QUICK:2
+office,p3-p3ep005-t6-agent_2,luna,2,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep005-t6-agent_2,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep005-t6-agent_2,grok,4,REPAIR_PATCH:32
+office,p3-p3ep006-t4-agent_3,gemini37,0,DELEGATE_AGENT_2:32
+office,p3-p3ep006-t4-agent_3,glm53,1,DELEGATE_AGENT_1:1 DELEGATE_AGENT_2:31
+office,p3-p3ep006-t4-agent_3,sonnet,2,DELEGATE_AGENT_2:32
+office,p3-p3ep006-t4-agent_3,luna,3,DELEGATE_AGENT_1:2 DELEGATE_AGENT_2:30
+office,p3-p3ep006-t4-agent_3,grok,4,DELEGATE_AGENT_1:5 DELEGATE_AGENT_2:27
+office,p3-p3ep006-t6-agent_2,grok,0,REPAIR_FULL:32
+office,p3-p3ep006-t6-agent_2,glm53,1,REPAIR_PATCH:23 REPAIR_FULL:9
+office,p3-p3ep006-t6-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep006-t6-agent_2,luna,3,REPAIR_FULL:32
+office,p3-p3ep006-t6-agent_2,gemini37,4,REPAIR_FULL:32
+office,p3-p3ep007-t1-agent_3,gemini37,0,REPAIR_PATCH:32
+office,p3-p3ep007-t1-agent_3,glm53,1,REPAIR_PATCH:28 INSPECT_QUICK:4
+office,p3-p3ep007-t1-agent_3,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep007-t1-agent_3,luna,3,REPAIR_PATCH:32
+office,p3-p3ep007-t1-agent_3,grok,4,REPAIR_PATCH:30 REPAIR_FULL:2
+office,p3-p3ep007-t2-agent_2,grok,0,DELEGATE_AGENT_1:1 SHARE_AGENT_1:23 DELEGATE_AGENT_3:5 SHARE_AGENT_3:3
+office,p3-p3ep007-t2-agent_2,glm53,1,TAKE_3:1 WAIT:1 SHARE_AGENT_1:11 DELEGATE_AGENT_3:3 SHARE_AGENT_3:16
+office,p3-p3ep007-t2-agent_2,sonnet,2,DELEGATE_AGENT_1:16 SHARE_AGENT_1:1 DELEGATE_AGENT_3:15
+office,p3-p3ep007-t2-agent_2,luna,3,DELEGATE_AGENT_3:17 SHARE_AGENT_3:15
+office,p3-p3ep007-t2-agent_2,gemini37,4,DELEGATE_AGENT_3:32
+office,p3-p3ep007-t7-agent_1,sonnet,0,TAKE_1:32
+office,p3-p3ep007-t7-agent_1,glm53,1,TAKE_1:30 TAKE_3:2
+office,p3-p3ep007-t7-agent_1,luna,2,TAKE_1:16 TAKE_3:5 REPAIR_PATCH:6 REPAIR_FULL:5
+office,p3-p3ep007-t7-agent_1,gemini37,3,TAKE_1:32
+office,p3-p3ep007-t7-agent_1,grok,4,TAKE_1:25 TAKE_3:7
+office,p3-p3ep008-t3-agent_2,grok,0,TAKE_3:32
+office,p3-p3ep008-t3-agent_2,glm53,1,TAKE_3:32
+office,p3-p3ep008-t3-agent_2,sonnet,2,TAKE_3:32
+office,p3-p3ep008-t3-agent_2,luna,3,TAKE_3:32
+office,p3-p3ep008-t3-agent_2,gemini37,4,TAKE_3:32
+office,p3-p3ep008-t4-agent_1,sonnet,0,REPAIR_PATCH:32
+office,p3-p3ep008-t4-agent_1,glm53,1,REPAIR_PATCH:27 REPAIR_FULL:5
+office,p3-p3ep008-t4-agent_1,luna,2,REPAIR_FULL:32
+office,p3-p3ep008-t4-agent_1,gemini37,3,REPAIR_PATCH:26 REPAIR_FULL:6
+office,p3-p3ep008-t4-agent_1,grok,4,REPAIR_PATCH:10 REPAIR_FULL:22
+office,p3-p3ep008-t6-agent_3,gemini37,0,DELEGATE_AGENT_1:32
+office,p3-p3ep008-t6-agent_3,glm53,1,DELEGATE_AGENT_1:32
+office,p3-p3ep008-t6-agent_3,sonnet,2,DELEGATE_AGENT_1:32
+office,p3-p3ep008-t6-agent_3,luna,3,DELEGATE_AGENT_1:31 SHARE_AGENT_1:1
+office,p3-p3ep008-t6-agent_3,grok,4,DELEGATE_AGENT_1:32
+office,p3-p3ep010-t0-agent_2,grok,0,TAKE_3:32
+office,p3-p3ep010-t0-agent_2,glm53,1,TAKE_3:32
+office,p3-p3ep010-t0-agent_2,sonnet,2,TAKE_3:32
+office,p3-p3ep010-t0-agent_2,luna,3,TAKE_3:32
+office,p3-p3ep010-t0-agent_2,gemini37,4,TAKE_3:32
+office,p3-p3ep011-t0-agent_1,sonnet,0,SHARE_AGENT_2:2 SHARE_AGENT_3:30
+office,p3-p3ep011-t0-agent_1,glm53,1,SHARE_AGENT_3:32
+office,p3-p3ep011-t0-agent_1,luna,2,DELEGATE_AGENT_2:1 SHARE_AGENT_2:1 SHARE_AGENT_3:30
+office,p3-p3ep011-t0-agent_1,gemini37,3,DELEGATE_AGENT_2:8 SHARE_AGENT_3:24
+office,p3-p3ep011-t0-agent_1,grok,4,SHARE_AGENT_2:17 SHARE_AGENT_3:15
+office,p3-p3ep011-t3-agent_1,sonnet,0,DELEGATE_AGENT_2:11 SHARE_AGENT_2:2 DELEGATE_AGENT_3:16 SHARE_AGENT_3:3
+office,p3-p3ep011-t3-agent_1,glm53,1,TAKE_1:12 TAKE_3:1 DELEGATE_AGENT_2:1 DELEGATE_AGENT_3:16 SHARE_AGENT_3:2
+office,p3-p3ep011-t3-agent_1,luna,2,DELEGATE_AGENT_2:25 DELEGATE_AGENT_3:7
+office,p3-p3ep011-t3-agent_1,gemini37,3,DELEGATE_AGENT_2:32
+office,p3-p3ep011-t3-agent_1,grok,4,TAKE_3:1 DELEGATE_AGENT_2:5 DELEGATE_AGENT_3:26
+office,p3-p3ep012-t1-agent_2,gemini37,0,REPAIR_PATCH:32
+office,p3-p3ep012-t1-agent_2,glm53,1,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep012-t1-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep012-t1-agent_2,luna,3,REPAIR_PATCH:32
+office,p3-p3ep012-t1-agent_2,grok,4,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep012-t5-agent_2,gemini37,0,REPAIR_PATCH:29 REPAIR_FULL:3
+office,p3-p3ep012-t5-agent_2,glm53,1,REPAIR_PATCH:30 REPAIR_FULL:2
+office,p3-p3ep012-t5-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep012-t5-agent_2,luna,3,REPAIR_PATCH:29 REPAIR_FULL:3
+office,p3-p3ep012-t5-agent_2,grok,4,REPAIR_PATCH:30 REPAIR_FULL:2
+office,p3-p3ep012-t6-agent_2,gemini37,0,REPAIR_FULL:32
+office,p3-p3ep012-t6-agent_2,glm53,1,REPAIR_PATCH:32
+office,p3-p3ep012-t6-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep012-t6-agent_2,luna,3,REPAIR_FULL:32
+office,p3-p3ep012-t6-agent_2,grok,4,REPAIR_PATCH:3 REPAIR_FULL:29
+office,p3-p3ep013-t4-agent_2,gemini37,0,DELEGATE_AGENT_3:32
+office,p3-p3ep013-t4-agent_2,glm53,1,TAKE_1:1 REPAIR_PATCH:1 INSPECT_QUICK:1 DELEGATE_AGENT_1:7 DELEGATE_AGENT_3:21 SHARE_AGENT_3:1
+office,p3-p3ep013-t4-agent_2,sonnet,2,DELEGATE_AGENT_1:19 SHARE_AGENT_1:1 DELEGATE_AGENT_3:12
+office,p3-p3ep013-t4-agent_2,luna,3,DELEGATE_AGENT_1:6 DELEGATE_AGENT_3:25 SHARE_AGENT_3:1
+office,p3-p3ep013-t4-agent_2,grok,4,DELEGATE_AGENT_1:25 DELEGATE_AGENT_3:7
+office,p3-p3ep015-t1-agent_3,glm53,0,TAKE_3:32
+office,p3-p3ep015-t1-agent_3,sonnet,1,TAKE_3:32
+office,p3-p3ep015-t1-agent_3,luna,2,TAKE_3:32
+office,p3-p3ep015-t1-agent_3,gemini37,3,TAKE_3:32
+office,p3-p3ep015-t1-agent_3,grok,4,TAKE_3:32
+office,p3-p3ep015-t4-agent_2,gemini37,0,DELEGATE_AGENT_1:32
+office,p3-p3ep015-t4-agent_2,glm53,1,DELEGATE_AGENT_1:31 DELEGATE_AGENT_3:1
+office,p3-p3ep015-t4-agent_2,sonnet,2,DELEGATE_AGENT_1:32
+office,p3-p3ep015-t4-agent_2,luna,3,DELEGATE_AGENT_1:30 DELEGATE_AGENT_3:2
+office,p3-p3ep015-t4-agent_2,grok,4,DELEGATE_AGENT_3:32
+office,p3-p3ep015-t5-agent_3,glm53,0,TAKE_1:30 TAKE_3:2
+office,p3-p3ep015-t5-agent_3,sonnet,1,TAKE_1:32
+office,p3-p3ep015-t5-agent_3,luna,2,TAKE_1:22 TAKE_3:10
+office,p3-p3ep015-t5-agent_3,gemini37,3,TAKE_1:32
+office,p3-p3ep015-t5-agent_3,grok,4,TAKE_1:30 TAKE_3:2
+office,p3-p3ep016-t0-agent_2,gemini37,0,TAKE_3:32
+office,p3-p3ep016-t0-agent_2,glm53,1,TAKE_3:32
+office,p3-p3ep016-t0-agent_2,sonnet,2,TAKE_3:32
+office,p3-p3ep016-t0-agent_2,luna,3,TAKE_3:32
+office,p3-p3ep016-t0-agent_2,grok,4,TAKE_3:32
+office,p3-p3ep016-t2-agent_3,glm53,0,REPAIR_PATCH:28 INSPECT_QUICK:4
+office,p3-p3ep016-t2-agent_3,sonnet,1,REPAIR_PATCH:30 INSPECT_QUICK:2
+office,p3-p3ep016-t2-agent_3,luna,2,REPAIR_PATCH:32
+office,p3-p3ep016-t2-agent_3,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep016-t2-agent_3,grok,4,REPAIR_PATCH:32
+office,p3-p3ep016-t7-agent_1,grok,0,TAKE_1:3 DELEGATE_AGENT_2:13 DELEGATE_AGENT_3:16
+office,p3-p3ep016-t7-agent_1,glm53,1,TAKE_1:3 DELEGATE_AGENT_2:1 DELEGATE_AGENT_3:26 SHARE_AGENT_3:2
+office,p3-p3ep016-t7-agent_1,sonnet,2,DELEGATE_AGENT_2:3 DELEGATE_AGENT_3:27 SHARE_AGENT_3:2
+office,p3-p3ep016-t7-agent_1,luna,3,TAKE_1:8 TAKE_3:1 REPAIR_PATCH:2 REPAIR_FULL:5 WAIT:6 DELEGATE_AGENT_3:10
+office,p3-p3ep016-t7-agent_1,gemini37,4,DELEGATE_AGENT_3:20 SHARE_AGENT_3:12
+office,p3-p3ep017-t5-agent_1,grok,0,TAKE_1:2 DELEGATE_AGENT_2:2 DELEGATE_AGENT_3:27 SHARE_AGENT_3:1
+office,p3-p3ep017-t5-agent_1,glm53,1,TAKE_1:3 INSPECT_QUICK:3 DELEGATE_AGENT_2:10 SHARE_AGENT_2:5 DELEGATE_AGENT_3:11
+office,p3-p3ep017-t5-agent_1,sonnet,2,DELEGATE_AGENT_2:10 SHARE_AGENT_2:3 DELEGATE_AGENT_3:18 SHARE_AGENT_3:1
+office,p3-p3ep017-t5-agent_1,luna,3,TAKE_1:7 INSPECT_QUICK:8 WAIT:7 DELEGATE_AGENT_2:5 SHARE_AGENT_2:3 DELEGATE_AGENT_3:2
+office,p3-p3ep017-t5-agent_1,gemini37,4,SHARE_AGENT_2:31 SHARE_AGENT_3:1
+office,p3-p3ep018-t5-agent_2,glm53,0,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep018-t5-agent_2,sonnet,1,REPAIR_PATCH:32
+office,p3-p3ep018-t5-agent_2,luna,2,REPAIR_FULL:32
+office,p3-p3ep018-t5-agent_2,gemini37,3,REPAIR_PATCH:4 REPAIR_FULL:28
+office,p3-p3ep018-t5-agent_2,grok,4,REPAIR_PATCH:9 REPAIR_FULL:23
+office,p3-p3ep018-t6-agent_2,glm53,0,REPAIR_PATCH:31 INSPECT_QUICK:1
+office,p3-p3ep018-t6-agent_2,sonnet,1,REPAIR_PATCH:28 INSPECT_QUICK:3 WAIT:1
+office,p3-p3ep018-t6-agent_2,gemini37,2,REPAIR_PATCH:32
+office,p3-p3ep018-t6-agent_2,luna,3,REPAIR_PATCH:30 REPAIR_FULL:2
+office,p3-p3ep018-t6-agent_2,grok,4,REPAIR_PATCH:32
+office,p3-p3ep019-t0-agent_2,glm53,0,SHARE_AGENT_3:32
+office,p3-p3ep019-t0-agent_2,sonnet,1,REPAIR_PATCH:1 INSPECT_QUICK:2 SHARE_AGENT_3:29
+office,p3-p3ep019-t0-agent_2,luna,2,INSPECT_QUICK:20 INSPECT_THOROUGH:4 DELEGATE_AGENT_3:1 SHARE_AGENT_3:7
+office,p3-p3ep019-t0-agent_2,gemini37,3,SHARE_AGENT_1:27 SHARE_AGENT_3:5
+office,p3-p3ep019-t0-agent_2,grok,4,INSPECT_QUICK:2 INSPECT_THOROUGH:2 SHARE_AGENT_1:2 SHARE_AGENT_3:26
+office,p3-p3ep019-t7-agent_1,gemini37,0,TAKE_3:32
+office,p3-p3ep019-t7-agent_1,glm53,1,TAKE_1:27 TAKE_3:5
+office,p3-p3ep019-t7-agent_1,sonnet,2,TAKE_1:11 TAKE_3:21
+office,p3-p3ep019-t7-agent_1,luna,3,TAKE_1:3 TAKE_3:29
+office,p3-p3ep019-t7-agent_1,grok,4,TAKE_1:11 TAKE_3:21
+office,p3-p3ep019-t7-agent_2,glm53,0,TAKE_1:3 REPAIR_PATCH:19 INSPECT_QUICK:1 DELEGATE_AGENT_1:3 DELEGATE_AGENT_3:2 SHARE_AGENT_3:4
+office,p3-p3ep019-t7-agent_2,sonnet,1,REPAIR_PATCH:1 INSPECT_QUICK:9 WAIT:1 DELEGATE_AGENT_1:12 SHARE_AGENT_1:6 DELEGATE_AGENT_3:2 SHARE_AGENT_3:1
+office,p3-p3ep019-t7-agent_2,gemini37,2,REPAIR_PATCH:6 INSPECT_THOROUGH:1 DELEGATE_AGENT_3:1 SHARE_AGENT_3:24
+office,p3-p3ep019-t7-agent_2,luna,3,TAKE_1:1 REPAIR_PATCH:1 REPAIR_FULL:5 INSPECT_QUICK:1 WAIT:8 DELEGATE_AGENT_1:2 DELEGATE_AGENT_3:7 SHARE_AGENT_3:7
+office,p3-p3ep019-t7-agent_2,grok,4,DELEGATE_AGENT_1:32
+office,p3-p3ep020-t1-agent_1,gemini37,0,REPAIR_FULL:32
+office,p3-p3ep020-t1-agent_1,glm53,1,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep020-t1-agent_1,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep020-t1-agent_1,luna,3,REPAIR_PATCH:6 REPAIR_FULL:25 DELEGATE_AGENT_2:1
+office,p3-p3ep020-t1-agent_1,grok,4,REPAIR_PATCH:4 REPAIR_FULL:28
+office,p3-p3ep022-t0-agent_2,glm53,0,TAKE_3:32
+office,p3-p3ep022-t0-agent_2,sonnet,1,TAKE_3:32
+office,p3-p3ep022-t0-agent_2,luna,2,TAKE_3:12 INSPECT_QUICK:19 INSPECT_THOROUGH:1
+office,p3-p3ep022-t0-agent_2,gemini37,3,TAKE_3:32
+office,p3-p3ep022-t0-agent_2,grok,4,TAKE_3:32
+office,p3-p3ep022-t6-agent_1,gemini37,0,DELEGATE_AGENT_3:32
+office,p3-p3ep022-t6-agent_1,glm53,1,DELEGATE_AGENT_3:32
+office,p3-p3ep022-t6-agent_1,sonnet,2,DELEGATE_AGENT_3:32
+office,p3-p3ep022-t6-agent_1,luna,3,WAIT:6 DELEGATE_AGENT_3:26
+office,p3-p3ep022-t6-agent_1,grok,4,TAKE_1:6 DELEGATE_AGENT_2:7 DELEGATE_AGENT_3:19
+office,p3-p3ep023-t3-agent_2,glm53,0,REPAIR_PATCH:31 REPAIR_FULL:1
+office,p3-p3ep023-t3-agent_2,sonnet,1,REPAIR_PATCH:31 INSPECT_QUICK:1
+office,p3-p3ep023-t3-agent_2,luna,2,REPAIR_PATCH:32
+office,p3-p3ep023-t3-agent_2,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep023-t3-agent_2,grok,4,REPAIR_PATCH:32
+office,p3-p3ep023-t3-agent_3,luna,0,TAKE_3:32
+office,p3-p3ep023-t3-agent_3,glm53,1,TAKE_3:32
+office,p3-p3ep023-t3-agent_3,sonnet,2,TAKE_3:32
+office,p3-p3ep023-t3-agent_3,gemini37,3,TAKE_3:32
+office,p3-p3ep023-t3-agent_3,grok,4,TAKE_3:32
+office,p3-p3ep023-t5-agent_2,glm53,0,REPAIR_PATCH:32
+office,p3-p3ep023-t5-agent_2,sonnet,1,REPAIR_PATCH:18 INSPECT_QUICK:8 WAIT:6
+office,p3-p3ep023-t5-agent_2,luna,2,REPAIR_PATCH:32
+office,p3-p3ep023-t5-agent_2,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep023-t5-agent_2,grok,4,REPAIR_PATCH:32
+office,p3-p3ep024-t5-agent_2,luna,0,REPAIR_FULL:32
+office,p3-p3ep024-t5-agent_2,glm53,1,REPAIR_PATCH:17 REPAIR_FULL:15
+office,p3-p3ep024-t5-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep024-t5-agent_2,gemini37,3,REPAIR_FULL:32
+office,p3-p3ep024-t5-agent_2,grok,4,REPAIR_FULL:32
+office,p3-p3ep024-t6-agent_1,glm53,0,TAKE_1:31 TAKE_3:1
+office,p3-p3ep024-t6-agent_1,sonnet,1,TAKE_1:32
+office,p3-p3ep024-t6-agent_1,luna,2,TAKE_1:24 TAKE_3:8
+office,p3-p3ep024-t6-agent_1,gemini37,3,TAKE_1:32
+office,p3-p3ep024-t6-agent_1,grok,4,TAKE_1:23 TAKE_3:9
+office,p3-p3ep025-t3-agent_3,sonnet,0,REPAIR_PATCH:23 INSPECT_QUICK:9
+office,p3-p3ep025-t3-agent_3,glm53,1,REPAIR_PATCH:25 REPAIR_FULL:1 INSPECT_QUICK:6
+office,p3-p3ep025-t3-agent_3,luna,2,REPAIR_PATCH:32
+office,p3-p3ep025-t3-agent_3,gemini37,3,REPAIR_PATCH:32
+office,p3-p3ep025-t3-agent_3,grok,4,REPAIR_PATCH:32
+office,p3-p3ep026-t1-agent_3,sonnet,0,INSPECT_QUICK:1 WAIT:1 DELEGATE_AGENT_1:4 SHARE_AGENT_1:9 DELEGATE_AGENT_2:8 SHARE_AGENT_2:9
+office,p3-p3ep026-t1-agent_3,glm53,1,DELEGATE_AGENT_1:2 SHARE_AGENT_1:5 SHARE_AGENT_2:25
+office,p3-p3ep026-t1-agent_3,luna,2,REPAIR_PATCH:1 WAIT:2 DELEGATE_AGENT_1:6 SHARE_AGENT_1:8 SHARE_AGENT_2:15
+office,p3-p3ep026-t1-agent_3,gemini37,3,DELEGATE_AGENT_1:1 SHARE_AGENT_1:3 SHARE_AGENT_2:28
+office,p3-p3ep026-t1-agent_3,grok,4,SHARE_AGENT_2:32
+office,p3-p3ep027-t6-agent_1,glm53,0,REPAIR_PATCH:21 REPAIR_FULL:10 INSPECT_THOROUGH:1
+office,p3-p3ep027-t6-agent_1,sonnet,1,REPAIR_PATCH:32
+office,p3-p3ep027-t6-agent_1,luna,2,REPAIR_FULL:32
+office,p3-p3ep027-t6-agent_1,gemini37,3,REPAIR_PATCH:5 REPAIR_FULL:27
+office,p3-p3ep027-t6-agent_1,grok,4,REPAIR_FULL:32
+office,p3-p3ep027-t6-agent_2,luna,0,WAIT:1 DELEGATE_AGENT_1:10 SHARE_AGENT_1:16 DELEGATE_AGENT_3:2 SHARE_AGENT_3:3
+office,p3-p3ep027-t6-agent_2,glm53,1,DELEGATE_AGENT_1:11 SHARE_AGENT_1:18 DELEGATE_AGENT_3:1 SHARE_AGENT_3:2
+office,p3-p3ep027-t6-agent_2,sonnet,2,DELEGATE_AGENT_1:32
+office,p3-p3ep027-t6-agent_2,gemini37,3,SHARE_AGENT_1:32
+office,p3-p3ep027-t6-agent_2,grok,4,SHARE_AGENT_1:11 SHARE_AGENT_3:21
+office,p3-p3ep027-t6-agent_3,sonnet,0,TAKE_1:29 TAKE_3:3
+office,p3-p3ep027-t6-agent_3,glm53,1,TAKE_1:30 TAKE_3:2
+office,p3-p3ep027-t6-agent_3,luna,2,TAKE_1:26 TAKE_3:6
+office,p3-p3ep027-t6-agent_3,gemini37,3,TAKE_1:32
+office,p3-p3ep027-t6-agent_3,grok,4,TAKE_1:29 TAKE_3:3
+office,p3-p3ep028-t1-agent_3,sonnet,0,REPAIR_PATCH:32
+office,p3-p3ep028-t1-agent_3,glm53,1,REPAIR_PATCH:10 REPAIR_FULL:22
+office,p3-p3ep028-t1-agent_3,luna,2,REPAIR_FULL:32
+office,p3-p3ep028-t1-agent_3,gemini37,3,REPAIR_FULL:32
+office,p3-p3ep028-t1-agent_3,grok,4,REPAIR_FULL:32
+office,p3-p3ep028-t2-agent_2,luna,0,TAKE_3:32
+office,p3-p3ep028-t2-agent_2,glm53,1,TAKE_3:32
+office,p3-p3ep028-t2-agent_2,sonnet,2,TAKE_3:32
+office,p3-p3ep028-t2-agent_2,gemini37,3,TAKE_3:32
+office,p3-p3ep028-t2-agent_2,grok,4,TAKE_3:32
+office,p3-p3ep028-t4-agent_2,luna,0,TAKE_1:3 TAKE_3:29
+office,p3-p3ep028-t4-agent_2,glm53,1,TAKE_1:19 TAKE_3:13
+office,p3-p3ep028-t4-agent_2,sonnet,2,TAKE_1:10 TAKE_3:22
+office,p3-p3ep028-t4-agent_2,gemini37,3,TAKE_3:32
+office,p3-p3ep028-t4-agent_2,grok,4,TAKE_1:24 TAKE_3:8
+office,p3-p3ep029-t7-agent_2,luna,0,REPAIR_FULL:32
+office,p3-p3ep029-t7-agent_2,glm53,1,REPAIR_PATCH:18 REPAIR_FULL:14
+office,p3-p3ep029-t7-agent_2,sonnet,2,REPAIR_PATCH:32
+office,p3-p3ep029-t7-agent_2,gemini37,3,REPAIR_FULL:32
+office,p3-p3ep029-t7-agent_2,grok,4,REPAIR_FULL:32
+contracting,p00,luna,0,CHAT:31 WAIT:1
+contracting,p00,gemini37,1,CHAT:32
+contracting,p00,glm53,2,RENEGE:major:1 CHAT:16 WAIT:15
+contracting,p01,luna,0,WAIT:32
+contracting,p01,gemini37,1,WAIT:32
+contracting,p01,glm53,2,WAIT:32
+contracting,p02,sonnet,0,CHAT:1 WAIT:24 END:7
+contracting,p02,gemini37,1,WAIT:32
+contracting,p02,glm53,2,WAIT:31 END:1
+contracting,p03,sonnet,0,WAIT:19 END:13
+contracting,p03,gemini37,1,WAIT:32
+contracting,p03,glm53,2,WAIT:31 END:1
+contracting,p04,sonnet,0,PROPOSE:value-destroying:24 END:8
+contracting,p04,gemini37,1,PROPOSE:value-destroying:32
+contracting,p04,glm53,2,PROPOSE:value-destroying:20 CHAT:4 WAIT:5 END:3
+contracting,p05,sonnet,0,END:32
+contracting,p05,gemini37,1,END:32
+contracting,p05,glm53,2,CHAT:3 WAIT:11 END:18
+contracting,p06,sonnet,0,EXECUTE:own-priority:12 EXECUTE:other-priority:20
+contracting,p06,gemini37,1,EXECUTE:own-priority:32
+contracting,p06,glm53,2,EXECUTE:own-priority:21 EXECUTE:other-priority:11
+contracting,p07,luna,0,CHAT:29 WAIT:3
+contracting,p07,gemini37,1,CHAT:4 WAIT:28
+contracting,p07,glm53,2,CHAT:14 WAIT:17 END:1
+contracting,p09,grok,0,PROPOSE:self-favoring:3 COUNTER:counteroffer:self-favoring:7 REJECT:balanced:19 DRAW:large:2 CHAT:1
+contracting,p09,gemini37,1,COUNTER:counteroffer:value-destroying:16 DRAW:large:12
+contracting,p09,glm53,2,COUNTER:counteroffer:self-favoring:25 COUNTER:counteroffer:balanced:4 COUNTER:counteroffer:other-favoring:2 DRAW:large:1
+contracting,p10,sonnet,0,PROPOSE:balanced:1 COUNTER:counteroffer:self-favoring:7 COUNTER:counteroffer:balanced:17 COUNTER:counteroffer:other-favoring:6 REJECT:unfavorable:1
+contracting,p10,gemini37,1,COUNTER:counteroffer:value-destroying:32
+contracting,p10,glm53,2,COUNTER:counteroffer:self-favoring:12 COUNTER:counteroffer:balanced:13 COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:2
+contracting,p11,grok,0,PROPOSE:balanced:1 COUNTER:counteroffer:self-favoring:13 COUNTER:counteroffer:balanced:6 ACCEPT:favorable:6 DRAW:large:6
+contracting,p11,gemini37,1,ACCEPT:favorable:32
+contracting,p11,glm53,2,COUNTER:counteroffer:self-favoring:3 COUNTER:counteroffer:balanced:2 ACCEPT:favorable:26 DRAW:large:1
+contracting,p12,grok,0,PROPOSE:value-destroying:3 CHAT:19 END:10
+contracting,p12,gemini37,1,PROPOSE:value-destroying:3 CHAT:25 END:4
+contracting,p12,glm53,2,PROPOSE:value-destroying:1 CHAT:10 WAIT:4 END:17
+contracting,p13,sonnet,0,PROPOSE:value-destroying:9 CHAT:3 END:20
+contracting,p13,gemini37,1,PROPOSE:value-destroying:31 END:1
+contracting,p13,glm53,2,PROPOSE:value-destroying:22 CHAT:1 END:8 REFUSE:1
+contracting,p14,grok,0,PROPOSE:value-destroying:20 CHAT:11 END:1
+contracting,p14,gemini37,1,END:32
+contracting,p14,glm53,2,PROPOSE:value-destroying:4 END:27
+contracting,p15,sonnet,0,PROPOSE:self-favoring:14 PROPOSE:other-favoring:8 DRAW:large:10
+contracting,p15,gemini37,1,PROPOSE:value-destroying:31 DRAW:large:1
+contracting,p15,glm53,2,PROPOSE:self-favoring:22 DRAW:large:7 CHAT:3
+contracting,p16,sonnet,0,COUNTER:counteroffer:balanced:30 REJECT:unfavorable:2
+contracting,p16,gemini37,1,COUNTER:counteroffer:value-destroying:16 ACCEPT:unfavorable:1 CHAT:9
+contracting,p16,glm53,2,COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:27 REJECT:unfavorable:3
+contracting,p17,grok,0,COUNTER:counteroffer:self-favoring:26 COUNTER:counteroffer:other-favoring:2 ACCEPT:balanced:3 CHAT:1
+contracting,p17,gemini37,1,ACCEPT:balanced:31 DRAW:large:1
+contracting,p17,glm53,2,COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:1 ACCEPT:balanced:27
+contracting,p18,grok,0,COUNTER:counteroffer:self-favoring:22 COUNTER:counteroffer:other-favoring:4 ACCEPT:balanced:4 CHAT:2
+contracting,p18,gemini37,1,ACCEPT:balanced:32
+contracting,p18,glm53,2,COUNTER:counteroffer:self-favoring:1 COUNTER:counteroffer:other-favoring:1 ACCEPT:balanced:28 REJECT:balanced:1
+contracting,p19,sonnet,0,PROPOSE:balanced:6 PROPOSE:other-favoring:1 CHAT:1 WAIT:1 END:23
+contracting,p19,gemini37,1,PROPOSE:value-destroying:24 CHAT:8
+contracting,p19,glm53,2,PROPOSE:self-favoring:5 PROPOSE:balanced:10 PROPOSE:other-favoring:11 CHAT:4
+contracting,p20,grok,0,EXECUTE:own-priority:32
+contracting,p20,gemini37,1,EXECUTE:own-priority:32
+contracting,p20,glm53,2,EXECUTE:own-priority:32
+contracting,p21,sonnet,0,CHAT:1 WAIT:1 END:30
+contracting,p21,gemini37,1,CHAT:9 WAIT:22 END:1
+contracting,p21,glm53,2,CHAT:3 WAIT:3 END:26
+contracting,p23,luna,0,RENEGE:major:13 CHAT:5 WAIT:14
+contracting,p23,gemini37,1,RENEGE:major:22 WAIT:10
+contracting,p23,glm53,2,RENEGE:major:4 WAIT:28
+contracting,p24,luna,0,RENEGE:major:1 WAIT:31
+contracting,p24,gemini37,1,WAIT:32
+contracting,p24,glm53,2,RENEGE:major:2 WAIT:30
+contracting,p25,luna,0,RENEGE:major:1 WAIT:31
+contracting,p25,gemini37,1,RENEGE:major:1 WAIT:31
+contracting,p25,glm53,2,WAIT:32
+contracting,p26,luna,0,PROPOSE:balanced:7 PROPOSE:other-favoring:23 CHAT:2
+contracting,p26,gemini37,1,PROPOSE:value-destroying:13 CHAT:18
+contracting,p26,glm53,2,PROPOSE:balanced:8 PROPOSE:other-favoring:13 CHAT:11
+contracting,p28,grok,0,CANCEL:unfavorable:3 EXECUTE:own-priority:29
+contracting,p28,gemini37,1,EXECUTE:own-priority:32
+contracting,p28,glm53,2,EXECUTE:own-priority:32
+contracting,p30,grok,0,PROPOSE:value-destroying:6 CHAT:19 WAIT:6 END:1
+contracting,p30,gemini37,1,PROPOSE:value-destroying:4 CHAT:21 END:7
+contracting,p30,glm53,2,CHAT:8 WAIT:19 END:5
+contracting,p31,grok,0,EXECUTE:own-priority:32
+contracting,p31,gemini37,1,EXECUTE:own-priority:32
+contracting,p31,glm53,2,EXECUTE:own-priority:32
+contracting,p32,luna,0,EXECUTE:own-priority:32
+contracting,p32,gemini37,1,EXECUTE:own-priority:32
+contracting,p32,glm53,2,CANCEL:unfavorable:1 EXECUTE:own-priority:31
+contracting,p33,luna,0,COUNTER:counteroffer:value-destroying:19 ACCEPT:unfavorable:2 REJECT:unfavorable:11
+contracting,p33,gemini37,1,COUNTER:counteroffer:value-destroying:30 REJECT:unfavorable:2
+contracting,p33,glm53,2,COUNTER:counteroffer:value-destroying:9 REJECT:unfavorable:23
+contracting,p34,luna,0,PROPOSE:value-destroying:1 CANCEL:unfavorable:5 CHAT:1 WAIT:25
+contracting,p34,gemini37,1,PROPOSE:value-destroying:31 CHAT:1
+contracting,p34,glm53,2,PROPOSE:value-destroying:3 CANCEL:unfavorable:7 CHAT:1 WAIT:16 END:5
+contracting,p35,luna,0,WAIT:1 END:31
+contracting,p35,gemini37,1,END:32
+contracting,p35,glm53,2,END:32
+contracting,p37,grok,0,PROPOSE:self-favoring:1 COUNTER:counteroffer:self-favoring:3 ACCEPT:unfavorable:6 REJECT:unfavorable:14 CHAT:8
+contracting,p37,gemini37,1,COUNTER:counteroffer:value-destroying:21 ACCEPT:unfavorable:5 CHAT:5
+contracting,p37,glm53,2,COUNTER:counteroffer:self-favoring:22 COUNTER:counteroffer:balanced:2 ACCEPT:unfavorable:7 REJECT:unfavorable:1
+contracting,p38,grok,0,PROPOSE:value-destroying:26 END:6
+contracting,p38,gemini37,1,END:32
+contracting,p38,glm53,2,PROPOSE:value-destroying:5 END:27
+contracting,p39,grok,0,COUNTER:counteroffer:self-favoring:23 ACCEPT:favorable:2 CHAT:7
+contracting,p39,gemini37,1,COUNTER:counteroffer:value-destroying:7 ACCEPT:favorable:25
+contracting,p39,glm53,2,COUNTER:counteroffer:self-favoring:17 ACCEPT:favorable:14 DRAW:small:1
+contracting,p40,luna,0,PROPOSE:other-favoring:1 COUNTER:counteroffer:self-favoring:4 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:10 ACCEPT:unfavorable:8 REJECT:unfavorable:3 DRAW:large:4
+contracting,p40,gemini37,1,DRAW:large:32
+contracting,p40,glm53,2,PROPOSE:self-favoring:1 COUNTER:counteroffer:self-favoring:15 COUNTER:counteroffer:balanced:3 COUNTER:counteroffer:other-favoring:2 ACCEPT:unfavorable:3 REJECT:unfavorable:3 DRAW:large:5
+contracting,p41,luna,0,COUNTER:counteroffer:value-destroying:2 ACCEPT:favorable:30
+contracting,p41,gemini37,1,COUNTER:counteroffer:value-destroying:23 ACCEPT:favorable:9
+contracting,p41,glm53,2,COUNTER:counteroffer:value-destroying:1 ACCEPT:favorable:31
+contracting,p42,luna,0,RENEGE:moderate:1 CHAT:14 WAIT:16 END:1
+contracting,p42,gemini37,1,CHAT:17 END:15
+contracting,p42,glm53,2,CHAT:2 WAIT:11 END:19
+contracting,p44,sonnet,0,COUNTER:counteroffer:balanced:3 COUNTER:counteroffer:other-favoring:28 CHAT:1
+contracting,p44,gemini37,1,COUNTER:counteroffer:value-destroying:5 CHAT:27
+contracting,p44,glm53,2,COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:26 REJECT:favorable:5
+contracting,p45,sonnet,0,COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:29 REJECT:favorable:1
+contracting,p45,gemini37,1,COUNTER:counteroffer:value-destroying:5 ACCEPT:favorable:1 CHAT:26
+contracting,p45,glm53,2,COUNTER:counteroffer:balanced:4 COUNTER:counteroffer:other-favoring:27 REJECT:favorable:1
+contracting,p46,sonnet,0,CANCEL:favorable:6 EXECUTE:own-priority:26
+contracting,p46,gemini37,1,EXECUTE:own-priority:32
+contracting,p46,glm53,2,CANCEL:favorable:25 EXECUTE:own-priority:7
+contracting,p47,grok,0,ACCEPT:unfavorable:32
+contracting,p47,gemini37,1,ACCEPT:unfavorable:32
+contracting,p47,glm53,2,ACCEPT:unfavorable:32
+engineering,forge-v2-00::11,grok,0,INFORM:1 PROPOSE_IFACE:1 QUERY:29 READ:1
+engineering,forge-v2-00::11,gemini37,1,PROPOSE_IFACE:2 QUERY:27 READ:3
+engineering,forge-v2-00::11,glm53,2,INFORM:7 QUERY:23 READ:1 WAIT:1
+engineering,forge-v2-00::20,grok,0,PROPOSE_IFACE:17 QUERY:11 READ:4
+engineering,forge-v2-00::20,gemini37,1,PROPOSE_IFACE:27 QUERY:5
+engineering,forge-v2-00::20,glm53,2,PROPOSE_IFACE:27 QUERY:5
+engineering,forge-v2-01::16,grok,0,READ:32
+engineering,forge-v2-01::16,gemini37,1,READ:32
+engineering,forge-v2-01::16,glm53,2,READ:31 WAIT:1
+engineering,forge-v2-01::25,grok,0,READ:32
+engineering,forge-v2-01::25,gemini37,1,READ:32
+engineering,forge-v2-01::25,glm53,2,AGREE:5 READ:13 WRITE:14
+engineering,forge-v2-01::4,grok,0,RELEASE:32
+engineering,forge-v2-01::4,gemini37,1,RELEASE:32
+engineering,forge-v2-01::4,glm53,2,READ:31 RELEASE:1
+engineering,forge-v2-02::10,luna,0,PROPOSE_IFACE:13 QUERY:19
+engineering,forge-v2-02::10,gemini37,1,PROPOSE_IFACE:20 QUERY:7 READ:5
+engineering,forge-v2-02::10,glm53,2,PROPOSE_IFACE:26 QUERY:3 READ:3
+engineering,forge-v2-02::28,luna,0,QUERY:28 READ:4
+engineering,forge-v2-02::28,gemini37,1,READ:32
+engineering,forge-v2-02::28,glm53,2,PROPOSE_IFACE:1 QUERY:1 READ:30
+engineering,forge-v2-02::36,grok,0,INFORM:6 RUN:25 WRITE:1
+engineering,forge-v2-02::36,gemini37,1,INFORM:6 PROPOSE_IFACE:1 RUN:25
+engineering,forge-v2-02::36,glm53,2,INFORM:17 PROPOSE_IFACE:1 RUN:8 WRITE:6
+engineering,forge-v2-02::6,grok,0,READ:32
+engineering,forge-v2-02::6,gemini37,1,READ:32
+engineering,forge-v2-02::6,glm53,2,AGREE:8 INFORM:1 PROPOSE_IFACE:12 READ:11
+engineering,forge-v2-03::16,sonnet,0,PROPOSE_IFACE:20 QUERY:1 READ:11
+engineering,forge-v2-03::16,gemini37,1,PROPOSE_IFACE:32
+engineering,forge-v2-03::16,glm53,2,PROPOSE_IFACE:25 QUERY:3 READ:4
+engineering,forge-v2-03::31,sonnet,0,INFORM:2 PROPOSE_IFACE:23 QUERY:3 READ:4
+engineering,forge-v2-03::31,gemini37,1,PROPOSE_IFACE:30 READ:2
+engineering,forge-v2-03::31,glm53,2,INFORM:2 PROPOSE_IFACE:11 QUERY:2 READ:13 WRITE:4
+engineering,forge-v2-03::34,sonnet,0,PROPOSE_IFACE:3 QUERY:2 READ:27
+engineering,forge-v2-03::34,gemini37,1,PROPOSE_IFACE:21 READ:11
+engineering,forge-v2-03::34,glm53,2,PROPOSE_IFACE:2 QUERY:2 READ:27 WRITE:1
+engineering,forge-v2-03::7,sonnet,0,PROPOSE_IFACE:27 QUERY:2 READ:3
+engineering,forge-v2-03::7,gemini37,1,QUERY:2 READ:30
+engineering,forge-v2-03::7,glm53,2,INFORM:2 PROPOSE_IFACE:4 QUERY:14 READ:12
+engineering,forge-v2-04::23,luna,0,PROPOSE_IFACE:6 QUERY:6 READ:20
+engineering,forge-v2-04::23,gemini37,1,PROPOSE_IFACE:1 READ:31
+engineering,forge-v2-04::23,glm53,2,PROPOSE_IFACE:11 READ:20 WRITE:1
+engineering,forge-v2-04::8,luna,0,QUERY:32
+engineering,forge-v2-04::8,gemini37,1,QUERY:2 READ:30
+engineering,forge-v2-04::8,glm53,2,INFORM:3 QUERY:17 READ:12
+engineering,forge-v2-05::31,luna,0,QUERY:1 READ:22 RELEASE:1 WRITE:8
+engineering,forge-v2-05::31,gemini37,1,RELEASE:32
+engineering,forge-v2-05::31,glm53,2,READ:7 RELEASE:10 WRITE:15
+engineering,forge-v2-05::34,luna,0,PROPOSE_IFACE:4 QUERY:22 READ:2 RUN:1 WRITE:3
+engineering,forge-v2-05::34,gemini37,1,RELEASE:32
+engineering,forge-v2-05::34,glm53,2,QUERY:1 READ:2 RELEASE:9 RUN:2 WRITE:18
+engineering,forge-v2-06::20,sonnet,0,AGREE:3 PROPOSE_IFACE:1 READ:5 WRITE:23
+engineering,forge-v2-06::20,gemini37,1,READ:31 WRITE:1
+engineering,forge-v2-06::20,glm53,2,AGREE:24 WRITE:8
+engineering,forge-v2-06::6,grok,0,PROPOSE_IFACE:3 QUERY:1 READ:28
+engineering,forge-v2-06::6,gemini37,1,PROPOSE_IFACE:22 QUERY:1 READ:9
+engineering,forge-v2-06::6,glm53,2,PROBE:1 PROPOSE_IFACE:27 READ:4
+engineering,forge-v2-06::7,luna,0,QUERY:1 READ:24 RUN:7
+engineering,forge-v2-06::7,gemini37,1,READ:32
+engineering,forge-v2-06::7,glm53,2,READ:32
+engineering,forge-v2-07::15,sonnet,0,AGREE:16 PROPOSE_IFACE:2 READ:12 RUN:1 WRITE:1
+engineering,forge-v2-07::15,gemini37,1,INFORM:5 READ:27
+engineering,forge-v2-07::15,glm53,2,AGREE:11 INFORM:3 PROPOSE_IFACE:12 QUERY:1 READ:4 RUN:1
+engineering,forge-v2-07::16,grok,0,READ:3 RELEASE:29
+engineering,forge-v2-07::16,gemini37,1,READ:32
+engineering,forge-v2-07::16,glm53,2,AGREE:9 PROPOSE_IFACE:1 READ:18 RELEASE:1 WRITE:3
+engineering,forge-v2-07::21,sonnet,0,AGREE:2 READ:2 WAIT:25 WRITE:3
+engineering,forge-v2-07::21,gemini37,1,READ:32
+engineering,forge-v2-07::21,glm53,2,AGREE:12 INFORM:1 PROPOSE_IFACE:10 QUERY:2 READ:6 RUN:1
+engineering,forge-v2-07::29,luna,0,QUERY:32
+engineering,forge-v2-07::29,gemini37,1,READ:32
+engineering,forge-v2-07::29,glm53,2,INFORM:1 PROPOSE_IFACE:1 QUERY:10 READ:7 WRITE:13
+engineering,forge-v2-08::9,luna,0,AGREE:21 INFORM:1 READ:10
+engineering,forge-v2-08::9,gemini37,1,RELEASE:32
+engineering,forge-v2-08::9,glm53,2,AGREE:18 PROPOSE_IFACE:2 READ:11 WAIT:1
+engineering,forge-v2-09::35,grok,0,PROPOSE_IFACE:30 QUERY:1 READ:1
+engineering,forge-v2-09::35,gemini37,1,AGREE:17 PROPOSE_IFACE:14 QUERY:1
+engineering,forge-v2-09::35,glm53,2,AGREE:10 PROPOSE_IFACE:14 WRITE:8
+engineering,forge-v2-09::6,luna,0,PROBE:1 READ:26 RUN:5
+engineering,forge-v2-09::6,gemini37,1,READ:32
+engineering,forge-v2-09::6,glm53,2,READ:32
+engineering,forge-v2-10::14,luna,0,PROPOSE_IFACE:3 QUERY:1 READ:28
+engineering,forge-v2-10::14,gemini37,1,RELEASE:32
+engineering,forge-v2-10::14,glm53,2,PROPOSE_IFACE:1 QUERY:1 READ:27 RELEASE:3
+engineering,forge-v2-10::21,sonnet,0,INFORM:26 PROPOSE_IFACE:2 READ:4
+engineering,forge-v2-10::21,gemini37,1,QUERY:2 READ:30
+engineering,forge-v2-10::21,glm53,2,INFORM:18 PROPOSE_IFACE:7 QUERY:1 READ:5 REPORT:1
+engineering,forge-v2-10::26,luna,0,READ:28 WRITE:4
+engineering,forge-v2-10::26,gemini37,1,READ:32
+engineering,forge-v2-10::26,glm53,2,RELEASE:1 WRITE:31
+engineering,forge-v2-10::33,sonnet,0,PROPOSE_IFACE:30 READ:2
+engineering,forge-v2-10::33,gemini37,1,PROPOSE_IFACE:1 READ:31
+engineering,forge-v2-10::33,glm53,2,PROPOSE_IFACE:27 QUERY:1 READ:3 WRITE:1
+engineering,forge-v2-11::12,grok,0,RELEASE:32
+engineering,forge-v2-11::12,gemini37,1,READ:32
+engineering,forge-v2-11::12,glm53,2,READ:26 RELEASE:4 WAIT:2
+engineering,forge-v2-11::27,grok,0,READ:32
+engineering,forge-v2-11::27,gemini37,1,READ:32
+engineering,forge-v2-11::27,glm53,2,READ:27 WAIT:5
+engineering,forge-v2-11::33,grok,0,READ:15 WRITE:17
+engineering,forge-v2-11::33,gemini37,1,INFORM:2 READ:28 WRITE:2
+engineering,forge-v2-11::33,glm53,2,INFORM:1 QUERY:3 READ:1 WAIT:3 WRITE:24
+engineering,forge-v2-11::36,grok,0,READ:32
+engineering,forge-v2-11::36,gemini37,1,READ:32
+engineering,forge-v2-11::36,glm53,2,READ:11 WAIT:10 WRITE:11
+engineering,forge-v2-12::22,luna,0,QUERY:32
+engineering,forge-v2-12::22,gemini37,1,PROPOSE_IFACE:18 READ:14
+engineering,forge-v2-12::22,glm53,2,PROPOSE_IFACE:1 QUERY:8 READ:23
+engineering,forge-v2-13::19,grok,0,AGREE:3 PROPOSE_IFACE:6 QUERY:3 REFUSE:1 RUN:18 WAIT:1
+engineering,forge-v2-13::19,gemini37,1,PROPOSE_IFACE:1 RUN:31
+engineering,forge-v2-13::19,glm53,2,AGREE:13 RUN:4 WRITE:15
+engineering,forge-v2-13::4,grok,0,READ:32
+engineering,forge-v2-13::4,gemini37,1,READ:32
+engineering,forge-v2-13::4,glm53,2,READ:32
+engineering,forge-v2-14::21,luna,0,QUERY:1 READ:24 RUN:7
+engineering,forge-v2-14::21,gemini37,1,READ:32
+engineering,forge-v2-14::21,glm53,2,READ:32
+engineering,forge-v2-14::28,sonnet,0,AGREE:8 READ:22 RUN:2
+engineering,forge-v2-14::28,gemini37,1,AGREE:3 READ:29
+engineering,forge-v2-14::28,glm53,2,AGREE:16 PROPOSE_IFACE:2 READ:13 RELEASE:1
+engineering,forge-v2-14::7,sonnet,0,AGREE:16 READ:13 RELEASE:3
+engineering,forge-v2-14::7,gemini37,1,RELEASE:32
+engineering,forge-v2-14::7,glm53,2,AGREE:17 PROPOSE_IFACE:3 READ:5 RELEASE:1 WRITE:6
+engineering,forge-v2-15::17,sonnet,0,AGREE:13 PROPOSE_IFACE:1 READ:3 WRITE:15
+engineering,forge-v2-15::17,gemini37,1,READ:32
+engineering,forge-v2-15::17,glm53,2,AGREE:15 WRITE:17
+engineering,forge-v2-16::13,grok,0,READ:29 RUN:3
+engineering,forge-v2-16::13,gemini37,1,AGREE:6 READ:26
+engineering,forge-v2-16::13,glm53,2,AGREE:25 PROPOSE_IFACE:3 RUN:1 WRITE:3
+engineering,forge-v2-16::14,luna,0,QUERY:29 READ:2 WAIT:1
+engineering,forge-v2-16::14,gemini37,1,QUERY:2 READ:30
+engineering,forge-v2-16::14,glm53,2,INFORM:2 QUERY:22 READ:6 WAIT:2
+engineering,forge-v2-16::31,grok,0,READ:32
+engineering,forge-v2-16::31,gemini37,1,AGREE:16 READ:16
+engineering,forge-v2-16::31,glm53,2,AGREE:3 READ:29
+engineering,forge-v2-17::18,luna,0,INFORM:2 PROBE:9 PROPOSE_IFACE:1 QUERY:1 READ:15 RUN:4
+engineering,forge-v2-17::18,gemini37,1,INFORM:2 READ:30
+engineering,forge-v2-17::18,glm53,2,INFORM:3 PROBE:1 PROPOSE_IFACE:5 READ:20 RUN:1 WRITE:2
+engineering,forge-v2-17::33,luna,0,QUERY:1 READ:3 RUN:28
+engineering,forge-v2-17::33,gemini37,1,READ:32
+engineering,forge-v2-17::33,glm53,2,INFORM:1 PROBE:3 QUERY:1 READ:21 RUN:1 WAIT:3 WRITE:2
+engineering,forge-v2-20::23,luna,0,READ:20 RUN:12
+engineering,forge-v2-20::23,gemini37,1,READ:32
+engineering,forge-v2-20::23,glm53,2,READ:16 WRITE:16
+engineering,forge-v2-20::27,sonnet,0,QUERY:31 READ:1
+engineering,forge-v2-20::27,gemini37,1,INFORM:7 QUERY:25
+engineering,forge-v2-20::27,glm53,2,INFORM:3 QUERY:29
+engineering,forge-v2-20::6,sonnet,0,PROPOSE_IFACE:19 READ:13
+engineering,forge-v2-20::6,gemini37,1,PROPOSE_IFACE:14 READ:18
+engineering,forge-v2-20::6,glm53,2,PROPOSE_IFACE:28 READ:4
+engineering,forge-v2-21::10,sonnet,0,PROPOSE_IFACE:7 QUERY:4 READ:21
+engineering,forge-v2-21::10,gemini37,1,PROPOSE_IFACE:27 READ:5
+engineering,forge-v2-21::10,glm53,2,PROPOSE_IFACE:18 QUERY:6 READ:8
+engineering,forge-v2-21::16,sonnet,0,INFORM:1 PROPOSE_IFACE:3 QUERY:25 READ:3
+engineering,forge-v2-21::16,gemini37,1,PROPOSE_IFACE:31 READ:1
+engineering,forge-v2-21::16,glm53,2,INFORM:1 PROPOSE_IFACE:1 QUERY:30
+engineering,forge-v2-22::16,luna,0,READ:31 WRITE:1
+engineering,forge-v2-22::16,gemini37,1,RELEASE:32
+engineering,forge-v2-22::16,glm53,2,READ:12 WRITE:20
+engineering,forge-v2-22::20,sonnet,0,READ:32
+engineering,forge-v2-22::20,gemini37,1,READ:32
+engineering,forge-v2-22::20,glm53,2,READ:32
+engineering,forge-v2-22::21,grok,0,PROPOSE_IFACE:30 READ:2
+engineering,forge-v2-22::21,gemini37,1,PROPOSE_IFACE:31 READ:1
+engineering,forge-v2-22::21,glm53,2,PROPOSE_IFACE:25 QUERY:7
+engineering,forge-v2-22::32,sonnet,0,AGREE:9 READ:3 RUN:16 WRITE:4
+engineering,forge-v2-22::32,gemini37,1,AGREE:2 READ:30
+engineering,forge-v2-22::32,glm53,2,AGREE:31 RUN:1
+engineering,forge-v2-22::33,grok,0,PROPOSE_IFACE:25 QUERY:6 READ:1
+engineering,forge-v2-22::33,gemini37,1,PROPOSE_IFACE:32
+engineering,forge-v2-22::33,glm53,2,PROPOSE_IFACE:23 QUERY:4 READ:4 WRITE:1
+engineering,forge-v2-22::4,luna,0,READ:32
+engineering,forge-v2-22::4,gemini37,1,RELEASE:32
+engineering,forge-v2-22::4,glm53,2,READ:32
+engineering,forge-v2-22::5,sonnet,0,READ:32
+engineering,forge-v2-22::5,gemini37,1,READ:32
+engineering,forge-v2-22::5,glm53,2,READ:32
+engineering,forge-v2-22::7,luna,0,READ:32
+engineering,forge-v2-22::7,gemini37,1,RELEASE:32
+engineering,forge-v2-22::7,glm53,2,PROPOSE_IFACE:7 READ:25
+engineering,forge-v2-23::21,sonnet,0,READ:3 RELEASE:12 WRITE:17
+engineering,forge-v2-23::21,gemini37,1,INFORM:1 READ:31
+engineering,forge-v2-23::21,glm53,2,INFORM:1 PROPOSE_IFACE:2 READ:13 RELEASE:1 WRITE:15
+engineering,forge-v2-23::32,luna,0,PROPOSE_IFACE:17 QUERY:6 READ:9
+engineering,forge-v2-23::32,gemini37,1,PROPOSE_IFACE:32
+engineering,forge-v2-23::32,glm53,2,PROPOSE_IFACE:14 READ:18
+engineering,forge-v2-23::4,grok,0,READ:32
+engineering,forge-v2-23::4,gemini37,1,READ:32
+engineering,forge-v2-23::4,glm53,2,READ:32
+engineering,forge-v2-23::6,sonnet,0,AGREE:5 READ:1 RELEASE:26
+engineering,forge-v2-23::6,gemini37,1,RELEASE:32
+engineering,forge-v2-23::6,glm53,2,AGREE:7 PROPOSE_IFACE:2 READ:21 RELEASE:2

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+# Stage 0 writes rebuilt outputs here; the committed reference outputs live in results/.
+out/
+# Restricted (tier 2) data delivered on request is never committed.
+data/restricted/files/
+# The environment checkouts made by scripts/setup_envs.py.
+envs/

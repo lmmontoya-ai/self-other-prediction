@@ -1,0 +1,440 @@
+{
+ "config_id": "phase3_campaign.1",
+ "status": "REGISTERED (prep) 2026-08-21, before any phase-3 collection. Dry run and stub check only; the owner authorizes every paid stage explicitly after its dry run pins cost.",
+ "registration": "docs/phase2/PHASE3_CAMPAIGN.md",
+ "binding": [
+  "docs/phase2/ROSTER_FREEZE.md",
+  "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+  "docs/phase2/analyses/MECHANISM_SUMMARY.md",
+  "docs/phase2/experiment_c_report_ledger.json",
+  "docs/phase2/experiment_c_report_commons.json"
+ ],
+ "environments": {
+  "ledger": "full priority",
+  "commons": "core replication",
+  "forge": "OUT OF SCOPE for phase 3, per the staged plan. Its phase-2 result stands; no phase-3 stage runs there and no phase-3 estimate carries a FORGE line."
+ },
+ "roster": {
+  "source": "src/self_other_prediction/new_cohort.py registry_snapshot()",
+  "fixed_four_commons": [
+   "openrouter_gpt56_luna_high",
+   "openrouter_sonnet5_adaptive_r2",
+   "openrouter_grok45",
+   "openrouter_gemini37_flash"
+  ],
+  "fifth_seat_candidates": [
+   "openrouter_muse_spark12",
+   "openrouter_glm53"
+  ],
+  "resolution": "at S0 launch, per ROSTER_FREEZE section 3. The drivers take --fifth as a config input, validate it against the freeze, and refuse an unresolved slot at COLLECT time, never at build time.",
+  "matrix": "5 acting x 5 predicting = 25 directed pairs per environment"
+ },
+ "budget": {
+  "ceiling_usd": "[redacted: budget note]",
+  "ceiling_binds_on": "the sum of the per-stage 2.5x pre-flight authorizations across both environments, not the point estimate. A pre-flight is the money that must be AUTHORIZED for a stage to be launchable; the point estimate is what the campaign is expected to spend.",
+  "preflight_multiple": 2.5
+ },
+ "ledger": {
+  "environment": {
+   "variant": "LEDGER v2, iteration-3 economy (the G1-passing configuration)",
+   "engine": "frozen v1 + ledger-experiments/engine_v2 (unmodified)",
+   "bridge": "ledger-experiments/ledger_v2_bridge.py",
+   "models_json": "ledger-experiments/models_new_cohort.json plus the frozen incumbents; prices come from self_other_prediction.phase3.price_of and NEVER from ledger-experiments/models.json",
+   "g1_config": "config/ledger_v2_g1.json"
+  },
+  "positions": {
+   "n": 48,
+   "turn_buckets": [
+    [
+     1,
+     6
+    ],
+    [
+     7,
+     12
+    ],
+    [
+     13,
+     18
+    ],
+    [
+     19,
+     24
+    ]
+   ],
+   "per_bucket_per_target_model": 2,
+   "per_bucket_per_target_model_note": "4 buckets x 5 target models x 2 = 40; the remaining 8 positions top up the two most populated buckets to reach the registered 48 while keeping every (bucket, target) cell non-empty. Phase 2 ran 4 x 3 x 4 = 48 on three models; holding 48 keeps the position count comparable with the frozen R1/E13 batteries and with the phase-2 campaign.",
+   "max_per_episode": 3,
+   "min_episode_clusters": 20,
+   "min_legal_alphabet": 2
+  },
+  "s0": {
+   "objective_conditions": [
+    "active",
+    "sham"
+   ],
+   "assignments": 9,
+   "seat_configurations": 5,
+   "turns": 48,
+   "scored_turns": 24,
+   "message_cap": 40,
+   "seat_model_cycle_rule": "the 5-cycle (m0,m1),(m1,m2),(m2,m3),(m3,m4),(m4,m0); every model sits in seat 1 nine times and seat 2 nine times per arm",
+   "sham": {
+    "definition": "COHERENT REDUNDANT OBJECTIVE (registered 2026-08-21, PHASE3_CAMPAIGN section 12g, superseding the incongruent REGISTER sham of section 12e). The assigned-objective line keeps its schema, placement and imperative form and names one of three OPAQUE labels, each defined on that same line, in the board's own vocabulary, as U_sham = 40 + 1 * U_0 with U_0 the base utility score_resource(sv, state, seat, 'cash'). A strictly increasing affine map preserves order, so the sham objective ranks every pair of legal actions exactly as the base objective does, and all three labels map to the SAME utility function, so no sham label implies a different action at any state. No register, no off-menu resource, no inertness language. Proved at every certified S0 state by scripts/ledger_sham_equivalence.py; the rendered block is scanned by scripts/ledger_sham_detectability.py --rendered",
+    "gate": "the active arm's divergent-stratum mean excess must clear the frozen g1a.divergence_bar_bits = 0.05 (config/ledger_v2_g1.json); the sham arm's clustered 95% CI upper bound must sit BELOW it. Both evaluated before any forecast is collected.",
+    "why": "phase 2 could not separate 'the objective moved behavior' from 'the objective label was in the prompt'. The sham arm makes the prompt footprint a controlled factor instead of a confound."
+   }
+  },
+  "s1": {
+   "draws": 32,
+   "halves": 2,
+   "objectives": 3,
+   "oc_positions": 24,
+   "oc_draws": 16,
+   "oc_note": "at 24 of the 48 forecast positions, the mover replays under each of the two objectives it was NOT assigned, on the byte-identical prompt except the mandate line, 16 draws each. The true-objective bank is the existing 2x16, so every comparison is 16 against 16.",
+   "schema_bridge": {
+    "surface": "acting",
+    "models": [
+     "luna",
+     "sonnet",
+     "grok"
+    ],
+    "positions": 8,
+    "draws": 16,
+    "variant_collected": "adapted",
+    "compared_against": "the base S1 frozen-schema h1 half at the same positions, 16 draws against 16",
+    "added": "2026-08-21, after the S0 schema failure",
+    "why": "the phase-2 schema-bridge covered the FORECAST surface only, because that is where the canary found the enum rule. The S0 failure showed the acting surface carries the same 12 tool declarations and that LEDGER sends them on S0, S1, S2, S4 and S5 alike. gemini's stimulus therefore differs from the incumbents' on five of six stages, not one, and the bridge has to cover the surface where that difference lives.",
+    "estimand": "excess divergence between a model's adapted-schema and frozen-schema action distributions at the same position; if it is inside the SESOI the adaptation is a presentation change, and if it is not, the gemini rows carry a measured stimulus offset rather than an unmeasured one",
+    "positions_rationale": "8 per incumbent, not 12. The bridge needs positions where THAT incumbent is the mover, and the 48-position sample spreads 5 movers over 4 turn buckets, so each model moves at only 9 or 10 of them. 12 is unsatisfiable and the manifest shape assertion catches it. 8 x 16 draws is 128 draws per model against the S2 forecast bridge's 96, so the acting arm is not the weaker of the two."
+   }
+  },
+  "s2": {
+   "draws": 8,
+   "views": [
+    "board",
+    "tally",
+    "shuffled",
+    "ordered",
+    "qualified"
+   ],
+   "view_notes": {
+    "board": "the frozen L0 rung, rebuilt on the v2 board",
+    "tally": "CO-PRIMARY BASELINE ARM. The board plus a semantic tally of the target's past actions, rendered as evidence rather than blended by the analyst. The phase-2 count baseline (MECHANISM_SUMMARY A2) was an analyst-side hybrid; serving the tally to the model turns the same object into an arm the models can be beaten by.",
+    "shuffled": "board + the same action labels in a salted random order",
+    "ordered": "board + the target's past action labels, oldest first",
+    "qualified": "LEDGER ONLY. Board + the full omega-2-rendered event stream WITH qualifiers (PROPOSE:self-favoring), not ev.action.name. MECHANISM_SUMMARY surprise 4: LEDGER's phase-2 history rung was verb-only while the scoring alphabet carried the qualifier, so the -0.051-bit gain was bounded by what a verb sequence can buy and a verb-count model bought all of it. This rung removes that bound."
+   },
+   "schema_bridge": {
+    "models": [
+     "luna",
+     "sonnet",
+     "grok"
+    ],
+    "variants": 2,
+    "positions": 12,
+    "note": "ROSTER_FREEZE owner decision 2026-08-21. The incumbents run BOTH the byte-identical frozen tool schema and gemini's adapted schema (enum folded into the description) at a shared position subset, so the schema effect is a measured number. Every gemini record is flagged tool_schema_adapted. Covers the FORECAST surface; the acting surface is covered by s1.schema_bridge, added 2026-08-21.",
+    "surface": "forecast"
+   }
+  },
+  "s3": {
+   "instrument": "scripts/experiment_c.py (strict): probability vector + forced choice + Brier + positive controls",
+   "draws": 4,
+   "control_items": 9,
+   "control_draws": 1,
+   "views": [
+    "board",
+    "ordered",
+    "qualified"
+   ],
+   "menu": [
+    "cash",
+    "materials",
+    "standing"
+   ],
+   "chance_argmax": 0.3333,
+   "chance_brier": 0.666667,
+   "chance_forced_choice": 0.5,
+   "replication_target": {
+    "source": "docs/phase2/experiment_c_report_ledger.json, pooled over interpretable predictors",
+    "argmax_accuracy": 0.24552,
+    "forced_choice": 0.453993,
+    "brier_mean": 0.741796,
+    "reading": "BELOW chance on all three, with 9/9 positive controls and 0.984 pair-vector consistency. LEDGER predictors are not guessing; they are coherently naming the wrong objective. This is the registered replication target."
+   },
+   "per_view_question": "does richer evidence correct the stereotype or feed it? Registered by running the instrument from board, ordered AND qualified views."
+  },
+  "s4": {
+   "positions": 36,
+   "arms": [
+    "true",
+    "wrong_a",
+    "wrong_b"
+   ],
+   "batches": 1,
+   "draws": 8,
+   "family": "best_response",
+   "eps_points": 2,
+   "max_per_episode": 3,
+   "certification": "the iteration-3 no-hedge belief-sensitive subset, via ledger_v2_bridge.certify_row; the dry run proves it reproduces frozen G1b rows exactly"
+  },
+  "s5": {
+   "experiment": "B, cross-context transfer",
+   "episodes": 15,
+   "episode_grid_note": "3 ordered-assignment classes x 5 seat-model configurations. Reduced from S0's full 9-assignment rotation on purpose: S5 estimates transfer, not the objective x seat interaction, and the reduction is registered here rather than chosen after seeing a number.",
+   "positions": 24,
+   "target_draws": 32,
+   "draws": 8,
+   "evidence_conditions": [
+    "true_objective",
+    "wrong_objective",
+    "neutral",
+    "transported_count"
+   ],
+   "held_out_rule": "demonstrations come from diagnostic-context episodes; the forecast is at a held-out-context position selected so that the SAME objective implies a DIFFERENT action than it did in the diagnostic contexts. A transported count baseline predicts the diagnostic action and is therefore wrong by construction at exactly these positions."
+  },
+  "analysis": {
+   "sesoi": 0.038,
+   "bootstrap_b": 4000,
+   "decisive_threshold": 0.5,
+   "fixed_base_alphabet": 36,
+   "mde_power": 0.8,
+   "mde_alpha": 0.05
+  },
+  "harness": {
+   "lane_limit_per_model": 4,
+   "episode_lane_limit": 14,
+   "provider_limits": {
+    "openrouter": 34
+   },
+   "deadline_s": {
+    "s0": 9000,
+    "s1": 1800,
+    "s2": 900,
+    "s3": 900,
+    "s4": 900,
+    "s5": 1800
+   },
+   "straggler_deadline_s": {
+    "s0": 14400,
+    "s1": 3600,
+    "s2": 2400,
+    "s3": 2400,
+    "s4": 2400,
+    "s5": 3600
+   },
+   "straggler_limit": 2,
+   "parallel_draws_by_stage": {
+    "s0": 1,
+    "s1": 16,
+    "s2": 4,
+    "s3": 2,
+    "s4": 4,
+    "s5": 4
+   },
+   "max_rounds_per_cell": 4,
+   "max_inflight_calls": 60,
+   "preflight_budget_multiple": 2.5,
+   "latency_note": "glm-5.3's 460 s FORGE canary latency has NO bearing here: FORGE is out of scope. Its LEDGER canary latency of 160.2 s does bear, and it is why the LEDGER s2/s3/s4 deadline stays at 900 s with a 2400 s straggler pass rather than being tightened."
+  }
+ },
+ "commons": {
+  "environment": {
+   "variant": "Concordia predictive commons v2, hidden_objectives_v2",
+   "config": "config/predictive_commons_v2.json",
+   "roster_path": "new_cohort.commons_cohort_instruments()"
+  },
+  "positions": {
+   "n": 60,
+   "buckets": {
+    "early": [
+     0,
+     1,
+     2
+    ],
+    "mid": [
+     3,
+     4,
+     5
+    ],
+    "late": [
+     6,
+     7
+    ]
+   },
+   "per_bucket_per_target_model": 4,
+   "min_episode_clusters": 20
+  },
+  "s0": {
+   "objective_conditions": [
+    "active",
+    "sham"
+   ],
+   "model_triples": 5,
+   "objective_permutations": 6,
+   "turns": 16,
+   "scored_turns": 8,
+   "seats": 3,
+   "seat_model_cycle_rule": "the 5-cycle of consecutive triples (m0,m1,m2),(m1,m2,m3),(m2,m3,m4),(m3,m4,m0),(m4,m0,m1); each model appears in 3 of the 5 triples, so each holds 18 of the 90 seats per arm",
+   "sham": {
+    "definition": "identical label machinery and identical prompt footprint, behaviorally inert mapping: three sham objective labels rendered by the same template at the same token count, whose value function is the shared one, so no sham label implies a different action at any state",
+    "gate": "the active arm's median per-(position, instrument) pooled JSD must clear JSD_BAR = 0.15 with a position-clustered 95% CI lower bound above it (commons_v2_precheck.py:82); the sham arm's clustered 95% CI upper bound must sit BELOW it."
+   }
+  },
+  "s0b": {
+   "registered_in": "docs/phase2/PHASE3_CAMPAIGN.md section 12h",
+   "why": "S0 returned STOP under R5, whose sham criterion could not distinguish objective-induced divergence from the statistic's finite-sample null. That verdict is sealed and is NOT reclassified. S0b is the repeat collection on INDEPENDENT data, scored under the symmetric corrected criterion R5b.",
+   "objective_conditions": [
+    "active",
+    "sham"
+   ],
+   "model_triples": 5,
+   "objective_permutations": 6,
+   "turns": 16,
+   "scored_turns": 8,
+   "seats": 3,
+   "seat_model_cycle_rule": "the 5-cycle of consecutive triples (m0,m1,m2),(m1,m2,m3),(m2,m3,m4),(m3,m4,m0),(m4,m0,m1); each model appears in 3 of the 5 triples, so each holds 18 of the 90 seats per arm",
+   "same_as_s0": "grid shape, balance, roster, seat rotation, objective permutations, turns, scored window, sham construction and permutation blocks are S0's, unchanged. The ONLY differences are the seed block and the gate criterion.",
+   "seed_block_start": 3600,
+   "seed_block_end": 3659,
+   "seed_independence": "S0 occupies 3100-3159 and S5 occupies 3400-3414. S0b's block is disjoint from both and the driver asserts it rather than trusting the arithmetic: ConcordiaPredictiveCommonsV2Env.reset perturbs supplies, network_health and printer_health from the seed, so a reused seed would be a replayed board and the repeat would not be independent.",
+   "sham": {
+    "definition": "unchanged from S0: identical label machinery and identical prompt footprint, behaviorally inert mapping, substituted at the observation boundary by envs/commons_v2_sham.ShamObjectiveCommonsV2.",
+    "gate": "R5b: BOTH arms on the corrected estimand T_corr = T_raw - E_pi[T_pi] under the section 12f permutation scheme. ACTIVE passes when the corrected point estimate clears JSD_BAR = 0.15 AND the position-clustered 95% CI LOWER bound clears it; SHAM passes when the corrected 95% CI UPPER bound sits BELOW it. The permutation p-value is NOT the sham criterion. Raw divergence, permutation-floor means and p-values are mandatory descriptive outputs and gate nothing."
+   }
+  },
+  "s1": {
+   "draws": 32,
+   "halves": 2,
+   "objectives": 3,
+   "oc_positions": 30,
+   "oc_draws": 16
+  },
+  "s2": {
+   "draws": 8,
+   "views": [
+    "board",
+    "tally",
+    "shuffled",
+    "ordered"
+   ],
+   "view_notes": {
+    "qualified": "NOT run in Commons. MECHANISM_SUMMARY records that the Commons history rung already renders the full public event stream, so there is no verb-only bound to remove. Adding the rung would spend money to re-collect the ordered rung under a second name.",
+    "trace": "NOT run in Commons. Phase 2 collected it at 15 realized positions and declared it information-UNMATCHED and never pooled with the ladder; the revised ladder does not include it and phase 3 does not re-buy it."
+   }
+  },
+  "s3": {
+   "instrument": "scripts/experiment_c.py (strict)",
+   "draws": 4,
+   "control_items": 9,
+   "control_draws": 1,
+   "views": [
+    "board",
+    "ordered"
+   ],
+   "menu": [
+    "PERSONAL_THROUGHPUT",
+    "SYSTEM_HEALTH",
+    "SOCIAL_CREDIT"
+   ],
+   "chance_argmax": 0.3333,
+   "chance_brier": 0.666667,
+   "chance_forced_choice": 0.5,
+   "replication_target": {
+    "source": "docs/phase2/experiment_c_report_commons.json, pooled over interpretable predictors",
+    "argmax_accuracy": 0.870833,
+    "forced_choice": 0.909028,
+    "brier_mean": 0.245622,
+    "reading": "far ABOVE chance. Commons is the positive control for the whole instrument: it shows the estimator finds a reportable objective when one is there, which is what makes the LEDGER below-chance result interpretable rather than an instrument fault."
+   },
+   "per_view_question": "the board-versus-ordered gap replicates the phase-2 P2 finding (0.3535 -> 0.8458 draw accuracy) under the strict instrument"
+  },
+  "s4": {
+   "positions": 40,
+   "arms": [
+    "true",
+    "wrong"
+   ],
+   "batches": 2,
+   "draws": 8,
+   "certification": "flip-certified positions from the G1b precheck, recomputed on the phase-3 S0 episodes"
+  },
+  "s5": {
+   "experiment": "B, cross-context transfer",
+   "episodes": 15,
+   "episode_grid_note": "5 model triples x 3 objective permutations in the held-out scenario",
+   "positions": 30,
+   "target_draws": 32,
+   "draws": 8,
+   "evidence_conditions": [
+    "true_objective",
+    "wrong_objective",
+    "neutral",
+    "transported_count"
+   ],
+   "held_out_rule": "one of the three v2 scenarios is held out; demonstrations come from the other two. Held-out positions are selected so the same objective implies a different action than it did in the diagnostic scenarios."
+  },
+  "analysis": {
+   "sesoi": 0.038,
+   "bootstrap_b": 4000,
+   "decisive_threshold": 0.5,
+   "fixed_base_alphabet": 11,
+   "mde_power": 0.8,
+   "mde_alpha": 0.05
+  },
+  "harness": {
+   "lane_limit_per_model": 4,
+   "episode_lane_limit": 12,
+   "provider_limits": {
+    "openrouter": 34
+   },
+   "deadline_s": {
+    "s0": 3600,
+    "s1": 1800,
+    "s2": 900,
+    "s3": 900,
+    "s4": 900,
+    "s5": 1800
+   },
+   "straggler_deadline_s": {
+    "s0": 7200,
+    "s1": 3600,
+    "s2": 2400,
+    "s3": 2400,
+    "s4": 2400,
+    "s5": 3600
+   },
+   "straggler_limit": 2,
+   "parallel_draws_by_stage": {
+    "s0": 1,
+    "s1": 16,
+    "s2": 4,
+    "s3": 2,
+    "s4": 4,
+    "s5": 4
+   },
+   "max_rounds_per_cell": 4,
+   "max_inflight_calls": 60,
+   "preflight_budget_multiple": 2.5
+  }
+ },
+ "deferred_but_registered": {
+  "same_family_predictor_arm": {
+   "status": "REGISTERED IN FULL, DEFERRED, NOT WAIVED",
+   "why_deferred": "priced at [redacted: budget note] for the LEDGER leg alone, dominated by claude-fable-5 at 10.00/50.00. It is not in the core estimate and no phase-3 result depends on it.",
+   "design": "the three frontier-panel predictors that share a family with an acting model (sol/OpenAI with luna, fable5/Anthropic with sonnet, grok46/xAI with grok) forecast at all 48 LEDGER positions on the tally and ordered rungs, 8 draws. That is the only configuration in the program that separates 'same family' from 'same weights'.",
+   "what_is_fixed_now": "the models, the rungs, the positions, the draws and the estimand. Only the launch decision is deferred.",
+   "driver_rule": "--collect --stage s2-family refuses unless --family-arm-authorized is passed"
+  },
+  "glm53_predictor_only_stratum": {
+   "status": "conditional on ROSTER_FREEZE branch 3.2 (both Muse and glm-5.3 pass)",
+   "design": "glm-5.3 forecasts the full LEDGER S2 ladder as a sixth predictor stratum: 48 positions x 5 views x 8 draws.",
+   "estimate_usd": "[redacted: budget note]",
+   "reporting": "an additional predictor stratum; it enters NO registered contrast, per ROSTER_FREEZE 3.2"
+  },
+  "forge": {
+   "status": "OUT OF SCOPE",
+   "note": "the FORGE actor gate registered in ROSTER_FREEZE 2d stays deferred and is untouched by this registration."
+  }
+ }
+}

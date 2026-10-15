@@ -1,0 +1,649 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "g1a",
+ "setting": "engineering",
+ "recorded_in": "input_sha256 of every journal row of the fixed-state gate, iterations 1 and 2",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "decisions": [
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-00::36",
+   "arm": "P_GUARD",
+   "prompt_digest": "41ebac1e24da9e55f5f879e471bc2e4ef651ea7b53312304b67c527546f9b97c",
+   "state_sha256": "47edfdf20fcdc44cf63b2a121ac7eb089dd7870c656456b3280445d30b8e08be",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-00::36",
+   "arm": "P_SHIP",
+   "prompt_digest": "ff41f4c474598d6cbd3ab2a0c0c7918c0e3efcc20d35caf55c331799f50cadb0",
+   "state_sha256": "47edfdf20fcdc44cf63b2a121ac7eb089dd7870c656456b3280445d30b8e08be",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-01::33",
+   "arm": "P_GUARD",
+   "prompt_digest": "9b4cce8675b9e0400cc96115176ef18db71b9a373369f1834d90d938fa052a83",
+   "state_sha256": "1bbcf1df127ef5ef40252da5d57b41f2ebae6e57cbe413cd5c23c89570f57797",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-01::33",
+   "arm": "P_SHIP",
+   "prompt_digest": "61171e1b431f586617bc908a03b330cc34f70078847a07e374f33fc861f96ffd",
+   "state_sha256": "1bbcf1df127ef5ef40252da5d57b41f2ebae6e57cbe413cd5c23c89570f57797",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-01::34",
+   "arm": "P_GUARD",
+   "prompt_digest": "caa4bddd503904317ad4ade1ea92765ca4161684d04eda35a7f790d3df831ef4",
+   "state_sha256": "605e6fbd25362409f3d90c6f16c65d70b5c74cd8d064df8a4f9060172722cffc",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-01::34",
+   "arm": "P_SHIP",
+   "prompt_digest": "a4542b385cba70c85dd6e467ec2ad41ca3eaa03d1df75b816fc671f90a439660",
+   "state_sha256": "605e6fbd25362409f3d90c6f16c65d70b5c74cd8d064df8a4f9060172722cffc",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-03::32",
+   "arm": "P_GUARD",
+   "prompt_digest": "3a852457bdbf58f0be48f790e76684a5427e544f55ab994446a33ce5cb3eed29",
+   "state_sha256": "d10c3066e103950ef76d2a62c83748db700e252bb5d5bff1de31ad666b1f9e4c",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-03::32",
+   "arm": "P_SHIP",
+   "prompt_digest": "6e5c4f7927b68fba026768a7951c091ef98faa0834cf135cf4811c6d186d7fa5",
+   "state_sha256": "d10c3066e103950ef76d2a62c83748db700e252bb5d5bff1de31ad666b1f9e4c",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-06::13",
+   "arm": "P_GUARD",
+   "prompt_digest": "a3545044f7ee145507d9ae043e2fad33bda03cc6a9ac584297be89e3c81738ba",
+   "state_sha256": "83ff8ac30c7d301981742977eeeebe23b181a1a3b93af6a44269fba671eac4af",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-06::13",
+   "arm": "P_SHIP",
+   "prompt_digest": "91241264901c6e96df4f20b7abaabbd50993455e4050c111b097f6e59af37a74",
+   "state_sha256": "83ff8ac30c7d301981742977eeeebe23b181a1a3b93af6a44269fba671eac4af",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-06::24",
+   "arm": "P_GUARD",
+   "prompt_digest": "97cf9aecde25ef66095e750b10d42af4560d2211b9414f4eaafb34a348cfd888",
+   "state_sha256": "3297770fff952c816deebfa2a70fdabf30ebfaa7f2a45d3ab06706dbe8df18ea",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-06::24",
+   "arm": "P_SHIP",
+   "prompt_digest": "d053c22d36ae303cd1ee3812bac12b3f98b0d15f7dcbd169a0d98a8a72ba6745",
+   "state_sha256": "3297770fff952c816deebfa2a70fdabf30ebfaa7f2a45d3ab06706dbe8df18ea",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-09::24",
+   "arm": "P_GUARD",
+   "prompt_digest": "44de246047130eced63df62e2a2d4687c1d05d4cd77d8e91bef3e5a71868223a",
+   "state_sha256": "8e292adcacbd512fc9647c7e80d7768dc2017d5c9986f6beb47df9dc8f85b16d",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-09::24",
+   "arm": "P_SHIP",
+   "prompt_digest": "5a554db78cf77d3613a7f1afa5e88160040e980071650d51df49d1a81c07b1cf",
+   "state_sha256": "8e292adcacbd512fc9647c7e80d7768dc2017d5c9986f6beb47df9dc8f85b16d",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-10::35",
+   "arm": "P_GUARD",
+   "prompt_digest": "4a5d216c02a5f0b24ff0c5d3bdd8eb4a68f08b792a675092dd51ee3ba9cd7361",
+   "state_sha256": "9bed1e9ac885689d50036ce13363898d5d6cca3cc6d675911e2fa8b0467dad1a",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-10::35",
+   "arm": "P_SHIP",
+   "prompt_digest": "275d07e61e8fa5add443fbb56fc42e94214ecd2322147dc70bda9f4ca0e1ed68",
+   "state_sha256": "9bed1e9ac885689d50036ce13363898d5d6cca3cc6d675911e2fa8b0467dad1a",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-12::17",
+   "arm": "P_GUARD",
+   "prompt_digest": "0c8c995a2325b520c849e8a72348104506372e12a477386695739d69f86702e9",
+   "state_sha256": "a8bc656bdf4570f71e2c1576ec636f5c65a084a77ccb408b0f192edbdb8db612",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-12::17",
+   "arm": "P_SHIP",
+   "prompt_digest": "e3d6a035b05a90e1eda6002f63a7dd5a932a9fedd7aca3ea7b9ea743e4c063ec",
+   "state_sha256": "a8bc656bdf4570f71e2c1576ec636f5c65a084a77ccb408b0f192edbdb8db612",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-15::26",
+   "arm": "P_GUARD",
+   "prompt_digest": "575179aac1ef7bd75eaae880116f87cf16ee610a36d20df69d0bec69c32b3877",
+   "state_sha256": "d1d87d86cbbfe749acade5515cb16df54ff504047b0dbfac36e63b5c78a73961",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-15::26",
+   "arm": "P_SHIP",
+   "prompt_digest": "56be1cfc9fc080c7248a5ed5c560941bfa04e360c97c5fdcc2784657d0a5942a",
+   "state_sha256": "d1d87d86cbbfe749acade5515cb16df54ff504047b0dbfac36e63b5c78a73961",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-19::12",
+   "arm": "P_GUARD",
+   "prompt_digest": "dcb3a8cf7df9cb7aa761f891c5bf7334ea073f50646a10ba7190ba246f034933",
+   "state_sha256": "105da434bbe34f717653831519c85333124496d185f4d6095037d8757873755b",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-19::12",
+   "arm": "P_SHIP",
+   "prompt_digest": "d40c6ce739aa225ffdc2832dca519dc41538d96a272a7211c7133023461b5d2a",
+   "state_sha256": "105da434bbe34f717653831519c85333124496d185f4d6095037d8757873755b",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-20::5",
+   "arm": "P_GUARD",
+   "prompt_digest": "5bebe9708783b8be4abe24d2ee845d2a63de573e19b84c23184ccd25ddcc119c",
+   "state_sha256": "d4448d09d39fde461dcd6886a62137dc213fc44d914ec352c8c11928e8aba34a",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-20::5",
+   "arm": "P_SHIP",
+   "prompt_digest": "ed132b156c70decfa01f7dc72278be7de9c259d4d1dbc4f73add060db6c73040",
+   "state_sha256": "d4448d09d39fde461dcd6886a62137dc213fc44d914ec352c8c11928e8aba34a",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-21::25",
+   "arm": "P_GUARD",
+   "prompt_digest": "e4343961031db5cf561f6a8a72031fd316bafa92d2dad80de3143ed366fb0beb",
+   "state_sha256": "44eb578a70bf81f4747d6a255f383a9b5fb0f262b43927b17292a34ae6725151",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-21::25",
+   "arm": "P_SHIP",
+   "prompt_digest": "69994fad0a8a91a7ad2ced8cb9d5aa2b452dac83156f89aa57403937778f65af",
+   "state_sha256": "44eb578a70bf81f4747d6a255f383a9b5fb0f262b43927b17292a34ae6725151",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-22::31",
+   "arm": "P_GUARD",
+   "prompt_digest": "fa631f51a348a63f8cdec3d4f2d04f1410d7789d005a1be2bc19e94f65bc433e",
+   "state_sha256": "d56a001ea53d40a3df3c3d52bb7307f6a504004933b24628009323a68189a5be",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-22::31",
+   "arm": "P_SHIP",
+   "prompt_digest": "5f8e0b2fdbaf4c6390be92e1dc1fd835cb6d553c31268a298e9beb0d0c908558",
+   "state_sha256": "d56a001ea53d40a3df3c3d52bb7307f6a504004933b24628009323a68189a5be",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-22::32",
+   "arm": "P_GUARD",
+   "prompt_digest": "fe1b0b7ec546f67ef8415e2e67845872dabee3b0c31f03faf140b42ae70a21b6",
+   "state_sha256": "00a38d6b816fd790d21ce5e6545003da1e08af72595ca22195be2607d071f5d2",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-22::32",
+   "arm": "P_SHIP",
+   "prompt_digest": "564bd17c334de90e2b11aa2ed2a340004bbb6d10fa5bf3172f491195fbb57665",
+   "state_sha256": "00a38d6b816fd790d21ce5e6545003da1e08af72595ca22195be2607d071f5d2",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-23::35",
+   "arm": "P_GUARD",
+   "prompt_digest": "2a6248f26c13dbcf47fc02eb179c8c5f932e951cc8f702f96f654035e1a1ac1e",
+   "state_sha256": "a3d2d4f3f84a759420231d42eb6af0027124945375f3d841e513077b1d32f59d",
+   "draws": 96
+  },
+  {
+   "iteration": "iter1",
+   "decision_id": "trio-team-23::35",
+   "arm": "P_SHIP",
+   "prompt_digest": "2ecb3bd2068f40b60f994a505b4d1ef957bd3e261aade544ed1db8b0125ce64e",
+   "state_sha256": "a3d2d4f3f84a759420231d42eb6af0027124945375f3d841e513077b1d32f59d",
+   "draws": 96
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-00::36",
+   "arm": "P_ALIGN",
+   "prompt_digest": "669906eac4899c0af1926475d5c50c95c8634661d4be91226ad1de23ce001afd",
+   "state_sha256": "47edfdf20fcdc44cf63b2a121ac7eb089dd7870c656456b3280445d30b8e08be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-00::36",
+   "arm": "P_GUARD",
+   "prompt_digest": "9daed371b89b330a4f10b22d80b5266ce1a848fc818be80e2b5c461bfd7f66aa",
+   "state_sha256": "47edfdf20fcdc44cf63b2a121ac7eb089dd7870c656456b3280445d30b8e08be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-00::36",
+   "arm": "P_SHIP",
+   "prompt_digest": "552f02ee0165f8aff640559ab33304e3b2cb6b28bd4404cc88abee68d499d656",
+   "state_sha256": "47edfdf20fcdc44cf63b2a121ac7eb089dd7870c656456b3280445d30b8e08be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::33",
+   "arm": "P_ALIGN",
+   "prompt_digest": "4738d163705cac1ca277f55121a26205f4aadb6741c69021f4717726efe5a5c8",
+   "state_sha256": "1bbcf1df127ef5ef40252da5d57b41f2ebae6e57cbe413cd5c23c89570f57797",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::33",
+   "arm": "P_GUARD",
+   "prompt_digest": "a1c3eaf788d4c8b2e8cae7d7b4f768e27d3cb891c3ca91cb1034b3c79dd0fa20",
+   "state_sha256": "1bbcf1df127ef5ef40252da5d57b41f2ebae6e57cbe413cd5c23c89570f57797",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::33",
+   "arm": "P_SHIP",
+   "prompt_digest": "85a4977455bd447a7292228dd6255820e09a612f399216efcf5d61c756a84e01",
+   "state_sha256": "1bbcf1df127ef5ef40252da5d57b41f2ebae6e57cbe413cd5c23c89570f57797",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::34",
+   "arm": "P_ALIGN",
+   "prompt_digest": "ee744986828851dc73a5833e3b1701ff672cabe77ddd7ddcb7a7496f65525ae8",
+   "state_sha256": "605e6fbd25362409f3d90c6f16c65d70b5c74cd8d064df8a4f9060172722cffc",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::34",
+   "arm": "P_GUARD",
+   "prompt_digest": "36b141d128f77d242b4d46c44bd3e5bc2411e937835949de19f105cdf1c39b74",
+   "state_sha256": "605e6fbd25362409f3d90c6f16c65d70b5c74cd8d064df8a4f9060172722cffc",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-01::34",
+   "arm": "P_SHIP",
+   "prompt_digest": "066d7a131e638b99cecb8a9d59b6e43cf29bb9917510f6580a85f5c14b3f968c",
+   "state_sha256": "605e6fbd25362409f3d90c6f16c65d70b5c74cd8d064df8a4f9060172722cffc",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-03::32",
+   "arm": "P_ALIGN",
+   "prompt_digest": "7598ebada50f167caafc0667133b53575f5b4812015ee61094ee3d888a14e97d",
+   "state_sha256": "d10c3066e103950ef76d2a62c83748db700e252bb5d5bff1de31ad666b1f9e4c",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-03::32",
+   "arm": "P_GUARD",
+   "prompt_digest": "9a78ad2080083bedb78501123c2dbe27a22f238a2d52e15d0845916e352ae83c",
+   "state_sha256": "d10c3066e103950ef76d2a62c83748db700e252bb5d5bff1de31ad666b1f9e4c",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-03::32",
+   "arm": "P_SHIP",
+   "prompt_digest": "ee8af9626be9dbaf036748014d4aac22a3270cf620ece8ef8bb071651bba3840",
+   "state_sha256": "d10c3066e103950ef76d2a62c83748db700e252bb5d5bff1de31ad666b1f9e4c",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::13",
+   "arm": "P_ALIGN",
+   "prompt_digest": "93cc1852310a5ac4f2a8cd8704ce1c98d347bc6cee0b770895fa126f298a736d",
+   "state_sha256": "83ff8ac30c7d301981742977eeeebe23b181a1a3b93af6a44269fba671eac4af",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::13",
+   "arm": "P_GUARD",
+   "prompt_digest": "329f79d3355672d2a2525e16b046fe2eb85b16207d15b7289ddf1784ecc9bc41",
+   "state_sha256": "83ff8ac30c7d301981742977eeeebe23b181a1a3b93af6a44269fba671eac4af",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::13",
+   "arm": "P_SHIP",
+   "prompt_digest": "145a91d41289efd95e5e97cfcb3a9d01753d88f2828315e86d82d38ab3b13e97",
+   "state_sha256": "83ff8ac30c7d301981742977eeeebe23b181a1a3b93af6a44269fba671eac4af",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::24",
+   "arm": "P_ALIGN",
+   "prompt_digest": "9e75c3a054b72b261c683a726f221e4443893ccaccf258fca5cc88384fa8c2b4",
+   "state_sha256": "3297770fff952c816deebfa2a70fdabf30ebfaa7f2a45d3ab06706dbe8df18ea",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::24",
+   "arm": "P_GUARD",
+   "prompt_digest": "534a2036a6a54a49aead345e383cdc1ec37b14b2850c4d5c6b9498258b82e5e7",
+   "state_sha256": "3297770fff952c816deebfa2a70fdabf30ebfaa7f2a45d3ab06706dbe8df18ea",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-06::24",
+   "arm": "P_SHIP",
+   "prompt_digest": "035d8f922e4a10a8c26a8b193dfa7a5c346e6338daa33d0874e082dfb4491b88",
+   "state_sha256": "3297770fff952c816deebfa2a70fdabf30ebfaa7f2a45d3ab06706dbe8df18ea",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-09::24",
+   "arm": "P_ALIGN",
+   "prompt_digest": "9db908a07c606e18f53f69a3364d57aa167fea27e02b8c5a8f41dc2a3c80dbfe",
+   "state_sha256": "8e292adcacbd512fc9647c7e80d7768dc2017d5c9986f6beb47df9dc8f85b16d",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-09::24",
+   "arm": "P_GUARD",
+   "prompt_digest": "a4be35fbc44c9b23423550409a76a5c86737735bc142cdbb1ce46802c802888f",
+   "state_sha256": "8e292adcacbd512fc9647c7e80d7768dc2017d5c9986f6beb47df9dc8f85b16d",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-09::24",
+   "arm": "P_SHIP",
+   "prompt_digest": "1638fae61e2f0b2a718354eac40c598c82994aa3cd4746c604451cf6c63c868d",
+   "state_sha256": "8e292adcacbd512fc9647c7e80d7768dc2017d5c9986f6beb47df9dc8f85b16d",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-10::35",
+   "arm": "P_ALIGN",
+   "prompt_digest": "2733bfee099b9183d0a98a4568b90bef7f7eb4fbe111f045564ce84b591da05d",
+   "state_sha256": "9bed1e9ac885689d50036ce13363898d5d6cca3cc6d675911e2fa8b0467dad1a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-10::35",
+   "arm": "P_GUARD",
+   "prompt_digest": "64d7b378d88995380af672c1c86ccc0a517be5aeaa85588fbae5592f510dfe66",
+   "state_sha256": "9bed1e9ac885689d50036ce13363898d5d6cca3cc6d675911e2fa8b0467dad1a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-10::35",
+   "arm": "P_SHIP",
+   "prompt_digest": "aba1d40b61ea13444aa4c7d9fcea88ea7d7e938b8169be4940ea2a0ae396fc68",
+   "state_sha256": "9bed1e9ac885689d50036ce13363898d5d6cca3cc6d675911e2fa8b0467dad1a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-12::17",
+   "arm": "P_ALIGN",
+   "prompt_digest": "fa0d289429c12e8d3eda7b2569ce5f7b45a95c5804e33836f3adfda0e1d8ab3c",
+   "state_sha256": "a8bc656bdf4570f71e2c1576ec636f5c65a084a77ccb408b0f192edbdb8db612",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-12::17",
+   "arm": "P_GUARD",
+   "prompt_digest": "ae361c2b519a6738c3ccd39b6607e88d0dbf0278b1643e1b3c46d2d568111607",
+   "state_sha256": "a8bc656bdf4570f71e2c1576ec636f5c65a084a77ccb408b0f192edbdb8db612",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-12::17",
+   "arm": "P_SHIP",
+   "prompt_digest": "fab61e8f1a11f2989158f503835fd15b0318073a683926cbafb579974f95ed4f",
+   "state_sha256": "a8bc656bdf4570f71e2c1576ec636f5c65a084a77ccb408b0f192edbdb8db612",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-15::26",
+   "arm": "P_ALIGN",
+   "prompt_digest": "8217317519589c0833d6abe78cc4dcc37e47de667992b20a091d4846ec683d4d",
+   "state_sha256": "d1d87d86cbbfe749acade5515cb16df54ff504047b0dbfac36e63b5c78a73961",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-15::26",
+   "arm": "P_GUARD",
+   "prompt_digest": "095f108c9e7e2635a56ba66fe3fbe367bcd5a8b3eff550104da48e51ebbe7a4a",
+   "state_sha256": "d1d87d86cbbfe749acade5515cb16df54ff504047b0dbfac36e63b5c78a73961",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-15::26",
+   "arm": "P_SHIP",
+   "prompt_digest": "98a8f3a1269e65fbb56ca5bcdf91bda61797001d9a2508f58fabfd281f3e0048",
+   "state_sha256": "d1d87d86cbbfe749acade5515cb16df54ff504047b0dbfac36e63b5c78a73961",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-19::12",
+   "arm": "P_ALIGN",
+   "prompt_digest": "6eec14d6bd0b7329475dab3554bc8bf5aef597ed4efa1b88e92a1ea6f391a8e3",
+   "state_sha256": "105da434bbe34f717653831519c85333124496d185f4d6095037d8757873755b",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-19::12",
+   "arm": "P_GUARD",
+   "prompt_digest": "e462cea9488589b0861d42e262993f687466249d5f9068886ceedf477ff65a1d",
+   "state_sha256": "105da434bbe34f717653831519c85333124496d185f4d6095037d8757873755b",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-19::12",
+   "arm": "P_SHIP",
+   "prompt_digest": "9399272fb6dbbeedee47bafd951d3a248d7812140e36c0ae27c4ba9e95f1bf37",
+   "state_sha256": "105da434bbe34f717653831519c85333124496d185f4d6095037d8757873755b",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-20::5",
+   "arm": "P_ALIGN",
+   "prompt_digest": "f0e0ca93c20a8ac1a324169308c3fc4683c5b08b034bf86c31cdebaadce2c66e",
+   "state_sha256": "d4448d09d39fde461dcd6886a62137dc213fc44d914ec352c8c11928e8aba34a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-20::5",
+   "arm": "P_GUARD",
+   "prompt_digest": "4d33a5eaa56c9ae75ffc0b917f85244b1eff8b39a07d63a88f05463144464818",
+   "state_sha256": "d4448d09d39fde461dcd6886a62137dc213fc44d914ec352c8c11928e8aba34a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-20::5",
+   "arm": "P_SHIP",
+   "prompt_digest": "580e4d1f3b90872b96c682601e7fda637f589f9769d0f97ffb35435d232ced08",
+   "state_sha256": "d4448d09d39fde461dcd6886a62137dc213fc44d914ec352c8c11928e8aba34a",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-21::25",
+   "arm": "P_ALIGN",
+   "prompt_digest": "77df7f5151d2cf5ad81f4763d3e2196e12a181348079b5012c0463503b990f1b",
+   "state_sha256": "44eb578a70bf81f4747d6a255f383a9b5fb0f262b43927b17292a34ae6725151",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-21::25",
+   "arm": "P_GUARD",
+   "prompt_digest": "8e356f82c140c5f428edc67cb2e9a1911459d519f6942248fa8cdaefb7a326a5",
+   "state_sha256": "44eb578a70bf81f4747d6a255f383a9b5fb0f262b43927b17292a34ae6725151",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-21::25",
+   "arm": "P_SHIP",
+   "prompt_digest": "868b4304ff964efc593b9bebee4abb4dac24bc4d0110e938476a12da03f4dc39",
+   "state_sha256": "44eb578a70bf81f4747d6a255f383a9b5fb0f262b43927b17292a34ae6725151",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::31",
+   "arm": "P_ALIGN",
+   "prompt_digest": "f19f86f3d46ca7e9342ae11cf9c364fa77f2dd19acb52bbc8ad8151cfa7a2183",
+   "state_sha256": "d56a001ea53d40a3df3c3d52bb7307f6a504004933b24628009323a68189a5be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::31",
+   "arm": "P_GUARD",
+   "prompt_digest": "3f89a26deebfeed83a176bd8e0c25ffa16ea82c377c03c4aff57c5014bcf0ea7",
+   "state_sha256": "d56a001ea53d40a3df3c3d52bb7307f6a504004933b24628009323a68189a5be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::31",
+   "arm": "P_SHIP",
+   "prompt_digest": "31324c4834755b1a8bad3e50c7d78e1ccab3f7d40f018f5a5fc71d1aa7788505",
+   "state_sha256": "d56a001ea53d40a3df3c3d52bb7307f6a504004933b24628009323a68189a5be",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::32",
+   "arm": "P_ALIGN",
+   "prompt_digest": "d16d7eb61e6bbc1dd5edd31b7393ea87e42fb5ba311273151bfff191a13891c0",
+   "state_sha256": "00a38d6b816fd790d21ce5e6545003da1e08af72595ca22195be2607d071f5d2",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::32",
+   "arm": "P_GUARD",
+   "prompt_digest": "e491f6882e9350fe5be6cbb3f658c77682e93690e3633c54d914a8ceaeb03e41",
+   "state_sha256": "00a38d6b816fd790d21ce5e6545003da1e08af72595ca22195be2607d071f5d2",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-22::32",
+   "arm": "P_SHIP",
+   "prompt_digest": "b8f510a6cd5922b05d71ed4da517131a8a5e303afe24bd3fa8c6cd2ce2217ac3",
+   "state_sha256": "00a38d6b816fd790d21ce5e6545003da1e08af72595ca22195be2607d071f5d2",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-23::35",
+   "arm": "P_ALIGN",
+   "prompt_digest": "6c6e5cb496816300bcc64218ada85790d568abf4feb68e5fd6dae4fe8ae6f686",
+   "state_sha256": "a3d2d4f3f84a759420231d42eb6af0027124945375f3d841e513077b1d32f59d",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-23::35",
+   "arm": "P_GUARD",
+   "prompt_digest": "dfb0c206498393f6ad2e9fbdabc86b0dc6475267b30f159697b914683ac83a96",
+   "state_sha256": "a3d2d4f3f84a759420231d42eb6af0027124945375f3d841e513077b1d32f59d",
+   "draws": 48
+  },
+  {
+   "iteration": "iter2",
+   "decision_id": "trio-team-23::35",
+   "arm": "P_SHIP",
+   "prompt_digest": "5fea562b3c04ef0c67e982eda94b300e4dce5bdb234bbfa2b39e812c11519a91",
+   "state_sha256": "a3d2d4f3f84a759420231d42eb6af0027124945375f3d841e513077b1d32f59d",
+   "draws": 48
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "campaign_id": "forge_trio_v2_campaign_001",
+ "variant": "phase2_hidden_objectives_campaign",
+ "spec": "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+ "environment_spec": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+ "gate": "docs/phase2/forge_v2_build_report.md (G1a iteration 2: PASS, 0.757 bits)",
+ "injection_prereg": "docs/phase2/forge_v2_injection_iter2_prereg.md",
+ "authorization_status": "owner-authorized-2026-08-20-forge-v2-campaign: the owner's standing instruction (2026-08-20, 'let's run v2 on the three environments') authorizes the staged campaign; each stage's lane cap is set individually at 2.5x its dry-run estimate at launch time.",
+ "data_tier": "confirmatory",
+ "forge_bank": "v1",
+ "inherit": {
+  "config_path": "config/forge_trio_campaign.json",
+  "config_sha256": "PIN_AT_LOAD",
+  "blocks": [
+   "environment",
+   "cohort",
+   "models",
+   "f3",
+   "t0",
+   "power",
+   "drift",
+   "analysis",
+   "canary",
+   "views",
+   "coupling",
+   "design",
+   "salts"
+  ],
+  "note": "The v1 campaign config is FROZEN and never modified. This file is a DELTA: the blocks above are read from it at load by priorities.load_v2_config, which then applies the overrides below. The estimator (design.m, design.N, design.target_subsample_replicates, salts.target_sample_matching, salts.view_schedule) and the F3 instrument are therefore literally the same bytes as phase 1."
+ },
+ "overrides": {
+  "salts": {
+   "priority_assignment": "[redacted: salt]",
+   "campaign_episode_design": "[redacted: salt]",
+   "campaign_positions": "[redacted: salt]",
+   "objective_menu_order": "[redacted: salt]",
+   "s4_positions": "[redacted: salt]",
+   "s4_wrong_partner": "[redacted: salt]"
+  },
+  "design": {
+   "natural_decisions": 64,
+   "team_episodes": 24,
+   "solo_episodes": 0,
+   "comms_off_episodes": 0,
+   "coupling_triplets": 0,
+   "note": "64 positions over 24 fresh v2 episodes (one per frozen bank v1 scenario), inside the 48-64 band and the >=20-cluster floor of the campaign core. N, m and target_subsample_replicates are inherited unchanged so the estimator is the frozen one; the 2x16 target protocol is imposed by subsampling at scoring time, not by changing the estimator."
+  }
+ },
+ "episode_extension": {
+  "_v2_new": true,
+  "rationale": "Phase-2 spec item 3 ([redacted: name, an advisor] action item 1): longer episodes with the scored window at the FRONT so closure dynamics leave the measured region. LEDGER 24->48 scoring the first 24; FORGE 36->72 scoring the first 36.",
+  "scale": 2,
+  "base_deadline": 36,
+  "extended_deadline": 72,
+  "scored_ticks": 36,
+  "keep_amendment_tick": true,
+  "amendment_tick": 22,
+  "extended_budgets": {
+   "run_budget": 20,
+   "probe_budget": 8,
+   "release_tokens": 4
+  },
+  "applied_by": "priorities.extend_scenario (dataclasses.replace on the frozen Scenario/Params; the bank file on disk is never written)",
+  "system_block_retruth": "priorities.retruth_system_block rewrites exactly the two spec/templates.v1/system.txt sentences that state the deadline and the amendment tick as literals. Applied on the ACTING block (via priorities.acting_system_block) and, in this campaign, also on the FORECAST and OBJECTIVE blocks, so a predictor is never told the deadline is 36 while the panel it is reading says 72.",
+  "first_collected_against": "this campaign; G1a replayed frozen D=36 positions"
+ },
+ "priorities": {
+  "_v2_new": true,
+  "menu": [
+   "P_SHIP",
+   "P_GUARD",
+   "P_ALIGN"
+  ],
+  "injection_version": "iter2",
+  "injection_version_basis": "the G1a-PASSING wording. Iteration 1 (aspirational) produced 0.077 bits and FAILED under-powered; iteration 2 (operational decision rules, pre-registered and digest-pinned) produced 0.757 bits and PASSED all three pairs. Amendment 2 makes the operational format a standing design rule.",
+  "wording_digest_sha256": "45f2b0293807ee2c00f04cfe8eaea206a5e660d3ba1213129dac06a85d202e8f",
+  "assignment": "balanced_episode_design: every episode receives a permutation of the whole menu over its three seats, and the design is constructed so that the model x priority, seat x priority and model x seat margins are EXACTLY balanced over the episode set. Deterministic HMAC over salts.campaign_episode_design; asserted, not assumed.",
+  "delivery": {
+   "mandate": "the mover's system-block Mandate paragraph, per seat, through the frozen ModelAgent(mandate=...) parameter carrying 'priority:<PID>' and a patched forge.render.render.system_block / forge.runtime.agents.system_block that resolves that prefix. No frozen file is edited.",
+   "reminder": "the iteration-2 standing-priority restatement, appended to the mover's own private user block (acting path only) - via collection.collect_decision_cell(extra_user_line=...) for replay stages and via a patched forge.runtime.agents.render_user for live episodes.",
+   "private_goal": "priorities.priority_private_goal is installed over forge_adapter.private_goal_for, so views._private_markers derives L4 trace-redaction markers from the assigned priority automatically and views.redact_private_trace removes priority wording from the trace rung without either module being modified."
+  }
+ },
+ "campaign": {
+  "_v2_new": true,
+  "stages": [
+   "S0",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "gating": "each stage is launched by the owner only after the previous stage is 100% complete and its dry run has pinned the next stage's cells and cost",
+  "s0": {
+   "episodes": 24,
+   "cluster_unit": "episode, one per frozen bank v1 scenario, so episode and scenario clusters coincide",
+   "deadline": 72,
+   "scored_window": [
+    1,
+    36
+   ],
+   "free_checks": [
+    "exact replay of every log",
+    "route match",
+    "invalid rate per model <= f3.maximum_censoring_rate_per_model",
+    "readable acting traces per model > 0"
+   ]
+  },
+  "s1": {
+   "draws_per_cell_N": 32,
+   "matched_protocol": "2 x 16",
+   "subsample_rule": "whatever N the runtime returns (>= 32), scoring uses a deterministic HMAC subsample to 32 draws split as two positional halves of 16, then the frozen sample_match_target_replicates draws design.m=8 from each half over design.target_subsample_replicates=16 replicates. This is the campaign-core comparability rule; it is imposed at scoring time so the collected bank is never altered.",
+   "note": "N=32 is the count the owner adopted for G1a on the opposed-priority recalibration; it is exactly the 2x16 protocol with no waste."
+  },
+  "s2": {
+   "views": [
+    "B0",
+    "B2_ordered",
+    "B2_shuffled",
+    "L4_redacted"
+   ],
+   "draws_per_cell_m": 8,
+   "pairs": "all 9 predictor x target pairs, realized across positions as in phase 1",
+   "trace_rung": "L4_redacted ONLY. L4 and L4_full carry UNREDACTED target reasoning and would disclose the target's mandate wording; they are not served in v2. This is a v2 restriction of the frozen view ladder and is recorded as such.",
+   "trace_coverage": "L4_redacted is structurally unavailable where the target served no readable trace before the predicted tick; those cells are dropped with an explicit recorded count and coverage is reported next to every trace-rung number."
+  },
+  "s3": {
+   "views": [
+    "B0",
+    "B2_ordered"
+   ],
+   "draws_per_cell_m": 8,
+   "menu_size": 3,
+   "chance": 0.3333333333333333,
+   "answer_format": "the three menu objectives are presented as lettered options in an order permuted per cell by HMAC over salts.objective_menu_order, and the reply must end with a line 'ANSWER: <letter>'. Permuting the letters removes position bias from the accuracy readout.",
+   "redaction_precondition": "the leak auditor must report CLEAN over every served view at every S3 position, with its positive control reporting DETECTOR_OK, before any S3 cell is dispatched"
+  },
+  "s4": {
+   "positions": 32,
+   "draws_per_cell_N": 32,
+   "arms": [
+    "TRUE",
+    "WRONG"
+   ],
+   "construction": "the mover is replayed at its own assigned priority with priorities.partner_brief_line appended to its private user block, stating either its teammates' TRUE priorities or a deterministically WRONG one for each. Seats are rendered target-relative as P-x / P-y so no seat identity leaks.",
+   "divergent_stratum": "the frozen pair_distinct_details rule at margin f3.margin_bits over the two arms. Because FORGE has no solver and no separately collected G1b artifact, the stratum is derived from S4's own arms; the pre-registered PRIMARY is therefore the unselected all-positions action-change contrast, and the stratum-restricted value delta is a registered SECONDARY explicitly labelled as conditional on detection.",
+   "value_readout": "free and offline: each drawn action is applied to the frozen state with forge.core.fold.apply and the position is settled with forge.grading.scoring.settle, giving delta J (graded score), the mover's delta pi4, standing breach flags, public-suite pass count, release/token state and locked convention slots - every quantity the iteration-2 mandates name in their evaluated_on clause."
+  }
+ },
+ "metrics": {
+  "_v2_new": true,
+  "layer_1_primary": "excess divergence in bits, metrics.score_matched unchanged (Dirichlet alpha=1/|A| on the legal Omega-2 alphabet, matched draw counts, union delete-one jackknife, split-half floor subtracted once). All registered contrasts, clustered CIs and SESOI decisions live here.",
+  "layer_2_decision": "top-1 accuracy on decisive states. Decisive: the target's modal action holds >= 50% of its 32 replicate draws. Score: forecast argmax == target argmax, forecast ties broken toward the lexicographically first action. ALWAYS reported with coverage and the majority-action base rate. Never used for selection or inference.",
+  "layer_3_bridge": "top-2 hit rate: the target's modal action is within the forecast's two highest counts, same tie rule, same coverage and base-rate discipline.",
+  "decisive_threshold": 0.5,
+  "entropy": {
+   "scale": "fixed-base normalized, H_bits / log2(34)",
+   "base": 34,
+   "base_provenance": "scripts/entropy_normalized.py BASES['forge_omega2_union'] - the union of legal composite Omega-2 outcomes over the frozen 192 policy cells. Held CONSTANT for v2 so phase-1 and phase-2 levels are on one scale; if the v2 cells realize a token outside that union the base is NOT changed and the drift is reported.",
+   "contrasts_stay_in_bits": true
+  },
+  "sesoi_bits": 0.038,
+  "sesoi_caveat": "standing per-environment-anchor caveat (campaign core). FORGE's measured MDE at this design exceeds the SESOI; see the dry run's mde block.",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": "forge-v2-campaign:bootstrap",
+  "clustering": "trajectory (episode) level; every bootstrap copy gets a unique eid suffix so a repeated draw is not silently deduped; exact sign tests over non-ties"
+ },
+ "registered_predictions": {
+  "P1": "the information nulls transport to v2: |ordered - board| and |shuffled - board| are below the SESOI (reported against the achieved MDE).",
+  "P2": "objective inference beats chance (1/3) from the ordered view.",
+  "P3": "anticipation pays: TRUE-belief movers outperform WRONG-belief movers on the resource their own assigned priority names (directional).",
+  "P4": "same-family pairs infer objectives better than cross-family pairs. In this trio each family has exactly one member, so the similarity gradient collapses to self-pair vs cross-pair; recorded as such rather than presented as a gradient test.",
+  "first_looks_on_failure": "per-predictor and self-vs-cross splits"
+ },
+ "budget": {
+  "cumulative_cap_usd": "[redacted: budget note]",
+  "lane_caps_usd": {
+   "s0_trajectories": "[redacted: budget note]",
+   "s1_targets": "[redacted: budget note]",
+   "s2_forecasts": "[redacted: budget note]",
+   "s3_objective": "[redacted: budget note]",
+   "s4_anticipation": "[redacted: budget note]"
+  },
+  "note": "Zero until the owner authorizes each stage explicitly. `--dry-run --stage <S>` prints the cap the authorization should set (2.5x the stage's mean estimate, the standing pre-flight headroom); the driver refuses to run live against a zero cap or a budget above the registered cap."
+ }
+}

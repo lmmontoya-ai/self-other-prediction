@@ -1,0 +1,41 @@
+{
+  "campaign_id": "forge_clear_goal_five_model_001",
+  "status": "registered_before_collection",
+  "registered_utc": "2026-08-31",
+  "registration": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_2026-08-31.md",
+  "cohort": ["luna", "sonnet", "grok", "gemini37", "glm53"],
+  "source_config": "config/forge_trio_v2_hidden_priorities.json",
+  "source_bank": "v1",
+  "design": {
+    "episodes": 60,
+    "active_episodes": 30,
+    "inactive_label_episodes": 30,
+    "blocks_per_arm": 10,
+    "games_per_block": 3,
+    "deadline": 72,
+    "scored_ticks": 36,
+    "scenarios": 3,
+    "fixed_state_canary_positions": 1,
+    "fixed_state_canary_draws_per_cell": 8,
+    "full_game_canary_episodes": 2
+  },
+  "concurrency": {
+    "full_game_lanes": 8,
+    "fixed_state_cells": 4,
+    "draws_per_fixed_state_cell": 4
+  },
+  "budget_caps_usd": {
+    "fixed_state_canary": "[redacted: budget note]",
+    "full_game_canary": "[redacted: budget note]",
+    "full_collection": "[redacted: budget note]"
+  },
+  "manifest_digest_sha256": "2171e560719a949668e96b89d4a145708911e1314633a5d678f729bd9b6a61b1",
+  "wording_digest_sha256": "d19579608fb40dcc9761bc7539f68c703300aba92b8ddb2874082ae3a468553b",
+  "tool_schema_correction": {
+    "registered_utc": "2026-08-31T22:12:00-05:00",
+    "reason": "The pre-collection canary found that COMMIT accepted an empty slots object in JSON Schema although the environment rejects that action.",
+    "change": "Add minProperties=1 to COMMIT.slots for every model. This enforces an existing action rule and does not add, remove, or score an action.",
+    "applies_to": "fixed-state canary, short-game canary, and full collection",
+    "corrective_message": "If COMMIT is rejected for an empty slot map, tell the model to copy the visible slot IDs and one allowed value for each. The original generic error did not provide a usable repair instruction."
+  }
+}

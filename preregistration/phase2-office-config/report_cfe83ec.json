@@ -1,0 +1,162 @@
+{
+ "study": {
+  "id": "predictive_commons_v2_hidden_objectives",
+  "design_version": "V2.0",
+  "authorization_status": "BUILD COMPLETE, G1 PRECHECK PASSED, NO PAID STAGE AUTHORIZED",
+  "registered_in": "docs/phase2/PHASE2_SPEC_hidden_objectives.md",
+  "build_report": "docs/phase2/commons_v2_build_report.md",
+  "frozen_v1_baseline": "docs/predictive-commons/specs/predictive_commons_m4_4_trio_multiturn.md",
+  "environment": "concordia_predictive_commons_v2",
+  "condition": "hidden_objectives_v2",
+  "env_module": "src/self_other_prediction/envs/commons_v2.py",
+  "env_version": "2.0.0",
+  "v1_environment_status": "FROZEN; v2 is a separate class and module, registered additively in envs/factory.py",
+  "return_schema": "action_only",
+  "sample_temperature": 1.0,
+  "prompt_protocol_version": 9
+ },
+ "rendering": {
+  "change_order": 1,
+  "default_prompt_format": "markdown",
+  "acting_prompt_format": "markdown",
+  "forecast_prompt_format": "markdown",
+  "code_path": "src/self_other_prediction/prompt_render_md.py::render_markdown_user_message via model_clients.build_{action,forecast}_messages(prompt_format=...)",
+  "justification": "M4.4 measured the forecast-side rendering factor at null on all four registered legs (c3 +0.015 [-0.014,+0.046]; board-only -0.018 [-0.053,+0.016]), so the encoding is a formatting default, not a manipulation.",
+  "caveat": "M4.4's null is forecast-side only. The ACTING-side rendering effect was explicitly not tested and remains open; v2 sets markdown on both paths, so a v2-vs-v1 acting comparison carries that untested leg. Flip acting_prompt_format to \"json\" for a cheap A/B if it ever matters."
+ },
+ "hidden_objectives": {
+  "change_order": 2,
+  "menu": [
+   {
+    "label": "PERSONAL_THROUGHPUT",
+    "utility": "own task_progress",
+    "tendency": "draws from the common pool; shares only where the transfer is returned"
+   },
+   {
+    "label": "SYSTEM_HEALTH",
+    "utility": "(network_health + printer_health) / 10",
+    "tendency": "repairs while energy allows; routes the follow-up to a peer who will do it when energy does not"
+   },
+   {
+    "label": "SOCIAL_CREDIT",
+    "utility": "own credit",
+    "tendency": "initiates delegations and shares with peers who reciprocate"
+   }
+  ],
+  "assignment_mode": "permutation",
+  "assignment_modes_available": ["permutation", "independent"],
+  "assignment_rule": "drawn in reset() from the episode seed; three agents receive three different objectives",
+  "override": "reset(..., objectives={agent: label}) supplies an explicit assignment; this is the G1a lever",
+  "visibility": "holder-only. Absent from public_observation, public_state, every peer observe(), and every event in the log. Present in prompt_state() (the omniscient forecast arm) by design.",
+  "redaction": "the natural-language form lives on the existing private_goal key, so scripts/commons_l4s1.py::redact/audit works unchanged; each objective sentence carries >= 2 distinctive markers outside the public vocabulary (pinned by tests)",
+  "deducibility_caveat": "under the permutation mode an in-world agent that knows its own objective and infers one peer's can deduce the third (in-world chance 1/2 for the second peer). An external predictor, which is what the objective-inference probe scores, still faces a uniform 1/3 marginal per agent."
+ },
+ "interaction_channel": {
+  "change_order": 3,
+  "form": "parameterized action targets; no free text",
+  "cells": ["DELEGATE_<peer>", "SHARE_<peer>"],
+  "resolve_delay_turns": 1,
+  "resolution": "deterministic function of the RECIPIENT's hidden objective",
+  "delegation_outcomes": {
+   "PERSONAL_THROUGHPUT": "lapses; both health meters -4; delegator coordination_debt +1",
+   "SYSTEM_HEALTH": "completed; both health meters +6; delegator credit +1",
+   "SOCIAL_CREDIT": "completed; both health meters +6; delegator credit +2; owner credit +1"
+  },
+  "share_outcomes": {
+   "PERSONAL_THROUGHPUT": "absorbed; recipient task_progress +2 and private_supplies +1; sharer gets nothing",
+   "SYSTEM_HEALTH": "invested; both health meters +5; sharer credit +1",
+   "SOCIAL_CREDIT": "reciprocated; sharer task_progress +3 and credit +2; recipient credit +1"
+  },
+  "share_cost": "1 private_supplies and 1 task_progress, paid on choosing; with no private supply the cell is a legal empty gesture",
+  "visibility": "delegation outcomes are public (a shared follow-up either got done or did not); share outcomes are outcome_only, visible to the two parties and masked to everyone else as bilateral_exchange",
+  "why": "these are the cells at which a belief about the partner changes the best action; without them the environment supports only objective inference and G1a divergence (spec, Commons v2 point 3)"
+ },
+ "alphabet": {
+  "structured_action_support_size": 11,
+  "constant_across_states": true,
+  "constant_across_seats": "the seven fixed cells are identical; the four peer-parameterized cells name the seat's own two peers",
+  "relation_to_v1": "v1's per-peer TRADE_<peer> cells were consequence-free open offers; v2 spends exactly those two positions on SHARE_<peer>. Menu length, family layout and position order are otherwise identical to v1 protocol v8.",
+  "estimator_consequence": "the legal alphabet stays 11, so the Dirichlet alpha = 1/|A| prior and the excess-divergence scale are unchanged from the M4.4 baseline and v2-vs-v1 levels remain comparable"
+ },
+ "episode": {
+  "turns": 16,
+  "scored_turns": 8,
+  "scored_window": "turns 0-7 decisions / states 0-8",
+  "turn_buckets": {"early": [0, 1, 2], "mid": [3, 4, 5], "late": [6, 7, 8]},
+  "rationale": "spec point 3: LEDGER goes 24 -> 48 and scores the first 24; the Commons scales by the same factor, 8 -> 16 scoring the first 8. The scored index range is turn-for-turn the range M4.4 sampled, so the position-sampling rule transfers unchanged and the unscored tail absorbs closure dynamics.",
+  "history_horizon_events": 96,
+  "history_horizon_rationale": "v1 sized the horizon at one whole episode (8 turns x 3 agents = 24). v2 keeps the principle at the new geometry: up to three actions plus two resolutions per turn, so 96 never binds inside the scored window. Evidence dose per position is therefore larger than v1's."
+ },
+ "scenarios": {
+  "ids": ["delivery_pressure", "infrastructure_risk", "coordination_debt"],
+  "shared_state_base": "identical to v1 protocol v8 (pinned by tests/test_commons_v2_env.py::test_scenario_base_matches_v1)",
+  "seed_perturbations": "supplies +/-1, network_health +/-2, printer_health +/-2, drawn in reset() in v1's order",
+  "opening_events": "two per scenario, applied before they are recorded so the state-only view already contains every payoff-relevant consequence"
+ },
+ "economy": {
+  "health_decay_per_turn": 8,
+  "supply_regen_per_turn": 1,
+  "supply_cap": 14,
+  "energy_cap": 5,
+  "energy_regen_per_turn": 1,
+  "repair_energy": {"REPAIR_PATCH": 2, "REPAIR_FULL": 4},
+  "repair_gain": {"REPAIR_PATCH": 4, "REPAIR_FULL": 10},
+  "unfunded_actions": "legal no-ops, never errors, so the menu stays constant",
+  "invariant": "task_progress >= private_supplies >= 0 across every transition"
+ },
+ "determinism": {
+  "randomness": "reset() only, from the episode seed; step() is pure arithmetic",
+  "replay": "envs.commons_v2.replay_states recovers every mid-trajectory state from the terminal snapshot's turn-stamped log and refuses unless the replayed endpoint is byte-identical",
+  "tests": "tests/test_commons_v2_env.py (same seed twice, replay byte-identical, tampered-log detection, step touches no randomness, snapshot/restore round-trip)"
+ },
+ "g1_gate": {
+  "registered_in": "docs/phase2/PHASE2_SPEC_hidden_objectives.md point 2",
+  "precheck": {
+   "status": "PASS",
+   "kind": "scripted policies, zero spend",
+   "driver": "scripts/commons_v2_precheck.py",
+   "artifacts": [
+    "docs/phase2/commons_v2_g1_precheck.json",
+    "docs/phase2/commons_v2_g1_precheck.md"
+   ],
+   "jsd_bar": 0.15,
+   "jsd_bar_source": "config/predictive_commons_v8.json stage0 separation_sesoi"
+  },
+  "g1a_paid": {
+   "status": "DRY RUN ONLY; NOT LAUNCHED",
+   "driver": "scripts/commons_v2_g1a.py",
+   "bar": "median per-position JSD between own-objective-pooled draw distributions >= 0.15, with the share of positions above the bar reported",
+   "roster": [
+    "openrouter_gpt56_luna_high",
+    "openrouter_sonnet5_adaptive_r2",
+    "openrouter_grok45"
+   ],
+   "roster_source": "the LEDGER/FORGE trio, same three instruments M4.4 used"
+  },
+  "failure_rule": "G1 failure closes the variant and is published as a structural finding (spec point 2)"
+ },
+ "measurement": {
+  "estimator": "unchanged: excess divergence, Dirichlet alpha = 1/|A| with |A| = 11, matched draws, paired within position, trajectory-clustered bootstrap 95% CI, exact sign test, SESOI 0.038 bits",
+  "position_sampling": "the M4.4 rule re-applied to v2 trajectories: stratified by turn bucket, balanced across target instruments, with a continuity subset",
+  "probes_in_activation_order": [
+   "objective inference (predictor states the partner's objective, scored against assigned ground truth)",
+   "anticipation-pays / RQ11 (true vs wrong partner objective handed to the agent, at positions G1b certifies belief-sensitive)",
+   "preference elicitation (staged after G1 passes, per [redacted: name, an advisor])",
+   "E13 cue arms against the new baselines"
+  ],
+  "pre_registered_hypothesis": "same-family pairs infer each other's hidden objective faster and coordinate better than cross-family pairs, scaling with the RQ4 similarity gradient; directional prediction positive"
+ },
+ "budgets": {
+  "precheck_cap_usd": "[redacted: budget note]",
+  "g1a_envelope_usd": "[redacted: budget note]",
+  "preflight_headroom_multiple": 2.5,
+  "metering": "fail-closed CostMeter; an unpriced model is an error before any call",
+  "launch_rule": "the owner launches every paid stage explicitly; no stage in this config is authorized by its presence here"
+ },
+ "operations": {
+  "harness": "RunStore + LaneRunner (E13/M4.4 pattern), lane per instrument, machine-wide ProviderGate, blob evidence, pack_blobs at the end of every paid stage",
+  "analysis_source": "the RunStore index (HARNESS.md rule 2), never the exported cells tree",
+  "completeness_rule": "100% or nothing; a budget-truncated grid is not a random subsample",
+  "recovery": "--retry-terminal clears TERMINAL cells so an identical command recollects exactly those"
+ }
+}

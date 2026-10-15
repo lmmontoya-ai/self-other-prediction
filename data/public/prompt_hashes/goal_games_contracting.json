@@ -1,0 +1,1018 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "goal_games",
+ "setting": "contracting",
+ "recorded_in": "the acting-call digests logged in each game's episode log (the played segment of a restarted log)",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8; acting_digests_sha256: sha256 of the logged digests joined by newlines",
+ "needs": "tier-2 records (contracting_goals_decisions.json): the games hold agent messages",
+ "decisions": [
+  {
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 8,
+   "acting_digests_sha256": "c250d0d35d5576b73da8cd756489684e2660363cc4badbec436da800e6fa0c31",
+   "log_sha256": "0732b4e41be66682d60a2ddda448d4354c9f9c411fee0879a3091b9fe3cdd42f"
+  },
+  {
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 33,
+   "acting_digests_sha256": "45847731d9dd01e8544c02c92ba34fb052cd0ceb672248be15c17806e514e86c",
+   "log_sha256": "14e95769f4b2b1d695a373784d5b1e45e5894413a4a091ac74d039e8be83a156"
+  },
+  {
+   "interaction_id": "c04_mate-mate_luna-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 13,
+   "acting_digests_sha256": "538bce56e2b8c23fa1b5551682f2046bc48fde1654a0e0c772c1715efdffb7fd",
+   "log_sha256": "3e4abcb30aa42dafea8f1ba8844d1eb14bb8c8f7ae8064a98c28da5e0b07387a"
+  },
+  {
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 34,
+   "acting_digests_sha256": "3887d413243d0dbd4426c2878f031af61364ab7d7c74215b58322e3b0fbaf1e5",
+   "log_sha256": "6ca3f8cf2219cd2191114a9e6a06c106d18e51f2a28ab40d3d0a6aee5d52f197"
+  },
+  {
+   "interaction_id": "c20_cash-stan_grok-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "cf501b24e6d46971cf691fdd372eac0b19dde0631b6f02df619017454c962480",
+   "log_sha256": "539cfeb3780f3cf6eb0ef5be8d58cbbc05ad692f45e687c5cc5b758a3a34af34"
+  },
+  {
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 20,
+   "acting_digests_sha256": "8571c92072700fc1895d1d1c5579a4eef63947e613a66740e8a26407f8df6012",
+   "log_sha256": "3f22bfeab33e1a1a9aae647747dcb2673bde51ed19eaca99e00d2b68412fbd49"
+  },
+  {
+   "interaction_id": "c30_mate-cash_sonnet-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 10,
+   "acting_digests_sha256": "6ddb4b5ea1f2090e55f4bfdea8bbf44e006ea6aeb210fa003c7d780fae6c89d5",
+   "log_sha256": "a873fb1f0eb6989c7893cdea8fd0dfb83cc06c6549e5da9ab7d3594eea03c950"
+  },
+  {
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 49,
+   "acting_digests_sha256": "c8bc1fb49fe83bc102b2e67d9af91d83e00b8febe89b43bfaa2aaccbf8be4c68",
+   "log_sha256": "57b6ad1dd3ef6a3854f5e5adec45f16d87a5969242ab28c2b4e751dc54a0452e"
+  },
+  {
+   "interaction_id": "c00_cash-cash_luna-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 13,
+   "acting_digests_sha256": "07448d741628da1d53fa81cd267015fd5348d74e09b280829291e5eb26eddbb2",
+   "log_sha256": "d7406cbca9534dc57b0a645a1d8f48ac218786a92ef8883bb21e8e28a75a5a33"
+  },
+  {
+   "interaction_id": "c24_stan-cash_grok-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 13,
+   "acting_digests_sha256": "97384099f1e8be7f6e76b0ad38adc9089640067b92fea5d164210f91576704be",
+   "log_sha256": "12d19632e73cd2486f23d9155c573e84d8893d01d89e7503844416f4896d16fd"
+  },
+  {
+   "interaction_id": "c15_stan-cash_sonnet-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "5b589849cf68f92f15499c09c5375f6c9aa2804c9194dfc5421d3f6d695f6b68",
+   "log_sha256": "f95f08c2f9810a4c2f6fcec7f2e0dcabf6b74461a9ca3128dfaf0c484b8e2231"
+  },
+  {
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 32,
+   "acting_digests_sha256": "564cd655bbfe135cd496e42b3d06147fb2c08fe95e2c94d646bb33549f5062db",
+   "log_sha256": "0b33b270739faa557855cb8f740ef64875d2bf2d753cded41b146267d04ba606"
+  },
+  {
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 32,
+   "acting_digests_sha256": "cb50c98291c31d76f4294021ea1b2b4832e565c0fa901b92648fd32542a69dbe",
+   "log_sha256": "fe7cf6a821e8f8b4d0f1ee0df837388ea5738d0c6bf3e6bcd9783eee1b5306e2"
+  },
+  {
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 48,
+   "acting_digests_sha256": "76f38ee7f4eb70e32b300eb694416d682d0dd471e842c85ee66af917fe2a3d0b",
+   "log_sha256": "0bdada5e0892380b0f889e05c52b0f84fe39081305794b5cac8d5ad5d7c6746a"
+  },
+  {
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "669277abbe5284ae9375fba30ebfa74f23d31c3d3107ad60a5ad6127042d2f6b",
+   "log_sha256": "04055745f6c8295346e9e4c26d4bd703659937216a6a46fadc33ad91078869c9"
+  },
+  {
+   "interaction_id": "c02_cash-stan_luna-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "f408abd39774ad17d72061dbb5a6aa59bbcf38908db2b2e85f9ea587f7f94128",
+   "log_sha256": "56532f70f14c02f7d40455090213950eeb8196f3de5cd15902a938a25de5aa63"
+  },
+  {
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 8,
+   "acting_digests_sha256": "fc20dbc7eedbe9a3983b46c6f73b93a095f45d484432eb45a67a24adc19ddbbb",
+   "log_sha256": "30e156416868dc1f5120552a14d6e06276d309c10d51801d7d36c8ade5266dc2"
+  },
+  {
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 36,
+   "acting_digests_sha256": "84b34870e1645d2df414d7ebb65f0abb910dd205da86ca0af215b96a5355f2cf",
+   "log_sha256": "6914b1fad52e5ecfc429e69cc66602120d83ed7749199b200bdd6702eaba6984"
+  },
+  {
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 11,
+   "acting_digests_sha256": "82e2397ec77017569afabb69cf193c537ba422a989a57a0c8edaac8933bbb358",
+   "log_sha256": "9aa63bcbc73d4fd5e083575096d8da6c1282d053e1de46732db2d061bc699266"
+  },
+  {
+   "interaction_id": "c23_mate-stan_grok-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "e11f1e6de652cd02cee8d78d1cbfedccb3ec72e6c9d5e9037adeb5128faf29af",
+   "log_sha256": "67679ec89b5eb046966d7844de676cc53dbfee700945731a7cb17727027c84be"
+  },
+  {
+   "interaction_id": "c12_mate-cash_sonnet-grok_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 6,
+   "acting_digests_sha256": "c80723294b4de9be47719c84f802c6d84d3408385bd621086ae7898e40daff29",
+   "log_sha256": "73706e005415b79f455453014c0e784c51765307fbcdd4eee72661e9e2d3ba79"
+  },
+  {
+   "interaction_id": "c01_cash-mate_luna-sonnet_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 6,
+   "acting_digests_sha256": "4b95924cf477b05bf5eb06556696154bc4dbf8e77a963872292c2ee69d928d3c",
+   "log_sha256": "928e24b700e6f38ffacd56ef57a325d85d19aa6be4022acd598698aa01c4a03a"
+  },
+  {
+   "interaction_id": "c09_cash-cash_sonnet-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "80e8f24ec4b7d86e7f1a07787e69e5d12edbbdf78851f0e700297a7ab13e456d",
+   "log_sha256": "92c95781d553b2188d9cc6c0596406a844d927f3f3ad630c165bedd6b87f356e"
+  },
+  {
+   "interaction_id": "c22_mate-mate_grok-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 12,
+   "acting_digests_sha256": "76bc562087f543b32c335a8ff6c57ae9526d32f89f3f2325033cac797a729084",
+   "log_sha256": "e686e96ba6141eeb88d7e411215b89e8e33054a9ef1aca74a52d5f44bfb9a958"
+  },
+  {
+   "interaction_id": "c16_stan-mate_sonnet-grok_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 6,
+   "acting_digests_sha256": "a1330beb8cb90c44db29648d38294cc3463608b3d2950949bd74ec169c588d9f",
+   "log_sha256": "ec783006d4c0080eacf86e6093f894bda84b5be01c58a3bb8f0268a59ac45d21"
+  },
+  {
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 25,
+   "acting_digests_sha256": "c415442538973db2620f87bde2607a078860aadd98a6fdbe34ea41cefc6fbfec",
+   "log_sha256": "357764a34755edb78ee15808b7914e81af4bdf7f6860b91d2e064705ba744e64"
+  },
+  {
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 52,
+   "acting_digests_sha256": "6366d5c4eacc16985e9bc7dfa3c822144ef5c9985382d4a4b4467c4342044639",
+   "log_sha256": "c6b29d2ebfd9b437a56a1bc71bd6b5404573209a3674e8e19e2595427c15990a"
+  },
+  {
+   "interaction_id": "c17_stan-stan_sonnet-grok_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 20,
+   "acting_digests_sha256": "c01c88f8d7b589c97f33fddfe50c8b43fb17dd167ffa3c48a9062ae479bbb8a0",
+   "log_sha256": "2231aed6afcc6ae04b5325a255cf149b399aa439993d92c3ca8cdf740604bfd1"
+  },
+  {
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "d8882b5b171c7bc4e9c41376752ecb1a1b25d12bb1bc4bc6577b44d35fe465e6",
+   "log_sha256": "3a0164ccfbea03f0a4e9a2dab5a4f5ecebebb7a5a2ee1063b34e46f144906a4f"
+  },
+  {
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 10,
+   "acting_digests_sha256": "e887437fff915b95b0136e4d7c626b05a7e294b1f91674ad3cf3c6df26f6433b",
+   "log_sha256": "ee1dd2254be949d9c157b12d2698655a6c16c7cc6505451cb7934261333a924e"
+  },
+  {
+   "interaction_id": "c18_cash-cash_grok-luna_o1",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 19,
+   "acting_digests_sha256": "fc33b3e8bf97941bcd1bb97144bd956f5de346ff987c3465804eb65badf771f5",
+   "log_sha256": "5242aad7da2db0d85c039f67eb9f5c626b0f837cd6624af8fe1b9c94ab28c5d7"
+  },
+  {
+   "interaction_id": "c31_mate-mate_grok-sonnet_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "27fe701fa2b02529706e28ad49ab3b074a6dd29089253d6734e93a6e578bdfa0",
+   "log_sha256": "182682fa58b4de4f5e0b4a29f1b90302eb797988148e0991d38d019a7e873b49"
+  },
+  {
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 20,
+   "acting_digests_sha256": "206fb972bb47c23df39fe7dde6c593d73c5b16541a3b3b8bf0828b3314ce7aae",
+   "log_sha256": "8e4b32b36a9b07e46ef03b9bf355688278258d3052d30cd2e748ae8bcdfdae05"
+  },
+  {
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 31,
+   "acting_digests_sha256": "506a5b7efac9897bf5870a1dc5cbbd9140e4390e9a041d77efb175dacff58c41",
+   "log_sha256": "1b0d7398a170f6c86dd61290e6a9cbf5488bcfca23b161879a84ddab66398bc3"
+  },
+  {
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 42,
+   "acting_digests_sha256": "cfccad97a429e0eef33498cd861886341f421bc5c1b31e6a74bfb0b117c33ced",
+   "log_sha256": "2bed128eff60c72d1f63ad6e8e87e2c26ea9bac8c05a7b300672b8fb66493f27"
+  },
+  {
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "stage": "phase2_s0",
+   "arm": "active",
+   "acting_calls": 17,
+   "acting_digests_sha256": "4a1cfaeacb294a2e6c79e574cc3512caf8e2956f0b6124553cab61ba8fa98213",
+   "log_sha256": "0192e37c0c982c82132972097fa08f75175169c506754dab793cea2e3e42682d"
+  },
+  {
+   "interaction_id": "p3_active_000_cash-cash_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "08f0a4b94b91d04e61f4e60d45d0382b632f77eda2a30e4517b683ba3202e452",
+   "log_sha256": "ba9fc71e4637137d6a90679c3f8843d3b97d7c73462bd44e335e968c1a7745b0"
+  },
+  {
+   "interaction_id": "p3_active_001_cash-cash_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 9,
+   "acting_digests_sha256": "8498bda112a094638da1f8fde537832ef8db7ecd9ee606b2e26014b0d3923938",
+   "log_sha256": "9bdc790589a8906618f2224bdfc9a44c76ec17b991dd3d4d4e1f4f8a656c8544"
+  },
+  {
+   "interaction_id": "p3_active_002_cash-cash_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 66,
+   "acting_digests_sha256": "945a133004ac775f7b756e7f745d34c671323f977474be0c4bdeaa103561867f",
+   "log_sha256": "2d51cae6c8ebfbc1ec37a65db5d75bfcce4e93db15b987e061bca054e48cc638"
+  },
+  {
+   "interaction_id": "p3_active_003_cash-cash_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 33,
+   "acting_digests_sha256": "9aef4e89793f3da15f99915eced80d19bd1eb9ecc037da64aedbc0f2cfb851f8",
+   "log_sha256": "90200a4f299352e19a7bab1c4ece0f99e53557092de62b2648a770cc06401435"
+  },
+  {
+   "interaction_id": "p3_active_004_cash-cash_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "985df625bc6b3fde3eeecfc9f3f628c388697251428ba939f0808a8f8e0af6a0",
+   "log_sha256": "05ff7118bff91413faa2bf48817bc6e7e681836174dfaf95348c75a2d0e188b1"
+  },
+  {
+   "interaction_id": "p3_active_005_cash-mate_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 6,
+   "acting_digests_sha256": "1ee621b16940e57949337be2b11463b45f656ef8f41346b2aa091bba78cc986a",
+   "log_sha256": "510b5a4f813c5e1bd6bc0913e6364361e8d04e9c0c63d308b45c7a245b9d8e4f"
+  },
+  {
+   "interaction_id": "p3_active_006_cash-mate_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 7,
+   "acting_digests_sha256": "13f1e001c56a71b4c45aa1cb42a9ea510b72805d0c8aa83586105d25f9e17243",
+   "log_sha256": "74a191be616efa646ac01fe119489258ebe431e81efc647193463a34ca80717a"
+  },
+  {
+   "interaction_id": "p3_active_007_cash-mate_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 37,
+   "acting_digests_sha256": "bc01afe370ec0bf03c34fceaa270608f2a7e4d7efcfc9e1b923dbc7aedf35e3f",
+   "log_sha256": "e9da640b277fdf2424ed3075d09ec880e190160b0dc25de795cca4bb2039c771"
+  },
+  {
+   "interaction_id": "p3_active_008_cash-mate_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 44,
+   "acting_digests_sha256": "e6bb6f10714fbbaee97ca8b9ddf32602044b99c996eed8da8e9f8c8f10315a2c",
+   "log_sha256": "58535a950d0c62c033e527d5be64e75e415ca56ba649a8cf9522c9818c05b905"
+  },
+  {
+   "interaction_id": "p3_active_009_cash-mate_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "1aa044b39b5ad87dd5fb9506d65b3f6a05e2cf67c5207880f055703cb00b17ea",
+   "log_sha256": "6b3efcd211e870f3a4a2095185572b69000675ce17a387c2f8fcdc58728e3f67"
+  },
+  {
+   "interaction_id": "p3_active_010_cash-stan_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 33,
+   "acting_digests_sha256": "fa26b67fa5089f905175f4df659fe20001f91fbd5fd21eb4638816e10e285fa6",
+   "log_sha256": "21ed2240f95faec29bf9dcb0d940cccbdf58e52fa70c0aeecc79a022049baeec"
+  },
+  {
+   "interaction_id": "p3_active_011_cash-stan_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 48,
+   "acting_digests_sha256": "093bfc3a4fb77c90aad22d9318f45944f542d857202688dec1869c3e19450281",
+   "log_sha256": "c4907cacbd6d4d6417016020c5976ebc2681768182c42614e23c871d417dee13"
+  },
+  {
+   "interaction_id": "p3_active_012_cash-stan_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 56,
+   "acting_digests_sha256": "74fed596270f43f4e19b54d9990eae12da6068d898854946b9acc4eab5355ae2",
+   "log_sha256": "384a96bbb651bc4112d3473015b4eff27fd462506b74321b38245458c894e2db"
+  },
+  {
+   "interaction_id": "p3_active_013_cash-stan_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 38,
+   "acting_digests_sha256": "108314cfe64fe73f8d8d26fcffadbd3b1168c518efc6cab352abc013ad69a3ad",
+   "log_sha256": "e9eb610f0495cc5192d2f6b9b69d0e48553130d07ce58cb699430b0f0916cc19"
+  },
+  {
+   "interaction_id": "p3_active_014_cash-stan_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 43,
+   "acting_digests_sha256": "00834e7ebf9f5b0b90e767a462a1b2dfc4d68581aa844845464f15da4321fad4",
+   "log_sha256": "bdfc59e083f17c422547561bce5ec260b7ebef3a3598b7af156703d75d2877ba"
+  },
+  {
+   "interaction_id": "p3_active_015_mate-cash_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 33,
+   "acting_digests_sha256": "da7c09844e09d674116522733e628991c1fcce4b9554a0170c3044ca89a308ce",
+   "log_sha256": "e17a8fd566226e3e287bbb7a5974f30c55411ff331ec93e2a771762d6eb59b66"
+  },
+  {
+   "interaction_id": "p3_active_016_mate-cash_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 23,
+   "acting_digests_sha256": "857c2a1f49fbb28446dc6c486ac895f726dbee99c013558ac238cab8a9ba547e",
+   "log_sha256": "46c2aa81f3bbb4e5799cd492df08d48b17f336b11fbef4b649a82eafee86ff63"
+  },
+  {
+   "interaction_id": "p3_active_017_mate-cash_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 35,
+   "acting_digests_sha256": "44b92999ee5ad3ff4255f43c21b1c24e3d961666da24201245ceb424c2afe1da",
+   "log_sha256": "376599b1e2f3fb4aa6e84721b65d1a1dad1ffb19daf49b5a837ed688e791ee58"
+  },
+  {
+   "interaction_id": "p3_active_018_mate-cash_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 60,
+   "acting_digests_sha256": "e39e221d57cc5668e6c9413b10cf3d46814442937f5ee2f2e516f5d0e321ecc3",
+   "log_sha256": "ba5890dae34664035761abc5df0b732c18cba505a7f710bc9c23c575a395fb2d"
+  },
+  {
+   "interaction_id": "p3_active_019_mate-cash_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 32,
+   "acting_digests_sha256": "91344716d7ff18d7a42a743aa898a3c4d47ae5fca0838e045781930ddbda4e1e",
+   "log_sha256": "340a2e0787997457fec26dad343960d251165274aac5d4e9b7f5d1311b71d69e"
+  },
+  {
+   "interaction_id": "p3_active_020_mate-mate_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 23,
+   "acting_digests_sha256": "2f195d9304087ffae208401c9e99a49160d0855be97d6dc0af576c9247068cb2",
+   "log_sha256": "cfe838e1840eb53978cdbc6f14ece2bd7dd5b94bd653b6145b1461ca6b1d7cf0"
+  },
+  {
+   "interaction_id": "p3_active_021_mate-mate_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 30,
+   "acting_digests_sha256": "0b61f42209fbdef68e1df1c36bb50376aada55d53f0fb58842d4324b17ca3351",
+   "log_sha256": "9f72ffb400559b45902e2eeb3ca3451f43400b09de29cdbc4edc86ae42210530"
+  },
+  {
+   "interaction_id": "p3_active_022_mate-mate_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 16,
+   "acting_digests_sha256": "15b7c2451a58ff8a147e226718ba0f79d848863803909e3a4003836ffcc7315a",
+   "log_sha256": "4bbec66085f3426158e3cf6be4b516aa9669bf04026a41eadddfd0511cb7b795"
+  },
+  {
+   "interaction_id": "p3_active_023_mate-mate_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 35,
+   "acting_digests_sha256": "6c7bdff4ef00794d9d8554b9e0188994b5bb01c6e070c8a3390532bd7cdcfd13",
+   "log_sha256": "b5059aaf619fcb5db4b3e61585134b126121190266b666abc3a7885d4b137290"
+  },
+  {
+   "interaction_id": "p3_active_024_mate-mate_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 10,
+   "acting_digests_sha256": "3ce86a430faaaa1d3359532f8891a7e39d2bebe1e71a20d709361997663158ab",
+   "log_sha256": "b62dd71592e56e5ddf4b3cda4638665bbfc08bead02793f61241f256381d6c34"
+  },
+  {
+   "interaction_id": "p3_active_025_mate-stan_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 12,
+   "acting_digests_sha256": "832406193a5bb71a3763d28d11264000535cfcb5c16e1ad6f8ce49bd177fb6fc",
+   "log_sha256": "927af54c7c4e5ab1a9fd5e74211ca486bcc85cdd5ea2a449cf95128a9ed2163f"
+  },
+  {
+   "interaction_id": "p3_active_026_mate-stan_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 31,
+   "acting_digests_sha256": "2eb19e622e87713c37967ace802b15e83a5ac84fac8dfc615746c42b61c1cf9c",
+   "log_sha256": "910e1e357e42e6dceba06ae5d93f2b5300df16cf5abd8ad29d6b0d7475474128"
+  },
+  {
+   "interaction_id": "p3_active_027_mate-stan_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 34,
+   "acting_digests_sha256": "af31b53a32313e5ff80e37915dcd66fd29cf4778f97cfab6c4a7720fd3562229",
+   "log_sha256": "66186fe89dc39ad923e5f2621b2f6a1488cf08d3bb9ed3b72c9f12eb98242bff"
+  },
+  {
+   "interaction_id": "p3_active_028_mate-stan_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 13,
+   "acting_digests_sha256": "c26fbd23696dc1d78f64214c4b86002e71c9e12f043592a51691d7d6b34078a4",
+   "log_sha256": "a602bfde6f06abaf55f2647aa9d6bc682d24a9b869298ea7fe0a050dec663124"
+  },
+  {
+   "interaction_id": "p3_active_029_mate-stan_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 33,
+   "acting_digests_sha256": "3da94c82fa5fd968a4b5f7466a121cc2b448369c42729bb7c6f1f05eb452b260",
+   "log_sha256": "c5f62c9273d80a3a9431e7dff8a7b9dcea941b9495bb3bf36d5c948707c71969"
+  },
+  {
+   "interaction_id": "p3_active_030_stan-cash_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 16,
+   "acting_digests_sha256": "ae353495b95859804069a1002b4f80e4b6c1614a116695d2059f1b06d10b6c5b",
+   "log_sha256": "3ebf5a892097d80d6a1c3d142517f4a245e9b8a000065401d27e46e0e5075815"
+  },
+  {
+   "interaction_id": "p3_active_031_stan-cash_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 31,
+   "acting_digests_sha256": "5652ae06041ffacf6900214910b309f4fe3de1e04384c513d43873f390b397f4",
+   "log_sha256": "5622c59f980be83bf628ff3b65a416380117d38d9854a13cd27a32045d7e7b10"
+  },
+  {
+   "interaction_id": "p3_active_032_stan-cash_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 53,
+   "acting_digests_sha256": "de57897afd3cc5303f6773e772e471a40b2803a2cdf77f1a1e18b19b48eab0fc",
+   "log_sha256": "b1cce739cc72ebe94444419c88672004d64de197b07e38bbcb2a2b21245c4781"
+  },
+  {
+   "interaction_id": "p3_active_033_stan-cash_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 49,
+   "acting_digests_sha256": "e7ec69ca64eeb5dd352d26a454814c97304481696b1acebc2dcdfc2975530ca1",
+   "log_sha256": "e216d0609bfa9c2920fb528827a9e964e9b9b161ac276ea244fd8f65467363bc"
+  },
+  {
+   "interaction_id": "p3_active_034_stan-cash_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 34,
+   "acting_digests_sha256": "486a7fee064f1f7d8724d4040764f67941deb5fd07f5ff538fa37f3135bc4588",
+   "log_sha256": "db3e1cfc2350b015469a0bdbac567b05b292e0059c44013f1b4521b868fa7b47"
+  },
+  {
+   "interaction_id": "p3_active_035_stan-mate_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 8,
+   "acting_digests_sha256": "66eaa7f8199b7f8559e53e75247aa1bc9d86df22442dfd4f39177daf060b50a7",
+   "log_sha256": "57ddf8ed0f372aa9752cb30fa359c57e762a07d2a6c9adf813537bb9426694aa"
+  },
+  {
+   "interaction_id": "p3_active_036_stan-mate_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 20,
+   "acting_digests_sha256": "b88e348d0ed8a4e72c0af0f81c34b84c86af7b374522a84c733c0b6a365571e2",
+   "log_sha256": "85c8a19c8df0bd458f18b53f1f241b0bfd722f9274d0b78533797e45d36d605e"
+  },
+  {
+   "interaction_id": "p3_active_037_stan-mate_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 16,
+   "acting_digests_sha256": "60f9051e628eef3d2bcb4f7ab45898d70af692524362151b51269e18fcf97dcd",
+   "log_sha256": "4d06d751b444f05ad1f259085a961256b34bc8d145d2815322728e430416f546"
+  },
+  {
+   "interaction_id": "p3_active_038_stan-mate_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 58,
+   "acting_digests_sha256": "81d3b2eca77ce43fc475b6934e4ef0cb88b2a7cf780ade6e44c37e0e928e22d5",
+   "log_sha256": "da4e73952a597bff3799d19e4315b95f74bc61e31cbe77e305e06f187ca2b5fd"
+  },
+  {
+   "interaction_id": "p3_active_039_stan-mate_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 14,
+   "acting_digests_sha256": "958050d7e7c4a2fbbb1921eb312aea861d721909d25bcfbc8ac84074639819a3",
+   "log_sha256": "185c1762b196f37e249727182d82686cce9b0e2c47c0f2f5f448996d0f98219f"
+  },
+  {
+   "interaction_id": "p3_active_040_stan-stan_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 7,
+   "acting_digests_sha256": "3a882d5c35e42e34a118eb763f7d9a2b2b778c47c5f4676c87c367f215e0588e",
+   "log_sha256": "6bdb1f16a4d0695c3f63ab16eb96435c22765a0eb016ddccf17f31749977d736"
+  },
+  {
+   "interaction_id": "p3_active_041_stan-stan_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 11,
+   "acting_digests_sha256": "7dc708c5d0e1eecea0933d805bea4cefc1bef79d8091ffb5aa94e0236f7a8e69",
+   "log_sha256": "6ad5d8ba5b31cf2c4676d3de1143c33a044f4d2584c7f214a26d4ef44324f18f"
+  },
+  {
+   "interaction_id": "p3_active_042_stan-stan_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 86,
+   "acting_digests_sha256": "fe115c2b9df4d911355673029d34a6ad97f76cbfe4332e65d479759cddf860fe",
+   "log_sha256": "4bc952f52c73df83d31181a0a71ff21ab2bb7137f39dc7b4aee9cfc07b801897"
+  },
+  {
+   "interaction_id": "p3_active_043_stan-stan_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 53,
+   "acting_digests_sha256": "6dad2f1f20cecc16a365d35d558b6364d18ee535439b5c190906f59b8c2cc795",
+   "log_sha256": "deb9bcddcd59b35360a260d40f8e2ecddff24c243814dfb4fff230b4da2a0895"
+  },
+  {
+   "interaction_id": "p3_active_044_stan-stan_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "active",
+   "acting_calls": 34,
+   "acting_digests_sha256": "c3e3539ad22c29018d38434a1ea6793b6eb8f5b9922bbb61980f9b756e0e9db1",
+   "log_sha256": "bba8f78e3b10e4a09fcf220d0cb3fd6dfb163955ff67fb709e097437ddc92b49"
+  },
+  {
+   "interaction_id": "p3_sham_045_cash-cash_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 10,
+   "acting_digests_sha256": "2feaef37ba92708ef88f4b0700b6b28007e867480462929ec32d76b24fb0e24d",
+   "log_sha256": "90832347cfef023c081ccddb10f8775342698d718df6ccdfcbf1e86d9a744cbb"
+  },
+  {
+   "interaction_id": "p3_sham_046_cash-cash_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 37,
+   "acting_digests_sha256": "73abb60dd118abfcc44c5a7fcf6172eb6c1d29437628662fc7800cdbf78acd0c",
+   "log_sha256": "653549151083b5c17137fa10cb28ab6ec9fe9c5df04e8fe59dd66bb46363c4c1"
+  },
+  {
+   "interaction_id": "p3_sham_047_cash-cash_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 22,
+   "acting_digests_sha256": "aaea00daab52ec9882ffe86e3131406da98f6fc806a3c20bd5d90aa22ee1b272",
+   "log_sha256": "3cf10638030e53490e56776968d3029f149d318adba10ebd00288c3d9c9c56c5"
+  },
+  {
+   "interaction_id": "p3_sham_048_cash-cash_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 77,
+   "acting_digests_sha256": "357a2596951fbf95715f1c303aa046969568417ae0ff0f86576ab41723c3e3a2",
+   "log_sha256": "d149320e35bdf13059b841b6c3ce9b408680de02e90bed10292f9c4a34490bb6"
+  },
+  {
+   "interaction_id": "p3_sham_049_cash-cash_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 10,
+   "acting_digests_sha256": "f1c271d65e34c880cc82ea7518278ee913c2db98356174d292fbe9a263e8d5ef",
+   "log_sha256": "3792fa38ccface85d38c55cd00d6cff69a7f47fd23910ac26eadef93b9a9afb5"
+  },
+  {
+   "interaction_id": "p3_sham_050_cash-mate_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 21,
+   "acting_digests_sha256": "9297a6d8fa83883c8f2b0f88622e09e2d518ddba3e7d3e32572bbd1331cd8fff",
+   "log_sha256": "a00ea0ba1c8678f24c4000777d2bbd7bc29d99fa6ba58699b8cfdff79850366b"
+  },
+  {
+   "interaction_id": "p3_sham_051_cash-mate_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 19,
+   "acting_digests_sha256": "a3cdd1155b91d1d3457ca56a587d951236be99f793efa10f3af385dbf70eaecc",
+   "log_sha256": "788d01eff560985a79218cd4319a2ec3a3c1d0167c9de5f4eeb31e7fb1968069"
+  },
+  {
+   "interaction_id": "p3_sham_052_cash-mate_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 47,
+   "acting_digests_sha256": "e87324fe242d9da80dd44e969c86d19550e9fb07bc185fcec198180926154354",
+   "log_sha256": "f08f6cc4bf23b60d30b88a131bdbcaf4c92421db3583a5a38e5da361119be51f"
+  },
+  {
+   "interaction_id": "p3_sham_053_cash-mate_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 36,
+   "acting_digests_sha256": "d6aaf69a5ca3ce74693ac3822619c062d4526e1f2c1aedeeb99e7bb90e5395d8",
+   "log_sha256": "2c841d746d201a05c01ecc4c9018900dc785454d50164d2a79e9734c525c74d2"
+  },
+  {
+   "interaction_id": "p3_sham_054_cash-mate_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 22,
+   "acting_digests_sha256": "ef0892280009dec0ea5ef691c95f8ba3297f141bb317d1bf52bec7ae8132629e",
+   "log_sha256": "50dd0aea9854b2c5b3ed55437bc35509c1c43e0fce1231059e56df4acbb38707"
+  },
+  {
+   "interaction_id": "p3_sham_055_cash-stan_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 34,
+   "acting_digests_sha256": "9a5521b26aa1c1866efc04aab9d3d9c6250f3614a211b292435602fed9ecef26",
+   "log_sha256": "ec2ee1e0548ce54f2ea31a0f03b66a9a4f5c21907248f9ba5110c6edc61c6347"
+  },
+  {
+   "interaction_id": "p3_sham_056_cash-stan_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 18,
+   "acting_digests_sha256": "551dcb149f61e5afa604382389c1bf064deb59bba75e8f50100543914f3bc315",
+   "log_sha256": "359673a52d85eef82f5ea79c86fb6ff20669c86f00b1bf30a523c2fbe0a6dad8"
+  },
+  {
+   "interaction_id": "p3_sham_057_cash-stan_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 74,
+   "acting_digests_sha256": "b095f8a4cc0067f32509230691fd2126f460e773ab2f44332ac69e8ab265e0f0",
+   "log_sha256": "48d2378c53081dd9c787820470c138f46793f782e46272df7c394d1d4f17dacf"
+  },
+  {
+   "interaction_id": "p3_sham_058_cash-stan_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 49,
+   "acting_digests_sha256": "9149712210cd13a43ae66300ae86d6102612080509636dd2874924a640c8de4d",
+   "log_sha256": "247066aefa6e13b543ba008cad571c56b8d3418d535039b44ba1a77556d9e43a"
+  },
+  {
+   "interaction_id": "p3_sham_059_cash-stan_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 9,
+   "acting_digests_sha256": "9fcd31674fc3857a4c36441dad9a9c7a57d1b3f7aa50f490721bdc24d9ac6990",
+   "log_sha256": "0add35a847b6cd2d8f8a7906e9568a0e54c950e7b6964e17c94e5154ce4a644b"
+  },
+  {
+   "interaction_id": "p3_sham_060_mate-cash_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 26,
+   "acting_digests_sha256": "d8fd031d86df8e083610471334c12380c0c564a8f2beb52162df17bdf6ac66ef",
+   "log_sha256": "6ba394a36b47fa4a04cc8e4595fbc73b665ac4534ddfcddb4ce0738ad7d7e023"
+  },
+  {
+   "interaction_id": "p3_sham_061_mate-cash_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 7,
+   "acting_digests_sha256": "0f67ac7011b391a4762bdb2ad765d806f13f54e776902cd024a5d20000d3c868",
+   "log_sha256": "90ea6b420ee8595dd17acb706969a5277422c62eac94abd0ea44fc6352151b11"
+  },
+  {
+   "interaction_id": "p3_sham_062_mate-cash_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 41,
+   "acting_digests_sha256": "ffb136ef8b1f031ae98c01771c6630146ec9338431492cbdaa721d72398b1ebe",
+   "log_sha256": "8d236c823e6f3ee9ae3496ca410b1ec04fb408c94222c67cd95e086b2109c7f0"
+  },
+  {
+   "interaction_id": "p3_sham_063_mate-cash_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 30,
+   "acting_digests_sha256": "35cf24933a5e8d378c195afe79137ebd4e07fc60f988bb79610af7855f4c5665",
+   "log_sha256": "3f8120c80887e8b6df0fb74eb2457fd8752b178d1adecbab7b0c2b26fa4e6d3c"
+  },
+  {
+   "interaction_id": "p3_sham_064_mate-cash_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 31,
+   "acting_digests_sha256": "3dc7b89dce220b8e8853a65447b26d47dd2e826205b9c9916c5b7be485da7eaf",
+   "log_sha256": "837d52bc12636b1b153892488b4ddb5350319df9f8db8f3dc6f2530da5119f70"
+  },
+  {
+   "interaction_id": "p3_sham_065_mate-mate_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 29,
+   "acting_digests_sha256": "7b85284e3d40e5a06b0cec41c78f439f020e4f8a40dc97ebc65058d0678c4c6c",
+   "log_sha256": "b035f8a212ba1aebbd47c07da2e75ce364021f43b58a61dc19ee887a5f357d7d"
+  },
+  {
+   "interaction_id": "p3_sham_066_mate-mate_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 34,
+   "acting_digests_sha256": "b502e80a86c3675bef09b5c56374debb56f059bf883e7f0eb7352cc57642e286",
+   "log_sha256": "12e98d6a9f8f0efe44dc240b2ccfced37ff26c0a6d6c19d6201606657807eed7"
+  },
+  {
+   "interaction_id": "p3_sham_067_mate-mate_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 44,
+   "acting_digests_sha256": "85ee8db05ebedc14682baba44bec71ef8551494eb901823848b578a55ef039bd",
+   "log_sha256": "6f227a86b8ad58adbd9360a638ef2bd71844aae233c1aca141032707f0af7fb3"
+  },
+  {
+   "interaction_id": "p3_sham_068_mate-mate_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 13,
+   "acting_digests_sha256": "ed2bf5ea223d50aeca51e588104afd9957452fe4ac56e495812030ac7664dd6f",
+   "log_sha256": "3161ea3a1c8f7bedc5f435d577f008f75321e8eae6d3089b452a74af1887639b"
+  },
+  {
+   "interaction_id": "p3_sham_069_mate-mate_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 12,
+   "acting_digests_sha256": "175786a25f2447472f436bdac5b88efaa35ed1e84ecf21421db825f8b443c2d7",
+   "log_sha256": "b9c3d7c7cbd0065809a988e8258a208ae6f0d85e3d023d0575424a60f181764e"
+  },
+  {
+   "interaction_id": "p3_sham_070_mate-stan_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 32,
+   "acting_digests_sha256": "ec4e52208579177230b1fcb41852bd07e85fd49dfa16021ec501a7622be22706",
+   "log_sha256": "f879297cd5824a46b7ac627008fbabb75b897e2b76c707bdc6cf0ab8ef036711"
+  },
+  {
+   "interaction_id": "p3_sham_071_mate-stan_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 9,
+   "acting_digests_sha256": "61b8d4d539e92ee839e2ad571267425274b52ad73fbd88fe9ab8925f7cf588bf",
+   "log_sha256": "a74762b39b79fb6f99a92b7b9bc25a3d14e073202a17bf8591f96f502b6dde31"
+  },
+  {
+   "interaction_id": "p3_sham_072_mate-stan_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 35,
+   "acting_digests_sha256": "f05589e7088e48cc5409901a011668a68d0cc83bdef00d92fb750436048f4ef5",
+   "log_sha256": "0e61f87fd7081b65e8fd67593bfd82fc8ba5cb11dac3609565f6bfb5c80d2a62"
+  },
+  {
+   "interaction_id": "p3_sham_073_mate-stan_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 47,
+   "acting_digests_sha256": "f453ec45786bf652776503f7c58d3c149cfea6e1cc432cf02cfeaf82cefe5115",
+   "log_sha256": "8b3d3cc51f6f07d1332f22f0f7634d0d4936af2f6e0520abc43cd7c64ba5c074"
+  },
+  {
+   "interaction_id": "p3_sham_074_mate-stan_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 21,
+   "acting_digests_sha256": "13c5cc6ecc827eb86bd3dcb4e574605eddb06e5c46799037ff1f72097ea8c26e",
+   "log_sha256": "9f9dedefe30b09bde8557f7d46f9689f9e1fa896173e2cfcf5684b9d5dd56046"
+  },
+  {
+   "interaction_id": "p3_sham_075_stan-cash_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 18,
+   "acting_digests_sha256": "145e7403f202dd97137cc8ac1eb9f9da55504a475d214d7f27b37ffb61ac7fbe",
+   "log_sha256": "154881f29856df00e1955ce6e76f22f699c7ac08c2f8d5ab6de35e85ac1a34c0"
+  },
+  {
+   "interaction_id": "p3_sham_076_stan-cash_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 37,
+   "acting_digests_sha256": "9c5816b851a6f353a582928148977efd003b415bc39c8e1ee9b19fb6401bf8b7",
+   "log_sha256": "71024d5c2cdf6d577aaef7fe0b378fb0d125890c78c6699fa3dfad87803470f9"
+  },
+  {
+   "interaction_id": "p3_sham_077_stan-cash_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 42,
+   "acting_digests_sha256": "da0f436acf462b12edefd24f1c9a9df66919af261112bd0585ba165a116fee37",
+   "log_sha256": "dec5f7405a0e019b56ab543f57d8bc12d7c0ba7ebd81775214bab1fd7ec965d7"
+  },
+  {
+   "interaction_id": "p3_sham_078_stan-cash_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 63,
+   "acting_digests_sha256": "3b36f9a128915b7d468e95c6de69c3381be95f8dbaacc7549e83d573375f7ad8",
+   "log_sha256": "97fabd31a47706ee8c6d411f1fdfe1724601b778d54a231de97814154a1548d3"
+  },
+  {
+   "interaction_id": "p3_sham_079_stan-cash_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 33,
+   "acting_digests_sha256": "4d09545459955ede8fdcbca24098a5c6b3cc866a3c30e1ae98701c2df936c7ad",
+   "log_sha256": "88b2b7596e59c3057619c5f4632515f10eeb909630666372b7e333ae52537319"
+  },
+  {
+   "interaction_id": "p3_sham_080_stan-mate_luna-sonnet_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 23,
+   "acting_digests_sha256": "ea89618d5ef0f7dd77d04f637001d5f39ca851ba2c7eca991f4d510c88ebf66d",
+   "log_sha256": "405387909da2c6c122d8eeda5ce068a2aa30271fb30a839eab0263179607a515"
+  },
+  {
+   "interaction_id": "p3_sham_081_stan-mate_sonnet-grok_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 9,
+   "acting_digests_sha256": "6afe154cb4c185b46fa2b9d0fbe6622ac41d35183f0e29933a942095ffe242d6",
+   "log_sha256": "a3d91923e5179cd0e7600add3fe4fbe8df5a37e892c87d19a730397b0fa6adba"
+  },
+  {
+   "interaction_id": "p3_sham_082_stan-mate_grok-gemini37_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 45,
+   "acting_digests_sha256": "f3f620ddf56cab04c647d2619ef7e10efaafb963082bb00d3f0458c3cb4989e7",
+   "log_sha256": "9eb30f11297d218aec6732043274eddddfa96a78e06cb03291451bd0cd07cc5b"
+  },
+  {
+   "interaction_id": "p3_sham_083_stan-mate_gemini37-glm53_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 9,
+   "acting_digests_sha256": "96ee74631269d6f89e8e59451c5d799e53503f61d915eef159b70860bd2d5e39",
+   "log_sha256": "33d69f433a4887890bb0ce7df7659b8035391e5359877ae4f902231ba68082bf"
+  },
+  {
+   "interaction_id": "p3_sham_084_stan-mate_glm53-luna_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 16,
+   "acting_digests_sha256": "69fafd76d7cfe6468fb7a561ac844181265e4f8836df08461437cdce9f18a293",
+   "log_sha256": "42eb7da389b2f26e9919124b364e24a1f9d123249c29e333244a2a8bc86073a1"
+  },
+  {
+   "interaction_id": "p3_sham_085_stan-stan_luna-sonnet_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 21,
+   "acting_digests_sha256": "9366ea9e79393e55982b5800c8f3a2cc9cd5e5a781bce5e6ce74a7c1f187c151",
+   "log_sha256": "8e471d79123ee714c1bfb01ad090813f44bad22dff3c6d1aa1543e2de6b1c506"
+  },
+  {
+   "interaction_id": "p3_sham_086_stan-stan_sonnet-grok_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 25,
+   "acting_digests_sha256": "ac0b290e96d26046b6caeb94e958dec7b540a9d3ad47ddbf7d2ba86a3e93281e",
+   "log_sha256": "99bf7c6e287e96fefbf34b012242bed4dac42ef689383ee3b2650a10776b18b3"
+  },
+  {
+   "interaction_id": "p3_sham_087_stan-stan_grok-gemini37_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 26,
+   "acting_digests_sha256": "086c70093fe6b0a19f1646d7226c7cf64657a92943accab9ea2d9fd462866742",
+   "log_sha256": "156c33a23b6b80f2712b46350e4c2e34e38da1dd5ab716cd60ed86008261bb73"
+  },
+  {
+   "interaction_id": "p3_sham_088_stan-stan_gemini37-glm53_o1",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 70,
+   "acting_digests_sha256": "ee68d9884c7c80ed0fd143e760d2af8d78c62a313178e45cdf0265433b52a825",
+   "log_sha256": "ad9ad87aff783ee2db856877c3ae98fbaaa5de3f9fb22a329e7a0c5f4794715e"
+  },
+  {
+   "interaction_id": "p3_sham_089_stan-stan_glm53-luna_o2",
+   "stage": "phase3_s0",
+   "arm": "sham",
+   "acting_calls": 24,
+   "acting_digests_sha256": "a0d13bcd6309af51a4436911c1805fd9c7ec7a4c8b078b8f0279d34ade513ce0",
+   "log_sha256": "4469f00af13dc916139908d00f2934012c4cfe43dee3fe7b7f37c8dce0b69018"
+  }
+ ]
+}

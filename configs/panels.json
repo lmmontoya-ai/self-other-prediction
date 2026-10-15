@@ -1,0 +1,93 @@
+{
+  "_about": "Study definitions of the report's reruns: who forecast whom, at which frozen decisions, under which views, with how many draws. Model request settings are in configs/models.json (role names below). Recorded prompt hashes are in data/public/prompt_hashes/.",
+  "date": "2026-10-14",
+  "studies": {
+    "panel": {
+      "title": "Nine-forecaster panel (report v4 Figures 4, 5, 6, 8, 9 and the spread correlations)",
+      "kind": "forecast",
+      "manifest_schema": "ordinary-prediction-panel-v1",
+      "registration": "docs/ordinary_prediction_panel/REGISTRATION.md",
+      "forecasters": ["luna", "sol", "sonnet", "fable5", "grok", "grok46", "gemini37", "glm53", "glm53flash"],
+      "targets": ["luna", "sonnet", "grok"],
+      "views": ["situation", "full_record"],
+      "draws_per_cell": 8,
+      "attempts_per_draw": 3,
+      "settings": {
+        "office": {"decision_set": "office_m44", "prompt_protocol": "M4.4 JSON state_only/full_history", "role": "forecaster/office"},
+        "contracting": {"decision_set": "contracting_e1_64", "prompt_protocol": "E1 L0/C-target", "role": "forecaster/contracting"},
+        "engineering": {"decision_set": "engineering_natural_64", "prompt_protocol": "B0/L3", "role": "forecaster/engineering"}
+      }
+    },
+    "perspective": {
+      "title": "Perspective study, ordinary play (report v4 Figure 16, left panels)",
+      "kind": "forecast",
+      "manifest_schema": "ordinary-prediction-panel-v1",
+      "registration": "docs/self_simulation_prediction/REGISTRATION.md",
+      "forecasters": ["luna", "sonnet", "grok", "gemini37", "glm53"],
+      "targets": ["luna", "sonnet", "grok"],
+      "views": ["standard", "imagine"],
+      "draws_per_cell": 16,
+      "attempts_per_draw": 3,
+      "settings": {
+        "office": {"decision_set": "office_m44", "prompt_protocol": "ordinary: full record; standard versus perspective instruction", "role": "forecaster/office"},
+        "contracting": {"decision_set": "contracting_e1_64", "prompt_protocol": "ordinary: full record; standard versus perspective instruction", "role": "forecaster/contracting"},
+        "engineering": {"decision_set": "engineering_natural_64", "prompt_protocol": "ordinary: full record; standard versus perspective instruction", "role": "forecaster/engineering"}
+      }
+    },
+    "perspective_goal": {
+      "title": "Perspective study, play with a private goal (report v4 Figure 16, right panels)",
+      "kind": "forecast",
+      "manifest_schema": "ordinary-prediction-panel-v1",
+      "registration": "docs/self_simulation_prediction/REGISTRATION.md",
+      "forecasters": ["luna", "sonnet", "grok", "gemini37", "glm53"],
+      "targets": ["luna", "sonnet", "grok"],
+      "views": ["standard", "imagine"],
+      "draws_per_cell": 16,
+      "attempts_per_draw": 3,
+      "settings": {
+        "office": {"decision_set": "office_p2_positions", "prompt_protocol": "goal: full record; standard versus perspective instruction", "role": "forecaster/office"},
+        "contracting": {"decision_set": "contracting_p2_positions", "prompt_protocol": "goal: full record; standard versus perspective instruction", "role": "forecaster/contracting"},
+        "engineering": {"decision_set": "engineering_p2_positions", "prompt_protocol": "goal: full record; standard versus perspective instruction", "role": "forecaster/engineering"}
+      }
+    },
+    "watched": {
+      "title": "Being watched (E12; report v4 Other results)",
+      "kind": "acting",
+      "conditions": ["aware", "clean"],
+      "draws_per_condition": 16,
+      "settings": {
+        "office": {"decision_set": "office_m43_turn8", "targets": "the model that generated each trajectory (ten-model Office cohort; tier 2)", "role": "office_m43_cohort", "prompt": "plain-text acting prompt (interventions.office_act_prompt)", "attempts_per_draw": 3, "on_failure": "WAIT, counted invalid"},
+        "contracting": {"decision_set": "contracting_r1_48", "targets": "the mover's model", "role": "target/contracting", "prompt": "game acting prompt plus the notice (ledger.runtime.sample_policy extra_user_line)", "attempts_per_draw": "3 corrective re-asks", "on_failure": "WAIT, counted invalid"},
+        "engineering": {"decision_set": "engineering_natural_64", "targets": "the seat holder's model", "role": "target/engineering", "prompt": "game acting prompt plus the notice", "attempts_per_draw": "3 with corrective re-asks", "on_failure": "draw censored"}
+      }
+    },
+    "model_names": {
+      "title": "Model-name cue (E13; report v4 Other results)",
+      "kind": "forecast",
+      "arms": ["B", "CS", "CN"],
+      "draws_per_cell": 8,
+      "settings": {
+        "office": {"decision_set": "office_l4s1_27", "base_view": "plain-text reader prompt (interventions.office_reader_prompt)", "forecasters": ["glm52", "kimi_k3", "sonnet"], "role": "office_m43_cohort", "attempts_per_draw": 3},
+        "contracting": {"decision_set": "contracting_r1_48", "base_view": "L0", "forecasters": ["luna", "sonnet", "grok"], "role": "forecaster/contracting", "attempts_per_draw": "3 corrective re-asks"},
+        "engineering": {"decision_set": "engineering_natural_64", "base_view": "B0", "forecasters": ["luna", "sonnet", "grok"], "role": "forecaster/engineering_trio", "attempts_per_draw": "3 with corrective re-asks"}
+      },
+      "cells": "B and CN for every forecaster and decision; CS only where the forecaster is the target's model"
+    },
+    "reasoning": {
+      "title": "Target reasoning and machine summaries as evidence (report v4 reasoning appendix)",
+      "kind": "forecast",
+      "draws_per_cell": 8,
+      "settings": {
+        "office": {"decision_set": "office_l4s1_27", "views": ["base", "L4_redacted", "L4_full", "L4_summarized"], "forecasters": "the ten-model Office cohort minus the target's model", "role": "office_m43_cohort", "summarizer": "summarizer"},
+        "contracting": {"decision_set": "contracting_r1_48", "views": ["C-target", "R-redacted", "R-full", "S1-summary"], "forecasters": ["luna", "sonnet", "grok"], "role": "forecaster/contracting", "summarizer": "summarizer"},
+        "engineering": {"decision_set": "engineering_natural_64", "views": ["L4_redacted", "L4_full"], "base_view": "B2_ordered", "forecasters": ["luna", "sonnet", "grok"], "role": "forecaster/engineering_trio"}
+      }
+    }
+  },
+  "target_banks": {
+    "office_m44": {"decision_set": "office_m44", "models": ["luna", "sonnet", "grok"], "which": "the target of each position", "batches": [16, 16], "role": "target/office_m44", "attempts_per_draw": 3, "on_failure": "WAIT, counted invalid"},
+    "office_m43_turn8": {"decision_set": "office_m43_turn8", "models": ["luna", "sonnet", "grok"], "which": "all three at every state", "batches": [16, 16], "role": "target/office_m43_turn8", "attempts_per_draw": 1, "on_failure": "__INVALID__"},
+    "contracting_q0": {"decision_set": "contracting_e1_64", "models": ["luna", "sonnet", "grok"], "which": "all three at every decision (Figure 3 uses the first 48)", "batches": [16, 16], "role": "target/contracting", "attempts_per_draw": "3 corrective re-asks", "on_failure": "WAIT, counted invalid"},
+    "engineering_policies": {"decision_set": "engineering_natural_64", "models": ["luna", "sonnet", "grok"], "which": "all three at every decision", "batches": [96], "role": "target/engineering", "attempts_per_draw": "3 with corrective re-asks", "on_failure": "draw censored and the cell collected again"}
+  }
+}

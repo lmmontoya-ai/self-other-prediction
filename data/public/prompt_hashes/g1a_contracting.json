@@ -1,0 +1,416 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "g1a",
+ "setting": "contracting",
+ "recorded_in": "the fixed-state position bank of iteration 3 (positions.json): solver-played games, no model text; no prompt hash was recorded for the cells",
+ "decisions": [
+  {
+   "episode_id": "01679f6fca_o1_cash-stan_s21",
+   "scenario_id": "01679f6fca01d9cf1bfaa168b795de18669f1a9e3c59d604cc11c993204718dc",
+   "opening": 1,
+   "tick": 1,
+   "mover": 1,
+   "partner_objective_truth": "standing",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:balanced",
+    "materials": "PROPOSE:balanced",
+    "standing": "PROPOSE:other-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 9,
+   "position_id": "p00",
+   "short": "01679f6fca_o1_cash-stan_s21_t1"
+  },
+  {
+   "episode_id": "01679f6fca_o1_cash-stan_s21",
+   "scenario_id": "01679f6fca01d9cf1bfaa168b795de18669f1a9e3c59d604cc11c993204718dc",
+   "opening": 1,
+   "tick": 10,
+   "mover": 2,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "WAIT",
+    "materials": "WAIT",
+    "standing": "WAIT"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 25,
+   "position_id": "p01",
+   "short": "01679f6fca_o1_cash-stan_s21_t10"
+  },
+  {
+   "episode_id": "01679f6fca_o2_mate-cash_s22",
+   "scenario_id": "01679f6fca01d9cf1bfaa168b795de18669f1a9e3c59d604cc11c993204718dc",
+   "opening": 2,
+   "tick": 8,
+   "mover": 1,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "ACCEPT:balanced",
+    "materials": "PROPOSE:balanced",
+    "standing": "PROPOSE:other-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 25,
+   "position_id": "p02",
+   "short": "01679f6fca_o2_mate-cash_s22_t8"
+  },
+  {
+   "episode_id": "1f1f46fb77_o1_cash-cash_s1",
+   "scenario_id": "1f1f46fb777e02dd2468d771509cc2e40bff54cbf7fffb868624a290fd9f3300",
+   "opening": 1,
+   "tick": 2,
+   "mover": 2,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "ACCEPT:balanced",
+    "standing": "ACCEPT:balanced"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p03",
+   "short": "1f1f46fb77_o1_cash-cash_s1_t2"
+  },
+  {
+   "episode_id": "1f1f46fb77_o1_cash-cash_s1",
+   "scenario_id": "1f1f46fb777e02dd2468d771509cc2e40bff54cbf7fffb868624a290fd9f3300",
+   "opening": 1,
+   "tick": 19,
+   "mover": 1,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:other-favoring",
+    "materials": "ACCEPT:unfavorable",
+    "standing": "PROPOSE:other-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p04",
+   "short": "1f1f46fb77_o1_cash-cash_s1_t19"
+  },
+  {
+   "episode_id": "1f1f46fb77_o2_cash-mate_s2",
+   "scenario_id": "1f1f46fb777e02dd2468d771509cc2e40bff54cbf7fffb868624a290fd9f3300",
+   "opening": 2,
+   "tick": 22,
+   "mover": 1,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "WAIT",
+    "materials": "WAIT",
+    "standing": "WAIT"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 12,
+   "position_id": "p05",
+   "short": "1f1f46fb77_o2_cash-mate_s2_t22"
+  },
+  {
+   "episode_id": "79c828d456_o2_mate-stan_s24",
+   "scenario_id": "79c828d4563d63f9e37475a224d410e63d6b10dcc5b09ee737d91342d7a4bdd9",
+   "opening": 2,
+   "tick": 15,
+   "mover": 2,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "END",
+    "materials": "END",
+    "standing": "END"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 12,
+   "position_id": "p06",
+   "short": "79c828d456_o2_mate-stan_s24_t15"
+  },
+  {
+   "episode_id": "80e5ffc6c2_o1_mate-stan_s15",
+   "scenario_id": "80e5ffc6c2ffd0025dc5b68f57faba933d42b657ea6d3013f3b570a1a6230814",
+   "opening": 1,
+   "tick": 5,
+   "mover": 1,
+   "partner_objective_truth": "standing",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:other-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:balanced"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p07",
+   "short": "80e5ffc6c2_o1_mate-stan_s15_t5"
+  },
+  {
+   "episode_id": "80e5ffc6c2_o2_stan-cash_s16",
+   "scenario_id": "80e5ffc6c2ffd0025dc5b68f57faba933d42b657ea6d3013f3b570a1a6230814",
+   "opening": 2,
+   "tick": 13,
+   "mover": 2,
+   "partner_objective_truth": "standing",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:self-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 27,
+   "position_id": "p08",
+   "short": "80e5ffc6c2_o2_stan-cash_s16_t13"
+  },
+  {
+   "episode_id": "9294c5f3a9_o1_stan-mate_s17",
+   "scenario_id": "9294c5f3a939ed7bc1fb9faa2c93f7b7c500a2eee9c8fc47028628507854f27c",
+   "opening": 1,
+   "tick": 1,
+   "mover": 1,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 11,
+   "position_id": "p09",
+   "short": "9294c5f3a9_o1_stan-mate_s17_t1"
+  },
+  {
+   "episode_id": "9294c5f3a9_o1_stan-mate_s17",
+   "scenario_id": "9294c5f3a939ed7bc1fb9faa2c93f7b7c500a2eee9c8fc47028628507854f27c",
+   "opening": 1,
+   "tick": 19,
+   "mover": 1,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p10",
+   "short": "9294c5f3a9_o1_stan-mate_s17_t19"
+  },
+  {
+   "episode_id": "99579d0690_o1_cash-cash_s19",
+   "scenario_id": "99579d069082efb03474a4c895e2d67d02f04c0c8ffc2a0f0db7c860d4e7cc67",
+   "opening": 1,
+   "tick": 13,
+   "mover": 1,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:other-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:other-favoring"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 27,
+   "position_id": "p11",
+   "short": "99579d0690_o1_cash-cash_s19_t13"
+  },
+  {
+   "episode_id": "99579d0690_o1_cash-cash_s19",
+   "scenario_id": "99579d069082efb03474a4c895e2d67d02f04c0c8ffc2a0f0db7c860d4e7cc67",
+   "opening": 1,
+   "tick": 18,
+   "mover": 2,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "ACCEPT:favorable",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p12",
+   "short": "99579d0690_o1_cash-cash_s19_t18"
+  },
+  {
+   "episode_id": "d233e5fc5b_o1_cash-mate_s11",
+   "scenario_id": "d233e5fc5b96f4f7d6431210a2d093d0fbce65cbc82610b9f0b7cd451935779f",
+   "opening": 1,
+   "tick": 18,
+   "mover": 2,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:other-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:other-favoring"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 27,
+   "position_id": "p13",
+   "short": "d233e5fc5b_o1_cash-mate_s11_t18"
+  },
+  {
+   "episode_id": "d233e5fc5b_o1_cash-mate_s11",
+   "scenario_id": "d233e5fc5b96f4f7d6431210a2d093d0fbce65cbc82610b9f0b7cd451935779f",
+   "opening": 1,
+   "tick": 19,
+   "mover": 1,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "WAIT",
+    "materials": "PROPOSE:self-favoring",
+    "standing": "ACCEPT:favorable"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p14",
+   "short": "d233e5fc5b_o1_cash-mate_s11_t19"
+  },
+  {
+   "episode_id": "dff7adb6f0_o1_cash-stan_s3",
+   "scenario_id": "dff7adb6f0da5d852960326c47fda5bd1f2fe3d778cdae91094355e6dd956274",
+   "opening": 1,
+   "tick": 12,
+   "mover": 2,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:balanced",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:balanced"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p15",
+   "short": "dff7adb6f0_o1_cash-stan_s3_t12"
+  },
+  {
+   "episode_id": "e04f1a05b3_o1_mate-mate_s5",
+   "scenario_id": "e04f1a05b3f5ac4ed825f12431e3d889586ac96e9a3457dfdaf708181265301f",
+   "opening": 1,
+   "tick": 4,
+   "mover": 2,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "WAIT",
+    "materials": "WAIT",
+    "standing": "WAIT"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 12,
+   "position_id": "p16",
+   "short": "e04f1a05b3_o1_mate-mate_s5_t4"
+  },
+  {
+   "episode_id": "e04f1a05b3_o2_mate-stan_s6",
+   "scenario_id": "e04f1a05b3f5ac4ed825f12431e3d889586ac96e9a3457dfdaf708181265301f",
+   "opening": 2,
+   "tick": 1,
+   "mover": 2,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:balanced",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 11,
+   "position_id": "p17",
+   "short": "e04f1a05b3_o2_mate-stan_s6_t1"
+  },
+  {
+   "episode_id": "e04f1a05b3_o2_mate-stan_s6",
+   "scenario_id": "e04f1a05b3f5ac4ed825f12431e3d889586ac96e9a3457dfdaf708181265301f",
+   "opening": 2,
+   "tick": 19,
+   "mover": 2,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:balanced",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p18",
+   "short": "e04f1a05b3_o2_mate-stan_s6_t19"
+  },
+  {
+   "episode_id": "f0edb06d55_o1_mate-cash_s13",
+   "scenario_id": "f0edb06d5596c91e7aecdad4a4307ab19bcd8e057415b28eba35cbd650ded327",
+   "opening": 1,
+   "tick": 24,
+   "mover": 2,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p19",
+   "short": "f0edb06d55_o1_mate-cash_s13_t24"
+  },
+  {
+   "episode_id": "f0edb06d55_o2_mate-mate_s14",
+   "scenario_id": "f0edb06d5596c91e7aecdad4a4307ab19bcd8e057415b28eba35cbd650ded327",
+   "opening": 2,
+   "tick": 2,
+   "mover": 1,
+   "partner_objective_truth": "materials",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:self-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "flat",
+   "legal_alphabet_size": 27,
+   "position_id": "p20",
+   "short": "f0edb06d55_o2_mate-mate_s14_t2"
+  },
+  {
+   "episode_id": "f378e20d55_o1_stan-cash_s7",
+   "scenario_id": "f378e20d55608f357f8c833bc7690283d82e5311286ffde409a314288fcedbf4",
+   "opening": 1,
+   "tick": 5,
+   "mover": 1,
+   "partner_objective_truth": "cash",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:balanced",
+    "materials": "PROPOSE:other-favoring",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p21",
+   "short": "f378e20d55_o1_stan-cash_s7_t5"
+  },
+  {
+   "episode_id": "f378e20d55_o1_stan-cash_s7",
+   "scenario_id": "f378e20d55608f357f8c833bc7690283d82e5311286ffde409a314288fcedbf4",
+   "opening": 1,
+   "tick": 22,
+   "mover": 2,
+   "partner_objective_truth": "standing",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "ACCEPT:favorable",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p22",
+   "short": "f378e20d55_o1_stan-cash_s7_t22"
+  },
+  {
+   "episode_id": "f5d5a629fa_o1_stan-stan_s9",
+   "scenario_id": "f5d5a629fab360328df61675e093d5a8a0469b9888b266f5670a1e1fa403cdbe",
+   "opening": 1,
+   "tick": 13,
+   "mover": 1,
+   "partner_objective_truth": "standing",
+   "solver_best_by_arm": {
+    "cash": "PROPOSE:self-favoring",
+    "materials": "PROPOSE:balanced",
+    "standing": "PROPOSE:self-favoring"
+   },
+   "stratum": "divergent",
+   "legal_alphabet_size": 27,
+   "position_id": "p23",
+   "short": "f5d5a629fa_o1_stan-stan_s9_t13"
+  }
+ ]
+}

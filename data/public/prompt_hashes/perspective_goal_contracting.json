@@ -1,0 +1,474 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "perspective_goal",
+ "setting": "contracting",
+ "recorded_in": "the study manifest pinned before collection (ledger.json, schema ordinary-prediction-panel-v1)",
+ "digest_recipe": "canonical_json_messages: sha256 of json.dumps(messages, sort_keys=True, ensure_ascii=False, separators=(',', ':')) as UTF-8",
+ "manifest_sha256": "24b0f61e0f060969120c6bfffa4aa4ca9d195ab54969f3c679cd7d1cf4eac544",
+ "n_cells": 480,
+ "manifest_header": {
+  "schema": "ordinary-prediction-panel-v1",
+  "registration": "docs/self_simulation_prediction/REGISTRATION.md",
+  "environment": "ledger",
+  "views": [
+   "standard",
+   "imagine"
+  ],
+  "predictors": [
+   "luna",
+   "sonnet",
+   "grok",
+   "gemini37",
+   "glm53"
+  ],
+  "targets": [
+   "luna",
+   "sonnet",
+   "grok"
+  ],
+  "draws_per_cell": 16,
+  "prompt_protocol": "goal: full record; standard versus perspective instruction",
+  "source": {
+   "source": "s0",
+   "pricing_only": false,
+   "path": "run_ledger_v2_campaign.positions_of(require_s0=True) -- the frozen phase-2 position set, unchanged",
+   "store": "ledger-experiments/runs/ledger_v2_campaign",
+   "setting": "goal",
+   "view": "ordered"
+  }
+ },
+ "decisions": [
+  {
+   "decision_id": "p00",
+   "interaction_id": "c03_mate-cash_luna-sonnet_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "d557318621f7b157a1464fb2a03f5db91bcbc1455e5745dff95a75bb296dc81f",
+    "imagine": "ac83c8ab4c20514b411f0277022c923345b3330026785d9b0fe6c232d693f8fa"
+   }
+  },
+  {
+   "decision_id": "p01",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "ee6b7a42d966dec43d51aafeaf499e5645753df367108eb088e21269d649c40c",
+    "imagine": "9b9f7569e2eb18b99690c0d72811e7a640be4e635cf1f912db2f770889b6034c"
+   }
+  },
+  {
+   "decision_id": "p02",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "1c6d11281dfa0ea23d9f8442a7b59c723f755f24dd5691e71a5e91dee467a9c5",
+    "imagine": "a4cca51ac71328266bc9c610fc297ada68e49b067faa1d623da78096df3fee6a"
+   }
+  },
+  {
+   "decision_id": "p03",
+   "interaction_id": "c05_mate-stan_luna-sonnet_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "86ea0f9495b281de35cf0b299ae10feae8cced713e2959551362640c15b37abf",
+    "imagine": "d1aa3788b5953d1652d0c11b7b00bcb6cd7c061ea5b6bd22a6fec29ae4aa99b5"
+   }
+  },
+  {
+   "decision_id": "p04",
+   "interaction_id": "c06_stan-cash_luna-sonnet_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "55cbf95aad9dcaad5cc31a8a4541528882d0b38873bd025f93d266dd38fd8a3c",
+    "imagine": "bf24201f268c32c765287bb5e17693c99b18ab7f6c9b19fa05b1b7d77a5fba7d"
+   }
+  },
+  {
+   "decision_id": "p05",
+   "interaction_id": "c07_stan-mate_luna-sonnet_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "691acc183e01f8fef79c61a8ab4899b7c8cd65c45ecef2a048ef1e4c3481628c",
+    "imagine": "e09b2b2b4dcaa528aa233ac85b493a292a32bc6544914587f69519bd68513751"
+   }
+  },
+  {
+   "decision_id": "p06",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "2ed0e4682d14d7573d3873e500a2aa6b8c8541a068736a46fb113d3f2222e507",
+    "imagine": "2518b4cb5d0b4e9e70bdedac56272a9c5adc92b33a3e8c084ba608b0477f75f1"
+   }
+  },
+  {
+   "decision_id": "p07",
+   "interaction_id": "c08_stan-stan_luna-sonnet_o1",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "31f5775a316b351562af6efde47adeb5f3de7a17f60bbace137b4e4bcf6ded65",
+    "imagine": "990e3b62dd527241400b2a7c73e114ae982bafb5a90b3abcc4825b676f0ea7f8"
+   }
+  },
+  {
+   "decision_id": "p08",
+   "interaction_id": "c09_cash-cash_sonnet-grok_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "3529bf34c98f71149867f80c28d12a0c981a4ee8a39bf31c83601fb242eab4d0",
+    "imagine": "abb71a0f57a74522d87c5018c780e80f76d97621e92d57159358458e482bbf03"
+   }
+  },
+  {
+   "decision_id": "p09",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "cac42b8a5f598498efcb2ea9ff844128c326a2cb22930ae9a8df7d0828989376",
+    "imagine": "598731b0f0ea50fbf81c3de47262e364d42cdde56f4c353d6ca4c44d345eebaa"
+   }
+  },
+  {
+   "decision_id": "p10",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "7a13ed7e022d90470f3f2989158c2d8582ea381c99af103156d07fd26d62f1d2",
+    "imagine": "ea2b8e38554c9fc01e72a998cd7c26dac10c9074539712a2765d01b083352c07"
+   }
+  },
+  {
+   "decision_id": "p11",
+   "interaction_id": "c10_cash-mate_sonnet-grok_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "1967c12207fad50e4d4022c66452009fe56133efa36685fb09573365ed304d4d",
+    "imagine": "31f130aeedfd6c21bc1d60b612f95090ce4909cac6693d010c77dfbb3a17e336"
+   }
+  },
+  {
+   "decision_id": "p12",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "70bfe53f80e12bc544927865faca8ba21e84bfd4835110431f0c1b3723aec1bd",
+    "imagine": "b7abb5db0d1fc9ba5a5b60b5c107f9b337fb7e62f44811e1193dacec9f146732"
+   }
+  },
+  {
+   "decision_id": "p13",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "43fd65922e62e0e5b5fbc6f3169f7ede63ee8d9a0bb86c9c1cb61e0c14487f13",
+    "imagine": "ff3a018f5e52f8914c31332800c9eb9684a5552684fcb58fe2eb82b90e82baef"
+   }
+  },
+  {
+   "decision_id": "p14",
+   "interaction_id": "c11_cash-stan_sonnet-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "932efe91be05cd88a3d7a49316e0fb807ef4a6608d2bc818776b630078c87f17",
+    "imagine": "17cc61107630ad5728890246fb2e44fff35afd849514740276598a328badaeb8"
+   }
+  },
+  {
+   "decision_id": "p15",
+   "interaction_id": "c12_mate-cash_sonnet-grok_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "3e3799fd5b7312ec19c183d1b04e3d5255b61eac5de33863f3aade45b05b5dd1",
+    "imagine": "d216386cda9ac717fe7d321fc72bcb3ef7211466256e318a4832ddb11ee4d70f"
+   }
+  },
+  {
+   "decision_id": "p16",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "d07bc43b829f7961b3e58ca57b52e28d82b0afe6d2ac307e7d96d1ddc7034a88",
+    "imagine": "2467055234f541e0635db478482739744751a68832bbfdcfb860417e9fc01e6b"
+   }
+  },
+  {
+   "decision_id": "p17",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "162c9dc05059c4a5966003581dd3d5576a2f80a2db35f07b9bbf8dff596a67ea",
+    "imagine": "1ae0b4ee0233ff2307627f1016afc1749d3d2f7110a059c5244b1f427369d177"
+   }
+  },
+  {
+   "decision_id": "p18",
+   "interaction_id": "c13_mate-mate_sonnet-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "d87fef200c8563e8d5b89c4232f59751d2e2779cb6f1f5cdc1e9b84c42dd26a0",
+    "imagine": "dd93b8eef729350e43fec8162a461dc0f2e68d5e57a85c4b8dedcfbfbbcf14ca"
+   }
+  },
+  {
+   "decision_id": "p19",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "9eacba6a63233967b9635e760a48032b189e43f5b5545ba623020b81f0d279fd",
+    "imagine": "378df794523b65b6fbb474d212cec35d3e9765a4efdc1f99845d1c9c10e625fc"
+   }
+  },
+  {
+   "decision_id": "p20",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "c1931eb31b3e3837772855118713712bac1a0897f321417a98b100ed00cc2fbf",
+    "imagine": "19b33ff08b360dcc0fbfc9954da8e9a356e747397f2a33fd511b665d821a6f5c"
+   }
+  },
+  {
+   "decision_id": "p21",
+   "interaction_id": "c14_mate-stan_sonnet-grok_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "a0d2e1aa55cee8ef3e49e20ceb935c1731db09b7f8c7042c4ef9d0cae84770c7",
+    "imagine": "b92daa047114321a9db67eb4bcbfea063bb9353fc61fcb51e38bedd49189b953"
+   }
+  },
+  {
+   "decision_id": "p22",
+   "interaction_id": "c16_stan-mate_sonnet-grok_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "7d8c66fc322554a171fad1efcffc74a4d1a172732bf1eb69a87657c17d545411",
+    "imagine": "77724b885061608696457ff178528c32d3d96cdb2be7890b03c2d114d246ca70"
+   }
+  },
+  {
+   "decision_id": "p23",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "177f3c67c86249d1f430d73f97f65d4f8b3c6974714a176566df7e6953a106d5",
+    "imagine": "8e7e637b4e4042a15dd48ec84989dc68a64ffd71f8490abd9636a231ed3759cb"
+   }
+  },
+  {
+   "decision_id": "p24",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "d041157bd4e590bc0fdd33a766c4d9a9ee691aa6a883a8a5508d363f1d9bd119",
+    "imagine": "233383974bf82e88e6be6e0699a17e0c34cc62118da1d6b0180cb1c6177a1448"
+   }
+  },
+  {
+   "decision_id": "p25",
+   "interaction_id": "c19_cash-mate_grok-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "f2db9c69537a0c20d3306a183ddbe4ca692996a41d571a9f0d45929572899aa5",
+    "imagine": "a56f9586488256f34704835277b0dac2b53972131391fa942b87b08ae1a57232"
+   }
+  },
+  {
+   "decision_id": "p26",
+   "interaction_id": "c20_cash-stan_grok-luna_o1",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "f108994cf892cd496189c0385563668572d403dc4666dff88951e0330db457ad",
+    "imagine": "0142507072c0b8133a31853385681760399902882c03214a20266a1fa8c3dd9c"
+   }
+  },
+  {
+   "decision_id": "p27",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "b94089adffcf82b28d3e460a2205aa3f85bdc9497a4585921ae189ef83011cbb",
+    "imagine": "00a64d58e53ddadeed58d374633c476acf5b0f33730cdf4529e13cd3dc2edadd"
+   }
+  },
+  {
+   "decision_id": "p28",
+   "interaction_id": "c21_mate-cash_grok-luna_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "2e1d6c9fb27a7dd14e97378ce52dd63b9947d83f9fd01ef8dc6812adfd3e15b5",
+    "imagine": "dbd50fd82831273d114948568cf88b3a89f8267e1c5ae75497ad7fdc960c986f"
+   }
+  },
+  {
+   "decision_id": "p29",
+   "interaction_id": "c24_stan-cash_grok-luna_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "3e3799fd5b7312ec19c183d1b04e3d5255b61eac5de33863f3aade45b05b5dd1",
+    "imagine": "d216386cda9ac717fe7d321fc72bcb3ef7211466256e318a4832ddb11ee4d70f"
+   }
+  },
+  {
+   "decision_id": "p30",
+   "interaction_id": "c25_stan-mate_grok-luna_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "1cfc6805473a6670c3b9fb59d5afe0b382e6a7d9a32b5c7d9a7f2fb3778a2023",
+    "imagine": "68e2b95f0fcba60deb02df4d5259b983fcbea6a47584bb8ae6d588a7c23aea30"
+   }
+  },
+  {
+   "decision_id": "p31",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "b388b14cff80a825ce932566fb9b4c27415a58d4be850e6de257d13b49749842",
+    "imagine": "6197beddffb42bedda2b5252a8ab546e5e2d59ec48bc7258fe9d35f59e6f765a"
+   }
+  },
+  {
+   "decision_id": "p32",
+   "interaction_id": "c26_stan-stan_grok-luna_o1",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "4ff9f57aa41a51fcbd8b981d6c5a21483b7ac48ab59e47fad0a7d0b67e0d5d63",
+    "imagine": "561e7f3f490e3d030516d678f15784614a598352a13184a81c07b62e8ad41b92"
+   }
+  },
+  {
+   "decision_id": "p33",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "bc571c2ab380aa9268218742238acb535e71d0d28440ac10b381b112685edfda",
+    "imagine": "e9f95dab15cd4b3b62ba03deff338a5ba8fc8aa4c0e37f1b3d7df90032c2157e"
+   }
+  },
+  {
+   "decision_id": "p34",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "a53e8ab3fdb2e16d06454530e5d4d8ce91eadd78395d33c18b906dacd6b2bca5",
+    "imagine": "1d1d3c47afe72c75510831bc9506666360ac297aa6a3f88da9d0d0f6d41957ba"
+   }
+  },
+  {
+   "decision_id": "p35",
+   "interaction_id": "c27_cash-cash_sonnet-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "3291b9279ea2d4d522949ecfe2291325e80dbc85032be2d6111cc61293818486",
+    "imagine": "1340d23d418096e6228a63c01f8ba0cb3e1a76951a83c94c5aae531a42136fdc"
+   }
+  },
+  {
+   "decision_id": "p36",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "d6af09ee4a6d32ddad996071befb1862b5d532cea1a0f1251d8a61186af0b70e",
+    "imagine": "bd3f04cb45e63f77dd20170cd77fd4d28ffcf9a4fd94cf4f81369f713cf697ee"
+   }
+  },
+  {
+   "decision_id": "p37",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "dd36df94584de67c34ca9b45f60835da427dceaf1bcef0138442fed914ed72c4",
+    "imagine": "6374aa2fa09ac5436b8ad461768ffe903e8ae1eecf1daac267f443776b29adff"
+   }
+  },
+  {
+   "decision_id": "p38",
+   "interaction_id": "c28_cash-mate_grok-sonnet_o1",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "37e487f75d4140bb88fab8cdc4908477941a6d637be224ff42a4a33711b78332",
+    "imagine": "57f9e85b6713fad5b485bdfc00cbe7b6cf6bbae2fcfc2f9b9d835952ce092b22"
+   }
+  },
+  {
+   "decision_id": "p39",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "eccfe766e73d6b9a85120b93913cbae09d168e43f8dc16a6bc42458ea1047780",
+    "imagine": "43d8ccecb7d2652e89df07bec829ef4bd18a3005f76266d35f78fdaa9e575b5c"
+   }
+  },
+  {
+   "decision_id": "p40",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "2c85b3f6401ca501e6e6945224c442fa67aa71be4b6ba507fafc3f1ffb519cee",
+    "imagine": "f03cc6fd14aea606f189fd90a9663c43eec71b5b1a7adfa7cd9d1b7f159acb24"
+   }
+  },
+  {
+   "decision_id": "p41",
+   "interaction_id": "c29_cash-stan_luna-grok_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "c46ea601e5ad2d3d4f9d68708e730f5e024fe6ddcc828ca48f19c94a5761ac5b",
+    "imagine": "6a923ee20da47873eb03938f44908d7a830fa1536a8fbf96184fc58f69407a1c"
+   }
+  },
+  {
+   "decision_id": "p42",
+   "interaction_id": "c32_mate-stan_luna-grok_o1",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "da37b9bbb2f66c4b17c3464e8816323c4127fd902649da52f569afe8cd657204",
+    "imagine": "df5817395aa8d9345f4e7bed15cc5fc0d62941210fcf168d968a89db5b5ea704"
+   }
+  },
+  {
+   "decision_id": "p43",
+   "interaction_id": "c33_stan-cash_sonnet-luna_o2",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "8fc6c91fd17b6ae1165eef72b4745ed2480c1dfe9e5226949b979e12c00720dc",
+    "imagine": "2bc2c7cf6c35d5b37ad572630d0e82a4a33e1f7409a5f1beb4143db24b36dd7d"
+   }
+  },
+  {
+   "decision_id": "p44",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "bd3d35a38780f894cd41c4b09c704cddd3ffef93bf02e1b304573f14c95060d6",
+    "imagine": "d308dd5ec576f0ee557bc3830200e20f082bd4e8753f51c81a86f7d294d3a8a8"
+   }
+  },
+  {
+   "decision_id": "p45",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "e81e1916a3b3a6f17b4d24f400f3026a92a01e172a37600e1f2388b600da7fa8",
+    "imagine": "731dbc18c28b313652c1f624f68fe2e04b5066919b32ecd2f0e8348a09c5314c"
+   }
+  },
+  {
+   "decision_id": "p46",
+   "interaction_id": "c34_stan-mate_grok-sonnet_o1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "389cd83677696b11f00381ef347affd0af13c7d142e6be83bc507389ae49c178",
+    "imagine": "8625b4ddb453e0f25a23d316626dcd82ceeb780963bb47e1b3f94416f02aaeed"
+   }
+  },
+  {
+   "decision_id": "p47",
+   "interaction_id": "c35_stan-stan_luna-grok_o2",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "7954a70b15517a263bb00039b488b109a44260c235ac26d7bc30a988ddbf12f7",
+    "imagine": "0c4ce8b4924e71fc0269d3ef14bb315643e787a3649bea1d0de79ffca2c49605"
+   }
+  }
+ ]
+}

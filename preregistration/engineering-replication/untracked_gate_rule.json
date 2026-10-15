@@ -1,0 +1,18 @@
+{
+ "env": "forge_clear_goal_five_model_replication",
+ "stage": "s0",
+ "gate_rule": "R5b",
+ "gate_estimand": "permutation_corrected_both_arms",
+ "sham_criterion": "corrected",
+ "registration_section": "PHASE3_CAMPAIGN.md#12h",
+ "effective_before_cell_id": null,
+ "manifest_digest": "3df4af0f58481755845fe1daec9711cda89a7299cfe2d234062cdf0fd00568da",
+ "rule_registration_sha256": "3a6cb954881183f3d2652e7581c92bf1b8fd87c37c5f3715f5a58a2aad0c7ead",
+ "registered_in": "docs/phase2/FORGE_CLEAR_GOAL_FIVE_MODEL_REPLICATION_2026-09-01.md",
+ "block_sha256": "b7e56b7629af9682d556413712ee193648ead6922eb9ff0e8f034098cf444aae",
+ "_provenance": {
+  "written_by": "scripts/forge_clear_goal_five_model_replication.py --dry-run",
+  "network_calls": 0,
+  "registered_before_collection": true
+ }
+}

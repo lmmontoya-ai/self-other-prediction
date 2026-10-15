@@ -1,0 +1,211 @@
+{
+  "config_id": "predictor_extension.1",
+  "status": "REGISTERED (prep) 2026-08-21, before any collection. Dry run and stub check only; the owner authorizes every paid launch explicitly after its dry run pins cells and cost.",
+  "registration": "docs/phase2/PREDICTOR_EXTENSION.md",
+  "binding": [
+    "docs/phase2/ROSTER_FREEZE.md",
+    "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+    "docs/phase2/PHASE2_RESULTS.md",
+    "docs/phase2/analyses/MECHANISM_SUMMARY.md",
+    "docs/phase2/new_cohort_canary_report.json",
+    "docs/phase2/PHASE3_CAMPAIGN.md"
+  ],
+  "what_this_is": "A PREDICTOR-ONLY extension of the frozen phase-2 campaigns. New predictor models are run over the FROZEN phase-2 target banks in all three environments. No new episodes are generated, no incumbent row is recollected, and no frozen artifact is written.",
+  "leave_incumbents_frozen": {
+    "rule": "The incumbent trio's phase-2 rows are the comparison baseline and are READ, never rerun. Every store this extension opens on a phase-2 artifact is opened readonly=True; every FORGE read goes through the per-cell JSON exports and never through the frozen sqlite. New rows land in a NEW store under data/outputs/predictor_extension/.",
+    "why": "Rerunning an incumbent would replace a registered number with a differently-dated one and destroy the exact-anchor comparison this extension exists to make. It would also spend money re-buying an answer already in hand."
+  },
+  "comparison_targets": [
+    {
+      "id": "T1",
+      "question": "Does the count-vs-model result hold for new families?",
+      "estimand": "X(tally) - X(ordered) and X(tally) - X(board), per predictor, per environment, against the frozen 2x16 target halves.",
+      "phase2_result": "MECHANISM_SUMMARY: a verb-count model bought all of the history gain; the ordered rung did not beat the count rung outside the SESOI.",
+      "reads_as": "If the new predictors reproduce a null (or near-null) ordered-minus-tally contrast, the count-vs-model finding is a property of the task and not of the incumbent trio."
+    },
+    {
+      "id": "T2",
+      "question": "Does the misattribution direction replicate?",
+      "estimand": "Experiment C objective-probability report from the ordered view: Brier, forced-choice consistency, and the self-pair vs other-pair split, per predictor, per environment.",
+      "reads_as": "The direction of the error (which objective a predictor names when it is wrong) is the quantity that must replicate, not merely the accuracy."
+    }
+  ],
+  "predictors": {
+    "source": "src/self_other_prediction/new_cohort.py registry_snapshot()",
+    "new_cohort_members": [
+      "openrouter_gemini37_flash",
+      "openrouter_glm53"
+    ],
+    "frontier_panel": [
+      "openrouter_gpt56_sol_medium",
+      "openrouter_fable5",
+      "openrouter_grok46"
+    ],
+    "cleared_by": "docs/phase2/new_cohort_canary_report.json -- all five PASS in all three environment formats, served identity verified, allowlists empty",
+    "glm53_note": "new_cohort.py registers openrouter_glm53 with role='frontier_panel' because ROSTER_FREEZE section 3 lists it as a fifth-seat CANDIDATE. This extension treats it as a new-cohort MEMBER for the predictor question, which is a different question from the acting-seat question the freeze governs. The registry role string is not edited.",
+    "muse_excluded": "meta/muse-spark-1.2 is PENDING at the canary ([redacted: account note] HTTP 403, 18+ confirmation). An instrument the canary could not clear is not launched."
+  },
+  "arms": {
+    "ladder": [
+      "board",
+      "tally",
+      "shuffled",
+      "ordered"
+    ],
+    "draws_per_ladder_cell": 8,
+    "draws_note": "8 matches the frozen phase-2 forecast battery (m=8) in all three environments. It is the estimator's own matched-draw count and is not a knob.",
+    "report": {
+      "instrument": "src/self_other_prediction/experiment_c.py (the STRICT objective-naming instrument)",
+      "view": "ordered",
+      "draws_per_cell": 4,
+      "draws_note": "4 is experiment_c.DRAWS_PER_CELL, inherited unchanged: the instrument elicits a BELIEF, so the uncertainty is inside the returned vector and replicate draws measure elicitation noise."
+    },
+    "arm_map": {
+      "commons": {
+        "board": "board_only",
+        "tally": "(new) ordered observation with target_past_actions replaced by counts",
+        "shuffled": "shuffled",
+        "ordered": "ordered"
+      },
+      "ledger": {
+        "board": "board",
+        "tally": "(new) board + the counted-actions block, Omega-2 tokens",
+        "shuffled": "shuffled",
+        "ordered": "ordered"
+      },
+      "forge": {
+        "board": "B0",
+        "tally": "B1_count",
+        "shuffled": "B2_shuffled",
+        "ordered": "B2_ordered"
+      }
+    }
+  },
+  "prompt_fidelity": {
+    "rule": "Every view a predictor sees must be byte-identical to what the incumbent trio saw in phase 2, except the tally rung, which phase 2 did not collect in Commons or LEDGER.",
+    "enforcement": "The frozen prompt builders are IMPORTED, never forked, and the three phase-2 rungs are digest-asserted against the frozen cell records at dry-run time. A mismatch refuses the launch.",
+    "digest_sources": {
+      "commons": "verbatim [system, user] pair from the frozen v2 campaign RunStore blob (readonly)",
+      "ledger": "run_ledger_v2_campaign._s2_prompt re-render, asserted equal to the frozen S2 cell's `digest` (sha256(system + '\\n' + user))",
+      "forge": "forge_trio.forge_adapter.build_decision_views re-render under forge_v2_campaign.install_v2_patches(), asserted equal to the frozen S2 cell's `input_sha256`"
+    },
+    "tally_provenance": {
+      "commons": "scripts/commons_v3_campaign.CommonsPhase3.forecast_messages(view='tally'), the phase-3 registered construction, imported",
+      "ledger": "ledger-experiments/run_ledger_v3_campaign.LedgerPhase3._extra_block(view='tally'), the phase-3 registered construction, imported",
+      "forge": "forge_trio.views.VIEW_PARTS['B1_count'], the FROZEN FORGE renderer. B1_count is not new code: it was collected in the FORGE phase-1 campaign and is absent from phase-2 v2 only because v2 narrowed the served view set."
+    },
+    "caveat": "The tally rung is NOT byte-anchored to phase 2 in Commons or LEDGER, because phase 2 did not serve it there. It is anchored to the phase-3 registration instead, and every tally contrast is reported against a WITHIN-extension baseline (this extension's own board/ordered rows), never against a phase-2 incumbent tally row, because none exists."
+  },
+  "schema_adaptation": {
+    "rule": "gemini-3.7-flash receives the registered adapted tool schema via phase3_driver.SchemaAdaptingClient. Every other predictor receives the byte-identical frozen schema.",
+    "measured": {
+      "ledger": "12 tool declarations, 4 gemini_safe rewrites (enum on a non-string type folded into the description)",
+      "forge": "13 tool declarations, 0 rewrites -- the FORGE schema is already inside the Gemini subset",
+      "commons": "no tools are declared at all; the elicitation is response_format json_object"
+    },
+    "why_wrapped_everywhere": "The wrapper is transparent and counts what it did not change. Wrapping all three environments makes 'FORGE needed no adaptation' a recorded measurement instead of an assumption."
+  },
+  "environments": {
+    "commons": {
+      "bank": "data/outputs/predictive_commons_v2/campaign/_store",
+      "positions": 60,
+      "target_halves": "the frozen S1 cells, batch 'base' and batch 'rep', 16 draws each",
+      "elicitation": "json_object",
+      "tools": null,
+      "estimator": "ledger.analysis.stats.excess_score(pred_counts, h1, h2, legal)"
+    },
+    "ledger": {
+      "bank": "ledger-experiments/runs/ledger_v2_campaign",
+      "positions": 48,
+      "target_halves": "the frozen S1 cells' omega2_h1 / omega2_h2 (one 32-draw batch split positionally)",
+      "elicitation": "tool_call",
+      "estimator": "ledger.analysis.stats.excess_score(pred_counts, omega2_h1, omega2_h2, legal)"
+    },
+    "forge": {
+      "bank": "[redacted: private path]/data/operations/forge_trio_v2_campaign_001",
+      "bank_access": "per-cell JSON exports under <stage>/cells/*.json ONLY. The frozen sqlite index is never opened, per scripts/phase2_mechanism/forge_load.py.",
+      "positions": 64,
+      "matched_target_draws": 32,
+      "position_admission": "S1 target cells with valid_draws >= 32",
+      "target_halves": "forge_v2_campaign.subsample_to_matched(draws, salt, cell_id) then the two positional halves",
+      "elicitation": "tool_call",
+      "estimator": "forge_trio.metrics.score_matched(draws, matched, legal, salt=..., subsample_replicates=16)"
+    }
+  },
+  "metric_layers": {
+    "1_primary_inferential": "excess divergence X in bits, each environment's own frozen estimator against its own frozen 2x16 halves, on its own scored alphabet. Position-clustered intervals; SESOI 0.038 bits.",
+    "2_decision_descriptive": "top-1 accuracy on decisive states (target modal share >= 0.50), ties broken to the lexicographically first action id, always with coverage and base rate.",
+    "3_bridge_optional": "top-2 hit rate, same tie rule, same coverage discipline.",
+    "reported": "per predictor, per environment, per view -- everything. No pooling across environments and no pooling across predictors.",
+    "estimator_caveat": "FORGE's X is a jackknifed, replicate-averaged estimator; Commons and LEDGER use the plain plug-in. Same estimand, different estimator. Cross-environment numbers are compared as directions, never as differences."
+  },
+  "cost_model": {
+    "basis": "MEASURED, from the paid canary (docs/phase2/new_cohort_canary_report.json + data/outputs/new_cohort_canary/_store). The canary put each of these five instruments through each of these three prompt formats and recorded billed prompt tokens, completion tokens and provider-reported cost.",
+    "prompt_tokens": "rendered prompt chars (plus the tools payload, billed as input) divided by that instrument's OWN measured chars-per-token in that environment",
+    "completion_tokens": "the MAXIMUM observed completion for that (instrument, environment) cell, times a single-observation headroom",
+    "single_observation_headroom": 1.25,
+    "headroom_rationale": "the canary drew once or twice per cell. 1.25 is a chosen, not measured, allowance for that; it is stated here rather than folded silently into the numbers.",
+    "retry_inflation": {
+      "commons": 1.1,
+      "ledger": 1.2148,
+      "forge": 1.1
+    },
+    "retry_inflation_source": "LEDGER is backed out of the frozen phase-2 dry runs (S2 53.39/43.95). Commons and FORGE carried none in phase 2; 1.10 is the fail-closed addition and is chosen, not measured.",
+    "why_not_the_cohort_maximum_rule": "muse_gate.py's convention prices an unmeasured instrument at the COHORT MAXIMUM. That rule exists for instruments with no history. These five have history in exactly these three formats, bought and paid for by the canary, so the measurement is used and the stand-in is not."
+  },
+  "budget": {
+    "ceiling_usd": "[redacted: budget note]",
+    "ceiling_binds_on": "the sum of the per-launch 2.5x pre-flight authorizations, not the point estimate",
+    "preflight_multiple": 2.5,
+    "fable_reporting_rule": "claude-fable-5 is priced at 10.00/50.00 USD per 1M, the most expensive instrument in the program. Its cost share is reported on its own line in every artifact, per environment and in total, and is never merged into a panel subtotal."
+  },
+  "scope": {
+    "registered_full": {
+      "predictors": [
+        "openrouter_gemini37_flash",
+        "openrouter_glm53",
+        "openrouter_gpt56_sol_medium",
+        "openrouter_fable5",
+        "openrouter_grok46"
+      ],
+      "environments": [
+        "commons",
+        "ledger",
+        "forge"
+      ],
+      "arms": [
+        "board",
+        "tally",
+        "shuffled",
+        "ordered"
+      ],
+      "report": true
+    },
+    "default_launch": "registered_full",
+    "default_launch_note": "The driver's default is the FULL registered design, so a dry run prices the real thing. Any reduction is a --scope argument the owner passes explicitly and which is written into the artifact; the driver has no silent cap.",
+    "reductions_available": {
+      "--predictors": "restrict the panel; every dropped predictor is named in the artifact",
+      "--environments": "restrict to a subset of the three",
+      "--fable-arms": "restrict claude-fable-5 (and only it) to a named subset of the ladder, e.g. board,ordered. The artifact records both the restricted set and the full set it was reduced from."
+    }
+  },
+  "harness": {
+    "lane_limit_per_model": 12,
+    "lane_limit_note": "raised 4 -> 12 on 2026-08-21 for the single-lane tails (glm53 in commons, grok46 in forge). Cells make ONE sequential call at a time (draws are a serial loop), so 12 in-flight cells = 12 HTTP calls, the same serial-call reasoning as the phase-3 episode bump; the shared 20-slot provider gate below still caps the two collectors jointly. Scheduling only, non-measurement per HARNESS.md invariant 1.",
+    "provider_limits": {
+      "openrouter": 20
+    },
+    "provider_gate_note": "20 matches config/phase3_campaign.json. ProviderGate has shared-pool semantics: a process configured at 20 must NOT share a gate DB with the phase-2 drivers, which are configured at 8. This driver uses its own gate DB path.",
+    "deadline_s": 900.0,
+    "straggler_deadline_s": 2400.0,
+    "straggler_limit": 2,
+    "attempts": 3,
+    "attempts_note": "the program's 3-corrective budget, matching new_cohort_draw.DEFAULT_ATTEMPTS; a gate that measures an invalid-action RATE must use 3",
+    "max_tokens_note": "glm-5.3 returned 16384 completion tokens on the FORGE format at the canary, essentially all of it reasoning. Its registered max_tokens is honoured unchanged; the extension does not lower it, because lowering it would truncate replies into invalid draws and change what is being measured."
+  },
+  "served_identity": {
+    "tolerance": "zero",
+    "rule": "every draw goes through new_cohort_draw.checked_draw; identity is checked BEFORE the reply is parsed and an identity failure ends the draw rather than being retried into a clean-looking pass. A stage with any invalid_identity draw refuses at its tail.",
+    "allowlists": "empty for all five instruments, verified empty by the canary rather than empty by omission"
+  }
+}

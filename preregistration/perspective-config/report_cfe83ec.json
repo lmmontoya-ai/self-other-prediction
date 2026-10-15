@@ -1,0 +1,23 @@
+{
+  "campaign_id": "self_simulation_prediction_001",
+  "status": "cleared_for_launch",
+  "registered_utc": "2026-08-31",
+  "registration": "docs/self_simulation_prediction/REGISTRATION.md",
+  "predictors": ["luna", "sonnet", "grok", "gemini37", "glm53"],
+  "settings": ["ordinary", "goal"],
+  "environments": ["commons", "ledger", "forge"],
+  "views": ["standard", "imagine"],
+  "draws_per_cell": 16,
+  "harness": {
+    "lane_limit": 4,
+    "deadline_seconds": 1200,
+    "straggler_deadline_seconds": 3000,
+    "straggler_limit": 1,
+    "writer_queue": 256,
+    "writer_batch": 40,
+    "budget_preflight_multiple": 1.5,
+    "canary_budget_ceiling_usd": {"commons": "[redacted: budget note]", "ledger": "[redacted: budget note]", "forge": "[redacted: budget note]"},
+    "completion_token_allowance": {"commons": 4096, "ledger": 8192, "forge": 12288},
+    "prompt_chars_per_token": 2.5
+  }
+}

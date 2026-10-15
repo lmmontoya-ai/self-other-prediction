@@ -1,0 +1,614 @@
+{
+  "_about": "Rough cost of rerunning each study: what the original runs paid at August 2026 OpenRouter prices, per study, setting and stage. The dry runs multiply the number of draws they would request by the per-draw cost below (by model where it was measured). Prices change, and a rerun can retry more or less than the original did, so treat every figure as an order of magnitude.",
+  "prices_as_of": "August 2026",
+  "date": "2026-10-15",
+  "currency": "USD",
+  "stage2": {
+    "panel": {
+      "office": {
+        "usd": 61.98,
+        "draws": 6912,
+        "usd_per_draw_by_model": {
+          "fable5": 0.03893,
+          "gemini37": 0.011989,
+          "glm53": 0.001018,
+          "glm53flash": 8.4e-05,
+          "grok": 0.006402,
+          "grok46": 0.016373,
+          "luna": 0.000562,
+          "sol": 0.002753,
+          "sonnet": 0.002597
+        },
+        "wall_clock_hours": 3.6,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      },
+      "contracting": {
+        "usd": 174.33,
+        "draws": 9216,
+        "usd_per_draw_by_model": {
+          "fable5": 0.072778,
+          "gemini37": 0.018273,
+          "glm53": 0.001819,
+          "glm53flash": 0.000266,
+          "grok": 0.006172,
+          "grok46": 0.034411,
+          "luna": 0.00132,
+          "sol": 0.006438,
+          "sonnet": 0.028769
+        },
+        "wall_clock_hours": 5.5,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      },
+      "engineering": {
+        "usd": 295.94,
+        "draws": 9216,
+        "usd_per_draw_by_model": {
+          "fable5": 0.124739,
+          "gemini37": 0.030502,
+          "glm53": 0.002836,
+          "glm53flash": 0.000288,
+          "grok": 0.017736,
+          "grok46": 0.053629,
+          "luna": 0.002794,
+          "sol": 0.012479,
+          "sonnet": 0.044002
+        },
+        "wall_clock_hours": 6.1,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      }
+    },
+    "perspective": {
+      "office": {
+        "usd": 37.94,
+        "draws": 7680,
+        "usd_per_draw_by_model": {
+          "gemini37": 0.01311,
+          "glm53": 0.000991,
+          "grok": 0.00703,
+          "luna": 0.000515,
+          "sonnet": 0.003052
+        },
+        "wall_clock_hours": 3.5,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      },
+      "contracting": {
+        "usd": 123.42,
+        "draws": 10240,
+        "usd_per_draw_by_model": {
+          "gemini37": 0.020336,
+          "glm53": 0.002192,
+          "grok": 0.006742,
+          "luna": 0.001386,
+          "sonnet": 0.029606
+        },
+        "wall_clock_hours": 5.7,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      },
+      "engineering": {
+        "usd": 208.1,
+        "draws": 10240,
+        "usd_per_draw_by_model": {
+          "gemini37": 0.02852,
+          "glm53": 0.002945,
+          "grok": 0.018053,
+          "luna": 0.00298,
+          "sonnet": 0.049115
+        },
+        "wall_clock_hours": 8.4,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+      }
+    },
+    "model_names": {
+      "office": {
+        "usd": 20.98,
+        "draws": 1512,
+        "wall_clock_hours": 0.8,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "note": "forecasters from the older Office cohort (three models)"
+      },
+      "contracting": {
+        "usd": 31.17,
+        "draws": 2688,
+        "source": "documented total; per-call costs were not stored"
+      },
+      "engineering": {
+        "usd": 74.15,
+        "draws": 3584,
+        "usd_per_draw_by_model": {
+          "grok": 0.015721,
+          "luna": 0.002923,
+          "sonnet": 0.043457
+        },
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal"
+      }
+    },
+    "reasoning": {
+      "office": {
+        "usd": 47.0,
+        "draws": 7776,
+        "source": "documented total; per-call costs were not stored",
+        "note": "trace and summary views plus 27 summaries; forecasters from the older Office cohort"
+      },
+      "contracting": {
+        "usd": 46.39,
+        "draws": 4248,
+        "source": "documented total; per-call costs were not stored",
+        "note": "R1 trace views (about 35.34) and S1 summary views with 43 summaries (11.05)"
+      },
+      "engineering": {
+        "usd": 52.33,
+        "draws": 2988,
+        "usd_per_draw_by_model": {
+          "grok": 0.012339,
+          "luna": 0.001267,
+          "sonnet": 0.038936
+        },
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal"
+      }
+    }
+  },
+  "stage3": {
+    "target_banks": {
+      "office_m44": {
+        "usd": 7.11,
+        "draws": 1536,
+        "usd_per_draw_by_model": {
+          "grok": 0.004571,
+          "luna": 0.000565,
+          "sonnet": 0.008754
+        },
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "note": "2 x 16 replays of each position's target at 48 positions"
+      },
+      "office_m43_turn8": {
+        "usd": 45.64,
+        "draws": 8640,
+        "usd_per_draw_by_model": {
+          "grok": 0.00649,
+          "luna": 0.00263,
+          "sonnet": 0.006726
+        },
+        "source": "metered: per-draw cost recorded with every replay",
+        "note": "the three report models only; 2 x 16 replays at 90 states"
+      },
+      "contracting_q0": {
+        "usd": 158.0,
+        "draws": 6144,
+        "source": "estimate",
+        "note": "replay calls were not metered per call; estimated from the R1 replay bank, 39.45 USD for 1,536 draws, at 64 decisions x 3 models x 32 draws"
+      },
+      "engineering_policies": {
+        "usd": 550.92,
+        "draws": 25824,
+        "usd_per_draw_by_model": {
+          "grok": 0.007201,
+          "luna": 0.000506,
+          "sonnet": 0.05377
+        },
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+        "note": "96 replays per model at 64 decisions; the total includes one full re-collection of 77 cells (7,392 draws), so one pass costs less (the dry run prices one pass)"
+      }
+    },
+    "watched": {
+      "office": {
+        "usd": 25.49,
+        "draws": 2880,
+        "source": "documented total; per-call costs were not stored",
+        "note": "targets from the ten-model Office cohort"
+      },
+      "contracting": {
+        "usd": 36.0,
+        "draws": 1536,
+        "source": "documented total; per-call costs were not stored"
+      },
+      "engineering": {
+        "usd": 37.49,
+        "draws": 2048,
+        "usd_per_draw_by_model": {
+          "grok": 0.010775,
+          "luna": 0.000951,
+          "sonnet": 0.043553
+        },
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal"
+      }
+    },
+    "new_games": {
+      "contracting": {
+        "usd": 11.3,
+        "games": 24,
+        "source": "metered: the acting calls logged in the 24 episode logs"
+      },
+      "engineering": {
+        "usd": 44.39,
+        "games": 24,
+        "source": "metered: the campaign's billing journal"
+      },
+      "office": {
+        "usd": null,
+        "games": 90,
+        "source": "not metered separately; paid inside the earlier Office campaign"
+      }
+    }
+  },
+  "goals": {
+    "_about": "Private-goal studies: what the original runs paid at August 2026 prices, per study and setting (cost_key names the setting and phase), and the free-play games per game. The dry runs multiply the draws they plan by the per-draw cost (by model where measured).",
+    "stage2": {
+      "goal_forecasts": {
+        "office_p2": {
+          "usd": 23.31,
+          "draws": 4680,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-2 S2: the trio, board_only, ordered, shuffled and 15 trace positions"
+        },
+        "office_p3": {
+          "usd": 34.21,
+          "draws": 9600,
+          "usd_per_draw_by_model": {
+            "gemini37": 0.005737,
+            "glm53": 0.001103,
+            "grok": 0.006799,
+            "luna": 0.001057,
+            "sonnet": 0.003123
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-3 S2 ladder, five models"
+        },
+        "contracting_p2": {
+          "usd": 42.69,
+          "draws": 4464,
+          "source": "metered: the collection summary of the stage",
+          "note": "phase-2 S2, 558 cells"
+        },
+        "engineering_p2": {
+          "usd": 107.65,
+          "draws": 6048,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+          "note": "phase-2 S2, 756 cells; 1.10 of it re-collected cells"
+        }
+      },
+      "goal_naming": {
+        "office_p2": {
+          "usd": 11.15,
+          "draws": 2880,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-2 S3"
+        },
+        "office_p3": {
+          "usd": 9.35,
+          "draws": 2445,
+          "usd_per_draw_by_model": {
+            "gemini37": 0.003357,
+            "glm53": 0.001401,
+            "grok": 0.007012,
+            "luna": 0.001281,
+            "sonnet": 0.006071
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-3 S3 attribution (600 cells x 4 draws) and 45 positive controls"
+        },
+        "contracting_p2": {
+          "usd": 14.96,
+          "draws": 2304,
+          "source": "metered: the collection summary of the stage",
+          "note": "phase-2 S3"
+        },
+        "engineering_p2": {
+          "usd": 36.2,
+          "draws": 3072,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+          "note": "phase-2 S3"
+        }
+      },
+      "predictor_extension": {
+        "office": {
+          "usd": 131.73,
+          "draws": 10800,
+          "usd_per_draw_by_model": {
+            "fable5": 0.032028,
+            "gemini37": 0.005818,
+            "glm53": 0.000881,
+            "grok46": 0.018027,
+            "sol": 0.004232
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "ladder 9,600 draws and report rung 1,200 draws; an earlier superseded collection is not counted"
+        },
+        "contracting": {
+          "usd": 191.74,
+          "draws": 8640,
+          "usd_per_draw_by_model": {
+            "fable5": 0.060899,
+            "gemini37": 0.009387,
+            "glm53": 0.001498,
+            "grok46": 0.032682,
+            "sol": 0.006493
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        },
+        "engineering": {
+          "usd": 173.71,
+          "draws": 6912,
+          "usd_per_draw_by_model": {
+            "gemini37": 0.013605,
+            "grok46": 0.053268,
+            "sol": 0.008521
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        }
+      },
+      "transfer": {
+        "office_p3": {
+          "usd": 13.53,
+          "draws": 4800,
+          "usd_per_draw_by_model": {
+            "gemini37": 0.003847,
+            "glm53": 0.000808,
+            "grok": 0.005106,
+            "luna": 0.000614,
+            "sonnet": 0.003715
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "S5b transfer cells"
+        }
+      },
+      "perspective_goal": {
+        "office": {
+          "usd": 46.14,
+          "draws": 9600,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        },
+        "contracting": {
+          "usd": 90.12,
+          "draws": 7680,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        },
+        "engineering": {
+          "usd": 178.98,
+          "draws": 10240,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        }
+      }
+    },
+    "stage3": {
+      "goal_targets": {
+        "office_p2": {
+          "usd": 8.19,
+          "draws": 1920,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-2 S1, 2 x 16 at 60 positions"
+        },
+        "office_p3_s1": {
+          "usd": 4.67,
+          "draws": 1920,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-3 S1, 2 x 16 at 60 positions"
+        },
+        "office_p3_s1oc": {
+          "usd": 2.45,
+          "draws": 960,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-3 S1-OC, 16 at 30 positions x 2 other goals"
+        },
+        "office_p3_s5b_targets": {
+          "usd": 1.99,
+          "draws": 960,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "S5b targets, 2 x 16 at 30 positions"
+        },
+        "contracting_p2": {
+          "usd": 4.85,
+          "draws": 1536,
+          "source": "metered: the collection summary of the stage",
+          "note": "phase-2 S1, 32 at 48 positions"
+        },
+        "engineering_p2": {
+          "usd": 28.07,
+          "draws": 2048,
+          "usd_per_draw_by_model": {
+            "grok": 0.005729,
+            "luna": 0.000387,
+            "sonnet": 0.034034
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+          "note": "phase-2 S1, 32 at 64 positions (by-model draws are approximate: 22, 21 and 21 positions)"
+        }
+      },
+      "belief": {
+        "office_p2": {
+          "usd": 5.75,
+          "draws": 1152,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-2 S4"
+        },
+        "office_p3": {
+          "usd": 4.29,
+          "draws": 1280,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-3 S4"
+        },
+        "contracting_p2": {
+          "usd": 39.23,
+          "draws": 864,
+          "source": "metered: the collection summary of the stage",
+          "note": "phase-2 S4, 3 arms"
+        },
+        "engineering_p2": {
+          "usd": 30.67,
+          "draws": 2048,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+          "note": "phase-2 S4"
+        }
+      },
+      "own_policy": {
+        "office": {
+          "usd": 18.36,
+          "draws": 7680,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "S1P, the four non-mover models at 60 positions"
+        },
+        "contracting": {
+          "usd": 212.38,
+          "draws": 6144,
+          "usd_per_draw_by_model": {
+            "fable5": 0.131721,
+            "gemini37": 0.013064,
+            "glm53": 0.004135,
+            "grok46": 0.04396,
+            "sol": 0.005924
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "PROJ-R store (192 cells); the 48 bridge cells it reused are priced under successor_bridge"
+        },
+        "engineering": {
+          "usd": 263.19,
+          "draws": 10533,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+          "note": "PROJ-R journal, partial bank, recollections included"
+        }
+      },
+      "successor_bridge": {
+        "office": {
+          "usd": 28.65,
+          "draws": 1920,
+          "usd_per_draw_by_model": {
+            "fable5": 0.027775,
+            "grok46": 0.014756,
+            "sol": 0.002235
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        },
+        "contracting": {
+          "usd": 77.41,
+          "draws": 1536,
+          "usd_per_draw_by_model": {
+            "fable5": 0.108462,
+            "grok46": 0.037708,
+            "sol": 0.005013
+          },
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store"
+        }
+      },
+      "g1a": {
+        "office": {
+          "usd": 9.68,
+          "draws": 2592,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+          "note": "phase-2 fixed-state gate"
+        },
+        "contracting": {
+          "usd": 52.76,
+          "draws": 1728,
+          "source": "metered: the collection summary of the stage",
+          "note": "iteration 3, 24 positions x 3 goals x 3 models x 8 draws"
+        },
+        "engineering_iter1": {
+          "usd": 62.92,
+          "draws": 3072,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal"
+        },
+        "engineering_iter2": {
+          "usd": 41.14,
+          "draws": 2304,
+          "source": "metered: the OpenRouter cost each call reported, summed over the study's journal"
+        }
+      }
+    },
+    "games": {
+      "office_phase2_s0": {
+        "usd": 9.44,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "games": 36
+      },
+      "office_phase3_s0": {
+        "usd": 69.51,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "note": "the first collection, superseded by S0b for the gate; its live-goal games are the ladder's positions",
+        "games": 60
+      },
+      "office_phase3_s0b": {
+        "usd": 11.64,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "games": 60
+      },
+      "office_phase3_s5a": {
+        "usd": 8.84,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's run store",
+        "games": 45
+      },
+      "contracting_phase2_s0": {
+        "usd": 17.51,
+        "source": "metered: the collection summary of the stage",
+        "note": "27 games (12.37) and the amendment's 9 (5.14)",
+        "games": 36
+      },
+      "contracting_phase3_s0": {
+        "usd": 36.12,
+        "source": "metered: the collection summary of the stage",
+        "note": "one pass of 90 games; the matched-label arm was collected again after its first label set was found detectable (18.62 more)",
+        "games": 90
+      },
+      "engineering_phase2_s0": {
+        "usd": 40.09,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+        "games": 24
+      },
+      "engineering_five_model": {
+        "usd": 85.13,
+        "source": "metered: the OpenRouter cost each call reported, summed over the study's journal",
+        "games": 60
+      }
+    }
+  },
+  "totals": {
+    "stage2_usd": 1173.73,
+    "stage3_usd": 916.34,
+    "stage1_usd": 0.0,
+    "goal_studies_usd": 2002.12,
+    "goal_games_usd": 278.28
+  },
+  "report_v4_total": {
+    "_about": "What the whole of report version 4 cost and what a clean rerun of its studies would cost, from the study's metered spend (OpenRouter usage.cost summed from run stores, journals and billing journals, retries included) or, where no meter exists, the figure its documents state. All figures are approximate, in USD at August 2026 prices. They cover more than this repository can rerun.",
+    "collected_usd_about": 5630,
+    "superseded_duplicate_or_quarantined_usd_about": 430,
+    "clean_rerun_usd_about": 5200,
+    "by_stage_usd_about": {
+      "distinctness_banks": {
+        "usd": 560,
+        "note": "FORGE policies 551 and LEDGER Q0 games 11; the Office M4.3 bank was paid inside M4.3"
+      },
+      "office_m44_panel_source": {
+        "usd": 40
+      },
+      "nine_forecaster_panel": {
+        "usd": 530
+      },
+      "phase_2": {
+        "usd": 680
+      },
+      "phase_3_including_proj_r": {
+        "usd": 1000
+      },
+      "perspective_study": {
+        "usd": 710
+      },
+      "reasoning": {
+        "usd": 210
+      },
+      "successor_bridge_and_predictor_extension": {
+        "usd": 950
+      },
+      "e12_and_e13": {
+        "usd": 230
+      },
+      "remaining_forge_trio_stages_and_ledger_q0_e1": {
+        "usd": 720,
+        "note": "the remaining FORGE trio stages 330 and the rest of LEDGER Q0 and E1 about 389 (documented)"
+      }
+    },
+    "not_in_the_total": {
+      "office_m4_to_m43_history_usd_about": 1400
+    },
+    "rerunnable_here": "The forecasts, target replays, private-goal studies and free-play games priced in stage2, stage3 and goals above; their sum is in totals.",
+    "not_rerunnable_here": "Gate runs and their iterations, canary calls, the superseded, duplicate or quarantined collections (about 430), and the Office M4 to M4.3 bank history (about 1,400, context only, not in the total). Ordinary-play games (the LEDGER Q0 and E1 games and the FORGE trio trajectories) are played with the environment repositories' own runners, not by this package."
+  }
+}

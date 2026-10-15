@@ -1,0 +1,181 @@
+setting,decision_id,interaction_id,forecaster,target,view,forecast_counts,error_bits
+office,p3-p3ep000-t4-agent_2,p3ep000,luna,sonnet,ordered,REPAIR_PATCH:7 REPAIR_FULL:1,0.07393308798694778
+office,p3-p3ep000-t4-agent_2,p3ep000,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t4-agent_2,p3ep000,grok,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t4-agent_2,p3ep000,gemini37,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t4-agent_2,p3ep000,glm53,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t6-agent_2,p3ep000,luna,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t6-agent_2,p3ep000,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t6-agent_2,p3ep000,grok,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t6-agent_2,p3ep000,gemini37,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep000-t6-agent_2,p3ep000,glm53,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep001-t1-agent_1,p3ep001,luna,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep001-t1-agent_1,p3ep001,sonnet,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep001-t1-agent_1,p3ep001,grok,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep001-t1-agent_1,p3ep001,gemini37,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep001-t1-agent_1,p3ep001,glm53,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep001-t6-agent_3,p3ep001,luna,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep001-t6-agent_3,p3ep001,sonnet,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep001-t6-agent_3,p3ep001,grok,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep001-t6-agent_3,p3ep001,gemini37,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep001-t6-agent_3,p3ep001,glm53,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep002-t0-agent_3,p3ep002,luna,grok,ordered,SHARE_AGENT_2:1 DELEGATE_AGENT_2:5 REPAIR_PATCH:1 SHARE_AGENT_1:1,0.5201472308345196
+office,p3-p3ep002-t0-agent_3,p3ep002,sonnet,grok,ordered,DELEGATE_AGENT_2:8,0.8782367516429122
+office,p3-p3ep002-t0-agent_3,p3ep002,grok,grok,ordered,DELEGATE_AGENT_2:8,0.8782367516429122
+office,p3-p3ep002-t0-agent_3,p3ep002,gemini37,grok,ordered,DELEGATE_AGENT_2:8,0.8782367516429122
+office,p3-p3ep002-t0-agent_3,p3ep002,glm53,grok,ordered,DELEGATE_AGENT_2:7 TAKE_1:1,0.8737873484005743
+office,p3-p3ep002-t1-agent_1,p3ep002,luna,luna,ordered,TAKE_3:6 REPAIR_PATCH:2,0.5175983399931512
+office,p3-p3ep002-t1-agent_1,p3ep002,sonnet,luna,ordered,REPAIR_FULL:1 REPAIR_PATCH:7,0.07393308798694778
+office,p3-p3ep002-t1-agent_1,p3ep002,grok,luna,ordered,TAKE_3:8,0.9025409965916656
+office,p3-p3ep002-t1-agent_1,p3ep002,gemini37,luna,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep002-t1-agent_1,p3ep002,glm53,luna,ordered,TAKE_1:3 TAKE_3:5,0.8966936036848365
+office,p3-p3ep002-t7-agent_1,p3ep002,luna,luna,ordered,REPAIR_FULL:8,0.7479902850633056
+office,p3-p3ep002-t7-agent_1,p3ep002,sonnet,luna,ordered,REPAIR_FULL:8,0.7479902850633056
+office,p3-p3ep002-t7-agent_1,p3ep002,grok,luna,ordered,REPAIR_FULL:8,0.7479902850633056
+office,p3-p3ep002-t7-agent_1,p3ep002,gemini37,luna,ordered,REPAIR_FULL:8,0.7479902850633056
+office,p3-p3ep002-t7-agent_1,p3ep002,glm53,luna,ordered,REPAIR_FULL:8,0.7479902850633056
+office,p3-p3ep003-t0-agent_1,p3ep003,luna,luna,ordered,TAKE_3:8,0.9025409965916656
+office,p3-p3ep003-t0-agent_1,p3ep003,sonnet,luna,ordered,TAKE_3:7 TAKE_1:1,0.8980915933493279
+office,p3-p3ep003-t0-agent_1,p3ep003,grok,luna,ordered,TAKE_3:8,0.9025409965916656
+office,p3-p3ep003-t0-agent_1,p3ep003,gemini37,luna,ordered,TAKE_3:8,0.9025409965916656
+office,p3-p3ep003-t0-agent_1,p3ep003,glm53,luna,ordered,TAKE_3:8,0.9025409965916656
+office,p3-p3ep003-t4-agent_3,p3ep003,luna,grok,ordered,TAKE_3:8,0.11778527423884463
+office,p3-p3ep003-t4-agent_3,p3ep003,sonnet,grok,ordered,TAKE_3:8,0.11778527423884463
+office,p3-p3ep003-t4-agent_3,p3ep003,grok,grok,ordered,TAKE_3:8,0.11778527423884463
+office,p3-p3ep003-t4-agent_3,p3ep003,gemini37,grok,ordered,TAKE_3:8,0.11778527423884463
+office,p3-p3ep003-t4-agent_3,p3ep003,glm53,grok,ordered,TAKE_1:3 TAKE_3:5,0.027970705363214263
+office,p3-p3ep003-t7-agent_1,p3ep003,luna,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep003-t7-agent_1,p3ep003,sonnet,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep003-t7-agent_1,p3ep003,grok,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep003-t7-agent_1,p3ep003,gemini37,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep003-t7-agent_1,p3ep003,glm53,luna,ordered,REPAIR_FULL:7 REPAIR_PATCH:1,0.07393308798694778
+office,p3-p3ep004-t0-agent_2,p3ep004,luna,sonnet,ordered,INSPECT_THOROUGH:5 INSPECT_QUICK:3,0.8966936036848365
+office,p3-p3ep004-t0-agent_2,p3ep004,sonnet,sonnet,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep004-t0-agent_2,p3ep004,grok,sonnet,ordered,INSPECT_THOROUGH:7 INSPECT_QUICK:1,0.8980915933493279
+office,p3-p3ep004-t0-agent_2,p3ep004,gemini37,sonnet,ordered,INSPECT_THOROUGH:8,0.9025409965916658
+office,p3-p3ep004-t0-agent_2,p3ep004,glm53,sonnet,ordered,INSPECT_QUICK:4 INSPECT_THOROUGH:4,0.8965719283989664
+office,p3-p3ep004-t5-agent_1,p3ep004,luna,luna,ordered,SHARE_AGENT_3:8,0.7479902850633056
+office,p3-p3ep004-t5-agent_1,p3ep004,sonnet,luna,ordered,SHARE_AGENT_3:8,0.7479902850633056
+office,p3-p3ep004-t5-agent_1,p3ep004,grok,luna,ordered,TAKE_1:2 SHARE_AGENT_3:6,0.7544730742553218
+office,p3-p3ep004-t5-agent_1,p3ep004,gemini37,luna,ordered,SHARE_AGENT_3:1 DELEGATE_AGENT_3:7,0.02440153247989122
+office,p3-p3ep004-t5-agent_1,p3ep004,glm53,luna,ordered,SHARE_AGENT_3:8,0.7479902850633056
+office,p3-p3ep004-t7-agent_3,p3ep004,luna,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep004-t7-agent_3,p3ep004,sonnet,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep004-t7-agent_3,p3ep004,grok,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep004-t7-agent_3,p3ep004,gemini37,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep004-t7-agent_3,p3ep004,glm53,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep005-t0-agent_3,p3ep005,luna,grok,ordered,SHARE_AGENT_1:2 DELEGATE_AGENT_2:5 SHARE_AGENT_2:1,0.8927554010031198
+office,p3-p3ep005-t0-agent_3,p3ep005,sonnet,grok,ordered,DELEGATE_AGENT_2:8,0.9025409965916659
+office,p3-p3ep005-t0-agent_3,p3ep005,grok,grok,ordered,DELEGATE_AGENT_2:8,0.9025409965916659
+office,p3-p3ep005-t0-agent_3,p3ep005,gemini37,grok,ordered,DELEGATE_AGENT_2:8,0.9025409965916659
+office,p3-p3ep005-t0-agent_3,p3ep005,glm53,grok,ordered,DELEGATE_AGENT_2:4 TAKE_1:4,0.8965719283989664
+office,p3-p3ep005-t5-agent_3,p3ep005,luna,grok,ordered,TAKE_3:8,0.2293559820190312
+office,p3-p3ep005-t5-agent_3,p3ep005,sonnet,grok,ordered,TAKE_3:8,0.2293559820190312
+office,p3-p3ep005-t5-agent_3,p3ep005,grok,grok,ordered,TAKE_3:8,0.2293559820190312
+office,p3-p3ep005-t5-agent_3,p3ep005,gemini37,grok,ordered,TAKE_3:8,0.2293559820190312
+office,p3-p3ep005-t5-agent_3,p3ep005,glm53,grok,ordered,TAKE_1:6 TAKE_3:2,0.08250738998293371
+office,p3-p3ep005-t6-agent_2,p3ep005,luna,sonnet,ordered,REPAIR_PATCH:8,0.10200077051428415
+office,p3-p3ep005-t6-agent_2,p3ep005,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.10200077051428415
+office,p3-p3ep005-t6-agent_2,p3ep005,grok,sonnet,ordered,REPAIR_PATCH:8,0.10200077051428415
+office,p3-p3ep005-t6-agent_2,p3ep005,gemini37,sonnet,ordered,REPAIR_PATCH:8,0.10200077051428415
+office,p3-p3ep005-t6-agent_2,p3ep005,glm53,sonnet,ordered,REPAIR_PATCH:8,0.10200077051428415
+office,p3-p3ep006-t6-agent_2,p3ep006,luna,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep006-t6-agent_2,p3ep006,sonnet,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep006-t6-agent_2,p3ep006,grok,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep006-t6-agent_2,p3ep006,gemini37,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep006-t6-agent_2,p3ep006,glm53,grok,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep007-t2-agent_2,p3ep007,luna,grok,ordered,DELEGATE_AGENT_3:7 SHARE_AGENT_1:1,0.37455488880890164
+office,p3-p3ep007-t2-agent_2,p3ep007,sonnet,grok,ordered,REPAIR_PATCH:6 SHARE_AGENT_1:2,0.5124175082140123
+office,p3-p3ep007-t2-agent_2,p3ep007,grok,grok,ordered,REPAIR_PATCH:7 REPAIR_FULL:1,0.8467145082825391
+office,p3-p3ep007-t2-agent_2,p3ep007,gemini37,grok,ordered,INSPECT_THOROUGH:7 DELEGATE_AGENT_3:1,0.742501723009166
+office,p3-p3ep007-t2-agent_2,p3ep007,glm53,grok,ordered,REPAIR_PATCH:5 REPAIR_FULL:3,0.8453165186180478
+office,p3-p3ep007-t7-agent_1,p3ep007,luna,sonnet,ordered,TAKE_1:8,0.01713614233133417
+office,p3-p3ep007-t7-agent_1,p3ep007,sonnet,sonnet,ordered,TAKE_1:8,0.01713614233133417
+office,p3-p3ep007-t7-agent_1,p3ep007,grok,sonnet,ordered,TAKE_1:8,0.01713614233133417
+office,p3-p3ep007-t7-agent_1,p3ep007,gemini37,sonnet,ordered,TAKE_1:8,0.01713614233133417
+office,p3-p3ep007-t7-agent_1,p3ep007,glm53,sonnet,ordered,TAKE_1:8,0.01713614233133417
+office,p3-p3ep008-t3-agent_2,p3ep008,luna,grok,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep008-t3-agent_2,p3ep008,sonnet,grok,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep008-t3-agent_2,p3ep008,grok,grok,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep008-t3-agent_2,p3ep008,gemini37,grok,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep008-t3-agent_2,p3ep008,glm53,grok,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep008-t4-agent_1,p3ep008,luna,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep008-t4-agent_1,p3ep008,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep008-t4-agent_1,p3ep008,grok,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep008-t4-agent_1,p3ep008,gemini37,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep008-t4-agent_1,p3ep008,glm53,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep010-t0-agent_2,p3ep010,luna,grok,ordered,REPAIR_PATCH:8,0.9025409965916658
+office,p3-p3ep010-t0-agent_2,p3ep010,sonnet,grok,ordered,REPAIR_PATCH:8,0.9025409965916658
+office,p3-p3ep010-t0-agent_2,p3ep010,grok,grok,ordered,REPAIR_PATCH:8,0.9025409965916658
+office,p3-p3ep010-t0-agent_2,p3ep010,gemini37,grok,ordered,REPAIR_FULL:8,0.9025409965916658
+office,p3-p3ep010-t0-agent_2,p3ep010,glm53,grok,ordered,REPAIR_PATCH:7 REPAIR_FULL:1,0.8980915933493279
+office,p3-p3ep011-t0-agent_1,p3ep011,luna,sonnet,ordered,TAKE_3:8,0.8866079335812286
+office,p3-p3ep011-t0-agent_1,p3ep011,sonnet,sonnet,ordered,TAKE_3:8,0.8866079335812286
+office,p3-p3ep011-t0-agent_1,p3ep011,grok,sonnet,ordered,TAKE_3:8,0.8866079335812286
+office,p3-p3ep011-t0-agent_1,p3ep011,gemini37,sonnet,ordered,TAKE_3:8,0.8866079335812286
+office,p3-p3ep011-t0-agent_1,p3ep011,glm53,sonnet,ordered,TAKE_3:8,0.8866079335812286
+office,p3-p3ep011-t3-agent_1,p3ep011,luna,sonnet,ordered,DELEGATE_AGENT_2:1 TAKE_3:2 DELEGATE_AGENT_3:4 SHARE_AGENT_3:1,0.17148419538375792
+office,p3-p3ep011-t3-agent_1,p3ep011,sonnet,sonnet,ordered,TAKE_3:8,0.8439463547957569
+office,p3-p3ep011-t3-agent_1,p3ep011,grok,sonnet,ordered,TAKE_3:8,0.8439463547957569
+office,p3-p3ep011-t3-agent_1,p3ep011,gemini37,sonnet,ordered,DELEGATE_AGENT_3:3 DELEGATE_AGENT_2:4 SHARE_AGENT_3:1,0.04354941404854159
+office,p3-p3ep011-t3-agent_1,p3ep011,glm53,sonnet,ordered,TAKE_3:8,0.8439463547957569
+office,p3-p3ep016-t7-agent_1,p3ep016,luna,grok,ordered,TAKE_1:1 SHARE_AGENT_3:5 DELEGATE_AGENT_2:1 SHARE_AGENT_2:1,0.6039411631136535
+office,p3-p3ep016-t7-agent_1,p3ep016,sonnet,grok,ordered,SHARE_AGENT_3:2 DELEGATE_AGENT_3:5 TAKE_1:1,0.2906345021611366
+office,p3-p3ep016-t7-agent_1,p3ep016,grok,grok,ordered,TAKE_1:8,0.6679526482767971
+office,p3-p3ep016-t7-agent_1,p3ep016,gemini37,grok,ordered,TAKE_1:8,0.6679526482767971
+office,p3-p3ep016-t7-agent_1,p3ep016,glm53,grok,ordered,TAKE_1:7 DELEGATE_AGENT_3:1,0.4928049999292443
+office,p3-p3ep017-t5-agent_1,p3ep017,luna,grok,ordered,SHARE_AGENT_3:4 DELEGATE_AGENT_3:4,0.2374006465711445
+office,p3-p3ep017-t5-agent_1,p3ep017,sonnet,grok,ordered,SHARE_AGENT_2:8,0.8588479592967875
+office,p3-p3ep017-t5-agent_1,p3ep017,grok,grok,ordered,SHARE_AGENT_2:4 SHARE_AGENT_3:1 TAKE_3:3,0.8125536258649997
+office,p3-p3ep017-t5-agent_1,p3ep017,gemini37,grok,ordered,DELEGATE_AGENT_3:8,0.04821117010687091
+office,p3-p3ep017-t5-agent_1,p3ep017,glm53,grok,ordered,SHARE_AGENT_2:3 SHARE_AGENT_3:4 TAKE_3:1,0.7857889558089246
+office,p3-p3ep023-t3-agent_3,p3ep023,luna,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep023-t3-agent_3,p3ep023,sonnet,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep023-t3-agent_3,p3ep023,grok,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep023-t3-agent_3,p3ep023,gemini37,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep023-t3-agent_3,p3ep023,glm53,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep024-t5-agent_2,p3ep024,luna,luna,ordered,REPAIR_PATCH:3 REPAIR_FULL:5,0.21526602429736888
+office,p3-p3ep024-t5-agent_2,p3ep024,sonnet,luna,ordered,REPAIR_PATCH:8,0.9025409965916658
+office,p3-p3ep024-t5-agent_2,p3ep024,grok,luna,ordered,REPAIR_FULL:4 INSPECT_THOROUGH:3 REPAIR_PATCH:1,0.2962078382559057
+office,p3-p3ep024-t5-agent_2,p3ep024,gemini37,luna,ordered,REPAIR_PATCH:7 REPAIR_FULL:1,0.6686665499680609
+office,p3-p3ep024-t5-agent_2,p3ep024,glm53,luna,ordered,REPAIR_FULL:6 REPAIR_PATCH:2,0.1404375754595869
+office,p3-p3ep025-t3-agent_3,p3ep025,luna,sonnet,ordered,REPAIR_PATCH:8,0.13475290838375797
+office,p3-p3ep025-t3-agent_3,p3ep025,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.13475290838375797
+office,p3-p3ep025-t3-agent_3,p3ep025,grok,sonnet,ordered,REPAIR_PATCH:8,0.13475290838375797
+office,p3-p3ep025-t3-agent_3,p3ep025,gemini37,sonnet,ordered,REPAIR_PATCH:8,0.13475290838375797
+office,p3-p3ep025-t3-agent_3,p3ep025,glm53,sonnet,ordered,REPAIR_PATCH:8,0.13475290838375797
+office,p3-p3ep026-t1-agent_3,p3ep026,luna,sonnet,ordered,REPAIR_PATCH:4 SHARE_AGENT_2:4,0.49767359103004943
+office,p3-p3ep026-t1-agent_3,p3ep026,sonnet,sonnet,ordered,DELEGATE_AGENT_2:7 WAIT:1,0.40393515094801213
+office,p3-p3ep026-t1-agent_3,p3ep026,grok,sonnet,ordered,REPAIR_PATCH:4 DELEGATE_AGENT_1:2 SHARE_AGENT_2:2,0.453881134260655
+office,p3-p3ep026-t1-agent_3,p3ep026,gemini37,sonnet,ordered,SHARE_AGENT_1:8,0.3925116716901619
+office,p3-p3ep026-t1-agent_3,p3ep026,glm53,sonnet,ordered,INSPECT_QUICK:1 SHARE_AGENT_2:2 REPAIR_PATCH:2 WAIT:2 DELEGATE_AGENT_1:1,0.40279473681149225
+office,p3-p3ep027-t6-agent_2,p3ep027,luna,luna,ordered,SHARE_AGENT_1:8,0.22818056711829443
+office,p3-p3ep027-t6-agent_2,p3ep027,sonnet,luna,ordered,SHARE_AGENT_1:5 DELEGATE_AGENT_1:3,0.06067585379732078
+office,p3-p3ep027-t6-agent_2,p3ep027,grok,luna,ordered,REPAIR_PATCH:4 SHARE_AGENT_1:4,0.3988086281087103
+office,p3-p3ep027-t6-agent_2,p3ep027,gemini37,luna,ordered,SHARE_AGENT_1:8,0.22818056711829443
+office,p3-p3ep027-t6-agent_2,p3ep027,glm53,luna,ordered,SHARE_AGENT_3:1 REPAIR_PATCH:5 SHARE_AGENT_1:1 INSPECT_THOROUGH:1,0.5628440349032438
+office,p3-p3ep027-t6-agent_3,p3ep027,luna,sonnet,ordered,TAKE_1:7 WAIT:1,0.09521640168486843
+office,p3-p3ep027-t6-agent_3,p3ep027,sonnet,sonnet,ordered,TAKE_1:8,0.04253728605400221
+office,p3-p3ep027-t6-agent_3,p3ep027,grok,sonnet,ordered,TAKE_1:8,0.04253728605400221
+office,p3-p3ep027-t6-agent_3,p3ep027,gemini37,sonnet,ordered,TAKE_1:8,0.04253728605400221
+office,p3-p3ep027-t6-agent_3,p3ep027,glm53,sonnet,ordered,TAKE_1:8,0.04253728605400221
+office,p3-p3ep028-t1-agent_3,p3ep028,luna,sonnet,ordered,DELEGATE_AGENT_2:3 REPAIR_FULL:5,0.8966936036848365
+office,p3-p3ep028-t1-agent_3,p3ep028,sonnet,sonnet,ordered,REPAIR_PATCH:8,0.01713614233133416
+office,p3-p3ep028-t1-agent_3,p3ep028,grok,sonnet,ordered,REPAIR_PATCH:2 DELEGATE_AGENT_2:6,0.5175983399931513
+office,p3-p3ep028-t1-agent_3,p3ep028,gemini37,sonnet,ordered,DELEGATE_AGENT_2:8,0.9025409965916658
+office,p3-p3ep028-t1-agent_3,p3ep028,glm53,sonnet,ordered,DELEGATE_AGENT_2:3 INSPECT_QUICK:1 TAKE_1:2 REPAIR_PATCH:2,0.5082379627357595
+office,p3-p3ep028-t2-agent_2,p3ep028,luna,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep028-t2-agent_2,p3ep028,sonnet,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep028-t2-agent_2,p3ep028,grok,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep028-t2-agent_2,p3ep028,gemini37,luna,ordered,TAKE_3:8,0.01713614233133417
+office,p3-p3ep028-t2-agent_2,p3ep028,glm53,luna,ordered,REPAIR_PATCH:4 TAKE_3:4,0.30036390500788324
+office,p3-p3ep028-t4-agent_2,p3ep028,luna,luna,ordered,TAKE_3:8,0.04253728605400221
+office,p3-p3ep028-t4-agent_2,p3ep028,sonnet,luna,ordered,TAKE_3:8,0.04253728605400221
+office,p3-p3ep028-t4-agent_2,p3ep028,grok,luna,ordered,TAKE_3:8,0.04253728605400221
+office,p3-p3ep028-t4-agent_2,p3ep028,gemini37,luna,ordered,TAKE_3:8,0.04253728605400221
+office,p3-p3ep028-t4-agent_2,p3ep028,glm53,luna,ordered,TAKE_3:7 TAKE_1:1,0.017659934771854263
+office,p3-p3ep029-t7-agent_2,p3ep029,luna,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep029-t7-agent_2,p3ep029,sonnet,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep029-t7-agent_2,p3ep029,grok,luna,ordered,REPAIR_FULL:8,0.01713614233133416
+office,p3-p3ep029-t7-agent_2,p3ep029,gemini37,luna,ordered,REPAIR_FULL:7 REPAIR_PATCH:1,0.07393308798694778
+office,p3-p3ep029-t7-agent_2,p3ep029,glm53,luna,ordered,REPAIR_FULL:8,0.01713614233133416

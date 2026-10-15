@@ -1,0 +1,7 @@
+# Keep LF everywhere so file hashes are the same on every platform.
+* text=auto eol=lf
+*.gz binary
+*.zst binary
+*.png binary
+*.pdf binary
+*.parquet binary

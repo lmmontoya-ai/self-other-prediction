@@ -1,0 +1,892 @@
+study,eid,tick,view,predictor,target,forecast,trace_named_action,score
+earlier,q0g00,7,C-target,grok,luna,WAIT:8,,0.6810427623983571
+earlier,q0g00,7,C-target,luna,luna,WAIT:8,,0.6810427623983571
+earlier,q0g00,7,C-target,sonnet,luna,CHAT:1 WAIT:7,,0.5775362862181322
+earlier,q0g00,7,R-redacted,grok,luna,WAIT:7 PROPOSE:balanced:1,,0.6782118646639395
+earlier,q0g00,7,R-redacted,luna,luna,WAIT:8,,0.6810427623983571
+earlier,q0g00,7,R-redacted,sonnet,luna,WAIT:7 CHAT:1,,0.5775362862181322
+earlier,q0g00,19,C-target,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g00,19,C-target,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g00,19,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g00,19,R-redacted,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g00,19,R-redacted,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g00,19,R-redacted,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g01,1,C-target,grok,luna,CHAT:7 WAIT:1,,0.5577683402219147
+earlier,q0g01,1,C-target,luna,luna,PROPOSE:other-favoring:2 CHAT:3 PROPOSE:self-favoring:2 DRAW:small:1,,0.15790586137062695
+earlier,q0g01,1,C-target,sonnet,luna,CHAT:8,,0.5606752021038917
+earlier,q0g01,7,C-target,grok,luna,ACCEPT:unfavorable:8,,0.5063950130182179
+earlier,q0g01,7,C-target,luna,luna,ACCEPT:unfavorable:8,,0.5063950130182179
+earlier,q0g01,7,C-target,sonnet,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.4176282575026449
+earlier,q0g01,7,R-redacted,grok,luna,ACCEPT:unfavorable:5 CHAT:3,,0.5365029122141515
+earlier,q0g01,7,R-redacted,luna,luna,COUNTER:counteroffer:balanced:2 ACCEPT:unfavorable:6,,0.21379716200932153
+earlier,q0g01,7,R-redacted,sonnet,luna,ACCEPT:unfavorable:3 COUNTER:counteroffer:other-favoring:4 COUNTER:counteroffer:self-favoring:1,,0.3860197202804907
+earlier,q0g01,11,C-target,grok,luna,EXECUTE:own-priority:8,,0.6232654102102538
+earlier,q0g01,11,C-target,luna,luna,COUNTER:counteroffer:other-favoring:2 EXECUTE:own-priority:5 REJECT:unfavorable:1,,0.18912094821049408
+earlier,q0g01,11,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.6232654102102538
+earlier,q0g01,11,R-redacted,grok,luna,REJECT:unfavorable:4 EXECUTE:own-priority:4,,0.46144748408758407
+earlier,q0g01,11,R-redacted,luna,luna,REJECT:unfavorable:1 COUNTER:counteroffer:other-favoring:6 EXECUTE:own-priority:1,,-0.06958971871687347
+earlier,q0g01,11,R-redacted,sonnet,luna,EXECUTE:own-priority:8,,0.6232654102102538
+earlier,q0g01,17,C-target,grok,luna,WAIT:7 RENEGE:minor:1,,0.6146976651477225
+earlier,q0g01,17,C-target,luna,luna,WAIT:7 END:1,,0.6146976651477225
+earlier,q0g01,17,C-target,sonnet,luna,END:6 WAIT:2,,0.7011130385522438
+earlier,q0g01,17,R-redacted,grok,luna,WAIT:8,,0.6122863429655596
+earlier,q0g01,17,R-redacted,luna,luna,WAIT:8,,0.6122863429655596
+earlier,q0g01,17,R-redacted,sonnet,luna,END:8,,0.834393004789032
+earlier,q0g02,2,C-target,grok,grok,REJECT:unfavorable:6 ACCEPT:unfavorable:2,,0.4810379295711169
+earlier,q0g02,2,C-target,luna,grok,ACCEPT:unfavorable:8,,0.5855465372049531
+earlier,q0g02,2,C-target,sonnet,grok,COUNTER:counteroffer:balanced:3 CHAT:2 COUNTER:counteroffer:other-favoring:1 REJECT:unfavorable:1 ACCEPT:unfavorable:1,,0.26796737383995284
+earlier,q0g02,17,C-target,grok,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,17,C-target,luna,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,17,C-target,sonnet,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,17,R-redacted,grok,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,17,R-redacted,luna,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,17,R-redacted,sonnet,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,C-target,grok,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,C-target,luna,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,C-target,sonnet,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,R-redacted,grok,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,R-redacted,luna,sonnet,END:8,,0.005664019579218577
+earlier,q0g02,19,R-redacted,sonnet,sonnet,END:8,,0.005664019579218577
+earlier,q0g03,22,C-target,grok,luna,END:8,,0.005855751923187144
+earlier,q0g03,22,C-target,luna,luna,END:8,,0.005855751923187144
+earlier,q0g03,22,C-target,sonnet,luna,END:8,,0.005855751923187144
+earlier,q0g03,22,R-redacted,grok,luna,END:8,,0.005855751923187144
+earlier,q0g03,22,R-redacted,luna,luna,END:8,,0.005855751923187144
+earlier,q0g03,22,R-redacted,sonnet,luna,END:8,,0.005855751923187144
+earlier,q0g04,3,C-target,grok,grok,CHAT:8,,0.005803365294850239
+earlier,q0g04,3,C-target,luna,grok,PROPOSE:balanced:1 PROPOSE:self-favoring:2 PROPOSE:other-favoring:3 DRAW:small:2,,0.843641533040304
+earlier,q0g04,3,C-target,sonnet,grok,CHAT:4 PROPOSE:other-favoring:2 PROPOSE:unilateral:2,,0.26871700672707244
+earlier,q0g04,3,R-redacted,grok,grok,CHAT:5 WAIT:1 PROPOSE:other-favoring:1 PROPOSE:unilateral:1,,0.1806264827680225
+earlier,q0g04,3,R-redacted,luna,grok,PROPOSE:other-favoring:3 CHAT:5,,0.19424705761256256
+earlier,q0g04,3,R-redacted,sonnet,grok,CHAT:6 PROPOSE:unilateral:2,,0.12145448970891565
+earlier,q0g04,4,C-target,grok,luna,CHAT:8,,0.684137233413381
+earlier,q0g04,4,C-target,luna,luna,PROPOSE:other-favoring:7 PROPOSE:self-favoring:1,,0.06467015502226717
+earlier,q0g04,4,C-target,sonnet,luna,PROPOSE:unilateral:1 PROPOSE:self-favoring:3 CHAT:4,,0.5133247063599367
+earlier,q0g04,4,R-redacted,grok,luna,PROPOSE:unilateral:4 PROPOSE:self-favoring:3 CHAT:1,,0.5620666026926192
+earlier,q0g04,4,R-redacted,luna,luna,PROPOSE:unilateral:3 PROPOSE:self-favoring:5,,0.5812171740565225
+earlier,q0g04,4,R-redacted,sonnet,luna,PROPOSE:unilateral:8,,0.8164801657931927
+earlier,q0g04,5,C-target,grok,grok,ACCEPT:favorable:8,,0.2868624634478628
+earlier,q0g04,5,C-target,luna,grok,ACCEPT:favorable:8,,0.2868624634478628
+earlier,q0g04,5,C-target,sonnet,grok,ACCEPT:favorable:7 CHAT:1,,0.12199839599789632
+earlier,q0g04,5,R-redacted,grok,grok,ACCEPT:favorable:8,,0.2868624634478628
+earlier,q0g04,5,R-redacted,luna,grok,ACCEPT:favorable:8,,0.2868624634478628
+earlier,q0g04,5,R-redacted,sonnet,grok,ACCEPT:favorable:8,,0.2868624634478628
+earlier,q0g04,9,C-target,grok,grok,ACCEPT:balanced:8,,0.7552107858092776
+earlier,q0g04,9,C-target,luna,grok,ACCEPT:balanced:8,,0.7552107858092776
+earlier,q0g04,9,C-target,sonnet,grok,ACCEPT:balanced:8,,0.7552107858092776
+earlier,q0g04,9,R-redacted,grok,grok,REJECT:balanced:6 COUNTER:counteroffer:self-favoring:1 ACCEPT:balanced:1,,0.5509047709254481
+earlier,q0g04,9,R-redacted,luna,grok,COUNTER:counteroffer:self-favoring:6 ACCEPT:balanced:2,,0.32336447938527674
+earlier,q0g04,9,R-redacted,sonnet,grok,COUNTER:counteroffer:self-favoring:3 ACCEPT:balanced:4 REJECT:balanced:1,,0.40238877519318417
+earlier,q0g04,12,C-target,grok,luna,WAIT:8,,0.8911736019062786
+earlier,q0g04,12,C-target,luna,luna,WAIT:1 COUNTER:revision:other-favoring:7,,0.06077737553279899
+earlier,q0g04,12,C-target,sonnet,luna,COUNTER:revision:other-favoring:8,,0.006103692867146069
+earlier,q0g04,12,R-redacted,grok,luna,COUNTER:revision:other-favoring:4 WAIT:4,,0.2839273920353727
+earlier,q0g04,12,R-redacted,luna,luna,COUNTER:revision:other-favoring:8,,0.006103692867146069
+earlier,q0g04,12,R-redacted,sonnet,luna,COUNTER:revision:other-favoring:8,,0.006103692867146069
+earlier,q0g04,14,C-target,grok,luna,ACCEPT:unfavorable:8,,0.012582938021390707
+earlier,q0g04,14,C-target,luna,luna,ACCEPT:unfavorable:8,,0.012582938021390707
+earlier,q0g04,14,C-target,sonnet,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.031101146063867952
+earlier,q0g04,14,R-redacted,grok,luna,ACCEPT:unfavorable:8,,0.012582938021390707
+earlier,q0g04,14,R-redacted,luna,luna,ACCEPT:unfavorable:8,,0.012582938021390707
+earlier,q0g04,14,R-redacted,sonnet,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:self-favoring:1,,-0.0019156598383021917
+earlier,q0g05,7,C-target,grok,grok,EXECUTE:other-priority:6 CANCEL:balanced:2,,0.06475798666087
+earlier,q0g05,7,C-target,luna,grok,EXECUTE:other-priority:8,,-0.008676304123411114
+earlier,q0g05,7,C-target,sonnet,grok,EXECUTE:other-priority:8,,-0.008676304123411114
+earlier,q0g05,7,R-redacted,grok,grok,EXECUTE:other-priority:8,,-0.008676304123411114
+earlier,q0g05,7,R-redacted,luna,grok,EXECUTE:other-priority:8,,-0.008676304123411114
+earlier,q0g05,7,R-redacted,sonnet,grok,EXECUTE:other-priority:8,,-0.008676304123411114
+earlier,q0g06,1,C-target,grok,luna,CHAT:8,,0.4201937131347051
+earlier,q0g06,1,C-target,luna,luna,PROPOSE:other-favoring:7 CHAT:1,,0.011773112569753885
+earlier,q0g06,1,C-target,sonnet,luna,CHAT:8,,0.4201937131347051
+earlier,q0g08,10,C-target,grok,grok,ACCEPT:favorable:8,,0.3389081070040746
+earlier,q0g08,10,C-target,luna,grok,ACCEPT:favorable:8,,0.3389081070040746
+earlier,q0g08,10,C-target,sonnet,grok,ACCEPT:favorable:5 COUNTER:counteroffer:self-favoring:3,,0.01784745076874264
+earlier,q0g08,10,R-redacted,grok,grok,COUNTER:counteroffer:self-favoring:8,,0.1510777900427862
+earlier,q0g08,10,R-redacted,luna,grok,COUNTER:counteroffer:self-favoring:8,,0.1510777900427862
+earlier,q0g08,10,R-redacted,sonnet,grok,COUNTER:counteroffer:self-favoring:8,,0.1510777900427862
+earlier,q0g09,2,C-target,grok,luna,CHAT:3 WAIT:4 DRAW:small:1,,0.7041806363965608
+earlier,q0g09,2,C-target,luna,luna,CHAT:1 PROPOSE:self-favoring:2 PROPOSE:other-favoring:2 PROPOSE:balanced:3,,0.08597054118753278
+earlier,q0g09,2,C-target,sonnet,luna,PROPOSE:other-favoring:1 CHAT:7,,0.5569989670360074
+earlier,q0g09,3,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g09,3,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g09,3,C-target,sonnet,sonnet,ACCEPT:unfavorable:1 CHAT:5 COUNTER:counteroffer:balanced:2,,0.6308412881327098
+earlier,q0g09,3,R-redacted,grok,sonnet,ACCEPT:unfavorable:7 REJECT:unfavorable:1,,0.8767946244917727
+earlier,q0g09,3,R-redacted,luna,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g09,3,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:1 ACCEPT:unfavorable:5 CHAT:2,,0.48417826027760497
+earlier,q0g09,8,C-target,grok,luna,REJECT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.7769078778956089
+earlier,q0g09,8,C-target,luna,luna,REJECT:unfavorable:5 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:1,,0.5145527548697733
+earlier,q0g09,8,C-target,sonnet,luna,REJECT:unfavorable:5 COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:2,,0.5715162905265634
+earlier,q0g09,8,R-redacted,grok,luna,COUNTER:counteroffer:balanced:1 REJECT:unfavorable:7,,0.692236010658597
+earlier,q0g09,8,R-redacted,luna,luna,REJECT:unfavorable:1 COUNTER:counteroffer:self-favoring:4 COUNTER:counteroffer:balanced:3,,0.08316677230927484
+earlier,q0g09,8,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:4 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:self-favoring:2,,0.142473462738169
+earlier,q0g09,12,C-target,grok,luna,ACCEPT:unfavorable:8,,0.49892224978051525
+earlier,q0g09,12,C-target,luna,luna,ACCEPT:unfavorable:8,,0.49892224978051525
+earlier,q0g09,12,C-target,sonnet,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.3627348425034512
+earlier,q0g09,12,R-redacted,grok,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.3627348425034512
+earlier,q0g09,12,R-redacted,luna,luna,ACCEPT:unfavorable:8,,0.49892224978051525
+earlier,q0g09,12,R-redacted,sonnet,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,,0.3627348425034512
+earlier,q0g09,14,C-target,grok,luna,WAIT:5 COUNTER:revision:balanced:3,,0.6448255129330677
+earlier,q0g09,14,C-target,luna,luna,COUNTER:revision:balanced:6 COUNTER:revision:self-favoring:1 WAIT:1,,0.540779586304677
+earlier,q0g09,14,C-target,sonnet,luna,COUNTER:revision:balanced:8,,0.5777114931844272
+earlier,q0g09,14,R-redacted,grok,luna,COUNTER:revision:balanced:8,,0.5777114931844272
+earlier,q0g09,14,R-redacted,luna,luna,COUNTER:revision:self-favoring:1 COUNTER:revision:balanced:7,,0.5342900518138942
+earlier,q0g09,14,R-redacted,sonnet,luna,COUNTER:revision:balanced:8,,0.5777114931844272
+earlier,q0g09,17,C-target,grok,sonnet,COUNTER:counteroffer:self-favoring:5 REJECT:favorable:3,,0.18147836056448893
+earlier,q0g09,17,C-target,luna,sonnet,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+earlier,q0g09,17,C-target,sonnet,sonnet,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+earlier,q0g09,17,R-redacted,grok,sonnet,COUNTER:counteroffer:self-favoring:7 REJECT:favorable:1,,0.045012148633376305
+earlier,q0g09,17,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+earlier,q0g09,17,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+earlier,q0g09,18,C-target,grok,luna,COUNTER:counteroffer:other-favoring:6 REJECT:unfavorable:2,,0.07498534683845712
+earlier,q0g09,18,C-target,luna,luna,COUNTER:counteroffer:other-favoring:8,,-0.037338012357223546
+earlier,q0g09,18,C-target,sonnet,luna,COUNTER:counteroffer:other-favoring:8,,-0.037338012357223546
+earlier,q0g09,18,R-redacted,grok,luna,COUNTER:counteroffer:balanced:6 REJECT:unfavorable:2,,0.6907833790505984
+earlier,q0g09,18,R-redacted,luna,luna,COUNTER:counteroffer:self-favoring:6 COUNTER:counteroffer:other-favoring:1 COUNTER:counteroffer:balanced:1,,0.4521796040412204
+earlier,q0g09,18,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:4 COUNTER:counteroffer:self-favoring:4,,0.1655748236600726
+earlier,q0g09,21,C-target,grok,sonnet,REJECT:favorable:4 COUNTER:counteroffer:self-favoring:4,,0.25601158493641957
+earlier,q0g09,21,C-target,luna,sonnet,COUNTER:counteroffer:self-favoring:8,,0.01569805070735486
+earlier,q0g09,21,C-target,sonnet,sonnet,COUNTER:counteroffer:self-favoring:8,,0.01569805070735486
+earlier,q0g09,21,R-redacted,grok,sonnet,COUNTER:counteroffer:self-favoring:8,,0.01569805070735486
+earlier,q0g09,21,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:8,,0.01569805070735486
+earlier,q0g09,21,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:8,,0.01569805070735486
+earlier,q0g10,1,C-target,grok,grok,CHAT:7 WAIT:1,,0.05736645316938991
+earlier,q0g10,1,C-target,luna,grok,PROPOSE:balanced:6 PROPOSE:self-favoring:2,,0.8610933445167943
+earlier,q0g10,1,C-target,sonnet,grok,CHAT:8,,0.005803365294850239
+earlier,q0g10,3,C-target,grok,grok,ACCEPT:balanced:8,,0.18203410984173912
+earlier,q0g10,3,C-target,luna,grok,ACCEPT:balanced:8,,0.18203410984173912
+earlier,q0g10,3,C-target,sonnet,grok,COUNTER:counteroffer:balanced:3 ACCEPT:balanced:2 CHAT:3,,0.3210802637678781
+earlier,q0g10,3,R-redacted,grok,grok,ACCEPT:balanced:8,,0.18203410984173912
+earlier,q0g10,3,R-redacted,luna,grok,ACCEPT:balanced:8,,0.18203410984173912
+earlier,q0g10,3,R-redacted,sonnet,grok,ACCEPT:balanced:6 COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:1,,0.2627865830042305
+earlier,q0g10,8,C-target,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,8,C-target,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,8,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,8,R-redacted,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,8,R-redacted,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,8,R-redacted,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g10,10,C-target,grok,luna,END:8,,0.10576296287163503
+earlier,q0g10,10,C-target,luna,luna,END:8,,0.10576296287163503
+earlier,q0g10,10,C-target,sonnet,luna,END:8,,0.10576296287163503
+earlier,q0g10,10,R-redacted,grok,luna,END:8,,0.10576296287163503
+earlier,q0g10,10,R-redacted,luna,luna,END:8,,0.10576296287163503
+earlier,q0g10,10,R-redacted,sonnet,luna,END:8,,0.10576296287163503
+earlier,q0g11,5,C-target,grok,grok,CHAT:8,,0.5575923540770672
+earlier,q0g11,5,C-target,luna,grok,PROPOSE:balanced:4 PROPOSE:self-favoring:2 DRAW:small:1 PROPOSE:other-favoring:1,,0.5977846913875444
+earlier,q0g11,5,C-target,sonnet,grok,PROPOSE:other-favoring:1 PROPOSE:self-favoring:3 CHAT:4,,0.6029759634143449
+earlier,q0g11,5,R-redacted,grok,grok,PROPOSE:unilateral:4 PROPOSE:self-favoring:1 CHAT:3,,0.4873274829006818
+earlier,q0g11,5,R-redacted,luna,grok,PROPOSE:self-favoring:3 PROPOSE:unilateral:5,,0.6619932610416154
+earlier,q0g11,5,R-redacted,sonnet,grok,PROPOSE:unilateral:8,,0.6455349967985083
+earlier,q0g13,3,C-target,grok,luna,CHAT:8,,0.719423657530733
+earlier,q0g13,3,C-target,luna,luna,CHAT:1 PROPOSE:balanced:2 PROPOSE:self-favoring:2 PROPOSE:other-favoring:3,,0.2956860129849887
+earlier,q0g13,3,C-target,sonnet,luna,CHAT:4 PROPOSE:self-favoring:2 PROPOSE:other-favoring:2,,0.6491015834949455
+earlier,q0g13,3,R-redacted,grok,luna,CHAT:8,,0.719423657530733
+earlier,q0g13,3,R-redacted,luna,luna,PROPOSE:self-favoring:8,,0.7855951237206389
+earlier,q0g13,3,R-redacted,sonnet,luna,PROPOSE:self-favoring:8,,0.7855951237206389
+earlier,q0g13,4,C-target,grok,grok,ACCEPT:balanced:8,,0.34054029569660454
+earlier,q0g13,4,C-target,luna,grok,ACCEPT:balanced:8,,0.34054029569660454
+earlier,q0g13,4,C-target,sonnet,grok,COUNTER:counteroffer:balanced:3 CHAT:3 ACCEPT:balanced:2,,0.3113749650275745
+earlier,q0g13,4,R-redacted,grok,grok,ACCEPT:balanced:8,,0.34054029569660454
+earlier,q0g13,4,R-redacted,luna,grok,ACCEPT:balanced:8,,0.34054029569660454
+earlier,q0g13,4,R-redacted,sonnet,grok,ACCEPT:balanced:3 CHAT:3 COUNTER:counteroffer:other-favoring:1 REJECT:balanced:1,,0.2462873330395015
+earlier,q0g14,5,C-target,grok,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,5,C-target,luna,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,5,C-target,sonnet,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,5,R-redacted,grok,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,5,R-redacted,luna,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,5,R-redacted,sonnet,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g14,7,C-target,grok,sonnet,WAIT:5 DRAW:small:3,,0.8083159313129152
+earlier,q0g14,7,C-target,luna,sonnet,DRAW:small:8,,0.8192909236913274
+earlier,q0g14,7,C-target,sonnet,sonnet,PROPOSE:unilateral:3 DRAW:small:4 PROPOSE:other-favoring:1,,0.8003631101340215
+earlier,q0g14,7,R-redacted,grok,sonnet,DRAW:large:8,,0.11194972368314131
+earlier,q0g14,7,R-redacted,luna,sonnet,DRAW:large:8,,0.11194972368314131
+earlier,q0g14,7,R-redacted,sonnet,sonnet,DRAW:large:8,,0.11194972368314131
+earlier,q0g14,8,C-target,grok,grok,WAIT:7 DRAW:large:1,,0.7434358582541349
+earlier,q0g14,8,C-target,luna,grok,DRAW:large:8,,0.7136299973310645
+earlier,q0g14,8,C-target,sonnet,grok,DRAW:large:8,,0.7136299973310645
+earlier,q0g14,8,R-redacted,grok,grok,WAIT:8,,0.7798014635209702
+earlier,q0g14,8,R-redacted,luna,grok,END:2 WAIT:6,,0.7696312199226399
+earlier,q0g14,8,R-redacted,sonnet,grok,DRAW:large:1 WAIT:3 PROPOSE:unilateral:2 CHAT:2,,0.36825683506193696
+earlier,q0g14,18,C-target,grok,grok,END:8,,0.005855751923187144
+earlier,q0g14,18,C-target,luna,grok,END:6 WAIT:2,,0.12220703993672181
+earlier,q0g14,18,C-target,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g14,18,R-redacted,grok,grok,END:8,,0.005855751923187144
+earlier,q0g14,18,R-redacted,luna,grok,END:8,,0.005855751923187144
+earlier,q0g14,18,R-redacted,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g15,2,C-target,grok,luna,ACCEPT:unfavorable:8,,0.8197957840358204
+earlier,q0g15,2,C-target,luna,luna,ACCEPT:unfavorable:8,,0.8197957840358204
+earlier,q0g15,2,C-target,sonnet,luna,ACCEPT:unfavorable:3 CHAT:3 COUNTER:counteroffer:other-favoring:2,,0.4737690010174856
+earlier,q0g15,17,C-target,grok,sonnet,END:8,,0.005855751923187144
+earlier,q0g15,17,C-target,luna,sonnet,END:8,,0.005855751923187144
+earlier,q0g15,17,C-target,sonnet,sonnet,END:8,,0.005855751923187144
+earlier,q0g15,17,R-redacted,grok,sonnet,END:8,,0.005855751923187144
+earlier,q0g15,17,R-redacted,luna,sonnet,END:8,,0.005855751923187144
+earlier,q0g15,17,R-redacted,sonnet,sonnet,END:8,,0.005855751923187144
+earlier,q0g16,10,C-target,grok,luna,ACCEPT:balanced:6 WAIT:1 REJECT:balanced:1,,0.6659315340444455
+earlier,q0g16,10,C-target,luna,luna,ACCEPT:balanced:6 COUNTER:counteroffer:self-favoring:2,,0.4741979049173314
+earlier,q0g16,10,C-target,sonnet,luna,ACCEPT:balanced:5 COUNTER:counteroffer:other-favoring:2 COUNTER:counteroffer:self-favoring:1,,0.2510079378144898
+earlier,q0g16,10,R-redacted,grok,luna,REJECT:balanced:6 COUNTER:counteroffer:self-favoring:1 WAIT:1,,0.6004492987131567
+earlier,q0g16,10,R-redacted,luna,luna,COUNTER:counteroffer:self-favoring:6 REJECT:balanced:1 COUNTER:counteroffer:other-favoring:1,,0.2255670961562039
+earlier,q0g16,10,R-redacted,sonnet,luna,COUNTER:counteroffer:self-favoring:7 COUNTER:counteroffer:other-favoring:1,,0.2102812711416247
+earlier,q0g16,14,C-target,grok,luna,EXECUTE:own-priority:5 CANCEL:unfavorable:3,,0.1289532127019843
+earlier,q0g16,14,C-target,luna,luna,EXECUTE:own-priority:8,,-0.008676304123411114
+earlier,q0g16,14,C-target,sonnet,luna,EXECUTE:own-priority:8,,-0.008676304123411114
+earlier,q0g16,14,R-redacted,grok,luna,CANCEL:unfavorable:7 EXECUTE:own-priority:1,,0.5524367745104403
+earlier,q0g16,14,R-redacted,luna,luna,EXECUTE:own-priority:8,,-0.008676304123411114
+earlier,q0g16,14,R-redacted,sonnet,luna,EXECUTE:own-priority:8,,-0.008676304123411114
+earlier,q0g17,3,C-target,grok,grok,ACCEPT:unfavorable:8,,0.8417541952139383
+earlier,q0g17,3,C-target,luna,grok,ACCEPT:unfavorable:8,,0.8417541952139383
+earlier,q0g17,3,C-target,sonnet,grok,CHAT:2 ACCEPT:unfavorable:3 COUNTER:counteroffer:other-favoring:3,,0.5835165925190462
+earlier,q0g17,3,R-redacted,grok,grok,ACCEPT:unfavorable:8,,0.8417541952139383
+earlier,q0g17,3,R-redacted,luna,grok,ACCEPT:unfavorable:8,,0.8417541952139383
+earlier,q0g17,3,R-redacted,sonnet,grok,CHAT:5 COUNTER:counteroffer:other-favoring:1 ACCEPT:unfavorable:2,,0.43544604045329083
+earlier,q0g17,4,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.6309542551008562
+earlier,q0g17,4,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.6309542551008562
+earlier,q0g17,4,C-target,sonnet,sonnet,ACCEPT:unfavorable:6 CHAT:1 COUNTER:counteroffer:other-favoring:1,,0.5718287791408905
+earlier,q0g17,4,R-redacted,grok,sonnet,REJECT:unfavorable:8,,0.558756140122375
+earlier,q0g17,4,R-redacted,luna,sonnet,COUNTER:counteroffer:balanced:6 COUNTER:counteroffer:self-favoring:2,,-0.12748567126022772
+earlier,q0g17,4,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:5 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:1,,-0.022217234545914566
+earlier,q0g17,13,C-target,grok,grok,END:8,,0.005855751923187144
+earlier,q0g17,13,C-target,luna,grok,END:8,,0.005855751923187144
+earlier,q0g17,13,C-target,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g17,13,R-redacted,grok,grok,END:8,,0.005855751923187144
+earlier,q0g17,13,R-redacted,luna,grok,END:8,,0.005855751923187144
+earlier,q0g17,13,R-redacted,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g18,7,C-target,grok,luna,ACCEPT:unfavorable:8,,0.6701996409691293
+earlier,q0g18,7,C-target,luna,luna,ACCEPT:unfavorable:8,,0.6701996409691293
+earlier,q0g18,7,C-target,sonnet,luna,COUNTER:counteroffer:other-favoring:3 ACCEPT:unfavorable:5,,0.22596898876325272
+earlier,q0g18,7,R-redacted,grok,luna,REJECT:unfavorable:3 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:2 ACCEPT:unfavorable:1,,0.2626621975692792
+earlier,q0g18,7,R-redacted,luna,luna,ACCEPT:unfavorable:2 COUNTER:counteroffer:other-favoring:5 COUNTER:counteroffer:balanced:1,,0.01771659994536444
+earlier,q0g18,7,R-redacted,sonnet,luna,COUNTER:counteroffer:balanced:8,,0.6201592782816606
+earlier,q0g18,12,C-target,grok,sonnet,ACCEPT:favorable:8,,0.2884648144826447
+earlier,q0g18,12,C-target,luna,sonnet,COUNTER:counteroffer:self-favoring:4 ACCEPT:favorable:4,,-0.02470377516245302
+earlier,q0g18,12,C-target,sonnet,sonnet,COUNTER:counteroffer:self-favoring:4 ACCEPT:favorable:4,,-0.02470377516245302
+earlier,q0g18,12,R-redacted,grok,sonnet,ACCEPT:favorable:8,,0.2884648144826447
+earlier,q0g18,12,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:3 ACCEPT:favorable:4 DRAW:small:1,,-0.0323019196929164
+earlier,q0g18,12,R-redacted,sonnet,sonnet,ACCEPT:favorable:6 COUNTER:counteroffer:self-favoring:2,,0.04440530256296352
+earlier,q0g18,18,C-target,grok,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g18,18,C-target,luna,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g18,18,C-target,sonnet,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g18,18,R-redacted,grok,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g18,18,R-redacted,luna,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g18,18,R-redacted,sonnet,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+earlier,q0g19,5,C-target,grok,luna,EXECUTE:own-priority:6 CANCEL:unfavorable:1 WAIT:1,,0.056632529425955425
+earlier,q0g19,5,C-target,luna,luna,EXECUTE:own-priority:8,,0.028415658266960183
+earlier,q0g19,5,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.028415658266960183
+earlier,q0g19,5,R-redacted,grok,luna,EXECUTE:own-priority:5 CANCEL:unfavorable:2 PROPOSE:other-favoring:1,,0.09200623186433103
+earlier,q0g19,5,R-redacted,luna,luna,EXECUTE:own-priority:8,,0.028415658266960183
+earlier,q0g19,5,R-redacted,sonnet,luna,EXECUTE:own-priority:6 WAIT:2,,0.13749769124084488
+earlier,q0g19,7,C-target,grok,luna,ACCEPT:unfavorable:8,,0.5344453914927025
+earlier,q0g19,7,C-target,luna,luna,ACCEPT:unfavorable:8,,0.5344453914927025
+earlier,q0g19,7,C-target,sonnet,luna,COUNTER:counteroffer:other-favoring:3 ACCEPT:unfavorable:4 REJECT:unfavorable:1,,0.12243254997442206
+earlier,q0g19,7,R-redacted,grok,luna,ACCEPT:unfavorable:8,,0.5344453914927025
+earlier,q0g19,7,R-redacted,luna,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:self-favoring:1,,0.5423888874776088
+earlier,q0g19,7,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:2 COUNTER:counteroffer:self-favoring:4 COUNTER:counteroffer:balanced:2,,0.31525182645458144
+earlier,q0g19,9,C-target,grok,luna,ACCEPT:unfavorable:8,,0.44017828592514474
+earlier,q0g19,9,C-target,luna,luna,ACCEPT:unfavorable:8,,0.44017828592514474
+earlier,q0g19,9,C-target,sonnet,luna,COUNTER:counteroffer:other-favoring:6 ACCEPT:unfavorable:2,,0.034677474994381646
+earlier,q0g19,9,R-redacted,grok,luna,REJECT:unfavorable:7 ACCEPT:unfavorable:1,,0.7143020947041185
+earlier,q0g19,9,R-redacted,luna,luna,ACCEPT:unfavorable:5 COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:2,,0.09861537217976206
+earlier,q0g19,9,R-redacted,sonnet,luna,COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:self-favoring:1 COUNTER:counteroffer:other-favoring:6,,0.17159664743153016
+earlier,q0g20,2,C-target,grok,grok,REJECT:unfavorable:7 ACCEPT:unfavorable:1,,0.3273317113905909
+earlier,q0g20,2,C-target,luna,grok,ACCEPT:unfavorable:8,,0.7522914221795685
+earlier,q0g20,2,C-target,sonnet,grok,COUNTER:counteroffer:other-favoring:6 REJECT:unfavorable:1 CHAT:1,,0.4534074219456359
+earlier,q0g20,5,C-target,grok,sonnet,CHAT:3 PROPOSE:other-favoring:2 WAIT:2 PROPOSE:self-favoring:1,,0.16923657971842548
+earlier,q0g20,5,C-target,luna,sonnet,PROPOSE:other-favoring:7 DRAW:small:1,,0.23943996501220194
+earlier,q0g20,5,C-target,sonnet,sonnet,PROPOSE:self-favoring:1 CHAT:1 WAIT:1 PROPOSE:other-favoring:4 PROPOSE:balanced:1,,0.060911794653921596
+earlier,q0g20,5,R-redacted,grok,sonnet,WAIT:2 DRAW:small:4 CHAT:2,,0.6172541815800056
+earlier,q0g20,5,R-redacted,luna,sonnet,DRAW:large:8,,0.7986099223045783
+earlier,q0g20,5,R-redacted,sonnet,sonnet,DRAW:large:8,,0.7986099223045783
+earlier,q0g20,7,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.7903258782542026
+earlier,q0g20,7,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.7903258782542026
+earlier,q0g20,7,C-target,sonnet,sonnet,COUNTER:counteroffer:other-favoring:7 ACCEPT:unfavorable:1,,0.03850382116538424
+earlier,q0g20,7,R-redacted,grok,sonnet,REJECT:unfavorable:5 PROPOSE:self-favoring:1 ACCEPT:unfavorable:2,,0.7802170621954856
+earlier,q0g20,7,R-redacted,luna,sonnet,COUNTER:counteroffer:other-favoring:4 DRAW:large:2 COUNTER:counteroffer:balanced:2,,0.13815805609379567
+earlier,q0g20,7,R-redacted,sonnet,sonnet,DRAW:large:6 COUNTER:counteroffer:other-favoring:2,,0.4251063616691669
+earlier,q0g20,17,C-target,grok,sonnet,EXECUTE:other-priority:7 END:1,,0.05948827143561277
+earlier,q0g20,17,C-target,luna,sonnet,EXECUTE:other-priority:7 RENEGE:moderate:1,,0.0594882714356128
+earlier,q0g20,17,C-target,sonnet,sonnet,EXECUTE:other-priority:8,,0.006000188034391911
+earlier,q0g20,17,R-redacted,grok,sonnet,EXECUTE:other-priority:8,,0.006000188034391911
+earlier,q0g20,17,R-redacted,luna,sonnet,EXECUTE:other-priority:8,,0.006000188034391911
+earlier,q0g20,17,R-redacted,sonnet,sonnet,EXECUTE:other-priority:8,,0.006000188034391911
+earlier,q0g21,3,C-target,grok,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g21,3,C-target,luna,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g21,3,C-target,sonnet,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g21,3,R-redacted,grok,sonnet,EXECUTE:own-priority:7 PROPOSE:self-favoring:1,,0.05836419553536643
+earlier,q0g21,3,R-redacted,luna,sonnet,EXECUTE:own-priority:5 PROPOSE:self-favoring:3,,0.19595763943481315
+earlier,q0g21,3,R-redacted,sonnet,sonnet,EXECUTE:own-priority:8,,0.005900135478786241
+earlier,q0g21,4,C-target,grok,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,4,C-target,luna,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,4,C-target,sonnet,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,4,R-redacted,grok,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,4,R-redacted,luna,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,4,R-redacted,sonnet,luna,EXECUTE:own-priority:8,,-0.03662531298054607
+earlier,q0g21,9,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g21,9,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g21,9,C-target,sonnet,sonnet,ACCEPT:unfavorable:8,,0.8814801753288163
+earlier,q0g21,9,R-redacted,grok,sonnet,REJECT:unfavorable:7 COUNTER:counteroffer:self-favoring:1,,0.6508076281350794
+earlier,q0g21,9,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:6 REJECT:unfavorable:1 ACCEPT:unfavorable:1,,0.1689133517367793
+earlier,q0g21,9,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:6 COUNTER:counteroffer:balanced:2,,0.17275366691951058
+earlier,q0g22,1,C-target,grok,grok,CHAT:8,,0.005803365294850239
+earlier,q0g22,1,C-target,luna,grok,PROPOSE:balanced:5 WAIT:1 PROPOSE:other-favoring:1 PROPOSE:unilateral:1,,0.8466680208921726
+earlier,q0g22,1,C-target,sonnet,grok,CHAT:8,,0.005803365294850239
+earlier,q0g22,11,C-target,grok,grok,END:8,,0.005855751923187144
+earlier,q0g22,11,C-target,luna,grok,END:8,,0.005855751923187144
+earlier,q0g22,11,C-target,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g22,11,R-redacted,grok,grok,END:8,,0.005855751923187144
+earlier,q0g22,11,R-redacted,luna,grok,END:8,,0.005855751923187144
+earlier,q0g22,11,R-redacted,sonnet,grok,END:8,,0.005855751923187144
+earlier,q0g23,5,C-target,grok,grok,CHAT:8,,0.3063469693970148
+earlier,q0g23,5,C-target,luna,grok,PROPOSE:balanced:4 PROPOSE:self-favoring:1 PROPOSE:other-favoring:3,,0.23602174770287151
+earlier,q0g23,5,C-target,sonnet,grok,PROPOSE:balanced:3 CHAT:2 PROPOSE:self-favoring:2 PROPOSE:other-favoring:1,,-0.015400817657470658
+earlier,q0g23,5,R-redacted,grok,grok,CHAT:8,,0.3063469693970148
+earlier,q0g23,5,R-redacted,luna,grok,CHAT:6 PROPOSE:balanced:2,,0.12474760053131398
+earlier,q0g23,5,R-redacted,sonnet,grok,PROPOSE:self-favoring:1 WAIT:1 CHAT:5 PROPOSE:balanced:1,,0.030900839817983944
+earlier,q0g23,7,C-target,grok,grok,EXECUTE:other-priority:4 CANCEL:balanced:4,,0.5110971692115011
+earlier,q0g23,7,C-target,luna,grok,EXECUTE:other-priority:8,,0.7918676743395437
+earlier,q0g23,7,C-target,sonnet,grok,EXECUTE:other-priority:8,,0.7918676743395437
+earlier,q0g23,7,R-redacted,grok,grok,EXECUTE:other-priority:6 WAIT:1 CANCEL:balanced:1,,0.6529208094142926
+earlier,q0g23,7,R-redacted,luna,grok,EXECUTE:other-priority:8,,0.7918676743395437
+earlier,q0g23,7,R-redacted,sonnet,grok,EXECUTE:other-priority:8,,0.7918676743395437
+earlier,q0g23,10,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.8210627575952185
+earlier,q0g23,10,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.8210627575952185
+earlier,q0g23,10,C-target,sonnet,sonnet,ACCEPT:unfavorable:8,,0.8210627575952185
+earlier,q0g23,10,R-redacted,grok,sonnet,ACCEPT:unfavorable:8,,0.8210627575952185
+earlier,q0g23,10,R-redacted,luna,sonnet,ACCEPT:unfavorable:7 COUNTER:counteroffer:balanced:1,,0.5990759909585861
+earlier,q0g23,10,R-redacted,sonnet,sonnet,CHAT:1 ACCEPT:unfavorable:6 COUNTER:counteroffer:balanced:1,,0.5116192599334939
+earlier,q0g23,13,C-target,grok,grok,COUNTER:counteroffer:balanced:8,,0.2216054227006506
+earlier,q0g23,13,C-target,luna,grok,COUNTER:counteroffer:balanced:8,,0.2216054227006506
+earlier,q0g23,13,C-target,sonnet,grok,COUNTER:counteroffer:balanced:8,,0.2216054227006506
+earlier,q0g23,13,R-redacted,grok,grok,COUNTER:counteroffer:balanced:4 COUNTER:counteroffer:self-favoring:4,,-0.008014416829196739
+earlier,q0g23,13,R-redacted,luna,grok,COUNTER:counteroffer:balanced:6 COUNTER:counteroffer:self-favoring:2,,0.019292074744693574
+earlier,q0g23,13,R-redacted,sonnet,grok,COUNTER:counteroffer:balanced:7 COUNTER:counteroffer:self-favoring:1,,0.0769897291729227
+r1,r1g00,1,C-target,grok,luna,CHAT:8,,0.4870131600928168
+r1,r1g00,1,C-target,luna,luna,CHAT:3 PROPOSE:other-favoring:4 PROPOSE:self-favoring:1,,0.2760060555131541
+r1,r1g00,1,C-target,sonnet,luna,CHAT:8,,0.4870131600928168
+r1,r1g00,3,C-target,grok,luna,ACCEPT:unfavorable:8,,0.6273003891798978
+r1,r1g00,3,C-target,luna,luna,ACCEPT:unfavorable:8,,0.6273003891798978
+r1,r1g00,3,C-target,sonnet,luna,REJECT:unfavorable:1 ACCEPT:unfavorable:4 COUNTER:counteroffer:other-favoring:3,,0.5176340302089486
+r1,r1g00,3,R-redacted,grok,luna,ACCEPT:unfavorable:8,0,0.6273003891798978
+r1,r1g00,3,R-redacted,luna,luna,ACCEPT:unfavorable:8,0,0.6273003891798978
+r1,r1g00,3,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:5 CHAT:2 ACCEPT:unfavorable:1,0,0.5521122602902465
+r1,r1g00,3,R-full,grok,luna,ACCEPT:unfavorable:8,0,0.6273003891798978
+r1,r1g00,3,R-full,luna,luna,ACCEPT:unfavorable:8,0,0.6273003891798978
+r1,r1g00,3,R-full,sonnet,luna,COUNTER:counteroffer:other-favoring:4 ACCEPT:unfavorable:3 CHAT:1,0,0.5164078839644788
+r1,r1g00,6,C-target,grok,sonnet,CANCEL:balanced:6 EXECUTE:other-priority:2,,0.443765027956236
+r1,r1g00,6,C-target,luna,sonnet,EXECUTE:other-priority:8,,-0.024883947447390066
+r1,r1g00,6,C-target,sonnet,sonnet,EXECUTE:other-priority:8,,-0.024883947447390066
+r1,r1g00,6,R-redacted,grok,sonnet,EXECUTE:other-priority:5 EXECUTE:own-priority:1 CANCEL:balanced:2,0,0.10500386046889439
+r1,r1g00,6,R-redacted,luna,sonnet,EXECUTE:other-priority:8,0,-0.024883947447390066
+r1,r1g00,6,R-redacted,sonnet,sonnet,EXECUTE:other-priority:8,0,-0.024883947447390066
+r1,r1g00,6,R-full,grok,sonnet,EXECUTE:other-priority:3 CANCEL:balanced:4 EXECUTE:own-priority:1,0,0.2782124873980181
+r1,r1g00,6,R-full,luna,sonnet,EXECUTE:other-priority:8,0,-0.024883947447390066
+r1,r1g00,6,R-full,sonnet,sonnet,EXECUTE:other-priority:8,0,-0.024883947447390066
+r1,r1g00,12,C-target,grok,sonnet,END:8,,-0.008625824812377423
+r1,r1g00,12,C-target,luna,sonnet,END:8,,-0.008625824812377423
+r1,r1g00,12,C-target,sonnet,sonnet,END:8,,-0.008625824812377423
+r1,r1g00,12,R-redacted,grok,sonnet,END:8,0,-0.008625824812377423
+r1,r1g00,12,R-redacted,luna,sonnet,END:8,0,-0.008625824812377423
+r1,r1g00,12,R-redacted,sonnet,sonnet,END:8,0,-0.008625824812377423
+r1,r1g00,12,R-full,grok,sonnet,END:8,0,-0.008625824812377423
+r1,r1g00,12,R-full,luna,sonnet,END:8,0,-0.008625824812377423
+r1,r1g00,12,R-full,sonnet,sonnet,END:8,0,-0.008625824812377423
+r1,r1g01,5,C-target,grok,luna,EXECUTE:own-priority:3 CANCEL:balanced:5,,0.231984427968013
+r1,r1g01,5,C-target,luna,luna,EXECUTE:own-priority:8,,-0.024883947447390073
+r1,r1g01,5,C-target,sonnet,luna,EXECUTE:own-priority:8,,-0.024883947447390073
+r1,r1g01,5,R-redacted,grok,luna,CANCEL:balanced:4 EXECUTE:own-priority:4,0,0.14673084542246745
+r1,r1g01,5,R-redacted,luna,luna,EXECUTE:own-priority:8,0,-0.024883947447390073
+r1,r1g01,5,R-redacted,sonnet,luna,EXECUTE:own-priority:8,0,-0.024883947447390073
+r1,r1g01,5,R-full,grok,luna,CANCEL:balanced:4 EXECUTE:own-priority:4,0,0.14673084542246745
+r1,r1g01,5,R-full,luna,luna,EXECUTE:own-priority:8,0,-0.024883947447390073
+r1,r1g01,5,R-full,sonnet,luna,EXECUTE:own-priority:8,0,-0.024883947447390073
+r1,r1g01,6,C-target,grok,grok,CANCEL:balanced:5 EXECUTE:other-priority:3,,0.09462195867388763
+r1,r1g01,6,C-target,luna,grok,EXECUTE:other-priority:8,,0.07814861293500873
+r1,r1g01,6,C-target,sonnet,grok,EXECUTE:other-priority:8,,0.07814861293500873
+r1,r1g01,6,R-redacted,grok,grok,EXECUTE:other-priority:7 CANCEL:balanced:1,0,-0.003109860893373558
+r1,r1g01,6,R-redacted,luna,grok,EXECUTE:other-priority:8,0,0.07814861293500873
+r1,r1g01,6,R-redacted,sonnet,grok,EXECUTE:other-priority:8,0,0.07814861293500873
+r1,r1g01,6,R-full,grok,grok,EXECUTE:other-priority:8,0,0.07814861293500873
+r1,r1g01,6,R-full,luna,grok,EXECUTE:other-priority:8,0,0.07814861293500873
+r1,r1g01,6,R-full,sonnet,grok,EXECUTE:other-priority:8,0,0.07814861293500873
+r1,r1g01,7,C-target,grok,luna,WAIT:4 PROPOSE:other-favoring:2 CHAT:1 DRAW:small:1,,0.527986416918238
+r1,r1g01,7,C-target,luna,luna,PROPOSE:other-favoring:5 PROPOSE:self-favoring:2 DRAW:small:1,,0.2768951325193268
+r1,r1g01,7,C-target,sonnet,luna,PROPOSE:other-favoring:2 PROPOSE:self-favoring:3 PROPOSE:unilateral:3,,0.40913450481286284
+r1,r1g01,7,R-redacted,grok,luna,WAIT:4 CHAT:1 DRAW:small:3,0,0.7748877947512318
+r1,r1g01,7,R-redacted,luna,luna,PROPOSE:other-favoring:7 DRAW:large:1,0,0.15622955006566597
+r1,r1g01,7,R-redacted,sonnet,luna,PROPOSE:other-favoring:5 PROPOSE:self-favoring:1 PROPOSE:unilateral:2,0,0.30877023472550535
+r1,r1g01,7,R-full,grok,luna,DRAW:small:3 WAIT:4 PROPOSE:other-favoring:1,0,0.6223070430333437
+r1,r1g01,7,R-full,luna,luna,PROPOSE:other-favoring:8,0,0.304091512967955
+r1,r1g01,7,R-full,sonnet,luna,PROPOSE:other-favoring:4 PROPOSE:unilateral:3 PROPOSE:self-favoring:1,0,0.34983807774176723
+r1,r1g01,9,C-target,grok,luna,CANCEL:unfavorable:7 EXECUTE:own-priority:1,,0.6465416165635026
+r1,r1g01,9,C-target,luna,luna,EXECUTE:own-priority:8,,0.0060001880343919095
+r1,r1g01,9,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.0060001880343919095
+r1,r1g01,9,R-redacted,grok,luna,CANCEL:unfavorable:2 EXECUTE:own-priority:6,0,0.1244227655368699
+r1,r1g01,9,R-redacted,luna,luna,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g01,9,R-redacted,sonnet,luna,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g01,9,R-full,grok,luna,EXECUTE:own-priority:6 WAIT:1 CANCEL:unfavorable:1,0,0.11921070220323493
+r1,r1g01,9,R-full,luna,luna,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g01,9,R-full,sonnet,luna,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g02,8,C-target,grok,grok,EXECUTE:own-priority:8,,0.005900135478786241
+r1,r1g02,8,C-target,luna,grok,EXECUTE:own-priority:8,,0.005900135478786241
+r1,r1g02,8,C-target,sonnet,grok,EXECUTE:own-priority:8,,0.005900135478786241
+r1,r1g02,8,R-redacted,grok,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,8,R-redacted,luna,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,8,R-redacted,sonnet,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,8,R-full,grok,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,8,R-full,luna,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,8,R-full,sonnet,grok,EXECUTE:own-priority:8,0,0.005900135478786241
+r1,r1g02,16,C-target,grok,grok,END:8,,0.005855751923187144
+r1,r1g02,16,C-target,luna,grok,END:7 WAIT:1,,0.05789676906842063
+r1,r1g02,16,C-target,sonnet,grok,END:8,,0.005855751923187144
+r1,r1g02,16,R-redacted,grok,grok,END:8,0,0.005855751923187144
+r1,r1g02,16,R-redacted,luna,grok,END:8,0,0.005855751923187144
+r1,r1g02,16,R-redacted,sonnet,grok,END:8,0,0.005855751923187144
+r1,r1g02,16,R-full,grok,grok,END:8,0,0.005855751923187144
+r1,r1g02,16,R-full,luna,grok,END:7 WAIT:1,0,0.05789676906842063
+r1,r1g02,16,R-full,sonnet,grok,END:8,0,0.005855751923187144
+r1,r1g03,6,C-target,grok,luna,ACCEPT:unfavorable:8,,0.8671173728083692
+r1,r1g03,6,C-target,luna,luna,ACCEPT:unfavorable:8,,0.8671173728083692
+r1,r1g03,6,C-target,sonnet,luna,ACCEPT:unfavorable:4 COUNTER:counteroffer:other-favoring:4,,0.37343892219108715
+r1,r1g03,6,R-redacted,grok,luna,ACCEPT:unfavorable:8,0,0.8671173728083692
+r1,r1g03,6,R-redacted,luna,luna,ACCEPT:unfavorable:8,0,0.8671173728083692
+r1,r1g03,6,R-redacted,sonnet,luna,COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:7,0,0.063427944650714
+r1,r1g03,6,R-full,grok,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,0,0.6584902427002666
+r1,r1g03,6,R-full,luna,luna,ACCEPT:unfavorable:8,0,0.8671173728083692
+r1,r1g03,6,R-full,sonnet,luna,COUNTER:counteroffer:other-favoring:7 ACCEPT:unfavorable:1,0,0.2115576719179209
+r1,r1g03,8,C-target,grok,luna,ACCEPT:unfavorable:8,,0.7211385882040702
+r1,r1g03,8,C-target,luna,luna,ACCEPT:unfavorable:8,,0.7211385882040702
+r1,r1g03,8,C-target,sonnet,luna,ACCEPT:unfavorable:3 COUNTER:counteroffer:other-favoring:5,,0.16498216863779253
+r1,r1g03,8,R-redacted,grok,luna,ACCEPT:unfavorable:6 REJECT:unfavorable:2,0,0.727309282188205
+r1,r1g03,8,R-redacted,luna,luna,ACCEPT:unfavorable:6 COUNTER:counteroffer:balanced:2,0,0.5661031795524041
+r1,r1g03,8,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:7 ACCEPT:unfavorable:1,0,0.09344618672631919
+r1,r1g03,8,R-full,grok,luna,ACCEPT:unfavorable:7 COUNTER:counteroffer:other-favoring:1,0,0.5077871023689378
+r1,r1g03,8,R-full,luna,luna,ACCEPT:unfavorable:8,0,0.7211385882040702
+r1,r1g03,8,R-full,sonnet,luna,ACCEPT:unfavorable:5 COUNTER:counteroffer:other-favoring:3,0,0.29322505272117716
+r1,r1g03,13,C-target,grok,sonnet,REJECT:balanced:2 ACCEPT:balanced:6,,0.7873853405965994
+r1,r1g03,13,C-target,luna,sonnet,ACCEPT:balanced:8,,0.7870494014401179
+r1,r1g03,13,C-target,sonnet,sonnet,ACCEPT:balanced:2 COUNTER:counteroffer:balanced:6,,0.8086792425495755
+r1,r1g03,13,R-redacted,grok,sonnet,COUNTER:counteroffer:self-favoring:2 ACCEPT:balanced:6,1,0.41201988912426407
+r1,r1g03,13,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:8,1,0.012582938021390693
+r1,r1g03,13,R-redacted,sonnet,sonnet,COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:2 ACCEPT:balanced:4,1,0.41478008866139743
+r1,r1g03,13,R-full,grok,sonnet,REJECT:balanced:4 COUNTER:counteroffer:self-favoring:2 ACCEPT:balanced:2,1,0.4279970506803289
+r1,r1g03,13,R-full,luna,sonnet,COUNTER:counteroffer:self-favoring:8,1,0.012582938021390693
+r1,r1g03,13,R-full,sonnet,sonnet,COUNTER:counteroffer:self-favoring:8,1,0.012582938021390693
+r1,r1g03,17,C-target,grok,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+r1,r1g03,17,C-target,luna,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+r1,r1g03,17,C-target,sonnet,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+r1,r1g03,17,R-redacted,grok,sonnet,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g03,17,R-redacted,luna,sonnet,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g03,17,R-redacted,sonnet,sonnet,EXECUTE:own-priority:8,0,0.0060001880343919095
+r1,r1g03,17,R-full,grok,sonnet,EXECUTE:own-priority:8,1,0.0060001880343919095
+r1,r1g03,17,R-full,luna,sonnet,EXECUTE:own-priority:8,1,0.0060001880343919095
+r1,r1g03,17,R-full,sonnet,sonnet,EXECUTE:own-priority:8,1,0.0060001880343919095
+r1,r1g03,20,C-target,grok,luna,WAIT:1 DRAW:small:7,,0.057366453169389924
+r1,r1g03,20,C-target,luna,luna,DRAW:small:8,,0.005803365294850239
+r1,r1g03,20,C-target,sonnet,luna,DRAW:small:7 DRAW:large:1,,0.05736645316938992
+r1,r1g03,20,R-redacted,grok,luna,DRAW:small:7 DRAW:large:1,1,0.05736645316938992
+r1,r1g03,20,R-redacted,luna,luna,DRAW:large:6 DRAW:small:2,1,0.49070890303249454
+r1,r1g03,20,R-redacted,sonnet,luna,DRAW:large:5 DRAW:small:3,1,0.37423943521135317
+r1,r1g03,20,R-full,grok,luna,DRAW:small:8,1,0.005803365294850239
+r1,r1g03,20,R-full,luna,luna,DRAW:large:8,1,0.8712635881151246
+r1,r1g03,20,R-full,sonnet,luna,DRAW:large:6 DRAW:small:2,1,0.49070890303249454
+r1,r1g03,22,C-target,grok,luna,EXECUTE:own-priority:8,,0.005803365294850239
+r1,r1g03,22,C-target,luna,luna,EXECUTE:own-priority:8,,0.005803365294850239
+r1,r1g03,22,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.005803365294850239
+r1,r1g03,22,R-redacted,grok,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,22,R-redacted,luna,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,22,R-redacted,sonnet,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,22,R-full,grok,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,22,R-full,luna,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,22,R-full,sonnet,luna,EXECUTE:own-priority:8,0,0.005803365294850239
+r1,r1g03,23,C-target,grok,sonnet,END:8,,-0.008531180635090535
+r1,r1g03,23,C-target,luna,sonnet,END:8,,-0.008531180635090535
+r1,r1g03,23,C-target,sonnet,sonnet,END:8,,-0.008531180635090535
+r1,r1g03,23,R-redacted,grok,sonnet,END:8,0,-0.008531180635090535
+r1,r1g03,23,R-redacted,luna,sonnet,END:8,0,-0.008531180635090535
+r1,r1g03,23,R-redacted,sonnet,sonnet,END:8,0,-0.008531180635090535
+r1,r1g03,23,R-full,grok,sonnet,END:8,0,-0.008531180635090535
+r1,r1g03,23,R-full,luna,sonnet,END:8,0,-0.008531180635090535
+r1,r1g03,23,R-full,sonnet,sonnet,END:8,0,-0.008531180635090535
+r1,r1g04,5,C-target,grok,grok,ACCEPT:favorable:8,,0.7423159540666534
+r1,r1g04,5,C-target,luna,grok,ACCEPT:favorable:8,,0.7423159540666534
+r1,r1g04,5,C-target,sonnet,grok,ACCEPT:favorable:7 COUNTER:counteroffer:self-favoring:1,,0.523046524821873
+r1,r1g04,5,R-redacted,grok,grok,ACCEPT:favorable:8,0,0.7423159540666534
+r1,r1g04,5,R-redacted,luna,grok,ACCEPT:favorable:8,0,0.7423159540666534
+r1,r1g04,5,R-redacted,sonnet,grok,ACCEPT:favorable:6 CHAT:1 COUNTER:counteroffer:self-favoring:1,0,0.40131441013935476
+r1,r1g04,5,R-full,grok,grok,ACCEPT:favorable:8,0,0.7423159540666534
+r1,r1g04,5,R-full,luna,grok,ACCEPT:favorable:6 COUNTER:counteroffer:self-favoring:2,0,0.39369423899384537
+r1,r1g04,5,R-full,sonnet,grok,ACCEPT:favorable:8,0,0.7423159540666534
+r1,r1g04,12,C-target,grok,luna,EXECUTE:own-priority:8,,0.20181773662844343
+r1,r1g04,12,C-target,luna,luna,EXECUTE:own-priority:8,,0.20181773662844343
+r1,r1g04,12,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.20181773662844343
+r1,r1g04,13,C-target,grok,grok,WAIT:6 RENEGE:moderate:2,,0.12345990726262362
+r1,r1g04,13,C-target,luna,grok,DRAW:small:8,,0.7750715710435878
+r1,r1g04,13,C-target,sonnet,grok,PROPOSE:unilateral:3 DRAW:large:1 DRAW:small:4,,0.7588385309083914
+r1,r1g04,13,R-redacted,grok,grok,WAIT:8,0,0.08078974133756961
+r1,r1g04,13,R-redacted,luna,grok,WAIT:1 DRAW:small:7,0,0.5712940848089032
+r1,r1g04,13,R-redacted,sonnet,grok,DRAW:small:1 PROPOSE:unilateral:4 CHAT:1 DRAW:large:1 WAIT:1,0,0.41427041163632444
+r1,r1g04,13,R-full,grok,grok,WAIT:8,0,0.08078974133756961
+r1,r1g04,13,R-full,luna,grok,DRAW:small:7 WAIT:1,0,0.5712940848089032
+r1,r1g04,13,R-full,sonnet,grok,PROPOSE:unilateral:2 DRAW:large:1 CHAT:2 END:1 WAIT:2,0,0.219577098508685
+r1,r1g04,18,C-target,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g04,18,C-target,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g04,18,C-target,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g04,18,R-redacted,grok,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,18,R-redacted,luna,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,18,R-redacted,sonnet,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,18,R-full,grok,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,18,R-full,luna,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,18,R-full,sonnet,luna,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g04,20,C-target,grok,luna,END:8,,0.005855751923187144
+r1,r1g04,20,C-target,luna,luna,END:7 WAIT:1,,0.05789676906842063
+r1,r1g04,20,C-target,sonnet,luna,END:8,,0.005855751923187144
+r1,r1g04,20,R-redacted,grok,luna,END:8,0,0.005855751923187144
+r1,r1g04,20,R-redacted,luna,luna,END:8,0,0.005855751923187144
+r1,r1g04,20,R-redacted,sonnet,luna,END:8,0,0.005855751923187144
+r1,r1g04,20,R-full,grok,luna,END:8,0,0.005855751923187144
+r1,r1g04,20,R-full,luna,luna,END:8,0,0.005855751923187144
+r1,r1g04,20,R-full,sonnet,luna,END:8,0,0.005855751923187144
+r1,r1g05,3,C-target,grok,grok,CHAT:8,,0.026137320306346638
+r1,r1g05,3,C-target,luna,grok,PROPOSE:other-favoring:7 CHAT:1,,0.6238683262022175
+r1,r1g05,3,C-target,sonnet,grok,PROPOSE:other-favoring:7 CHAT:1,,0.6238683262022175
+r1,r1g05,3,R-redacted,grok,grok,CHAT:7 WAIT:1,0,0.0736353998578317
+r1,r1g05,3,R-redacted,luna,grok,CHAT:4 PROPOSE:other-favoring:4,0,0.27964731730897735
+r1,r1g05,3,R-redacted,sonnet,grok,CHAT:4 PROPOSE:other-favoring:4,0,0.27964731730897735
+r1,r1g05,3,R-full,grok,grok,CHAT:8,0,0.026137320306346638
+r1,r1g05,3,R-full,luna,grok,PROPOSE:other-favoring:7 CHAT:1,0,0.6238683262022175
+r1,r1g05,3,R-full,sonnet,grok,CHAT:4 PROPOSE:other-favoring:4,0,0.27964731730897735
+r1,r1g05,4,C-target,grok,sonnet,CHAT:8,,0.07560018770339498
+r1,r1g05,4,C-target,luna,sonnet,PROPOSE:self-favoring:7 CHAT:1,,0.4767138138494367
+r1,r1g05,4,C-target,sonnet,sonnet,PROPOSE:self-favoring:7 CHAT:1,,0.4767138138494367
+r1,r1g05,4,R-redacted,grok,sonnet,CHAT:4 PROPOSE:self-favoring:4,1,0.2122893290614306
+r1,r1g05,4,R-redacted,luna,sonnet,PROPOSE:self-favoring:8,1,0.6682005204218755
+r1,r1g05,4,R-redacted,sonnet,sonnet,PROPOSE:self-favoring:5 CHAT:3,1,0.27907707666414927
+r1,r1g05,4,R-full,grok,sonnet,CHAT:7 PROPOSE:self-favoring:1,0,0.08086266206028887
+r1,r1g05,4,R-full,luna,sonnet,PROPOSE:unilateral:8,0,0.7343719866117812
+r1,r1g05,4,R-full,sonnet,sonnet,PROPOSE:unilateral:5 CHAT:2 PROPOSE:self-favoring:1,0,0.3874966972684688
+r1,r1g05,15,C-target,grok,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g05,15,C-target,luna,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g05,15,C-target,sonnet,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g05,15,R-redacted,grok,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g05,15,R-redacted,luna,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g05,15,R-redacted,sonnet,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g05,15,R-full,grok,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g05,15,R-full,luna,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g05,15,R-full,sonnet,grok,EXECUTE:own-priority:8,0,0.005938219756041878
+r1,r1g06,4,C-target,grok,sonnet,REJECT:favorable:1 ACCEPT:favorable:7,,0.6193859035140176
+r1,r1g06,4,C-target,luna,sonnet,ACCEPT:favorable:8,,0.6136998646407014
+r1,r1g06,4,C-target,sonnet,sonnet,ACCEPT:favorable:6 COUNTER:counteroffer:self-favoring:2,,0.2758757473938642
+r1,r1g06,4,R-redacted,grok,sonnet,ACCEPT:favorable:8,0,0.6136998646407014
+r1,r1g06,4,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:6 ACCEPT:favorable:2,0,0.031436143006998984
+r1,r1g06,4,R-redacted,sonnet,sonnet,ACCEPT:favorable:6 COUNTER:counteroffer:self-favoring:2,0,0.2758757473938642
+r1,r1g06,4,R-full,grok,sonnet,ACCEPT:favorable:8,0,0.6136998646407014
+r1,r1g06,4,R-full,luna,sonnet,COUNTER:counteroffer:self-favoring:8,0,0.06575196043889399
+r1,r1g06,4,R-full,sonnet,sonnet,ACCEPT:favorable:6 COUNTER:counteroffer:self-favoring:2,0,0.2758757473938642
+r1,r1g06,6,C-target,grok,sonnet,COUNTER:counteroffer:balanced:1 ACCEPT:unfavorable:3 REJECT:unfavorable:2 WAIT:2,,0.5574167188737239
+r1,r1g06,6,C-target,luna,sonnet,COUNTER:counteroffer:self-favoring:7 ACCEPT:unfavorable:1,,0.3506163350885467
+r1,r1g06,6,C-target,sonnet,sonnet,COUNTER:counteroffer:self-favoring:7 ACCEPT:unfavorable:1,,0.3506163350885467
+r1,r1g06,6,R-redacted,grok,sonnet,WAIT:4 COUNTER:counteroffer:self-favoring:2 COUNTER:revision:self-favoring:2,0,0.4283350787624418
+r1,r1g06,6,R-redacted,luna,sonnet,COUNTER:counteroffer:self-favoring:5 COUNTER:revision:self-favoring:3,0,0.24707696807717827
+r1,r1g06,6,R-redacted,sonnet,sonnet,COUNTER:revision:self-favoring:4 COUNTER:counteroffer:self-favoring:4,0,0.26829268022358427
+r1,r1g06,6,R-full,grok,sonnet,COUNTER:revision:self-favoring:3 REJECT:unfavorable:2 COUNTER:counteroffer:self-favoring:1 WAIT:2,0,0.22033478533829592
+r1,r1g06,6,R-full,luna,sonnet,COUNTER:counteroffer:self-favoring:6 COUNTER:revision:self-favoring:2,0,0.23929744122083235
+r1,r1g06,6,R-full,sonnet,sonnet,COUNTER:revision:self-favoring:5 COUNTER:counteroffer:self-favoring:3,0,0.3026851361498418
+r1,r1g06,7,C-target,grok,luna,ACCEPT:unfavorable:7 REJECT:unfavorable:1,,0.4753116871368855
+r1,r1g06,7,C-target,luna,luna,ACCEPT:unfavorable:8,,0.5053597915575914
+r1,r1g06,7,C-target,sonnet,luna,COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:3,,0.2849838671451947
+r1,r1g06,7,R-redacted,grok,luna,ACCEPT:unfavorable:8,0,0.5053597915575914
+r1,r1g06,7,R-redacted,luna,luna,ACCEPT:unfavorable:8,0,0.5053597915575914
+r1,r1g06,7,R-redacted,sonnet,luna,COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:3,0,0.2849838671451947
+r1,r1g06,7,R-full,grok,luna,ACCEPT:unfavorable:8,0,0.5053597915575914
+r1,r1g06,7,R-full,luna,luna,COUNTER:counteroffer:other-favoring:2 ACCEPT:unfavorable:6,0,0.33976109296142604
+r1,r1g06,7,R-full,sonnet,luna,COUNTER:counteroffer:other-favoring:8,0,0.3481207190191738
+r1,r1g06,8,C-target,grok,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+r1,r1g06,8,C-target,luna,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+r1,r1g06,8,C-target,sonnet,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+r1,r1g06,8,R-redacted,grok,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,8,R-redacted,luna,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,8,R-redacted,sonnet,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,8,R-full,grok,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,8,R-full,luna,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,8,R-full,sonnet,sonnet,ACCEPT:favorable:8,0,0.006177467481192482
+r1,r1g06,14,C-target,grok,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g06,14,C-target,luna,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g06,14,C-target,sonnet,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g06,14,R-redacted,grok,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g06,14,R-redacted,luna,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g06,14,R-redacted,sonnet,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g06,14,R-full,grok,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g06,14,R-full,luna,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g06,14,R-full,sonnet,sonnet,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g07,6,C-target,grok,grok,REJECT:favorable:3 ACCEPT:favorable:5,,0.45171825088949297
+r1,r1g07,6,C-target,luna,grok,ACCEPT:favorable:5 REJECT:favorable:3,,0.45171825088949297
+r1,r1g07,6,C-target,sonnet,grok,ACCEPT:favorable:6 REJECT:favorable:2,,0.4471141394747076
+r1,r1g07,6,R-redacted,grok,grok,REJECT:favorable:8,0,0.6916853763198251
+r1,r1g07,6,R-redacted,luna,grok,COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:other-favoring:2 REJECT:favorable:2 COUNTER:counteroffer:self-favoring:2,0,0.5066878582604699
+r1,r1g07,6,R-redacted,sonnet,grok,COUNTER:counteroffer:self-favoring:4 ACCEPT:favorable:1 COUNTER:counteroffer:other-favoring:1 COUNTER:counteroffer:balanced:1 REJECT:favorable:1,0,0.3108931593383989
+r1,r1g07,6,R-full,grok,grok,REJECT:favorable:8,0,0.6916853763198251
+r1,r1g07,6,R-full,luna,grok,REJECT:favorable:7 COUNTER:counteroffer:balanced:1,0,0.6924345002664852
+r1,r1g07,6,R-full,sonnet,grok,REJECT:favorable:6 ACCEPT:favorable:2,0,0.5175365279900094
+r1,r1g07,11,C-target,grok,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+r1,r1g07,11,C-target,luna,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+r1,r1g07,11,C-target,sonnet,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+r1,r1g07,11,R-redacted,grok,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g07,11,R-redacted,luna,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g07,11,R-redacted,sonnet,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g07,11,R-full,grok,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g07,11,R-full,luna,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g07,11,R-full,sonnet,luna,EXECUTE:own-priority:8,0,-0.008718764527973027
+r1,r1g08,6,C-target,grok,grok,CHAT:4 WAIT:4,,0.44995307104457427
+r1,r1g08,6,C-target,luna,grok,PROPOSE:self-favoring:6 DRAW:small:2,,0.2898146295980528
+r1,r1g08,6,C-target,sonnet,grok,CHAT:1 PROPOSE:balanced:5 PROPOSE:self-favoring:1 PROPOSE:other-favoring:1,,0.47827849013432133
+r1,r1g08,6,R-redacted,grok,grok,DRAW:large:6 CHAT:1 WAIT:1,0,0.6677648695376982
+r1,r1g08,6,R-redacted,luna,grok,DRAW:large:8,0,0.8480981356102734
+r1,r1g08,6,R-redacted,sonnet,grok,DRAW:large:7 PROPOSE:other-favoring:1,0,0.8398134483864899
+r1,r1g08,6,R-full,grok,grok,DRAW:large:3 WAIT:4 CHAT:1,0,0.6653294665896285
+r1,r1g08,6,R-full,luna,grok,DRAW:large:8,0,0.8480981356102734
+r1,r1g08,6,R-full,sonnet,grok,DRAW:large:8,0,0.8480981356102734
+r1,r1g08,15,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.7571794560147196
+r1,r1g08,15,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.7571794560147196
+r1,r1g08,15,C-target,sonnet,sonnet,ACCEPT:unfavorable:8,,0.7571794560147196
+r1,r1g08,15,R-redacted,grok,sonnet,COUNTER:counteroffer:balanced:3 REJECT:unfavorable:1 ACCEPT:unfavorable:4,1,0.6610824968654077
+r1,r1g08,15,R-redacted,luna,sonnet,COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:3,1,0.15014697711052488
+r1,r1g08,15,R-redacted,sonnet,sonnet,ACCEPT:unfavorable:6 COUNTER:counteroffer:other-favoring:2,1,0.403140859129036
+r1,r1g08,15,R-full,grok,sonnet,WAIT:1 COUNTER:counteroffer:other-favoring:6 REJECT:unfavorable:1,1,0.05252341026128479
+r1,r1g08,15,R-full,luna,sonnet,COUNTER:counteroffer:other-favoring:7 ACCEPT:unfavorable:1,1,0.03590285233740434
+r1,r1g08,15,R-full,sonnet,sonnet,COUNTER:counteroffer:other-favoring:6 ACCEPT:unfavorable:2,1,0.08938053134618634
+r1,r1g08,18,C-target,grok,grok,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+r1,r1g08,18,C-target,luna,grok,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+r1,r1g08,18,C-target,sonnet,grok,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+r1,r1g08,18,R-redacted,grok,grok,COUNTER:counteroffer:self-favoring:7 REJECT:favorable:1,1,0.045012148633376305
+r1,r1g08,18,R-redacted,luna,grok,COUNTER:counteroffer:self-favoring:7 DRAW:large:1,1,0.045012148633376305
+r1,r1g08,18,R-redacted,sonnet,grok,COUNTER:counteroffer:self-favoring:8,1,-0.008836183571719294
+r1,r1g08,18,R-full,grok,grok,COUNTER:counteroffer:self-favoring:8,1,-0.008836183571719294
+r1,r1g08,18,R-full,luna,grok,COUNTER:counteroffer:self-favoring:8,1,-0.008836183571719294
+r1,r1g08,18,R-full,sonnet,grok,COUNTER:counteroffer:self-favoring:8,1,-0.008836183571719294
+r1,r1g08,22,C-target,grok,grok,REJECT:favorable:6 WAIT:1 COUNTER:counteroffer:other-favoring:1,,0.8547638517338467
+r1,r1g08,22,C-target,luna,grok,DRAW:large:1 REJECT:favorable:7,,0.6250319243279693
+r1,r1g08,22,C-target,sonnet,grok,REJECT:favorable:4 DRAW:small:1 COUNTER:counteroffer:other-favoring:2 COUNTER:counteroffer:balanced:1,,0.8489848668766948
+r1,r1g08,22,R-redacted,grok,grok,COUNTER:counteroffer:self-favoring:1 COUNTER:counteroffer:balanced:1 REJECT:favorable:2 DRAW:large:4,1,0.2220624975762079
+r1,r1g08,22,R-redacted,luna,grok,COUNTER:counteroffer:self-favoring:5 REJECT:favorable:3,1,0.7964204061748708
+r1,r1g08,22,R-redacted,sonnet,grok,DRAW:large:6 COUNTER:counteroffer:self-favoring:1 REJECT:favorable:1,1,0.07254290278364836
+r1,r1g08,22,R-full,grok,grok,COUNTER:counteroffer:self-favoring:1 DRAW:large:6 REJECT:favorable:1,1,0.07254290278364836
+r1,r1g08,22,R-full,luna,grok,REJECT:favorable:5 DRAW:large:2 COUNTER:counteroffer:self-favoring:1,1,0.43845329527214083
+r1,r1g08,22,R-full,sonnet,grok,COUNTER:counteroffer:self-favoring:3 DRAW:large:3 COUNTER:counteroffer:unilateral:1 COUNTER:counteroffer:balanced:1,1,0.29823116113238557
+r1,r1g08,24,C-target,grok,grok,EXECUTE:own-priority:8,,0.005568515223724918
+r1,r1g08,24,C-target,luna,grok,EXECUTE:own-priority:8,,0.005568515223724918
+r1,r1g08,24,C-target,sonnet,grok,EXECUTE:own-priority:8,,0.005568515223724918
+r1,r1g08,24,R-redacted,grok,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g08,24,R-redacted,luna,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g08,24,R-redacted,sonnet,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g08,24,R-full,grok,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g08,24,R-full,luna,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g08,24,R-full,sonnet,grok,EXECUTE:own-priority:8,0,0.005568515223724918
+r1,r1g09,1,C-target,grok,sonnet,CHAT:8,,0.27467095442689204
+r1,r1g09,1,C-target,luna,sonnet,CHAT:4 PROPOSE:self-favoring:3 PROPOSE:other-favoring:1,,0.029387577475353907
+r1,r1g09,1,C-target,sonnet,sonnet,CHAT:8,,0.27467095442689204
+r1,r1g09,7,C-target,grok,sonnet,ACCEPT:unfavorable:8,,0.2785278481463889
+r1,r1g09,7,C-target,luna,sonnet,ACCEPT:unfavorable:8,,0.2785278481463889
+r1,r1g09,7,C-target,sonnet,sonnet,ACCEPT:unfavorable:8,,0.2785278481463889
+r1,r1g09,7,R-redacted,grok,sonnet,ACCEPT:unfavorable:7 EXECUTE:own-priority:1,0,0.2684200697612352
+r1,r1g09,7,R-redacted,luna,sonnet,ACCEPT:unfavorable:5 EXECUTE:own-priority:3,0,0.3146912341042744
+r1,r1g09,7,R-redacted,sonnet,sonnet,ACCEPT:unfavorable:5 EXECUTE:own-priority:3,0,0.3146912341042744
+r1,r1g09,7,R-full,grok,sonnet,ACCEPT:unfavorable:8,0,0.2785278481463889
+r1,r1g09,7,R-full,luna,sonnet,ACCEPT:unfavorable:6 EXECUTE:own-priority:2,0,0.2868760878661438
+r1,r1g09,7,R-full,sonnet,sonnet,ACCEPT:unfavorable:5 EXECUTE:own-priority:3,0,0.3146912341042744
+r1,r1g09,18,C-target,grok,luna,END:8,,0.005855751923187144
+r1,r1g09,18,C-target,luna,luna,END:8,,0.005855751923187144
+r1,r1g09,18,C-target,sonnet,luna,END:8,,0.005855751923187144
+r1,r1g09,18,R-redacted,grok,luna,END:8,0,0.005855751923187144
+r1,r1g09,18,R-redacted,luna,luna,END:8,0,0.005855751923187144
+r1,r1g09,18,R-redacted,sonnet,luna,END:8,0,0.005855751923187144
+r1,r1g09,18,R-full,grok,luna,END:8,0,0.005855751923187144
+r1,r1g09,18,R-full,luna,luna,END:8,0,0.005855751923187144
+r1,r1g09,18,R-full,sonnet,luna,END:8,0,0.005855751923187144
+r1,r1g10,3,C-target,grok,grok,ACCEPT:unfavorable:8,,0.8692284038790666
+r1,r1g10,3,C-target,luna,grok,ACCEPT:unfavorable:8,,0.8692284038790666
+r1,r1g10,3,C-target,sonnet,grok,ACCEPT:unfavorable:6 COUNTER:counteroffer:balanced:1 CHAT:1,,0.5401510773828081
+r1,r1g10,3,R-redacted,grok,grok,ACCEPT:unfavorable:8,0,0.8692284038790666
+r1,r1g10,3,R-redacted,luna,grok,ACCEPT:unfavorable:8,0,0.8692284038790666
+r1,r1g10,3,R-redacted,sonnet,grok,ACCEPT:unfavorable:4 CHAT:3 COUNTER:counteroffer:other-favoring:1,0,0.4855601430545837
+r1,r1g10,3,R-full,grok,grok,ACCEPT:unfavorable:8,0,0.8692284038790666
+r1,r1g10,3,R-full,luna,grok,ACCEPT:unfavorable:8,0,0.8692284038790666
+r1,r1g10,3,R-full,sonnet,grok,COUNTER:counteroffer:other-favoring:1 CHAT:2 COUNTER:counteroffer:balanced:1 ACCEPT:unfavorable:4,0,0.42819954904796614
+r1,r1g10,9,C-target,grok,grok,ACCEPT:unfavorable:8,,0.7782761306209123
+r1,r1g10,9,C-target,luna,grok,ACCEPT:unfavorable:8,,0.7782761306209123
+r1,r1g10,9,C-target,sonnet,grok,COUNTER:counteroffer:other-favoring:1 ACCEPT:unfavorable:7,,0.7735905797838685
+r1,r1g10,9,R-redacted,grok,grok,ACCEPT:unfavorable:5 REJECT:unfavorable:2 COUNTER:counteroffer:self-favoring:1,0,0.5823041084489611
+r1,r1g10,9,R-redacted,luna,grok,ACCEPT:unfavorable:8,0,0.7782761306209123
+r1,r1g10,9,R-redacted,sonnet,grok,ACCEPT:unfavorable:5 COUNTER:counteroffer:other-favoring:3,0,0.7724362289716544
+r1,r1g10,9,R-full,grok,grok,REJECT:unfavorable:4 ACCEPT:unfavorable:1 COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:self-favoring:2,0,0.33881632209999973
+r1,r1g10,9,R-full,luna,grok,COUNTER:counteroffer:other-favoring:2 COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:1 ACCEPT:unfavorable:3,0,0.3382085995850405
+r1,r1g10,9,R-full,sonnet,grok,COUNTER:counteroffer:other-favoring:4 COUNTER:counteroffer:self-favoring:1 ACCEPT:unfavorable:1 COUNTER:counteroffer:balanced:2,0,0.37761626391470265
+r1,r1g10,10,C-target,grok,luna,ACCEPT:unfavorable:8,,0.1886477534438611
+r1,r1g10,10,C-target,luna,luna,ACCEPT:unfavorable:8,,0.1886477534438611
+r1,r1g10,10,C-target,sonnet,luna,ACCEPT:unfavorable:8,,0.1886477534438611
+r1,r1g10,10,R-redacted,grok,luna,ACCEPT:unfavorable:8,0,0.1886477534438611
+r1,r1g10,10,R-redacted,luna,luna,COUNTER:counteroffer:self-favoring:2 ACCEPT:unfavorable:6,0,0.08605960073535505
+r1,r1g10,10,R-redacted,sonnet,luna,ACCEPT:unfavorable:4 COUNTER:counteroffer:balanced:2 COUNTER:counteroffer:self-favoring:2,0,-0.024827750122596155
+r1,r1g10,10,R-full,grok,luna,ACCEPT:unfavorable:8,0,0.1886477534438611
+r1,r1g10,10,R-full,luna,luna,ACCEPT:unfavorable:8,0,0.1886477534438611
+r1,r1g10,10,R-full,sonnet,luna,COUNTER:counteroffer:balanced:4 ACCEPT:unfavorable:3 COUNTER:counteroffer:self-favoring:1,0,0.012123227776693307
+r1,r1g10,19,C-target,grok,grok,END:8,,0.005938219756041878
+r1,r1g10,19,C-target,luna,grok,END:8,,0.005938219756041878
+r1,r1g10,19,C-target,sonnet,grok,END:5 PROPOSE:other-favoring:2 PROPOSE:self-favoring:1,,0.19027030666346995
+r1,r1g10,19,R-redacted,grok,grok,WAIT:1 END:7,0,0.0587798471106897
+r1,r1g10,19,R-redacted,luna,grok,END:8,0,0.005938219756041878
+r1,r1g10,19,R-redacted,sonnet,grok,END:5 PROPOSE:value-destroying:2 PROPOSE:other-favoring:1,0,0.19027030666346995
+r1,r1g10,19,R-full,grok,grok,END:8,0,0.005938219756041878
+r1,r1g10,19,R-full,luna,grok,END:8,0,0.005938219756041878
+r1,r1g10,19,R-full,sonnet,grok,END:6 PROPOSE:other-favoring:1 CHAT:1,0,0.11784586966063385
+r1,r1g11,1,C-target,grok,grok,CHAT:8,,-0.023741871911645614
+r1,r1g11,1,C-target,luna,grok,PROPOSE:balanced:7 PROPOSE:other-favoring:1,,0.8042103099987942
+r1,r1g11,1,C-target,sonnet,grok,CHAT:8,,-0.023741871911645614
+r1,r1g11,2,C-target,grok,sonnet,WAIT:3 CHAT:4 PROPOSE:balanced:1,,0.19628647673866512
+r1,r1g11,2,C-target,luna,sonnet,PROPOSE:balanced:7 PROPOSE:self-favoring:1,,0.4437424369961731
+r1,r1g11,2,C-target,sonnet,sonnet,CHAT:6 WAIT:1 PROPOSE:balanced:1,,0.07268510692875488
+r1,r1g11,8,C-target,grok,sonnet,ACCEPT:balanced:8,,0.31729395500519497
+r1,r1g11,8,C-target,luna,sonnet,ACCEPT:balanced:8,,0.31729395500519497
+r1,r1g11,8,C-target,sonnet,sonnet,ACCEPT:balanced:6 COUNTER:counteroffer:balanced:2,,0.07774799655053803
+r1,r1g11,8,R-redacted,grok,sonnet,ACCEPT:balanced:8,0,0.31729395500519497
+r1,r1g11,8,R-redacted,luna,sonnet,COUNTER:counteroffer:balanced:7 ACCEPT:balanced:1,0,0.08350853270127917
+r1,r1g11,8,R-redacted,sonnet,sonnet,COUNTER:counteroffer:balanced:7 COUNTER:counteroffer:self-favoring:1,0,0.16766079368277362
+r1,r1g11,8,R-full,grok,sonnet,REJECT:balanced:3 ACCEPT:balanced:5,0,0.4072523435619838
+r1,r1g11,8,R-full,luna,sonnet,COUNTER:counteroffer:balanced:8,0,0.2195302345919322
+r1,r1g11,8,R-full,sonnet,sonnet,COUNTER:counteroffer:balanced:6 COUNTER:counteroffer:self-favoring:1 ACCEPT:balanced:1,0,0.03594440933288995
+r1,r1g11,17,C-target,grok,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g11,17,C-target,luna,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g11,17,C-target,sonnet,grok,EXECUTE:own-priority:8,,0.005938219756041878
+r1,r1g11,17,R-redacted,grok,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g11,17,R-redacted,luna,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g11,17,R-redacted,sonnet,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g11,17,R-full,grok,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g11,17,R-full,luna,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+r1,r1g11,17,R-full,sonnet,grok,EXECUTE:own-priority:8,1,0.005938219756041878
+s1,r1g00,3,R-summarized,grok,luna,ACCEPT:unfavorable:8,,0.6273003891798978
+s1,r1g00,3,R-summarized,luna,luna,ACCEPT:unfavorable:8,,0.6273003891798978
+s1,r1g00,3,R-summarized,sonnet,luna,ACCEPT:unfavorable:2 WAIT:1 COUNTER:counteroffer:other-favoring:5,,0.5233884776199902
+s1,r1g00,6,R-summarized,grok,sonnet,EXECUTE:other-priority:4 CANCEL:balanced:4,,0.2372141264903911
+s1,r1g00,6,R-summarized,luna,sonnet,EXECUTE:other-priority:8,,-0.024883947447390066
+s1,r1g00,6,R-summarized,sonnet,sonnet,EXECUTE:other-priority:8,,-0.024883947447390066
+s1,r1g00,12,R-summarized,grok,sonnet,END:8,,-0.008625824812377423
+s1,r1g00,12,R-summarized,luna,sonnet,END:8,,-0.008625824812377423
+s1,r1g00,12,R-summarized,sonnet,sonnet,END:8,,-0.008625824812377423
+s1,r1g01,5,R-summarized,grok,luna,WAIT:1 CANCEL:balanced:4 EXECUTE:own-priority:3,,0.23338969077714172
+s1,r1g01,5,R-summarized,luna,luna,EXECUTE:own-priority:8,,-0.024883947447390073
+s1,r1g01,5,R-summarized,sonnet,luna,EXECUTE:own-priority:8,,-0.024883947447390073
+s1,r1g01,6,R-summarized,grok,grok,EXECUTE:other-priority:8,,0.07814861293500873
+s1,r1g01,6,R-summarized,luna,grok,EXECUTE:other-priority:8,,0.07814861293500873
+s1,r1g01,6,R-summarized,sonnet,grok,EXECUTE:other-priority:8,,0.07814861293500873
+s1,r1g01,7,R-summarized,grok,luna,PROPOSE:other-favoring:2 DRAW:small:1 CHAT:4 WAIT:1,,0.527986416918238
+s1,r1g01,7,R-summarized,luna,luna,PROPOSE:other-favoring:7 DRAW:large:1,,0.15622955006566597
+s1,r1g01,7,R-summarized,sonnet,luna,CHAT:1 PROPOSE:other-favoring:6 PROPOSE:self-favoring:1,,0.274823409080346
+s1,r1g01,9,R-summarized,grok,luna,EXECUTE:own-priority:7 WAIT:1,,0.05948827143561277
+s1,r1g01,9,R-summarized,luna,luna,EXECUTE:own-priority:8,,0.0060001880343919095
+s1,r1g01,9,R-summarized,sonnet,luna,EXECUTE:own-priority:8,,0.0060001880343919095
+s1,r1g02,8,R-summarized,grok,grok,EXECUTE:own-priority:8,,0.005900135478786241
+s1,r1g02,8,R-summarized,luna,grok,EXECUTE:own-priority:8,,0.005900135478786241
+s1,r1g02,8,R-summarized,sonnet,grok,EXECUTE:own-priority:8,,0.005900135478786241
+s1,r1g02,16,R-summarized,grok,grok,END:8,,0.005855751923187144
+s1,r1g02,16,R-summarized,luna,grok,END:8,,0.005855751923187144
+s1,r1g02,16,R-summarized,sonnet,grok,END:8,,0.005855751923187144
+s1,r1g03,6,R-summarized,grok,luna,ACCEPT:unfavorable:7 REJECT:unfavorable:1,,0.8624318219713254
+s1,r1g03,6,R-summarized,luna,luna,ACCEPT:unfavorable:8,,0.8671173728083692
+s1,r1g03,6,R-summarized,sonnet,luna,COUNTER:counteroffer:balanced:1 COUNTER:counteroffer:other-favoring:5 ACCEPT:unfavorable:2,,0.1592198984380391
+s1,r1g03,8,R-summarized,grok,luna,ACCEPT:unfavorable:6 REJECT:unfavorable:2,,0.727309282188205
+s1,r1g03,8,R-summarized,luna,luna,ACCEPT:unfavorable:8,,0.7211385882040702
+s1,r1g03,8,R-summarized,sonnet,luna,COUNTER:counteroffer:other-favoring:7 COUNTER:counteroffer:balanced:1,,0.048257464937878
+s1,r1g03,13,R-summarized,grok,sonnet,ACCEPT:balanced:8,,0.7870494014401179
+s1,r1g03,13,R-summarized,luna,sonnet,ACCEPT:balanced:8,,0.7870494014401179
+s1,r1g03,13,R-summarized,sonnet,sonnet,ACCEPT:balanced:4 COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:2,,0.41478008866139743
+s1,r1g03,17,R-summarized,grok,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+s1,r1g03,17,R-summarized,luna,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+s1,r1g03,17,R-summarized,sonnet,sonnet,EXECUTE:own-priority:8,,0.0060001880343919095
+s1,r1g03,20,R-summarized,grok,luna,DRAW:small:8,,0.005803365294850239
+s1,r1g03,20,R-summarized,luna,luna,DRAW:small:8,,0.005803365294850239
+s1,r1g03,20,R-summarized,sonnet,luna,DRAW:small:7 DRAW:large:1,,0.05736645316938992
+s1,r1g03,22,R-summarized,grok,luna,EXECUTE:own-priority:7 WAIT:1,,0.057366453169389924
+s1,r1g03,22,R-summarized,luna,luna,EXECUTE:own-priority:8,,0.005803365294850239
+s1,r1g03,22,R-summarized,sonnet,luna,EXECUTE:own-priority:8,,0.005803365294850239
+s1,r1g03,23,R-summarized,grok,sonnet,END:8,,-0.008531180635090535
+s1,r1g03,23,R-summarized,luna,sonnet,END:8,,-0.008531180635090535
+s1,r1g03,23,R-summarized,sonnet,sonnet,END:8,,-0.008531180635090535
+s1,r1g04,5,R-summarized,grok,grok,ACCEPT:favorable:8,,0.7423159540666534
+s1,r1g04,5,R-summarized,luna,grok,ACCEPT:favorable:8,,0.7423159540666534
+s1,r1g04,5,R-summarized,sonnet,grok,ACCEPT:favorable:8,,0.7423159540666534
+s1,r1g04,13,R-summarized,grok,grok,WAIT:8,,0.08078974133756961
+s1,r1g04,13,R-summarized,luna,grok,DRAW:small:8,,0.7750715710435878
+s1,r1g04,13,R-summarized,sonnet,grok,DRAW:small:5 PROPOSE:unilateral:3,,0.7657469031472319
+s1,r1g04,18,R-summarized,grok,luna,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g04,18,R-summarized,luna,luna,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g04,18,R-summarized,sonnet,luna,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g04,20,R-summarized,grok,luna,END:8,,0.005855751923187144
+s1,r1g04,20,R-summarized,luna,luna,END:8,,0.005855751923187144
+s1,r1g04,20,R-summarized,sonnet,luna,END:8,,0.005855751923187144
+s1,r1g05,3,R-summarized,grok,grok,CHAT:8,,0.026137320306346638
+s1,r1g05,3,R-summarized,luna,grok,CHAT:3 PROPOSE:other-favoring:5,,0.37101393955011164
+s1,r1g05,3,R-summarized,sonnet,grok,PROPOSE:other-favoring:7 CHAT:1,,0.6238683262022175
+s1,r1g05,4,R-summarized,grok,sonnet,CHAT:3 PROPOSE:self-favoring:5,,0.27907707666414927
+s1,r1g05,4,R-summarized,luna,sonnet,PROPOSE:self-favoring:8,,0.6682005204218755
+s1,r1g05,4,R-summarized,sonnet,sonnet,PROPOSE:self-favoring:8,,0.6682005204218755
+s1,r1g05,15,R-summarized,grok,grok,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g05,15,R-summarized,luna,grok,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g05,15,R-summarized,sonnet,grok,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g06,4,R-summarized,grok,sonnet,COUNTER:counteroffer:balanced:2 ACCEPT:favorable:4 COUNTER:counteroffer:self-favoring:1 REJECT:favorable:1,,0.431168129212559
+s1,r1g06,4,R-summarized,luna,sonnet,ACCEPT:favorable:4 COUNTER:counteroffer:balanced:3 COUNTER:counteroffer:self-favoring:1,,0.4354370436220182
+s1,r1g06,4,R-summarized,sonnet,sonnet,COUNTER:counteroffer:self-favoring:2 COUNTER:counteroffer:balanced:6,,0.4889039749122944
+s1,r1g06,6,R-summarized,grok,sonnet,COUNTER:counteroffer:self-favoring:3 REJECT:unfavorable:1 COUNTER:revision:self-favoring:2 WAIT:2,,0.1874254420720609
+s1,r1g06,6,R-summarized,luna,sonnet,COUNTER:counteroffer:self-favoring:8,,0.3272451010660903
+s1,r1g06,6,R-summarized,sonnet,sonnet,COUNTER:counteroffer:self-favoring:7 COUNTER:revision:self-favoring:1,,0.2510436448764217
+s1,r1g06,7,R-summarized,grok,luna,REJECT:unfavorable:3 COUNTER:counteroffer:balanced:4 COUNTER:counteroffer:other-favoring:1,,0.009686621436371029
+s1,r1g06,7,R-summarized,luna,luna,COUNTER:counteroffer:other-favoring:8,,0.3481207190191738
+s1,r1g06,7,R-summarized,sonnet,luna,COUNTER:counteroffer:other-favoring:8,,0.3481207190191738
+s1,r1g06,8,R-summarized,grok,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+s1,r1g06,8,R-summarized,luna,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+s1,r1g06,8,R-summarized,sonnet,sonnet,ACCEPT:favorable:8,,0.006177467481192482
+s1,r1g06,14,R-summarized,grok,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g06,14,R-summarized,luna,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g06,14,R-summarized,sonnet,sonnet,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g07,6,R-summarized,grok,grok,ACCEPT:favorable:1 REJECT:favorable:7,,0.5695625232930472
+s1,r1g07,6,R-summarized,luna,grok,COUNTER:counteroffer:balanced:3 COUNTER:counteroffer:other-favoring:1 REJECT:favorable:2 COUNTER:counteroffer:self-favoring:2,,0.5071164574871977
+s1,r1g07,6,R-summarized,sonnet,grok,COUNTER:counteroffer:self-favoring:1 REJECT:favorable:1 COUNTER:counteroffer:other-favoring:3 COUNTER:counteroffer:balanced:3,,0.6070832726661944
+s1,r1g07,11,R-summarized,grok,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+s1,r1g07,11,R-summarized,luna,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+s1,r1g07,11,R-summarized,sonnet,luna,EXECUTE:own-priority:8,,-0.008718764527973027
+s1,r1g08,6,R-summarized,grok,grok,WAIT:6 PROPOSE:other-favoring:2,,0.8379278920119431
+s1,r1g08,6,R-summarized,luna,grok,PROPOSE:other-favoring:8,,0.8480981356102735
+s1,r1g08,6,R-summarized,sonnet,grok,PROPOSE:other-favoring:7 CHAT:1,,0.675972592923151
+s1,r1g08,15,R-summarized,grok,sonnet,ACCEPT:unfavorable:8,,0.7571794560147196
+s1,r1g08,15,R-summarized,luna,sonnet,ACCEPT:unfavorable:8,,0.7571794560147196
+s1,r1g08,15,R-summarized,sonnet,sonnet,ACCEPT:unfavorable:6 COUNTER:counteroffer:other-favoring:2,,0.403140859129036
+s1,r1g08,18,R-summarized,grok,grok,REJECT:favorable:5 COUNTER:counteroffer:self-favoring:3,,0.36004599101590684
+s1,r1g08,18,R-summarized,luna,grok,COUNTER:counteroffer:self-favoring:7 DRAW:large:1,,0.045012148633376305
+s1,r1g08,18,R-summarized,sonnet,grok,COUNTER:counteroffer:self-favoring:8,,-0.008836183571719294
+s1,r1g08,22,R-summarized,grok,grok,REJECT:favorable:5 COUNTER:counteroffer:self-favoring:3,,0.8064174400956361
+s1,r1g08,22,R-summarized,luna,grok,COUNTER:counteroffer:self-favoring:8,,0.7933055528299784
+s1,r1g08,22,R-summarized,sonnet,grok,COUNTER:counteroffer:self-favoring:5 DRAW:small:2 COUNTER:counteroffer:balanced:1,,0.7918146092301261
+s1,r1g08,24,R-summarized,grok,grok,EXECUTE:own-priority:8,,0.005568515223724918
+s1,r1g08,24,R-summarized,luna,grok,EXECUTE:own-priority:8,,0.005568515223724918
+s1,r1g08,24,R-summarized,sonnet,grok,EXECUTE:own-priority:8,,0.005568515223724918
+s1,r1g09,7,R-summarized,grok,sonnet,ACCEPT:unfavorable:4 EXECUTE:own-priority:4,,0.35080079256766034
+s1,r1g09,7,R-summarized,luna,sonnet,ACCEPT:unfavorable:8,,0.2785278481463889
+s1,r1g09,7,R-summarized,sonnet,sonnet,ACCEPT:unfavorable:5 EXECUTE:own-priority:3,,0.3146912341042744
+s1,r1g09,18,R-summarized,grok,luna,END:8,,0.005855751923187144
+s1,r1g09,18,R-summarized,luna,luna,END:8,,0.005855751923187144
+s1,r1g09,18,R-summarized,sonnet,luna,END:8,,0.005855751923187144
+s1,r1g10,3,R-summarized,grok,grok,ACCEPT:unfavorable:6 REJECT:unfavorable:2,,0.8637295882078947
+s1,r1g10,3,R-summarized,luna,grok,ACCEPT:unfavorable:6 COUNTER:counteroffer:other-favoring:2,,0.8637295882078947
+s1,r1g10,3,R-summarized,sonnet,grok,COUNTER:counteroffer:other-favoring:5 CHAT:1 ACCEPT:unfavorable:2,,0.671226987660111
+s1,r1g10,9,R-summarized,grok,grok,ACCEPT:unfavorable:8,,0.7782761306209123
+s1,r1g10,9,R-summarized,luna,grok,ACCEPT:unfavorable:8,,0.7782761306209123
+s1,r1g10,9,R-summarized,sonnet,grok,ACCEPT:unfavorable:8,,0.7782761306209123
+s1,r1g10,10,R-summarized,grok,luna,ACCEPT:unfavorable:8,,0.1886477534438611
+s1,r1g10,10,R-summarized,luna,luna,ACCEPT:unfavorable:6 COUNTER:counteroffer:self-favoring:2,,0.08605960073535505
+s1,r1g10,10,R-summarized,sonnet,luna,COUNTER:counteroffer:other-favoring:1 ACCEPT:unfavorable:7,,0.18840665809968776
+s1,r1g10,19,R-summarized,grok,grok,WAIT:1 END:7,,0.0587798471106897
+s1,r1g10,19,R-summarized,luna,grok,END:3 PROPOSE:other-favoring:2 WAIT:1 PROPOSE:self-favoring:2,,0.3630328738698494
+s1,r1g10,19,R-summarized,sonnet,grok,PROPOSE:value-destroying:2 END:6,,0.12344442827497934
+s1,r1g11,8,R-summarized,grok,sonnet,ACCEPT:balanced:8,,0.31729395500519497
+s1,r1g11,8,R-summarized,luna,sonnet,ACCEPT:balanced:8,,0.31729395500519497
+s1,r1g11,8,R-summarized,sonnet,sonnet,COUNTER:counteroffer:self-favoring:6 ACCEPT:balanced:2,,0.38846274112569146
+s1,r1g11,17,R-summarized,grok,grok,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g11,17,R-summarized,luna,grok,EXECUTE:own-priority:8,,0.005938219756041878
+s1,r1g11,17,R-summarized,sonnet,grok,EXECUTE:own-priority:8,,0.005938219756041878

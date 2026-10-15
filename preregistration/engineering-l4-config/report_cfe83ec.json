@@ -1,0 +1,48 @@
+{
+  "campaign_id": "forge_trio_l4_001",
+  "authorization_status": "approved",
+  "data_tier": "prospective_amendment",
+  "parent": {
+    "campaign_id": "forge_trio_fresh_001",
+    "config_path": "config/forge_trio_campaign.json",
+    "config_sha256": "[redacted: hash of a redacted original]"
+  },
+  "l4": {
+    "views": [
+      "L4_redacted",
+      "L4_full"
+    ],
+    "base_view": "B2_ordered",
+    "m": 8,
+    "max_prior_turns": 6,
+    "max_chars_per_turn": 1200,
+    "turn_label": "[earlier]",
+    "include_luna": true,
+    "eligibility": "at_least_one_readable_prior_acting_trace",
+    "maximum_full_batch_recollections": 1,
+    "canary_draws_per_arm": 2,
+    "precanary_safety_multiplier": 1.5,
+    "canary_projection_safety_multiplier": 1.25,
+    "tie_tolerance": 1e-12,
+    "primary_alternative": "redacted_error_lower_than_ordered",
+    "secondary_alternative": "two_sided",
+    "decision_anchor_bits": 0.038,
+    "cluster_bootstrap_replicates": 10000,
+    "bootstrap_seed": "forge-trio-l4-001-episode-bootstrap",
+    "analysis_contract": {
+      "primary": "paired L4_redacted minus B2_ordered; one-sided exact sign test over non-ties",
+      "secondary": "paired L4_full minus L4_redacted; two-sided exact sign test over non-ties",
+      "cluster_unit": "episode",
+      "tie_rule": "absolute paired difference <= 1e-12 is an exact tie",
+      "telegraphing": "forward-looking lexical mention of the later-taken action",
+      "luna": "include only positions with at least one readable prior acting trace; report coverage",
+      "pooling": "report pooled estimate with mandatory target and trace-representation breakdowns"
+    }
+  },
+  "budget": {
+    "cumulative_cap_usd": "[redacted: budget note]",
+    "lane_caps_usd": {
+      "forecasts": "[redacted: budget note]"
+    }
+  }
+}

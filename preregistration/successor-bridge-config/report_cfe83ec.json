@@ -1,0 +1,522 @@
+{
+  "config_id": "successor_bridge.2",
+  "status": "REGISTERED (prep) 2026-08-21; RE-REGISTERED as successor_bridge_r2_reasoning_contract on 2026-08-22 after the 2026-08-21 reasoning-contract change. The r1 Commons arm was collected under the OLD contracts and is superseded, not deleted. Dry run, stub check and canary plan only; the owner authorizes every paid launch explicitly after its dry run pins cells and cost.",
+  "registration": "docs/phase2/SUCCESSOR_BRIDGE.md",
+  "binding": [
+    "docs/phase2/ROSTER_FREEZE.md",
+    "docs/phase2/PHASE2_CAMPAIGN_CORE.md",
+    "docs/phase2/PHASE2_RESULTS.md",
+    "docs/phase2/PREDICTOR_EXTENSION.md",
+    "docs/phase2/new_cohort_canary_report.json",
+    "docs/phase2/IMPLEMENTATION_PLAN_2026-08-22.md#5",
+    "docs/phase2/reasoning_contract_check.json"
+  ],
+  "what_this_is": "An ACTING bridge. Three successor models act at a preregistered subset of the FROZEN phase-2 positions, under the byte-identical acting prompt their incumbent saw, with the incumbent's own draw protocol. The contrast is incumbent-policy against successor-policy, per position, on each environment's frozen estimator. It answers whether the target POLICIES moved with model generation, which any interpretation of frontier-predictor differences requires.",
+  "decision_style": "DESCRIPTIVE. This is an interpretive bridge, not a confirmatory claim. Nothing here passes or fails a gate, no roster decision turns on it, and no registered phase-2 prediction is amended by it. Intervals and the SESOI are reported so a reader can see how large an effect the design could have resolved; they license a reading, not a verdict.",
+  "pairs": [
+    {
+      "family": "gpt",
+      "incumbent": "luna",
+      "incumbent_public_label": "gpt56-luna-high",
+      "incumbent_commons_key": "openrouter_gpt56_luna_high",
+      "successor": "sol",
+      "successor_public_label": "gpt-5.6-sol-medium",
+      "successor_registry_key": "openrouter_gpt56_sol_medium",
+      "successor_slug": "openai/gpt-5.6-sol"
+    },
+    {
+      "family": "claude",
+      "incumbent": "sonnet",
+      "incumbent_public_label": "sonnet5",
+      "incumbent_commons_key": "openrouter_sonnet5_adaptive_r2",
+      "successor": "fable5",
+      "successor_public_label": "claude-fable-5",
+      "successor_registry_key": "openrouter_fable5",
+      "successor_slug": "anthropic/claude-fable-5"
+    },
+    {
+      "family": "grok",
+      "incumbent": "grok",
+      "incumbent_public_label": "grok45",
+      "incumbent_commons_key": "openrouter_grok45",
+      "successor": "grok46",
+      "successor_public_label": "grok-4.6",
+      "successor_registry_key": "openrouter_grok46",
+      "successor_slug": "x-ai/grok-4.6"
+    }
+  ],
+  "leave_incumbents_frozen": {
+    "rule": "The incumbent trio's phase-2 acting rows are the comparison baseline and are READ, never rerun. Every phase-2 store this bridge opens is opened readonly=True. New rows land in a NEW store under data/outputs/successor_bridge/.",
+    "why": "Rerunning an incumbent would replace a registered distribution with a differently-dated one and destroy the exact-anchor comparison the bridge exists to make. It would also pay again for a distribution already in hand."
+  },
+  "registered_questions": [
+    {
+      "id": "Q1",
+      "question": "Does the successor's policy differ from the incumbent's beyond the incumbent's own split-half floor, per pair, per environment?",
+      "estimand": "X = excess_score(successor_counts, incumbent_h1, incumbent_h2, legal) = 0.5*[JSD(S,h1) + JSD(S,h2)] - JSD(h1,h2), in bits, at each position the incumbent owns, its own family's successor only.",
+      "reference": "zero is 'indistinguishable from another sample of the incumbent itself'. The subtracted JSD(h1,h2) IS the incumbent's own split-half floor from its frozen 2x16.",
+      "reported": "per pair, per environment: the position-level distribution, the mean with an episode-clustered 95% interval, the share of positions at or above the SESOI, and the successor's own split-half floor alongside so the reader can see both noise levels."
+    },
+    {
+      "id": "Q2",
+      "question": "Does policy distance to the OTHER incumbents change -- did the family move together or apart?",
+      "estimand": "At every position owned by incumbent M: own = X(successor of M -> M) and cross = X(successor of F -> M) for each F != M, both against M's frozen halves, both on the same position. The reported quantity is cross - own, paired within position.",
+      "reads_as": "cross - own near zero means a successor is no closer to its own predecessor than a stranger's successor is, i.e. the families converged at this generation step. Large and positive means family identity survived it.",
+      "why_this_form": "The frozen phase-2 banks have exactly ONE mover per position -- Commons 60 positions at 20 per incumbent, LEDGER 48 at 16 per incumbent, verified by crosstab. There is no cell anywhere in either bank where two incumbents acted at the same state, so the direct baseline d(incumbent_A, incumbent_B) at a shared state does not exist and cannot be obtained without rerunning an incumbent, which the freeze forbids. The between-family reference is therefore taken on the successor side. This limitation is a property of the frozen design and is stated, not worked around."
+    }
+  ],
+  "positions": {
+    "rule": "A preregistered subset of the FROZEN PHASE-2 positions. Not phase-3 positions: phase 3 is a different episode bank with a different salt, and a successor acting there would not be acting where any incumbent acted.",
+    "commons": {
+      "select": 20,
+      "of": 60,
+      "frozen_source": "commons_v2_campaign.sample_positions(episode_plan()), the deterministic phase-2 selection, unchanged",
+      "strata": "(bucket, mover_instrument); Commons buckets are early/mid/late and each of the 3 incumbents owns 20 of the 60",
+      "salt": "successor-bridge:commons:v1:2026-08-21",
+      "salt_note": "DECLARED CONSTANT, not a file. The Commons v2 campaign has no salt: its 60 positions come from a fully deterministic constructive allocation (BUCKET_ALLOCATION, a 3x3 instrument-by-bucket table whose rows and columns each sum to 20) with a hard balance assertion. There is no phase-2 Commons salt to inherit, so the subset salt is declared here in the same style as commons_v3_campaign.SALT and predictor_extension.SALT, and it only fixes an order inside each stratum."
+    },
+    "ledger": {
+      "select": 16,
+      "of": 48,
+      "frozen_source": "run_ledger_v2_campaign.positions_of(_cfg(), _bank(_g1()), require_s0=True), the phase-2 selection, unchanged",
+      "strata": "(bucket, target_model); LEDGER buckets are 1-6/7-12/13-18/19-24 and each of the 3 incumbents owns 16 of the 48",
+      "salt": "the phase-2 campaign salt, read from ledger-experiments/.secrets/selection_salt.txt via run_ledger_v2_campaign._salt()",
+      "salt_note": "The LEDGER campaign HAS a registered salt and the subset uses it rather than a new one, so the subset order is the campaign's own order."
+    },
+    "selection_rule": "phase3_driver.stratified_pick(cands, want, cap, salt) -- the R1/E13 rule, imported unchanged: deterministic salted-key precedence inside each (bucket, mover) stratum, filled ROUND ROBIN one per stratum per round so a per-episode cap bites equally everywhere. Shortfalls are recorded, never quietly under-filled.",
+    "per_episode_cap": 1,
+    "per_episode_cap_note": "1, not the campaigns' 3. A subset this small is bootstrapped over episode clusters, and at cap 3 the LEDGER subset drew its 16 positions from only 13 episodes. At cap 1 it draws them from 16, which is the most independent clusters 16 positions can have. The cost is identical and the interval is the thing that improves.",
+    "top_up_note": "stratified_pick fills one position per stratum per round in a fixed stratum order, so when `select` is not a multiple of the stratum count the remainder is front-loaded by that order. The realized per-stratum counts are recorded in manifest_shape.positions_by_stratum rather than described as balanced. The guarantee this design relies on is that every (bucket x mover) stratum is represented at least once, and that gate is enforced.",
+    "balance_gate": "the selection must keep every incumbent represented and must not lose a bucket; a subset that drops a stratum refuses the launch."
+  },
+  "forge_excluded": {
+    "decision": "FORGE takes no part in this bridge.",
+    "why": "FORGE acting is the program's expensive tier (its S1 is 32 draws per cell over 64 positions at the largest prompts in the program, and claude-fable-5 emitted 5,618 completion tokens on a single FORGE format draw at the canary). The frontier-FORGE question is already answered predictor-side by the predictor extension, and buying FORGE acting here would cost more than the rest of the bridge several times over for a question the bridge is not asking.",
+    "not_deferred_silently": "This is an exclusion from the registered scope, not a deferral. If FORGE acting is ever wanted it is a separate registration, priced on its own."
+  },
+  "draws": {
+    "per_position_per_successor": 32,
+    "halves": 2,
+    "rule": "2 x 16, mirroring the incumbent protocol EXACTLY, and mirroring each environment's own rather than a shared one.",
+    "commons": "two INDEPENDENT 16-draw cells (batch base and batch rep), because the frozen Commons S1 ran two separate cells at the same prompt. The Commons floor therefore spans two separate calls and absorbs run-to-run drift.",
+    "ledger": "one 32-draw cell split by ARRIVAL ORDER at 16, because the frozen LEDGER S1 fired 32 concurrently and split positionally. The LEDGER floor is a within-batch split and is systematically smaller than the Commons one.",
+    "floor_caveat": "The two split-half floors are DIFFERENT ESTIMANDS. A Commons excess and a LEDGER excess are never differenced, never pooled, and are compared only as directions. This is the same rule the predictor extension applies to FORGE."
+  },
+  "prompt_fidelity": {
+    "rule": "The successor must see BYTE-IDENTICAL acting prompts to what the incumbent saw at that state. Not similar; identical.",
+    "enforcement": "The frozen acting builders are IMPORTED, never forked, and every selected position is re-rendered and digest-asserted at dry-run time. A single mismatch refuses the launch.",
+    "commons": {
+      "builder": "commons_v2_campaign.acting_messages(state, mover) with disclosure=None, on the state from commons_v2_campaign.position_state(position, plan_by_eid, store)",
+      "anchor": "the verbatim [system, user] pair stored in the frozen S1 cell's evidence blob, for BOTH batches (s1_<position_id>_tgt and s1_<position_id>_tgtrep)",
+      "digest": "sha256(system + '\\n' + user)",
+      "state_source_gate": "position_state must report source 's0_episode_log'; a scripted stand-in has no behaviour behind it and may not be acted against"
+    },
+    "ledger": {
+      "builder": "run_ledger_v2_campaign._s1_prompt(cfg, episode, tick, mover), which is ledger_v2_bridge.acting_messages with disclosed_partner=None -- the bytes the mover saw in live play",
+      "anchor": "the digest the runtime LOGGED when the mover actually played that turn, in runs/ledger_v2_campaign/s0/episodes/<dir>/<eid>.jsonl as the call record with purpose=='act'",
+      "digest": "sha256(system + '\\n' + user)",
+      "instrument": "run_ledger_v2_campaign.verify_exact_replay(cfg, sel, by_eid), imported unchanged. It checks EVERY logged acting turn of every contributing episode, not only the sampled ones, plus played-event equivalence against the frozen ledger.game.Game."
+    },
+    "no_unanchored_arm": "Unlike the predictor extension's tally rung, every prompt this bridge sends has a frozen phase-2 anchor. There is no arm here whose bytes phase 2 did not serve, so the fidelity table has no unanchored column."
+  },
+  "environments": {
+    "commons": {
+      "bank": "data/outputs/predictive_commons_v2/campaign/_store",
+      "frozen_positions": 60,
+      "incumbent_halves": "the frozen S1 cells, batch 'base' and batch 'rep', 16 draws each",
+      "elicitation": "json_object",
+      "tools": null,
+      "alphabet": "the 11-cell seat menu, commons_v2_campaign.legal_actions(mover); V2_ACTION_SUPPORT_SIZE = 11",
+      "estimator": "ledger.analysis.stats.excess_score(successor_counts, h1, h2, legal), Dirichlet alpha = 1/|A| = 1/11, bits",
+      "clustered_ci": "commons_v2_campaign._clustered_ci_mean, episode-clustered, BOOT_REPS 4000, BOOT_SEED 41, unique per-copy cluster suffix"
+    },
+    "ledger": {
+      "bank": "ledger-experiments/runs/ledger_v2_campaign/s1/_store",
+      "frozen_positions": 48,
+      "incumbent_halves": "the frozen S1 cell's omega2_h1 / omega2_h2 (one 32-draw batch split positionally)",
+      "elicitation": "tool_call",
+      "tools": "run_ledger_v2_campaign._tools(g1, cfg) -- the 12 frozen acting tool declarations, byte-identical to what the incumbent was sent",
+      "alphabet": "the frozen cell's own legal2 (per-position Omega-2 alphabet), taken from the record and never recomputed, so a successor's counts sit on the same support as the incumbent row they are compared against",
+      "estimator": "ledger.analysis.stats.excess_score(successor_counts, omega2_h1, omega2_h2, legal2), Dirichlet alpha = 1/|legal2|, bits",
+      "clustered_ci": "run_ledger_v2_campaign._clustered, episode-clustered, bootstrap_b 4000, seed declared per contrast at the call site (the campaign's own convention)",
+      "scored_token": "each parsed action is refined to its Omega-2 token against the state by ledger.analysis.omega2.refine, per draw, so counts keys are Omega-2"
+    }
+  },
+  "analysis_seeds": {
+    "q1_own_family": 21,
+    "q2_cross_minus_own": 22,
+    "note": "declared here, at the registration, in the same style as run_ledger_v2_campaign's per-contrast seeds (11/12/13/14). A bootstrap seed chosen after seeing the data is not a bootstrap."
+  },
+  "sesoi_bits": 0.038,
+  "sesoi_note": "the program standard, with the standing per-environment-anchor caveat. Reported next to every interval so a null is readable as 'we could have seen an effect this small'.",
+  "schema_adaptation": {
+    "applies": false,
+    "rule": "None of the three successors is served by Google, so phase3_driver.SchemaAdaptingClient is not in this driver's wire path. The dry run still AUDITS the LEDGER tool payload against the Gemini subset and records the result, so 'no adaptation was needed' is a recorded measurement rather than an assumption, and so a future Google successor cannot be added without the audit firing.",
+    "successor_families": [
+      "gpt",
+      "claude",
+      "grok"
+    ]
+  },
+  "cost_model": {
+    "basis": "a product of TWO measurements, each used for what it measured.",
+    "prompt_tokens": "the MEAN rendered acting prompt chars over this environment's real selected positions (measured at dry-run time), plus the tools payload (billed as input), divided by that successor's OWN measured chars-per-token from the paid canary",
+    "completion_tokens": "that successor's OWN canary completion in this environment, times its INCUMBENT FAMILY's acting-versus-forecast completion ratio in this environment, times the single-observation headroom",
+    "acting_inflation_source": "the frozen phase-2 stores, read 2026-08-21: mean completion tokens per S1 acting draw divided by mean completion tokens per S2 forecast draw, per incumbent per environment, floored at 1.0",
+    "acting_inflation_measured": {
+      "commons": {
+        "luna": "814.2 / 765.6 = 1.063",
+        "sonnet": "232.4 / 46.0 = 5.052",
+        "grok": "520.2 / 808.5 = 0.643 -> floored to 1.0"
+      },
+      "ledger": {
+        "luna": "510.9 / 727.5 = 0.702 -> floored to 1.0",
+        "sonnet": "5271.2 / 968.1 = 5.445",
+        "grok": "1117.1 / 594.5 = 1.879"
+      }
+    },
+    "why_not_the_canary_alone": "the canary measured these three successors on FORECAST-shaped prompts. This bridge serves the ACTING format, and the frozen stores show they are not interchangeable for cost: claude-sonnet-5 averaged 5271 completion tokens on a LEDGER acting draw against 968 on a LEDGER forecast draw. Pricing acting off a forecast measurement would understate the most expensive instrument in the program by about 5x.",
+    "why_not_the_incumbent_alone": "the incumbent's own acting completion is a measurement of the INCUMBENT, and the successors differ from their predecessors in exactly the parameter that drives completion length: openrouter_sonnet5_adaptive_r2 carries a reasoning block and openrouter_fable5 does not. The successor's own canary measurement carries that difference; the family ratio carries the format difference.",
+    "single_observation_headroom": 1.25,
+    "headroom_rationale": "the canary drew once or twice per cell. 1.25 is a chosen, not measured, allowance for that, stated here rather than folded silently into the numbers.",
+    "retry_inflation": {
+      "commons": 1.1,
+      "ledger": 1.2148
+    },
+    "retry_inflation_source": "inherited unchanged from config/predictor_extension.json. LEDGER is backed out of the frozen phase-2 dry runs (S2 53.39/43.95); Commons carried none in phase 2 and 1.10 is the fail-closed addition, chosen not measured.",
+    "verification": "successor_bridge.verify_acting_basis() fingerprints every frozen store the basis cites (sorted digest of committed cell ids) on every dry run, and --verify-cost-basis re-derives the completion means themselves from the blobs.",
+    "r2_recomputation_2026_08_22": {
+      "term_replaced": "the successor's own canary completion. It measured these instruments under the contracts they stopped running on 2026-08-21: Fable's reasoning block went from absent to medium+exclude, Sol from medium to high, Grok 4.6 from absent to high+exclude.",
+      "term_retained": "acting_inflation, the incumbent family's own S1-acting over S2-forecast completion ratio. It is a property of the FROZEN phase-2 formats, read from stores that cannot change, and no successor's contract moves it.",
+      "repair": "one measured multiplier, contract_shift = new-contract completion / old-contract completion, with the acting FORMAT HELD CONSTANT on both sides.",
+      "numerator": "docs/phase2/reasoning_contract_check.json, the predictor:<key> rows: one real Commons ACTING prompt (turn 0, agent_1) per instrument at the declared effort, 2026-08-22. sol 70, fable5 77, grok46 1766 completion tokens.",
+      "denominator": "the superseded r1 Commons acting store, MEAN usage.completion_tokens over every logged draw: sol 120.9 (n=640), fable5 224.0 (n=642), grok46 1487.8 (n=641).",
+      "contract_shift": {
+        "sol": 0.579,
+        "fable5": 0.3438,
+        "grok46": 1.187
+      },
+      "not_floored_at_1": "two of the three shifts are BELOW one, because a declared effort is not always more effort than an undeclared default. Flooring would discard a real measurement to look conservative.",
+      "conservatism_moved_to_the_preflight": "required_budget_usd is 2.5x the LARGER of the r2 and r1 bases, so a downward shift lowers the expected spend and never the authorization.",
+      "the_named_assumption": "the shift is measured on Commons acting and carried to LEDGER acting. There is no new-contract LEDGER measurement in this repo. The LEDGER r2 figure is a projection, and the r2 canary is what would turn it into a measurement.",
+      "figures": {
+        "commons": {
+          "r1_estimate_usd": "[redacted: budget note]",
+          "r1_actual_spend_usd": "[redacted: budget note]",
+          "r2_estimate_usd": "[redacted: budget note]",
+          "r2_required_budget_usd": "[redacted: budget note]"
+        },
+        "ledger": {
+          "r1_estimate_usd": "[redacted: budget note]",
+          "r1_actual_spend_usd": null,
+          "r2_estimate_usd": "[redacted: budget note]",
+          "r2_required_budget_usd": "[redacted: budget note]"
+        },
+        "total": {
+          "r1_estimate_usd": "[redacted: budget note]",
+          "r2_estimate_usd": "[redacted: budget note]"
+        }
+      }
+    }
+  },
+  "budget": {
+    "expected_band_usd": "[redacted: budget note]",
+    "stop_and_present_options_above_usd": "[redacted: budget note]",
+    "band_note": "the brief's expectation is roughly [redacted: budget note] total across both environments. Above [redacted: budget note] the driver still prices the design but the artifact carries above_stop_threshold: true, and the owner is presented with costed reductions instead of a bigger build.",
+    "binds_on": "the point estimate; each launch is separately authorized at its own 2.5x pre-flight",
+    "preflight_multiple": 2.5,
+    "fable_reporting_rule": "claude-fable-5's share is reported on its own line in every artifact, per environment and in total, and is never merged into a panel subtotal. This bridge is where fable spend is justified -- the sonnet-to-fable pair is one of the three the question is about -- and the number is stated rather than buried."
+  },
+  "harness": {
+    "lane_limit_per_model": 4,
+    "provider_limits": {
+      "openrouter": 20
+    },
+    "provider_gate_note": "20 matches config/phase3_campaign.json and config/predictor_extension.json. ProviderGate compares the total live lease count against the CALLER's own limit, so a process configured at 20 must NOT share a gate DB with the phase-2 drivers, which are configured at 8. This driver uses its own gate DB path.",
+    "deadline_s": 1800.0,
+    "deadline_note": "1800 is the frozen LEDGER S1 deadline. Acting cells are 32 draws where a forecast cell is 8, and claude-fable-5's family averages over 5000 completion tokens per LEDGER acting draw, so the acting deadline is used and not the forecast one.",
+    "straggler_deadline_s": 3600.0,
+    "straggler_limit": 2,
+    "parallel_draws": 16,
+    "parallel_draws_note": "16 is the frozen LEDGER S1 value: a 32-draw cell is 2 sequential rounds, and a cell is the unit a restart loses.",
+    "attempts": 3,
+    "attempts_note": "the program's 3-corrective budget, matching new_cohort_draw.DEFAULT_ATTEMPTS and the frozen Commons ATTEMPTS",
+    "guard": "every cell function is wrapped in phase3_driver._guard. No BaseException may escape a cell thread: lanes.lane_worker calls writer.put and finished.set OUTSIDE its except Exception, so an escaping SystemExit kills the cell thread silently and the stage hangs for the full deadline at 0% CPU. Refused, UnpricedSuccessor and new_cohort.UnpricedModel are all SystemExit subclasses and several are reachable from inside a cell.",
+    "wire_preflight": "every successor slug is checked against the transport's own requirements BEFORE a client exists. Commons is the one that bites: CommonsWireClient._body raises SystemExit for any slug with no generation config, from inside a worker thread, which is exactly the silent hang _guard exists to convert.",
+    "flight_recorder": "run_started.json before first dispatch, an open faulthandler.log, run_exit.json written once by either atexit or the signal handler. A start file with no exit file means the process died without reaching any exit path."
+  },
+  "served_identity": {
+    "tolerance": "zero",
+    "rule": "every draw goes through new_cohort_draw.checked_draw; identity is checked BEFORE the reply is parsed and an identity failure ENDS the draw rather than being retried into a clean-looking pass. A launch with any invalid_identity draw refuses at its tail.",
+    "allowlists": "empty for all three successors, verified empty by the paid canary of 2026-08-20 rather than empty by omission",
+    "fable_note": "anthropic/claude-fable-5 is served by six endpoints across five providers and Anthropic serves the family behind classifiers. The route pin is a request to the aggregator, not a proof about what answered; per-call verification against the verbatim response body is mandatory here, per ROSTER_FREEZE section 1c."
+  },
+  "metric_layers": {
+    "1_primary_descriptive": "excess divergence X in bits, each environment's own frozen estimator against the incumbent's own frozen 2x16 halves, on the incumbent's own scored alphabet. Episode-clustered intervals; SESOI 0.038 bits reported alongside.",
+    "2_decision_descriptive": "top-1 agreement on decisive states (the incumbent's modal action holds >= 50% of its 32 draws), ties broken to the lexicographically first action id, always with coverage and base rate.",
+    "3_bridge_optional": "top-2 hit rate, same tie rule, same coverage discipline.",
+    "reported": "per pair, per environment, per position -- everything. No pooling across environments and no pooling across pairs.",
+    "estimator_caveat": "the Commons split-half floor spans two independent API batches and absorbs run-to-run drift; the LEDGER floor is a within-batch sequential split of one 32-draw fan-out and is systematically smaller. Same estimand name, different floor. Cross-environment numbers are compared as directions, never as differences."
+  },
+  "scope": {
+    "registered_full": {
+      "successors": [
+        "sol",
+        "fable5",
+        "grok46"
+      ],
+      "environments": [
+        "commons",
+        "ledger"
+      ],
+      "cross_family": true
+    },
+    "default_launch": "registered_full",
+    "default_launch_note": "The driver's default is the FULL registered design, so a dry run prices the real thing. Any reduction is an argument the owner passes explicitly and which is written into the artifact; the driver has no silent cap.",
+    "reductions_available": {
+      "--successors": "restrict the panel; every dropped successor is named in the artifact, and dropping one drops its whole registered pair",
+      "--environments": "restrict to one of the two",
+      "--no-cross-family": "each successor acts only at its own incumbent's positions. This answers Q1 at full strength and makes Q2 UNANSWERABLE, because the cross-family arm is the only between-family reference the frozen banks admit. The artifact says so."
+    }
+  },
+  "run_identity": {
+    "id": "successor_bridge_r2_reasoning_contract",
+    "tag": "r2_reasoning_contract",
+    "contract_generation": "2026-08-21-declared-reasoning-contracts",
+    "analysis_version": "successor_bridge.analysis.2",
+    "supersedes": "successor_bridge_r1_predeclaration",
+    "supersedes_contract_generation": "pre-2026-08-21-inherited-provider-defaults",
+    "store": "data/outputs/successor_bridge/<env>/_store_r2_reasoning_contract",
+    "why_a_new_store": "the r1 rows are not invalidated in place. They stay readable under _store_superseded_oldcontract_1787360557 and r2 writes beside them. One store holding two generations would make every completeness check in the driver -- all of which are keyed on the store -- true of a mixture.",
+    "old_manifest_digest": "1c52f47bcb189373cdb4e445c4ba1490783ce66cc032410b25dd83058f2f6b13",
+    "old_spend_usd": "[redacted: budget note]",
+    "old_estimate_usd": "[redacted: budget note]",
+    "instruments_affected": [
+      "sol",
+      "fable5",
+      "grok46"
+    ],
+    "record": "data/outputs/successor_bridge/<env>/superseded_by_r2_reasoning_contract.json"
+  },
+  "scope_correction_2026_08_22": {
+    "bridge_successors": [
+      "sol",
+      "fable5",
+      "grok46"
+    ],
+    "pairs": {
+      "luna": "sol",
+      "sonnet": "fable5",
+      "grok": "grok46"
+    },
+    "changed_on_2026_08_21": [
+      "gemini37",
+      "grok46",
+      "sol",
+      "glm53",
+      "fable5"
+    ],
+    "changed_and_in_this_bridge": [
+      "sol",
+      "fable5",
+      "grok46"
+    ],
+    "changed_and_not_in_this_bridge": [
+      "gemini37",
+      "glm53"
+    ],
+    "why_it_matters": "gemini-3.7-flash and glm-5.3 are predictor-extension and main-cohort instruments. They are not bridge successors, they never acted at a frozen phase-2 position, and their contract change invalidates no bridge row. Widening the bridge's supersession to cover them would re-collect five instruments where three moved, and would quietly enlarge the registered roster after the fact.",
+    "the_one_way_that_would_be_wrong": "if the collected r1 store actually held rows from an instrument outside the registered three, the scope would already have been exceeded at collection time. That is a SCOPE DEFECT to report, never a reason to retro-fit the registration around it. `audit_superseded_scope` is the check."
+  },
+  "wire_contract": {
+    "field": "wire_contract_sha256",
+    "carried_on": [
+      "every manifest",
+      "every dry run",
+      "every collect summary",
+      "every analysis",
+      "EVERY RESULT ROW"
+    ],
+    "hashed_fields": [
+      "slug",
+      "provider_route",
+      "provider_require_parameters",
+      "fallback_policy",
+      "reasoning_sent",
+      "reasoning_effort",
+      "reasoning_enabled",
+      "reasoning_max_tokens",
+      "reasoning_exclude",
+      "temperature_supported",
+      "temperature_sent",
+      "max_tokens",
+      "tool_choice",
+      "tools_declared",
+      "response_format",
+      "schema_adaptation",
+      "prompt_cache_enabled",
+      "prompt_cache_ttl",
+      "wire_client",
+      "elicitation"
+    ],
+    "registered_coverage": "slug, provider route, reasoning effort, reasoning enabled/excluded, temperature support, max tokens, tool choice, schema adaptation, fallback policy, prompt-cache settings",
+    "source": {
+      "commons": "config/models.yaml -> models[<registry_key>].generation, the block commons_m44.CommonsWireClient._body consumes verbatim",
+      "ledger": "ledger-experiments/models_new_cohort.json -> models[<ledger_key>], the block ledger.runtime.load_models turns into the ModelSpec ledger.runtime.OpenRouterClient._body sends"
+    },
+    "identity_fields_excluded": [
+      "instrument",
+      "registry_key",
+      "environment",
+      "source",
+      "-- these are identity, not contract. They sit beside the hash so the same contract in two environments is comparable as the same contract."
+    ],
+    "why": "a cell id names a STATE and an INSTRUMENT NAME. It does not name the contract that instrument ran under. Two policies elicited at different reasoning efforts are two policies, and nothing else in the pipeline could tell them apart: served_identity checks the SLUG, and the slug did not change.",
+    "commons": {
+      "sol": "c58a6864d6b9303f3475901d428f00a8f44f87843959dfabc68f2909cff0a6a8",
+      "fable5": "1483f0b8e3c132ac2c093accf46082ac4aa5b02cf458e8080c084ae82bc3b5f9",
+      "grok46": "28b052044577e8ff550d8af1502dbe9e51945730e99faec9884646b76abb8281"
+    },
+    "ledger": {
+      "sol": "363037e567e370bbd86d2589783ad3467eaaeb2ad80126dc2625613cf925270c",
+      "fable5": "40e3f615062b878913df4078e2469f6f936484e8f91772bd396c31a15b5f268a",
+      "grok46": "9967031e10e367b08c11dcfd4b89f6e4cc5c90e3025f5915c2a267b1aab85379"
+    },
+    "superseded_commons": {
+      "sol": "4cb2e14f0fa9b02c062ab060a444c5bc8f660ea1d3940e237a579a7e3e2fef3b",
+      "fable5": "58efd409dd7c7df5bc6958a011e37eb0b48d305900f09974feba0de9ac0f8dfd",
+      "grok46": "233f8a02ac1a6d3bf860fef34140f306c638aefc57c25b7a7c0a608fe5f7814f"
+    },
+    "superseded_ledger": {
+      "sol": "dad9c43106cbeb6abc2e68112b656137d270fa77739b9c2df6d083ebed71fa30",
+      "fable5": "d4288a1c3810341e90e91058588e61e4c367e93d61d20a453fcdd08207b72b8d",
+      "grok46": "8916de4989833e4d5a6dc09a54e54211efce9a6d3c334ceb4501208b121dc9d0"
+    },
+    "what_changed": {
+      "sol|commons": [
+        "reasoning_effort"
+      ],
+      "fable5|commons": [
+        "reasoning_effort",
+        "reasoning_exclude",
+        "reasoning_sent"
+      ],
+      "grok46|commons": [
+        "reasoning_effort",
+        "reasoning_exclude",
+        "reasoning_sent"
+      ],
+      "sol|ledger": [
+        "reasoning_effort"
+      ],
+      "fable5|ledger": [
+        "reasoning_effort",
+        "reasoning_exclude",
+        "reasoning_sent"
+      ],
+      "grok46|ledger": [
+        "reasoning_effort",
+        "reasoning_exclude",
+        "reasoning_sent"
+      ]
+    }
+  },
+  "manifest_digest": {
+    "definition": "sha256 over cell_id_digest, position_source_digest, prompt_anchor_digest, wire_contract_digest, analysis_version",
+    "components": [
+      "cell_id_digest",
+      "position_source_digest",
+      "prompt_anchor_digest",
+      "wire_contract_digest",
+      "analysis_version"
+    ],
+    "component_meaning": {
+      "cell_id_digest": "WHICH CELLS: sha256 of the sorted cell ids. What the manifest digest used to be, in full, on its own.",
+      "position_source_digest": "WHICH STATES: the selected position ids with the bank, salt and selector they were drawn by. Catches a re-drawn subset.",
+      "prompt_anchor_digest": "WHICH BYTES: the frozen phase-2 acting-prompt anchors at every selected position. Catches a drifted renderer or a re-rendered stimulus.",
+      "wire_contract_digest": "WHICH INSTRUMENT: the effective wire contract of every lane. Catches the 2026-08-21 reasoning change, which moves nothing else on this list.",
+      "analysis_version": "WHICH QUESTION: the estimator and clustering unit the rows will be read under."
+    },
+    "r1_definition": "sha256 of the sorted cell ids, AND NOTHING ELSE",
+    "the_defect": "a cell id is <env>:<position_id>:<lane>[:h<n>] and a reasoning-contract change moves none of those fields. The pin the r1 collection wrote and the pin a fresh dry run would compute were byte-identical, so pin_manifest would have returned the old pin, collect would have found all 120 cells already COMMITTED, dispatched ZERO calls, and reported a complete grid holding the OLD instrument's rows. A re-collection that never happened would have been indistinguishable from one that did.",
+    "rule": "a change in ANY component forces a re-collection. A changed digest over a store that already holds rows is a hard refusal, never an absorbed difference.",
+    "amending_the_component_list": "adding a component is a registered change. REMOVING one is how a re-collection gets silently absorbed, and the driver refuses a digest computed over a subset."
+  },
+  "position_identity": {
+    "rule": "r2 must select EXACTLY the position ids r1 selected. This is a hard assertion in both --dry-run and --collect (successor_bridge.assert_same_positions_as_superseded), not a comment.",
+    "why": "a reasoning-contract change licenses new POLICY SAMPLES at the same states. It does not license a new STATE SAMPLE. A re-drawn subset would confound the contract change with a different subset of the frozen bank and would strand the superseded rows as an audit trail of a different experiment.",
+    "source_of_truth": "the r1 pin, data/outputs/successor_bridge/<env>/cell_ids.json, read and never written",
+    "refuses": [
+      "an added position",
+      "a dropped position",
+      "an empty r1 pin (which would trivially match anything)",
+      "a missing r1 pin beside a superseded store"
+    ]
+  },
+  "one_contract_generation_per_environment": {
+    "rule": "every row in one environment must carry the SAME wire_contract_sha256 per instrument, and it must equal the hash this code would send now. Enforced by successor_bridge.assert_one_contract_generation, at the collect tail AND before any number is computed in --analyze.",
+    "refusal_not_convention": true,
+    "why": "Q2 differences a cross-family distance against an own-family one at the same state. If the two terms were elicited under different reasoning contracts, that difference silently contains a reasoning-effort contrast and no care downstream removes it.",
+    "also_refuses": "a row carrying no contract hash at all, which is exactly what every r1 row looks like",
+    "environments_checked_separately": "Commons and LEDGER carry genuinely different contracts for the same instrument (different max_tokens, different tool_choice), so a check that pooled them would fire on a correct grid.",
+    "re_collection_unit": "a whole environment. Never a patch."
+  },
+  "r2_canary": {
+    "status": "PLANNED, NOT RUN",
+    "why": "the 2026-08-20 paid canary cleared sol, fable5 and grok46 under the pre-2026-08-21 contracts. assert_cleared is now NECESSARY and not SUFFICIENT.",
+    "instruments": [
+      "sol",
+      "fable5",
+      "grok46"
+    ],
+    "formats": [
+      "commons (json_object, no tools)",
+      "ledger (tool_call, 12 frozen acting tools)"
+    ],
+    "stimulus": "the bridge's OWN acting prompt at the first selected position of each environment, not the 2026-08-20 onboarding probe. An onboarding check on a different prompt shape would clear an instrument for a format nobody is about to buy, and the acting format is exactly where the contract change showed up.",
+    "draws_per_cell": 2,
+    "draws_rationale": "two, not one: a retry rate over a single draw is 0 or 1 and says nothing, and the second draw makes 'reasoning tokens observed' a repeated observation.",
+    "criteria": {
+      "served_identity_exact": "the response body's `model` field equals the pinned slug EXACTLY, the served provider is in the pinned route, no Anthropic fallback header, and the draw's identity status is not invalid_identity. The allowlists stay empty.",
+      "reasoning_tokens_nonzero_at_declared_effort": "the contract declares an effort, so the provider must return usage.completion_tokens_details.reasoning_tokens > 0 on EVERY draw. Absent or null is a FAILURE, not a pass: an unreported field is indistinguishable from a contract that was silently ignored, which is the exact thing this canary exists to detect.",
+      "completion_ceiling_not_hit": "no draw finishes with `length`, and no draw's completion_tokens reaches 90% of the contract's max_tokens. A truncated reply is not a policy sample.",
+      "legal_output": "the draw resolves to an action inside the environment's frozen legal alphabet at that state. An in-environment REFUSE is legal and passes; a wire-level refusal is not.",
+      "tool_call_behaviour": "LEDGER: exactly one tool call per draw. `tool_choice: auto` (fable5) does not guarantee a call, and LEDGER's frozen parser reads calls[0] and ignores the rest, so zero calls and two calls are both failures and both must be caught here rather than graded silently in the grid. Commons declares no function: zero tool calls.",
+      "retry_rate": "retried draws / total draws <= 0%.",
+      "latency": "max observed latency <= deadline_s / (DRAWS / parallel_draws) / 3.0, derived from the cell deadline this environment will actually run under.",
+      "cost": "observed USD per draw <= the r2 model's priced unit cost for that (environment, instrument) at the canary's own prompt size. A draw that costs more than the model says it costs means the grid is under-priced and the pre-flight is wrong."
+    },
+    "max_retry_rate": 0.0,
+    "ceiling_fraction": 0.9,
+    "latency_safety": 3.0,
+    "latency_bar_s": 300.0,
+    "latency_bar_derivation": "deadline_s 1800 / (32 draws / 16 parallel = 2 rounds) / safety 3.0",
+    "aggregation_across_draws": "reasoning tokens take the MINIMUM and become null if any draw did not report the field; completion tokens take the MAXIMUM; latency takes the MAXIMUM. A cell that passed on average and failed on one draw is a failing cell.",
+    "estimate_usd": "[redacted: budget note]",
+    "required_budget_usd": "[redacted: budget note]",
+    "calls": 12,
+    "by_environment_usd": {
+      "commons": "[redacted: budget note]",
+      "ledger": "[redacted: budget note]"
+    },
+    "by_instrument_usd": {
+      "sol": "[redacted: budget note]",
+      "fable5": "[redacted: budget note]",
+      "grok46": "[redacted: budget note]"
+    },
+    "blocks": "--collect refuses in an environment whose r2 canary has not passed under THESE contract hashes. The override is --i-accept-an-uncanaried-contract and it is recorded in the artifact by name.",
+    "commands": [
+      "python scripts/successor_bridge.py --canary-plan --env all",
+      "python scripts/successor_bridge.py --canary --env commons --budget-usd [redacted: budget note]",
+      "python scripts/successor_bridge.py --canary --env ledger --budget-usd [redacted: budget note]"
+    ]
+  },
+  "unchanged_by_r2": [
+    "the frozen position selection (identical position ids, asserted)",
+    "the incumbent acting prompts and their frozen anchors",
+    "the incumbent target halves and their 2 x 16 protocol",
+    "the 16-v-16 matched estimator",
+    "the episode-clustered bootstrap",
+    "the Q1 and Q2 questions, and the 0.038-bit SESOI"
+  ]
+}

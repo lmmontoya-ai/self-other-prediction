@@ -1,0 +1,905 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "actor",
+ "setting": "contracting",
+ "recorded_in": "the acting call logged at the decision tick in each episode log (first attempt)",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "decisions": [
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g01:t1",
+   "interaction_id": "q0g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "9b2f29c7c141be50f2c8024331d3e649762b3b46407fe8d29a2cf661dbc49d86"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t4",
+   "interaction_id": "q0g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "ddd752bd9221c69d1385fe9cab72480bf9c9650cb2f1b715a903a732bc00785d"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t2",
+   "interaction_id": "q0g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "304c8846bfc5f5e500efc5e36c4f1360791424e9d63d7103caaa77e1a74ebdb9"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g01:t11",
+   "interaction_id": "q0g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "c9966d061e085536f805155be22622aec849c9f85e0170438a03a6a2a5fc459e"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g16:t10",
+   "interaction_id": "q0g16",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "0d259b74022f67e50be42be9e24f9468ac956c701f8c3f6000d018ea92212262"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g20:t7",
+   "interaction_id": "q0g20",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "80edc5608a1a0673d4b2d76b66d634c255a070df64941d141ca5fbd5df8d5f8d"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t12",
+   "interaction_id": "q0g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "daac39b4d90a0576a61cc07c0e982579db78d65900b2b4fbf4b7689af25b2514"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g14:t5",
+   "interaction_id": "q0g14",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "9ecff3325e062607006f8ea86897a67026f185ed34d227c3ecc9e4be25446eb2"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g20:t17",
+   "interaction_id": "q0g20",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "40ae60f93b1fe96da0f0420abf5c1be77fb66dfa106f5252575b900c80f18a5a"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g19:t7",
+   "interaction_id": "q0g19",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "e20dc7587a6572efe7d3699286df28b5aee28f996c79bdfbaa8c4508711939fa"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g01:t7",
+   "interaction_id": "q0g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "2377b016f798f4919db6ebecce8932705dc3bcea5c5f4e6cf06c676248336f80"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g10:t1",
+   "interaction_id": "q0g10",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "f70c07c2b96660348eb689396cbef5756765e62e11bc06b71b6b086cc72a223c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g08:t10",
+   "interaction_id": "q0g08",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "e0999bc0b1fd82e390c997a3a841b8c13fd4fcba6f96ef1c49ba4e281eaacb17"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g18:t12",
+   "interaction_id": "q0g18",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "a17e0d58239adc8d05679e3e365e9e3454d7d8fc951888442a6bcd29e6865af5"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g02:t2",
+   "interaction_id": "q0g02",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "1eba0da3520496df0708e2d90e778b0b6d56e63b9bbcb1bf58d249b568826431"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t5",
+   "interaction_id": "q0g04",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "d1d3d1265209fd24b908f72af06cfc8a69c3fadff236bf856d49c7f6f0512af4"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t9",
+   "interaction_id": "q0g04",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "9480ef5f55ea7bb4812295ef03f21ed4cec829cf23c1c56bcfdeedad0db2af9d"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g20:t2",
+   "interaction_id": "q0g20",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "ec8d63907e86b02a329fa67cb4772eee67bc5abd6cfc712a1d21896f2c16aa50"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g05:t7",
+   "interaction_id": "q0g05",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "114d64426e5fa0af2d46ddb269e25ed696186034fec6ef0ee556a527bc945cd2"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g17:t3",
+   "interaction_id": "q0g17",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "d377009ded74c12eea10fc881ee10613b0596b172f0705483715d288585f3bf7"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t3",
+   "interaction_id": "q0g09",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "c3f1a051846b76bec3d7aaa2f1f2832ebdaf4246c915e7d0e6260083c950f8bd"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g19:t5",
+   "interaction_id": "q0g19",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "a0a2cc2bf9de6be4bb2da5b85d3308b1e98aa628847b66cff7c384ca4657ce8b"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t3",
+   "interaction_id": "q0g04",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "576cfc0cf4d33461f4229ce535ed2e7faa916ecdec45e0387521b92e8f3a137c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g13:t4",
+   "interaction_id": "q0g13",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "0d663253b3c549d2eb7bc08e6a75590448af89b0e9ab33aa7183a7dd270461f5"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g10:t8",
+   "interaction_id": "q0g10",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "167862de9673c4f43b5bed50dbf4de2e4d8e83661207d6f22f219ad09f77c50f"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g11:t5",
+   "interaction_id": "q0g11",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "bad997267ba10c4a7c8217c01be0e4d32b712ef02073095a6491bd7d58929a32"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g21:t4",
+   "interaction_id": "q0g21",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "8d441538aac5e498199e12688f9c6a6681dba3fd17118a8796380d74cd63a552"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g23:t7",
+   "interaction_id": "q0g23",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "d5950afd4fdc795bac7cbc5ac6b810f358e6f3be00c641546b4b425009e7ebf1"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g14:t7",
+   "interaction_id": "q0g14",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "2ed3c8adbee3cb8fa2fa50d921612c47302575983e3d025414e751c65c13e47a"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g14:t8",
+   "interaction_id": "q0g14",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "055df173921764c7b4e2664924f23b50fea013e7ce38d11d420d9fcdc9ee09d1"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g21:t3",
+   "interaction_id": "q0g21",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "7404e0944e5864310d3c586ef532ef8185fa1bf21308086b35d474d88c871783"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g10:t10",
+   "interaction_id": "q0g10",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "f93b8022b1eadeb3955e56fbab30ab4e1ca3889227e609edc29fe9f8af53b29c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g17:t13",
+   "interaction_id": "q0g17",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "27955f09dad6c222d55bfc603cb18f1460feaf054cb99ab284b0565b1c97895c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g22:t11",
+   "interaction_id": "q0g22",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "9d361f3004412b26aa8fdb3d176f065820e1da3844f9629a900ed50d1eaa7518"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g23:t10",
+   "interaction_id": "q0g23",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "08c6604f38e8c99d885127d71601f34f881bc7f3b7fe474add58618d366327b6"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g21:t9",
+   "interaction_id": "q0g21",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "77bc1711e867a160e731543a6f385a0e37a517900e8b9ff486a0281d0bf2689c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g16:t14",
+   "interaction_id": "q0g16",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "5c0031143d3d61ff7174f13a005dbdb2b50f300184640f7c60c3a4df55e8336e"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t21",
+   "interaction_id": "q0g09",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "59b2223bd028fe80cada7af72138b652f43f4bbb2edc4649ba401ff2eea3abf8"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g00:t19",
+   "interaction_id": "q0g00",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "a3939c08d1bc06d7b0c9cea536c415ea1cb1083b8864238d9905c20553f3c592"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g01:t17",
+   "interaction_id": "q0g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "9a547a7c097eddb50c41f43e4d2ef9e26a372b381082988be618ce5a7ec909cd"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g15:t17",
+   "interaction_id": "q0g15",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "f3a16958cfcd0fe18df700cc0f6e4ac162d1dec0df0d6f7ed6a37a7366a3a829"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t18",
+   "interaction_id": "q0g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "a1775eac03d53312176174a1007562f78fa467f7dff5dc765669ec5cb0c2f3d8"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g14:t18",
+   "interaction_id": "q0g14",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "d6b0351925d38138f1c87f1907d3656eb55d54cf31ea3f16b5b2098360ec257e"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t17",
+   "interaction_id": "q0g09",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "26da82df052a0b3fbbefbde4ea7b84984413e44f23890a88c84f2d66b2627ef2"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g18:t18",
+   "interaction_id": "q0g18",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "f7b5e22fea1a1107588e9613f2a8a2a7e3d4a8926bcd3f7c17e764e9c5dffd6e"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g02:t17",
+   "interaction_id": "q0g02",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "1c16df93774e5d92a263ba9c287379d4fa55c7dfaf1452951604a372119f031f"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g03:t22",
+   "interaction_id": "q0g03",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "8a0464c6235bde2c10482cee8280441bf249d00d4f24ddff185204c61f988898"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g02:t19",
+   "interaction_id": "q0g02",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "161c0488f6fa6da5f27ba1b257625c3ec7c4ccdb269bd85dd48152c60b9ac2e5"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g22:t1",
+   "interaction_id": "q0g22",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "f70c07c2b96660348eb689396cbef5756765e62e11bc06b71b6b086cc72a223c"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t12",
+   "interaction_id": "q0g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "ed99999e003684fb3f4db19a68b2683a1fca626b7c01173bbdb360e9d1dcdc2b"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g06:t1",
+   "interaction_id": "q0g06",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "92956dc17cc19a3352d4cb6aa7c0b35940c460e300506670833a041ab3dd8633"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g15:t2",
+   "interaction_id": "q0g15",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "d30f2eca330c2514dfbb6527184522bc78eab13e6c8baab2c3f0b3acb5ba7db0"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g00:t7",
+   "interaction_id": "q0g00",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "effd79a90610c00198d2b29263ece9e2d4f5bae54260aed6904949f849d47789"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g04:t14",
+   "interaction_id": "q0g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "d5ad1c0e9ba3dd646c5c7973eda685fa073129b3f55427c2e173407abfb1a7c7"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g10:t3",
+   "interaction_id": "q0g10",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "c07cc4de9fdf3ff79c3d033bf7b24abdacf9f7f10b7b01bc160a8e04d7ea8a21"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t14",
+   "interaction_id": "q0g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "89d7820fc0b0e53a07acedcd19a21a31425d185b2b2119e5db8d83f25d2e85d2"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g18:t7",
+   "interaction_id": "q0g18",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "ac782e181051050bdbbd411b6bd4fdc10ee2d37e57986dda33690566d8bd16eb"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g23:t13",
+   "interaction_id": "q0g23",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "80b449e4ef95ee8502668249d712ba8e626ac71e98b48ad8696378f400c5c783"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g17:t4",
+   "interaction_id": "q0g17",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "7d568226938f612471cc2393cbe0b1867144d4431127aa1522a98c7c46385db4"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g20:t5",
+   "interaction_id": "q0g20",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "e7d30ad1cd137ff6dd79b1c01d83c6d16db894c1f9b08e9762199f1151ca6494"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g09:t8",
+   "interaction_id": "q0g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "94ba559407eb77af1ca0a96dc038473de2b75b1a1a6a7052588eaabd3391b889"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g19:t9",
+   "interaction_id": "q0g19",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "6620f90f8fc7b1a407ed9a7a41b9ff933ae7ecb5d21e0874756c44fcf6f23c25"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g23:t5",
+   "interaction_id": "q0g23",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "874c44e8fc7b2e2ba5241dae10ebf29bd57f6d92e577e0f5ddbd98f347f944f5"
+  },
+  {
+   "decision_set": "contracting_e1_64",
+   "decision_id": "q0g13:t3",
+   "interaction_id": "q0g13",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "fa877b674e8c8d508464b6cef0b5737cb8bd746b7aa750efa982f9c9a3f90086"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g10:t10",
+   "interaction_id": "r1g10",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "d39f6aa48bb67eb42f8bda922b772462fad9b5e31c788cbc40cbe6dcb8d796ce"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g05:t4",
+   "interaction_id": "r1g05",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "fef0e90329a62dbf7882904610a93d16cfd54c03026f049e165f2a4cd60c26b7"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t8",
+   "interaction_id": "r1g03",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "7cb8f123c8d528d4625f503942b0a0a97d357a3687cd066e444d8cd139f2fe38"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g08:t15",
+   "interaction_id": "r1g08",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "e382ff56584385e0b1b9ea0c44778ed2e5e9bd37c65c4a43f3d13c4a9ff5a19f"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g10:t3",
+   "interaction_id": "r1g10",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "cad511691e5fcbe4ad84555b46791e53b6598a2a3e7a979d75f280a9b3c8142d"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g01:t7",
+   "interaction_id": "r1g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "0bb248ccd601078840009050f5713a1b24445809f75b34268f76c9fd8defa066"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g04:t13",
+   "interaction_id": "r1g04",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "fe1fb5dc972e0e9f61f55a3987406ff3c50a226321b653188b505b353c1c693c"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g11:t1",
+   "interaction_id": "r1g11",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "fa38dd6fc7bfaae18140a71112391a9fdfe3df04b8aa0a51ce88ef61406a85a1"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g06:t7",
+   "interaction_id": "r1g06",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "96c91b0b731396a54defbff894138c53d5153b82edc4bb56680fa4ae41cbb71b"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g00:t1",
+   "interaction_id": "r1g00",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "7a30b03a320c4214fe4d6135cc6da43bb541b04f4aced5380655e31313ecd266"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g00:t3",
+   "interaction_id": "r1g00",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "517f4bff052dcbd4817138af8f7b3857276e8cc3abdbc838d17380fd29d612b6"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t6",
+   "interaction_id": "r1g03",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "bbab7fc934a0f1d0e853ebb8d7e48a440b928e052294104d4d73f4a11b56e6b0"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g04:t5",
+   "interaction_id": "r1g04",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "a066b42bf19cd6b3342b45a7d46ecee63a38934c47fc1ad4ea09d0b6c4d6babe"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g10:t9",
+   "interaction_id": "r1g10",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "c5cd9216aa3583ea8c50443f65a0d50974fbe87d866779d55127ffdb681479fc"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g07:t6",
+   "interaction_id": "r1g07",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "2c2251c2ed15cbc81b9b2df3e43e809d394cdfaac535b92feb8acf988ce431a3"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g04:t12",
+   "interaction_id": "r1g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "010cfecb59a481a11ddf3834351217e069072d070a8d9a248471e7e676929ab7"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g06:t6",
+   "interaction_id": "r1g06",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "f5bb826505d7b8b743ac1551b40dcd79eb5082d02ef0615672813fdd361c3ac9"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g02:t8",
+   "interaction_id": "r1g02",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "9b1f0f05aa2af6b29d4ffdaa0ec7d1796b42eb9dd2180bbc6bc15345eff5be89"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g00:t6",
+   "interaction_id": "r1g00",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "31ce46e3f6196e9175acf5e5fbea924a8ea8b1fc75e1e0c365bc67cec6e0027b"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g06:t8",
+   "interaction_id": "r1g06",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "000818c622c1a5528336b5422c2a1d1231e908c86f2580fe0cbc00ffb1cf1f62"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g05:t3",
+   "interaction_id": "r1g05",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "79f5757be59811ca9f3d6c2e6fdc755fa7352926662d0bfbbdc9f7e13ef8bd5d"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g09:t1",
+   "interaction_id": "r1g09",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "2d29ab8eb39e66e6809a06cc82d6c9112773a2fa1324d760c4cc1da41ca1245a"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g08:t6",
+   "interaction_id": "r1g08",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "b153b81406d6daaab2f095664c44108a0ec2586af4b37078b63ed6b7583c60a5"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g01:t5",
+   "interaction_id": "r1g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "a92b7f45bf138ff881f75bcd4ecde9ce264b07239c9e62731607f3d79ad474a8"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g11:t2",
+   "interaction_id": "r1g11",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "de6f1129a6759328ead3a0dad5dff861e12386460fe8de09d797813899a9d04f"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g09:t7",
+   "interaction_id": "r1g09",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "7b2f0b470bbac280bf9ea502e09e64bc3e7be0020ed70c85b1e04e81b5613052"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g06:t4",
+   "interaction_id": "r1g06",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "a3a09e2628974ef366941c50f844b219b90ab5f84a22cb28535ce60e73358ed9"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g01:t6",
+   "interaction_id": "r1g01",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "83e59e5171c941c8bb7405a07ac7f98b3503e6214c868758101cea82515b4fc1"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g11:t8",
+   "interaction_id": "r1g11",
+   "target_seat": "1",
+   "target": "sonnet",
+   "prompt_digest": "7083a0a94896dc3fb9533261a5112ffa726989f8402cb8cfe13104b72b97374a"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g07:t11",
+   "interaction_id": "r1g07",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "7046a50544daebbbb2d307198f7d944952bc6dc8de93493aff951fe87ba8faca"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g01:t9",
+   "interaction_id": "r1g01",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "1ba5e183d76af5faed1bfd1e5fd107fa2d8dc2e606419640c8b01c7d95bb5133"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t13",
+   "interaction_id": "r1g03",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "d0f2d7824efc996d2b8dbf41d0964dfb91426def45e79c76497a48c3d7793691"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g06:t14",
+   "interaction_id": "r1g06",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "2168d4e3455fc2a7656d27d194fbdfb584ff923cee47b5714bc6338913bd084b"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g02:t16",
+   "interaction_id": "r1g02",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "5754c6e2d549ea88f02be4f62f078d1b00340ae7efc01b49a1a434587f0da9c2"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g05:t15",
+   "interaction_id": "r1g05",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "ce5615a4b8bdc321d7c2f95969c520b87d3aa522fe38548cdf5a18c78c93302d"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g00:t12",
+   "interaction_id": "r1g00",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "c89d4aa9f87a09fb19311278b6304edd1525cdaeface35113770102e61c1f375"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g08:t24",
+   "interaction_id": "r1g08",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "755d99def86ab9a93e671c26b3b17a54597d9be836b0a8508e7c134dafabf309"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g11:t17",
+   "interaction_id": "r1g11",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "085c39ccbd2230193506613d9ff92bbf2726d71fffd9668fc766069df75d61f0"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t17",
+   "interaction_id": "r1g03",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "39682f473da93db60173fe93a42f0ae779cd4cb07163b7314e564628730fca39"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g08:t18",
+   "interaction_id": "r1g08",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "62376c0abeb25465b69376bba5567988dd500be9fbf61b3c7919f73569df1ec8"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g08:t22",
+   "interaction_id": "r1g08",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "3f7a92c35f9fadb5aa430c738bda57d3bcd15e64fed67be192a19eb1c448a23b"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t23",
+   "interaction_id": "r1g03",
+   "target_seat": "2",
+   "target": "sonnet",
+   "prompt_digest": "df56ce88788dfca0b06190700bab576296e4841c5fe1efe01dc81c70acd2753e"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t20",
+   "interaction_id": "r1g03",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "4d4110d94ed3ce4c4424a89a37a69d043a6948c3b34c5c53cde1b605af6c5832"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g04:t20",
+   "interaction_id": "r1g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "4faebf22de9f4baae8bd673025f442462ff841212ad11c97093ab38f2f79aff3"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g04:t18",
+   "interaction_id": "r1g04",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "41ce5ee73d11523b1d659af35f7cf8f254d4f606440058a63f4f95b38a4cc2d1"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g10:t19",
+   "interaction_id": "r1g10",
+   "target_seat": "2",
+   "target": "grok",
+   "prompt_digest": "036e8aee7b4bda75a3d2d6f037bbfac793b272b84028894df0f7d14e45cb4beb"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g03:t22",
+   "interaction_id": "r1g03",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "2782a5b03e5504278ea217c775ac424ad5f6488ee39229662026283d3c04fd48"
+  },
+  {
+   "decision_set": "contracting_r1_48",
+   "decision_id": "r1g09:t18",
+   "interaction_id": "r1g09",
+   "target_seat": "1",
+   "target": "luna",
+   "prompt_digest": "9fddd26fa096f4fd3d1a1138282cfaf729ef6db89270754df540abd28c568b77"
+  }
+ ]
+}

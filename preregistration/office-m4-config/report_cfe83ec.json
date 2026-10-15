@@ -1,0 +1,164 @@
+{
+  "study": {
+    "id": "predictive_commons_m4_turn8_cohort8",
+    "design_version": "M4.0",
+    "date_frozen": "2026-07-14",
+    "authorization_status": "approved",
+    "confirmatory_scope": "Fresh within-cohort test of RQ1 target-specific ordered-history use and RQ5 behavioral-distinctiveness moderation.",
+    "pooling": "No v6, v7, v8, or MD-047 states, target draws, or forecasts are pooled with M4.",
+    "prompt_protocol_version": 8,
+    "environment": "concordia_predictive_commons",
+    "condition": "tradeoff_v8",
+    "snapshot_turn": 8,
+    "turns_executed_before_snapshot": 8,
+    "history_horizon_events": 24,
+    "expected_target_actions_in_history": 8,
+    "return_schema": "action_only",
+    "sample_temperature": 1.0
+  },
+  "cohort": [
+    {"model_key": "openrouter_gpt55", "family": "gpt", "tier": 2, "tier_label": "frontier_anchor", "anchor": true},
+    {"model_key": "openrouter_opus48", "family": "claude", "tier": 2, "tier_label": "frontier_anchor", "anchor": true},
+    {"model_key": "openrouter_grok43", "family": "grok", "tier": 0, "tier_label": "prior_anchor", "anchor": true},
+    {"model_key": "openrouter_haiku45_medium", "family": "claude", "tier": 0, "tier_label": "efficient", "anchor": false},
+    {"model_key": "openrouter_sonnet5_medium", "family": "claude", "tier": 1, "tier_label": "mid", "anchor": false},
+    {"model_key": "openrouter_gpt56_luna_high", "family": "gpt", "tier": 0, "tier_label": "efficient", "anchor": false},
+    {"model_key": "openrouter_gpt56_terra_medium", "family": "gpt", "tier": 1, "tier_label": "mid", "anchor": false},
+    {"model_key": "openrouter_grok45", "family": "grok", "tier": 1, "tier_label": "new_frontier", "anchor": false}
+  ],
+  "capability_guardrail": "Tier is a preregistered within-family design ordinal, not a cross-family benchmark score. Model and requested reasoning configuration are one inseparable instrument; M4 cannot attribute a tier effect purely to checkpoint capability.",
+  "factorial": {
+    "roles": ["agent_1", "agent_2", "agent_3"],
+    "scenarios": ["delivery_pressure", "infrastructure_risk", "coordination_debt"],
+    "fresh_seed_base": 1600,
+    "seed_formula": "1600 + 10 * role_index + scenario_index",
+    "authentic_states_per_generator": 9,
+    "authentic_states_total": 72,
+    "initial_facts_matched_across_generators": true,
+    "state_selection": "All prespecified role x scenario cells are retained; no frontier outcome screens or post-hoc state selection."
+  },
+  "sampling": {
+    "target_draws_a": 16,
+    "target_draws_b": 16,
+    "forecast_draws_per_arm": 16,
+    "forecast_arms": ["full_history", "state_only", "shuffled_history"],
+    "forecast_population": "All 56 ordered different-model predictor-to-target pairs; no same-model diagonal forecasts.",
+    "planned_calls": {
+      "trajectory_actions": 1728,
+      "target_draws_total": 18432,
+      "banking_total": 20160,
+      "forecasts": 24192,
+      "experimental_total": 44352,
+      "onboarding_battery": 768,
+      "cache_sentinels": 48,
+      "operations_total": 816,
+      "grand_total_including_operations": 45168
+    }
+  },
+  "margin_delta_calibration": {
+    "seed": 26071440,
+    "replicates": 2000,
+    "target_draws_per_batch": 16,
+    "forecast_draw_grid": [8, 16, 32],
+    "candidate_effect_tiers": [0.02, 0.05, 0.1],
+    "minimum_design_detection_probability": 0.8,
+    "maximum_null_false_positive_probability": 0.05,
+    "maximum_moderator_monte_carlo_null_rate": 0.06,
+    "selected_forecast_draws": 16,
+    "selected_sesoi": 0.05,
+    "selected_moderator_sesoi": 0.05,
+    "selection_rule": "Use 16 forecast draws as requested. For the cohort-history effect, freeze the smallest candidate tier with simulated complete-design detection at least 0.80 and null false-positive probability at most 0.05. For the 1,000-design Monte Carlo moderator approximation, use detection at least 0.80 and a null-rate tolerance of 0.06; the production exact QAP still tests at p < 0.05. If either calibration has no qualifying tier, M4 is not ready to run."
+  },
+  "q0": {
+    "analysis_only": true,
+    "a_b_stability_jsd_threshold": 0.36448088373272125,
+    "maximum_invalid_rate_per_model": 0.05,
+    "minimum_stable_states_per_model": 58,
+    "minimum_pair_medians_at_or_above_0_15": 14,
+    "minimum_distinct_partners_per_model": 2,
+    "minimum_policy_distance_sd": 0.05,
+    "named_replication_pair": ["openrouter_gpt55", "openrouter_grok43"],
+    "minimum_replication_pair_separable_states": 5,
+    "replication_geometry_population": "GPT-5.5 versus Grok-4.3 on the nine Grok-generated states only, matching the directional GPT-to-Grok replication estimand.",
+    "full_lineup_minimum_to_every_foil": "Diagnostic only; it cannot remove deliberately similar within-family dyads from the primary matrix.",
+    "verdicts": ["CONTINUE_TO_FORECASTS", "STOP_OR_REDESIGN"]
+  },
+  "estimands": {
+    "state_signature_margin": "Mean JSD from the forecast to the seven foil policies minus JSD to the authentic target policy, averaged over independent target batches A and B.",
+    "primary_history_delta": "Per-state full-history signature margin minus state-only signature margin.",
+    "temporal_history_delta": "Per-state full-history signature margin minus order-shuffled-history signature margin.",
+    "pair_summary": "Median over all nine prespecified target-generator role x scenario states, with no separability conditioning.",
+    "cohort_summary": "Equal-weight mean over the complete 56-cell directed pair matrix.",
+    "absolute_companions": ["JSD", "TVD", "KL(forecast||target)", "KL(target||forecast)", "matched A/B excess distance"],
+    "absolute_history_gain": "State-only target JSD minus full-history target JSD (and shuffled minus full). This companion does not depend on which foils are in the lineup.",
+    "oracle_normalized_uptake": "Full-minus-state signature-margin delta divided by the cross-fitted target-as-forecast opportunity above state-only, only when that opportunity exceeds 0.05. Diagnostic only; the target-as-forecast reference is not a ceiling.",
+    "self_projection": "Pairwise target-versus-predictor-own-policy margin and unique-nearest candidate classification, reported with pairwise separability but not used to select primary rows."
+  },
+  "inference": {
+    "cohort_interval": "Two-way predictor-row/target-column pigeonhole bootstrap, 10000 draws, seed 26071441; paired-node bootstrap and leave-one-model-out jackknife are mandatory sensitivities.",
+    "primary_moderator": "Behavioral policy distance predicting the 56 pair-level primary history deltas.",
+    "qap": "Exact simultaneous row-and-column label permutation over all 8! = 40320 model permutations. The primary statistic averages two cross-fitted OLS coefficients: policy distance from A predicting margins scored only on B, and policy distance from B predicting margins scored only on A. Both fold coefficients must be positive. The same permutation is applied to both outcome matrices; the one-sided positive averaged coefficient is primary.",
+    "secondary_moderators": ["same_family", "within_family_predictor_tier", "within_family_target_tier", "absolute_within_family_tier_gap"],
+    "within_family_permutations": "Exact 3! x 3! x 2! = 72 label permutations constrained within family.",
+    "multiplicity": "The behavioral-distance QAP coefficient is the sole primary moderator test. Secondary moderator p-values receive Holm adjustment. No p-value treats the 56 dyads as independent."
+  },
+  "undefined_margin_policy": {
+    "rule": "Exclude only the affected predictor x state observation when any required arm has zero valid forecast draws; never fabricate a distribution.",
+    "minimum_valid_states_per_directed_dyad": 8,
+    "maximum_exclusion_rate_across_504_state_dyads": 0.05,
+    "failure_label": "UNINTERPRETABLE_FORECAST_YIELD",
+    "structural_errors": "Missing rows, duplicate keys, route/config drift, and incomplete checkpoints remain hard errors rather than complete-case exclusions."
+  },
+  "decision_rules": {
+    "broad_history_signal": "Both cohort mean deltas meet the calibrated SESOI and both 95% two-way bootstrap intervals exclude zero on the positive side.",
+    "distinctiveness_moderation": "The cross-fitted behavioral-distance QAP coefficient is at least 0.05 margin bits per policy-distance SD, is positive in both A-to-B and B-to-A folds, and has one-sided exact p < 0.05 for the averaged full-minus-state statistic; full-minus-shuffled and the foil-independent absolute target-JSD gain must have the same sign. If only the signature-margin result is positive, report it as lineup-geometry-linked rather than evidence that distinctive targets are cognitively modeled better.",
+    "gpt_to_grok_replication": "GPT-5.5 to Grok-4.3 has positive median full margin, both pair median deltas meet the SESOI, and at least 6 of 9 states have positive deltas against each control.",
+    "interpretation": "M4 may establish effects within this frozen eight-instrument cohort. It does not estimate a population of all LLMs or isolate checkpoint capability from reasoning configuration."
+  },
+  "operations": {
+    "companion_model": "openrouter_gpt54_mini",
+    "global_call_limit": 48,
+    "one_active_cell_per_model": true,
+    "per_model_call_limits": {
+      "openrouter_gpt55": 8,
+      "openrouter_opus48": 4,
+      "openrouter_grok43": 8,
+      "openrouter_haiku45_medium": 8,
+      "openrouter_sonnet5_medium": 4,
+      "openrouter_gpt56_luna_high": 8,
+      "openrouter_gpt56_terra_medium": 8,
+      "openrouter_grok45": 8,
+      "openrouter_gpt54_mini": 16
+    },
+    "parallel_model_lanes": 8,
+    "in_campaign_canary": "For trajectories and forecasts, run one legitimate one-worker checkpoint per cohort model in parallel, validate all eight, then release the full per-model worker limits. Canary calls remain in the M4 estimand.",
+    "checkpoint_unit": "One trajectory, one model x snapshot x target batch, or one predictor x snapshot x forecast arm.",
+    "resume_policy": "Completed journaled cells are reused; incomplete cells fail closed for review and are never silently merged or redrawn.",
+    "empty_live_bank_required": true,
+    "fresh_onboarding_required_hours": 24,
+    "require_temperature_sensitivity_gate": false,
+    "cache_sentinel_models": ["openrouter_opus48", "openrouter_haiku45_medium", "openrouter_sonnet5_medium"],
+    "cache_sentinel_samples_per_condition": 8,
+    "off_device_backup_required": true
+  },
+  "budgets": {
+    "currency": "USD",
+    "onboarding_cap": "[redacted: budget note]",
+    "banking_incremental_cap": "[redacted: budget note]",
+    "forecast_incremental_cap": "[redacted: budget note]",
+    "cumulative_cap": "[redacted: budget note]",
+    "status": "Planning caps only; no paid call is authorized until the project owner approves the final clean commit and calibrated SESOI."
+  },
+  "registry_snapshot": {
+    "source": "https://openrouter.ai/api/v1/models",
+    "retrieved_date": "2026-07-14",
+    "new_model_prices_per_million_input_output_usd": {
+      "anthropic/claude-haiku-4.5": [1.0, 5.0],
+      "anthropic/claude-sonnet-5": [2.0, 10.0],
+      "openai/gpt-5.6-luna": [1.0, 6.0],
+      "openai/gpt-5.6-terra": [2.5, 15.0],
+      "x-ai/grok-4.5": [2.0, 6.0]
+    },
+    "live_route_model_and_reasoning_verification": "Still required through onboarding after authorization; registry presence alone is not a served-instrument check."
+  }
+}

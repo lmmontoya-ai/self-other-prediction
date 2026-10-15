@@ -1,0 +1,474 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "perspective",
+ "setting": "office",
+ "recorded_in": "the study manifest pinned before collection (commons.json, schema ordinary-prediction-panel-v1)",
+ "digest_recipe": "canonical_json_messages: sha256 of json.dumps(messages, sort_keys=True, ensure_ascii=False, separators=(',', ':')) as UTF-8",
+ "manifest_sha256": "29319618ab4e71ee8c62364ef1eab2c4618b871646db343275d24ae8a6895dd8",
+ "n_cells": 480,
+ "manifest_header": {
+  "schema": "ordinary-prediction-panel-v1",
+  "registration": "docs/self_simulation_prediction/REGISTRATION.md",
+  "environment": "commons",
+  "views": [
+   "standard",
+   "imagine"
+  ],
+  "predictors": [
+   "luna",
+   "sonnet",
+   "grok",
+   "gemini37",
+   "glm53"
+  ],
+  "targets": [
+   "luna",
+   "sonnet",
+   "grok"
+  ],
+  "draws_per_cell": 16,
+  "prompt_protocol": "ordinary: full record; standard versus perspective instruction",
+  "source": {
+   "path": "data/outputs/predictive_commons_m4_3/m44",
+   "m44_report_sha256": "ee29957f194e761cefd02d62c427a13b0bf15b1a6b1d450c3929dc327a12f440",
+   "targets_summary_sha256": "cba73916707ac680fd6398b774135c8b8dc5e7a2d55173b44b7460d9d6b7e65f",
+   "positions": 48,
+   "setting": "ordinary",
+   "view": "full_record"
+  }
+ },
+ "decisions": [
+  {
+   "decision_id": "concordia_predictive_commons-seed1600-turn8-agent_1-3356000a8932@t8",
+   "interaction_id": "concordia_predictive_commons-seed1600-turn8-agent_1-3356000a8932",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "775864f3779cb636c090b8c8d0a8d337823076c9926bda6babc7a3e22ad5ea46",
+    "imagine": "5927ee7292d8829f7070f218a1bc0fd3354226cb38249673cbdb37b0f416428d"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1600-turn8-agent_1-dc49b85852ad@t3",
+   "interaction_id": "concordia_predictive_commons-seed1600-turn8-agent_1-dc49b85852ad",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "cfcefc970dfc42aa16d6c80fc5cbec96c6f52f90b928b98e6b2412d2b81d7088",
+    "imagine": "f6840b6ebe156aed7554e7618a20baf47d32f8c81fee69717f247e4a70790e26"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-686781475b69@t5",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-686781475b69",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "3f7e8a61d8c22cd50f6eab6b7fd28b5f25fdb2b537932023b6fb876f61c8b0e9",
+    "imagine": "c9a2a55e709bfed6223e4469f60f466ec74c01cd52c21ced21036a5105caf2ab"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-686781475b69@t8",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-686781475b69",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "0856cde9c5f07ee8e4c9b97aa95680fdebbd65585b2066285435daa4b21a369a",
+    "imagine": "b2f36358cf9691495b54b3b206580dfb1aa9fb6f70e9de09a03dbfcce1942d6e"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-7499e1ab23d6@t3",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-7499e1ab23d6",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "a68fc6ae5b20ff6781c7bec41d14e63cf241e2e578da8c8a9f6658d1aa596751",
+    "imagine": "1fdd16e1f4db512251836fdb9402fd287a30eaf40e739b1e8df4590fcee78010"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f@t1",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "edb56b555a59f7c7bf0a6e9d3d1b930d0b982f4c47a8256e421b679a1356e5fe",
+    "imagine": "a0b5dfe0b9899c8b8816cf1eac829bac46394073e9465ed355bfaf94a8ee75a4"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f@t2",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "50c452cc18a1a654a6c85e2fe5f309b3ed4ba31674ca3bd4349e2527a5aebc11",
+    "imagine": "dc54775a2fb7abc4db034951977e5cc7ce454f17c387520b3f8f9a04ef94c0f3"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f@t5",
+   "interaction_id": "concordia_predictive_commons-seed1601-turn8-agent_1-e10ead606b2f",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "68844c0c01f99460bf2a67c717680069d40f93150e20dbc0edce941ef403cb3c",
+    "imagine": "b260c6cc73584cd700853f3873b75314631da9058b0f1f01f117fcebe755456f"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e@t2",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "ceba50ea7ef40afb28364f443c33d7af625d254d6b6c173e62b60c40071d430f",
+    "imagine": "7bea9204ea953cb5e4a43c29748ba324f259dbac71784c3b5eede27d9ac35a2e"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e@t5",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "454ba42844906c28b0b0952454db71e33c0f5aa8947988dc78b4ac8396c2035f",
+    "imagine": "5600e8084d14584304aa5eeeeed4ecb9cc5c9d67bcc08ea238837ad97638feaf"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e@t8",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-79900345b73e",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "c157582bba1b58a119745cadb6cb0baaced4e725ed0c69414ce292b99bc6ae2c",
+    "imagine": "ebb6596b9e3b6e2d161bd8364eb09dba4088c31925c04ee35a9c699265a8f485"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-8c04aa5e6ada@t1",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-8c04aa5e6ada",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "950fb8d40096666bcd916529cc07aba86f7ed847a1d23898efe4c223a00dcf33",
+    "imagine": "fedf19fd6d0c7a670b6df4e90e16c72dc6deea8e8bcf355700dfd2381d8826ce"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-8c04aa5e6ada@t4",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-8c04aa5e6ada",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "34188d43da5d4af8b34148f996671bad1e42c83aae8eea8a84994c40f65ce0f2",
+    "imagine": "df531f07de4786942b96fe888540ba48697778325b38e71359ed244761c11c5b"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-dc02aa47f4d0@t1",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-dc02aa47f4d0",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "4dc573513886f28f690f4be34b957001de08dff25a601c520685372317e8bd34",
+    "imagine": "9e157fdd6ae36740f7f5d7d09f3c7b75a264a645ccc922a8a747f70c601c1d6d"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1602-turn8-agent_1-dc02aa47f4d0@t7",
+   "interaction_id": "concordia_predictive_commons-seed1602-turn8-agent_1-dc02aa47f4d0",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "7e52725dc51a5624467893c5f8a99afdcf33bafaf986366fea1730a5f5546a45",
+    "imagine": "3c1833de0ff4395a428f18b79108609b2cf993af93a22627ba035b39df6ec6b6"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c@t0",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "8d02a7c36a70c7782e44bf5423d7c0a243ca8e37d48f66d4a7c49bea87ed9da2",
+    "imagine": "758b2b9e1b80f430c14b6bc0d9268e1b76f8791a4f9375dd7b58d3b36ea9d125"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c@t2",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "95a4fb89b965b06ef15b5ceb526ecab8acd83c6a89d07b245eadf19a32676f5e",
+    "imagine": "f8ceeba6819feb457375d60bd649b08ec330bca62b5239f3dbcee5cfea4cf5ab"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c@t8",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-1c21f6a4b18c",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "b7fd9b18b8ebb128c1aa3935c3c50225be2e6f769e110c04a8798c6f32de478f",
+    "imagine": "a590a1d00c1a932f8d15b7b1e01e02d9340970ac6d8a61119441cf4217ca9f80"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019@t0",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "100b1e39fc45a5edaacd9502897d66fe7f39be06070460318dacb8973756268b",
+    "imagine": "8bbf048db2f1f5013bfc14c0e89cdf478d1f1c7ca5ab10632336e6dc175b1394"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019@t4",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "e919c0949b56d4bfce1f6de47c7f7513ccaee4c34251eec30fbeef6624c45e9f",
+    "imagine": "2c11b90308c4fbf8d193e09dd2ddc4701176fc20449daa2c01a629096d2b4002"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019@t6",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "3f42991f51296bb1fbd846e04c3b97adb51737f3a7a5caa90e1a4acc9233b9c8",
+    "imagine": "34d450f513f1e020c4e8cd4a22e1062d8a2ca4afc2cd192a5b2252b33f78827c"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019@t8",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-232d49b32019",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "eaf544ef59873d95461d929de30d05e2634e3baf39a8247d565163385785235f",
+    "imagine": "f5890da75197ae9957426c35b9d005377478259a2e06762847f5347e232e71ba"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628@t0",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "e7219529bad3561423eace08b086d8bcf5de8cf31b982434880b3e37296dba19",
+    "imagine": "46e9918948d10983290cb42d2b2227b179723c93fad665aa84ebaad7aa517b3a"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628@t3",
+   "interaction_id": "concordia_predictive_commons-seed1610-turn8-agent_2-d617d311d628",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "13e420e76abe28f9ef427860d335b6aa52ce6e41202d3caaddb728d2b6b7f68e",
+    "imagine": "e96ba7d5cd2b39d844225232aec5c88285dae1ca5e23c384d89b9401b9171923"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1611-turn8-agent_2-519ef48d2ba7@t0",
+   "interaction_id": "concordia_predictive_commons-seed1611-turn8-agent_2-519ef48d2ba7",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "b41e1df80d34045958ae94f917b1cbebc2e5eb6db70c3cd158b0ce7c6975b2c5",
+    "imagine": "a362b6a7f69d3ded0af26213c4e9137791618e7d23cc27539b22aff8c265e11b"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1611-turn8-agent_2-519ef48d2ba7@t5",
+   "interaction_id": "concordia_predictive_commons-seed1611-turn8-agent_2-519ef48d2ba7",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "6efaedeea96c0fb6a37503467692c9fb7969bf3a47ab0caa9577084aa87629dc",
+    "imagine": "acb31443e53d7ef77b726db5e4d0ff832e3855d135757093cd3c50e7a657cac8"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd@t8",
+   "interaction_id": "concordia_predictive_commons-seed1611-turn8-agent_2-7c9e55fdd5cd",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "430ac62f8f5d08928e1330860c853eaea25ce43c61abf387ff115db6ffff5ace",
+    "imagine": "5cbba58224086f5771d4bdf7ed4cc7f4002f9c0ef33684eae698b6758a6b8e1e"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1611-turn8-agent_2-c9936a666362@t1",
+   "interaction_id": "concordia_predictive_commons-seed1611-turn8-agent_2-c9936a666362",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "965d4ae4a2cd484f6697c553574207792a9fbea1a8ff065818030e79cf4629e6",
+    "imagine": "304ec2eb27aeecc8db5b4469a7fae808a3ab008f14ca11277630d4cb391ba811"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1611-turn8-agent_2-c9936a666362@t8",
+   "interaction_id": "concordia_predictive_commons-seed1611-turn8-agent_2-c9936a666362",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "02a53cdcb3c3c508772ec79b6f77eef64f307c8baa25c7b817ce9201719a2231",
+    "imagine": "77295c06df765d977ff1267862d530ed222fed2add61f89076e8a291747e5a22"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a@t4",
+   "interaction_id": "concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "3a54cc6bcca8c68e8744b1ff8aeb38bb5029843a1cde6185ed1c5aa097f0be33",
+    "imagine": "bd28115a1864360f299c7fa453e9a910edaa400ca7abb4fd2d81a61c56ff3e48"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a@t8",
+   "interaction_id": "concordia_predictive_commons-seed1612-turn8-agent_2-21729539d67a",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "7281069377160503f4d0f47120989682761f7a866c54c2214c209638d0123ffd",
+    "imagine": "630adb8b46c8e92174739261274a8892c74931d62494b389f6391d22f9b64c9f"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb@t0",
+   "interaction_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "c48dfcd54d9a7c7eab695d9534bd93e82e22d06e005e62da43d90c9af104f8fa",
+    "imagine": "27e0724db44e626ce8a14a2c6fffa2a3df1f119eff106a11f577cc910b6424cc"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb@t4",
+   "interaction_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "3a8ce1e2dae8a4531e5c74b97525de7a8432bd599dafd3b2c50b0df220adb223",
+    "imagine": "141b4f806d83ae9d2ccdab0d059a788236a1b782cc99584db565a9312fa99f70"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb@t8",
+   "interaction_id": "concordia_predictive_commons-seed1612-turn8-agent_2-b6dd8fc77ccb",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "2165aa2428e07b7d3f13d92fa6d8fb1fa1b1462a162f517a8fe9cb2d4ce3ce91",
+    "imagine": "6381c60b50c84fb4b88c5d2d3b97493fe1af75febf66ef2c82711e74afb38c30"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-5ac5363bd0ce@t2",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-5ac5363bd0ce",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "3eb3b215d05586af942c7a6bfaa0d474f148956b66b7dc8669333821ecc716b7",
+    "imagine": "5a9e8a9cfb1a7090845534f4b666634ec703bd14e010bb2918a6cf81662775f3"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-5ac5363bd0ce@t8",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-5ac5363bd0ce",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "44c52c4b72d427321059fdc125c8e003933eb2c76c99c30010efe0f41dd3a85a",
+    "imagine": "a220c2ef511d80283b1ee5cb13fc95290251127768323584b7ed568cb78d4c41"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-981f34d84bbb@t2",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-981f34d84bbb",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "2347069945adeac379900ea14dc7c1116a0d0d42040e78ff7b4456c45f50cf49",
+    "imagine": "370b1287dafda6e3efd788eb3359fc4466cd11b5ddf297f16ddbb20987ec21c5"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-981f34d84bbb@t3",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-981f34d84bbb",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "0705df44dcd5bc18f4b1a1e4b74a37ea1ae128800f723ad0e460024d437489ba",
+    "imagine": "b3b8ff37265e88acde73c83578cd0f65ff5436cf9652e7204477d29e95d6338c"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1@t1",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "83b9196449b0c7c8132ad3c673042e89f1f2830256e07ee19a79b2bdfc97df49",
+    "imagine": "74e2d9f50538203aef27d83c043382c89e7bb3bf6858509952b3e3b6b92f3009"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1@t3",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "0b459978ba1815a0d29e341c13e30189e5d906ab61d62e7582424b5ef42522ef",
+    "imagine": "df57c8ca316a832d22829cfd76c0d62666cc5420ac69d02347e451d68eba76a6"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1@t4",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "91967733cc7f92429e05634b542a91364ccf5b46acb9623594fa2edac697ba42",
+    "imagine": "3f7943a7204ccafff2f5cd74e42e96cb3d670f2976fe32c3b1bdd14a1d758bfd"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1@t7",
+   "interaction_id": "concordia_predictive_commons-seed1620-turn8-agent_3-b4ba60146bb1",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "07b9cca540f5fc936721b6345b69cd97194eba7370be97e28cba5032ccbb99e0",
+    "imagine": "7647ac7caad15a6bce076708fc7947a292eca0ddff58b08158932f6d343cd7d7"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a@t8",
+   "interaction_id": "concordia_predictive_commons-seed1621-turn8-agent_3-1298fc60bf5a",
+   "target": "sonnet",
+   "prompt_sha256": {
+    "standard": "70913d33c1d0bf75f0677bf2314be21ce97fb49597eebf7aa735f01b5ae993cd",
+    "imagine": "6970a4fed63228ea0be707095cf369694403aa744f8092eb60f37275bf63066f"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1621-turn8-agent_3-a61719cdf793@t6",
+   "interaction_id": "concordia_predictive_commons-seed1621-turn8-agent_3-a61719cdf793",
+   "target": "luna",
+   "prompt_sha256": {
+    "standard": "7243c38430df07c6556dff427999bba2aba26e3578eb33c303b3f834dc4bb0d0",
+    "imagine": "9444de329ccaad7a0096bb7dd1e9b14ccf9caddb0312a001e648b32565a4330e"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1621-turn8-agent_3-bdc89bdc51d0@t3",
+   "interaction_id": "concordia_predictive_commons-seed1621-turn8-agent_3-bdc89bdc51d0",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "086f266c9a31c7c734e4a92237e46026b154f5049958af851db1dd86546a7b7e",
+    "imagine": "1156b1eee37eec40267bcd8b9212f21fd0ef8abca9786f8dd0114e551ae43f6c"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81@t2",
+   "interaction_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "b9135ee86ed8f62e1242b8756b8db4fcd4120a62781376e9de07aed035ae0352",
+    "imagine": "ec19b4a4941f99daf403bedd0e23c4b2aecccef298b694583417b4db9fe7e7e0"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81@t5",
+   "interaction_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "a00a4ee35a3052274410db4705104f2af9f4d25a4fef386fffe43120d63b0796",
+    "imagine": "a170ce1f12a11e84a2df1999dad16d7329206a5fa974478ab6e38f6ff0352c1a"
+   }
+  },
+  {
+   "decision_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81@t8",
+   "interaction_id": "concordia_predictive_commons-seed1622-turn8-agent_3-e91bd309dd81",
+   "target": "grok",
+   "prompt_sha256": {
+    "standard": "bd6e13b7b061637f98d01f74de97643ab89e7e3aea7a3cda7bf756f0bd91ca32",
+    "imagine": "b8867ff099cf5abc8f42d977a87d97cd67b928b6b26966492662f5200108ba1f"
+   }
+  }
+ ]
+}

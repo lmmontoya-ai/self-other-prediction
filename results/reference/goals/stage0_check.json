@@ -1,0 +1,2142 @@
+{
+  "appendix_goal_attention": {
+    "area": "goals",
+    "outputs": [
+      "appendix_goal_attention.csv",
+      "appendix_goal_attention.md",
+      "fig13_goal_attention.csv",
+      "fig13_goal_attention.md",
+      "fig13_goal_attention.png",
+      "fig13_goal_attention.svg"
+    ],
+    "values": {
+      "contracting_gemini_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "112"
+        },
+        "status": "ok",
+        "value": 112.0
+      },
+      "contracting_gemini_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0"
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "contracting_glm_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "65"
+        },
+        "status": "ok",
+        "value": 65.0
+      },
+      "contracting_glm_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "8"
+        },
+        "status": "ok",
+        "value": 8.0
+      },
+      "contracting_glm_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "29",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.2857142857142857
+      },
+      "contracting_glm_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "12"
+        },
+        "status": "ok",
+        "value": 12.0
+      },
+      "contracting_glm_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "43",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.42857142857142855
+      },
+      "contracting_glm_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "28"
+        },
+        "status": "ok",
+        "value": 28.0
+      },
+      "contracting_grok_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "56"
+        },
+        "status": "ok",
+        "value": 56.0
+      },
+      "contracting_grok_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "26"
+        },
+        "status": "ok",
+        "value": 26.0
+      },
+      "contracting_grok_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "46",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.4642857142857143
+      },
+      "contracting_grok_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "49"
+        },
+        "status": "ok",
+        "value": 49.0
+      },
+      "contracting_grok_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "88",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.875
+      },
+      "contracting_grok_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "56"
+        },
+        "status": "ok",
+        "value": 56.0
+      },
+      "contracting_luna_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "44"
+        },
+        "status": "ok",
+        "value": 44.0
+      },
+      "contracting_luna_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "8"
+        },
+        "status": "ok",
+        "value": 8.0
+      },
+      "contracting_luna_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "38",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.38095238095238093
+      },
+      "contracting_luna_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "10"
+        },
+        "status": "ok",
+        "value": 10.0
+      },
+      "contracting_luna_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "48",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.47619047619047616
+      },
+      "contracting_luna_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "21"
+        },
+        "status": "ok",
+        "value": 21.0
+      },
+      "contracting_sonnet_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "65"
+        },
+        "status": "ok",
+        "value": 65.0
+      },
+      "contracting_sonnet_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "60"
+        },
+        "status": "ok",
+        "value": 60.0
+      },
+      "contracting_sonnet_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "92",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.9230769230769231
+      },
+      "contracting_sonnet_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "62"
+        },
+        "status": "ok",
+        "value": 62.0
+      },
+      "contracting_sonnet_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "95",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.9538461538461539
+      },
+      "contracting_sonnet_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "65"
+        },
+        "status": "ok",
+        "value": 65.0
+      },
+      "engineering_gemini_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_gemini_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0"
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "engineering_glm_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_glm_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0"
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "engineering_glm_linked_pct": {
+        "status": "unchecked",
+        "value": 0.0
+      },
+      "engineering_glm_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0"
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "engineering_glm_named_pct": {
+        "status": "unchecked",
+        "value": 0.0
+      },
+      "engineering_glm_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "1"
+        },
+        "status": "ok",
+        "value": 1.0
+      },
+      "engineering_grok_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_grok_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "70"
+        },
+        "status": "ok",
+        "value": 70.0
+      },
+      "engineering_grok_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "32",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.32407407407407407
+      },
+      "engineering_grok_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "108"
+        },
+        "status": "ok",
+        "value": 108.0
+      },
+      "engineering_grok_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "50",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.5
+      },
+      "engineering_grok_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_luna_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_luna_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "2"
+        },
+        "status": "ok",
+        "value": 2.0
+      },
+      "engineering_luna_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "4",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.037037037037037035
+      },
+      "engineering_luna_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "2"
+        },
+        "status": "ok",
+        "value": 2.0
+      },
+      "engineering_luna_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "4",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.037037037037037035
+      },
+      "engineering_luna_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "54"
+        },
+        "status": "ok",
+        "value": 54.0
+      },
+      "engineering_sonnet_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "216"
+        },
+        "status": "ok",
+        "value": 216.0
+      },
+      "engineering_sonnet_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "69"
+        },
+        "status": "ok",
+        "value": 69.0
+      },
+      "engineering_sonnet_linked_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "32",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.323943661971831
+      },
+      "engineering_sonnet_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "78"
+        },
+        "status": "ok",
+        "value": 78.0
+      },
+      "engineering_sonnet_named_pct": {
+        "expected": {
+          "decimals": 0,
+          "printed": "37",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.36619718309859156
+      },
+      "engineering_sonnet_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "213"
+        },
+        "status": "ok",
+        "value": 213.0
+      }
+    }
+  },
+  "belief_test": {
+    "area": "goals",
+    "outputs": [
+      "belief_test.csv",
+      "belief_test.md",
+      "belief_test.png",
+      "belief_test.svg",
+      "transfer_models.csv",
+      "transfer_models.md"
+    ],
+    "values": {
+      "office_action_change": {
+        "status": "unchecked",
+        "value": 0.049847
+      },
+      "office_action_change_hi": {
+        "status": "unchecked",
+        "value": 0.0897
+      },
+      "office_action_change_lo": {
+        "status": "unchecked",
+        "value": 0.0107
+      },
+      "office_better": {
+        "status": "unchecked",
+        "value": 11.0
+      },
+      "office_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "40"
+        },
+        "status": "ok",
+        "value": 40.0
+      },
+      "office_episodes": {
+        "status": "unchecked",
+        "value": 22.0
+      },
+      "office_value_delta": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.102"
+        },
+        "status": "ok",
+        "value": 0.101875
+      },
+      "office_value_delta_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.165"
+        },
+        "status": "ok",
+        "value": 0.165
+      },
+      "office_value_delta_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.038"
+        },
+        "status": "ok",
+        "value": 0.0384
+      },
+      "office_worse": {
+        "status": "unchecked",
+        "value": 2.0
+      }
+    }
+  },
+  "counts_retained": {
+    "area": "goals",
+    "outputs": [
+      "counts_retained.csv",
+      "counts_retained.md",
+      "counts_retained.png",
+      "counts_retained.svg",
+      "transfer_models.csv",
+      "transfer_models.md"
+    ],
+    "values": {
+      "board_counts_minus_ordered": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.038"
+        },
+        "status": "ok",
+        "value": -0.03802
+      },
+      "board_counts_minus_ordered_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.012"
+        },
+        "status": "ok",
+        "value": 0.0123
+      },
+      "board_counts_minus_ordered_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.086"
+        },
+        "status": "ok",
+        "value": -0.0859
+      },
+      "episodes": {
+        "status": "unchecked",
+        "value": 27.0
+      },
+      "mixture_episodes_w1.0": {
+        "status": "unchecked",
+        "value": 27.0
+      },
+      "pairs": {
+        "status": "unchecked",
+        "value": 300.0
+      },
+      "shuffled_minus_tally": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.030"
+        },
+        "status": "ok",
+        "value": 0.030197
+      },
+      "shuffled_minus_tally_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.049"
+        },
+        "status": "ok",
+        "value": 0.0488
+      },
+      "shuffled_minus_tally_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.013"
+        },
+        "status": "ok",
+        "value": 0.0126
+      },
+      "tally_minus_ordered": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.012"
+        },
+        "status": "ok",
+        "value": 0.011975
+      },
+      "tally_minus_ordered_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.032"
+        },
+        "status": "ok",
+        "value": 0.0324
+      },
+      "tally_minus_ordered_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.009"
+        },
+        "status": "ok",
+        "value": -0.0087
+      }
+    }
+  },
+  "engineering_interim": {
+    "area": "goals",
+    "outputs": [
+      "engineering_interim.csv",
+      "engineering_interim.md",
+      "fig11_goal_effect.csv",
+      "fig11_goal_effect.md",
+      "fig11_goal_effect.png",
+      "fig11_goal_effect.svg",
+      "fig12_contracting_census.csv",
+      "fig12_contracting_census.md",
+      "fig12a_contracting_census.png",
+      "fig12a_contracting_census.svg",
+      "fig12b_contracting_subsets.png",
+      "fig12b_contracting_subsets.svg"
+    ],
+    "values": {
+      "block_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.154"
+        },
+        "status": "ok",
+        "value": 0.154482
+      },
+      "block_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.105"
+        },
+        "status": "ok",
+        "value": 0.104674
+      },
+      "block_median_hi": {
+        "status": "unchecked",
+        "value": 0.191385
+      },
+      "block_median_lo": {
+        "status": "unchecked",
+        "value": 0.120811
+      },
+      "block_sham_hi": {
+        "status": "unchecked",
+        "value": 0.084556
+      },
+      "block_sham_lo": {
+        "status": "unchecked",
+        "value": 0.007428
+      },
+      "games": {
+        "expected": {
+          "decimals": 0,
+          "printed": "60"
+        },
+        "status": "ok",
+        "value": 60.0
+      },
+      "invalid_gemini": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "invalid_glm": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "invalid_grok": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "invalid_luna": {
+        "expected": {
+          "decimals": 2,
+          "printed": "0.46",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.004629629629629629
+      },
+      "invalid_sonnet": {
+        "expected": {
+          "decimals": 0,
+          "printed": "0",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.0
+      },
+      "loo_mean_max": {
+        "status": "unchecked",
+        "value": 0.091671
+      },
+      "loo_mean_min": {
+        "status": "unchecked",
+        "value": 0.075754
+      },
+      "minimum": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.099"
+        },
+        "status": "ok",
+        "value": 0.099
+      },
+      "replication_committed": {
+        "expected": {
+          "decimals": 0,
+          "printed": "56"
+        },
+        "status": "ok",
+        "value": 56.0
+      },
+      "replication_planned": {
+        "expected": {
+          "decimals": 0,
+          "printed": "60"
+        },
+        "status": "ok",
+        "value": 60.0
+      }
+    }
+  },
+  "fig11": {
+    "area": "goals",
+    "outputs": [
+      "engineering_interim.csv",
+      "engineering_interim.md",
+      "fig11_goal_effect.csv",
+      "fig11_goal_effect.md",
+      "fig11_goal_effect.png",
+      "fig11_goal_effect.svg",
+      "fig12_contracting_census.csv",
+      "fig12_contracting_census.md",
+      "fig12a_contracting_census.png",
+      "fig12a_contracting_census.svg",
+      "fig12b_contracting_subsets.png",
+      "fig12b_contracting_subsets.svg"
+    ],
+    "values": {
+      "contracting_label": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.006"
+        },
+        "status": "ok",
+        "value": -0.006434454545454545
+      },
+      "contracting_label_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.000"
+        },
+        "status": "ok",
+        "value": -0.0001
+      },
+      "contracting_label_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.013"
+        },
+        "status": "ok",
+        "value": -0.0125
+      },
+      "contracting_live": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.002"
+        },
+        "status": "ok",
+        "value": 0.0016144051724137933
+      },
+      "contracting_live_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.009"
+        },
+        "status": "ok",
+        "value": 0.0094
+      },
+      "contracting_live_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.005"
+        },
+        "status": "ok",
+        "value": -0.005
+      },
+      "contracting_minimum": {
+        "expected": {
+          "decimals": 2,
+          "printed": "0.05"
+        },
+        "status": "ok",
+        "value": 0.05
+      },
+      "engineering_label": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.004"
+        },
+        "status": "ok",
+        "value": -0.004462916666666667
+      },
+      "engineering_label_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.005"
+        },
+        "status": "ok",
+        "value": 0.005
+      },
+      "engineering_label_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.014"
+        },
+        "status": "ok",
+        "value": -0.0139
+      },
+      "engineering_live": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.096"
+        },
+        "status": "ok",
+        "value": 0.09582964506172839
+      },
+      "engineering_live_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.111"
+        },
+        "status": "ok",
+        "value": 0.1107
+      },
+      "engineering_live_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.080"
+        },
+        "status": "ok",
+        "value": 0.0804
+      },
+      "engineering_live_median": {
+        "status": "unchecked",
+        "value": 0.106606
+      },
+      "engineering_minimum": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.099"
+        },
+        "status": "ok",
+        "value": 0.099
+      },
+      "office_label": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.005"
+        },
+        "status": "ok",
+        "value": -0.0051681527777777785
+      },
+      "office_label_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.007"
+        },
+        "status": "ok",
+        "value": 0.0072
+      },
+      "office_label_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.017"
+        },
+        "status": "ok",
+        "value": -0.0174
+      },
+      "office_live": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.184"
+        },
+        "status": "ok",
+        "value": 0.18352368055555557
+      },
+      "office_live_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.201"
+        },
+        "status": "ok",
+        "value": 0.2014
+      },
+      "office_live_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.166"
+        },
+        "status": "ok",
+        "value": 0.1662
+      },
+      "office_live_median": {
+        "status": "unchecked",
+        "value": 0.2028105
+      },
+      "office_registered_gate_bar": {
+        "status": "unchecked",
+        "value": 0.15
+      }
+    }
+  },
+  "fig12": {
+    "area": "goals",
+    "outputs": [
+      "engineering_interim.csv",
+      "engineering_interim.md",
+      "fig11_goal_effect.csv",
+      "fig11_goal_effect.md",
+      "fig11_goal_effect.png",
+      "fig11_goal_effect.svg",
+      "fig12_contracting_census.csv",
+      "fig12_contracting_census.md",
+      "fig12a_contracting_census.png",
+      "fig12a_contracting_census.svg",
+      "fig12b_contracting_subsets.png",
+      "fig12b_contracting_subsets.svg"
+    ],
+    "values": {
+      "classified": {
+        "expected": {
+          "decimals": 0,
+          "printed": "856"
+        },
+        "status": "ok",
+        "value": 856.0
+      },
+      "fixed_state": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.245"
+        },
+        "status": "ok",
+        "value": 0.2445014375
+      },
+      "fixed_state_first_recorded": {
+        "status": "unchecked",
+        "value": 0.3215
+      },
+      "hedge_effect": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.023"
+        },
+        "status": "ok",
+        "value": 0.023438214285714284
+      },
+      "hedge_effect_hi": {
+        "expected": {
+          "decimals": 3,
+          "known_difference": "display rounding only: the study stored the bound as 0.0605 (unrounded 0.06054) and the report rounded that half up to 0.061; Python prints the stored 0.0605 as 0.060",
+          "printed": "0.061"
+        },
+        "status": "known-difference",
+        "value": 0.0605
+      },
+      "hedge_effect_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.003"
+        },
+        "status": "ok",
+        "value": -0.0031
+      },
+      "minimum": {
+        "expected": {
+          "decimals": 2,
+          "printed": "0.05"
+        },
+        "status": "ok",
+        "value": 0.05
+      },
+      "nohedge_effect": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.003"
+        },
+        "status": "ok",
+        "value": -0.003153129411764706
+      },
+      "nohedge_effect_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.002"
+        },
+        "status": "ok",
+        "value": 0.0021
+      },
+      "nohedge_effect_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.009"
+        },
+        "status": "ok",
+        "value": -0.0093
+      },
+      "revealing": {
+        "expected": {
+          "decimals": 0,
+          "printed": "469"
+        },
+        "status": "ok",
+        "value": 469.0
+      },
+      "revealing_effect": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.002"
+        },
+        "status": "ok",
+        "value": 0.0016144051724137933
+      },
+      "revealing_effect_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.009"
+        },
+        "status": "ok",
+        "value": 0.0094
+      },
+      "revealing_effect_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.005"
+        },
+        "status": "ok",
+        "value": -0.005
+      },
+      "revealing_hedge": {
+        "expected": {
+          "decimals": 0,
+          "printed": "127"
+        },
+        "status": "ok",
+        "value": 127.0
+      },
+      "revealing_nohedge": {
+        "expected": {
+          "decimals": 0,
+          "printed": "342"
+        },
+        "status": "ok",
+        "value": 342.0
+      },
+      "same_best": {
+        "expected": {
+          "decimals": 0,
+          "printed": "387"
+        },
+        "status": "ok",
+        "value": 387.0
+      },
+      "share_nohedge_of_revealing": {
+        "expected": {
+          "decimals": 0,
+          "printed": "73",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.7292110874200426
+      },
+      "share_revealing": {
+        "expected": {
+          "decimals": 1,
+          "printed": "54.8",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.5478971962616822
+      },
+      "share_revealing_hedge": {
+        "expected": {
+          "decimals": 0,
+          "printed": "15",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.1483644859813084
+      },
+      "share_revealing_nohedge": {
+        "expected": {
+          "decimals": 0,
+          "printed": "40",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.39953271028037385
+      },
+      "share_same_best": {
+        "expected": {
+          "decimals": 0,
+          "printed": "45",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.45210280373831774
+      }
+    }
+  },
+  "fig13": {
+    "area": "goals",
+    "outputs": [
+      "appendix_goal_attention.csv",
+      "appendix_goal_attention.md",
+      "fig13_goal_attention.csv",
+      "fig13_goal_attention.md",
+      "fig13_goal_attention.png",
+      "fig13_goal_attention.svg"
+    ],
+    "values": {
+      "contracting_best_match": {
+        "expected": {
+          "decimals": 0,
+          "printed": "58"
+        },
+        "status": "ok",
+        "value": 58.0
+      },
+      "contracting_best_match_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "17",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.1695906432748538
+      },
+      "contracting_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "342"
+        },
+        "status": "ok",
+        "value": 342.0
+      },
+      "contracting_effect": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.003"
+        },
+        "status": "ok",
+        "value": -0.003153129411764706
+      },
+      "contracting_effect_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.002"
+        },
+        "status": "ok",
+        "value": 0.0021
+      },
+      "contracting_effect_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.009"
+        },
+        "status": "ok",
+        "value": -0.0093
+      },
+      "contracting_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "102"
+        },
+        "status": "ok",
+        "value": 102.0
+      },
+      "contracting_linked_of_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "60",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.6
+      },
+      "contracting_linked_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "30",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.2982456140350877
+      },
+      "contracting_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "133"
+        },
+        "status": "ok",
+        "value": 133.0
+      },
+      "contracting_named_and_best_match": {
+        "expected": {
+          "decimals": 0,
+          "printed": "20"
+        },
+        "status": "ok",
+        "value": 20.0
+      },
+      "contracting_named_of_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "78",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.7823529411764706
+      },
+      "contracting_named_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "39",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.3888888888888889
+      },
+      "contracting_prompt_checks_of": {
+        "status": "unchecked",
+        "value": 860.0
+      },
+      "contracting_prompt_checks_ok": {
+        "status": "unchecked",
+        "value": 860.0
+      },
+      "contracting_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "170"
+        },
+        "status": "ok",
+        "value": 170.0
+      },
+      "contracting_readable_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "50",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.49707602339181284
+      },
+      "engineering_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "1080"
+        },
+        "status": "ok",
+        "value": 1080.0
+      },
+      "engineering_effect": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.096"
+        },
+        "status": "ok",
+        "value": 0.09582964506172839
+      },
+      "engineering_effect_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.111"
+        },
+        "status": "ok",
+        "value": 0.1107
+      },
+      "engineering_effect_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.080"
+        },
+        "status": "ok",
+        "value": 0.0804
+      },
+      "engineering_goal_content": {
+        "status": "unchecked",
+        "value": 293.0
+      },
+      "engineering_linked": {
+        "expected": {
+          "decimals": 0,
+          "printed": "141"
+        },
+        "status": "ok",
+        "value": 141.0
+      },
+      "engineering_linked_of_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "29",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.29132231404958675
+      },
+      "engineering_linked_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "13",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.13055555555555556
+      },
+      "engineering_minimum": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.099"
+        },
+        "status": "ok",
+        "value": 0.099
+      },
+      "engineering_named": {
+        "expected": {
+          "decimals": 0,
+          "printed": "188"
+        },
+        "status": "ok",
+        "value": 188.0
+      },
+      "engineering_named_of_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "39",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.3884297520661157
+      },
+      "engineering_named_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "17",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.17407407407407408
+      },
+      "engineering_prompt_checks_of": {
+        "status": "unchecked",
+        "value": 1080.0
+      },
+      "engineering_prompt_checks_ok": {
+        "status": "unchecked",
+        "value": 1080.0
+      },
+      "engineering_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "484"
+        },
+        "status": "ok",
+        "value": 484.0
+      },
+      "engineering_readable_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "45",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.44814814814814813
+      },
+      "engineering_tradeoff": {
+        "expected": {
+          "decimals": 0,
+          "printed": "74"
+        },
+        "status": "ok",
+        "value": 74.0
+      },
+      "engineering_tradeoff_of_readable": {
+        "expected": {
+          "decimals": 0,
+          "printed": "15",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.15289256198347106
+      },
+      "engineering_tradeoff_share": {
+        "expected": {
+          "decimals": 0,
+          "printed": "7",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.06851851851851852
+      }
+    }
+  },
+  "fig14": {
+    "area": "goals",
+    "outputs": [
+      "fig14_record_and_counts.csv",
+      "fig14_record_and_counts.md",
+      "fig14_record_and_counts.png",
+      "fig14_record_and_counts.svg"
+    ],
+    "values": {
+      "contracting_counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.008"
+        },
+        "status": "ok",
+        "value": 0.007844258521075604
+      },
+      "contracting_counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.044"
+        },
+        "status": "ok",
+        "value": 0.0441
+      },
+      "contracting_counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.027"
+        },
+        "status": "ok",
+        "value": -0.0269
+      },
+      "contracting_record": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.051"
+        },
+        "status": "ok",
+        "value": -0.05110469058758729
+      },
+      "contracting_record_a2_hi": {
+        "status": "unchecked",
+        "value": -0.0175
+      },
+      "contracting_record_a2_lo": {
+        "status": "unchecked",
+        "value": -0.0876
+      },
+      "contracting_record_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.017"
+        },
+        "status": "ok",
+        "value": -0.0174
+      },
+      "contracting_record_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.088"
+        },
+        "status": "ok",
+        "value": -0.0879
+      },
+      "engineering_counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.078"
+        },
+        "status": "ok",
+        "value": -0.07783909311377801
+      },
+      "engineering_counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.034"
+        },
+        "status": "ok",
+        "value": -0.0335
+      },
+      "engineering_counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.118"
+        },
+        "status": "ok",
+        "value": -0.1184
+      },
+      "engineering_record": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.068"
+        },
+        "status": "ok",
+        "value": -0.06784033120698468
+      },
+      "engineering_record_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.014"
+        },
+        "status": "ok",
+        "value": -0.0137
+      },
+      "engineering_record_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.126"
+        },
+        "status": "ok",
+        "value": -0.1255
+      },
+      "office_counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.033"
+        },
+        "status": "ok",
+        "value": -0.032667625603929086
+      },
+      "office_counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.032"
+        },
+        "status": "ok",
+        "value": 0.0318
+      },
+      "office_counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.094"
+        },
+        "status": "ok",
+        "value": -0.0942
+      },
+      "office_record": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.410"
+        },
+        "status": "ok",
+        "value": -0.4096781585874915
+      },
+      "office_record_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.316"
+        },
+        "status": "ok",
+        "value": -0.3156
+      },
+      "office_record_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.506"
+        },
+        "status": "ok",
+        "value": -0.5059
+      }
+    }
+  },
+  "fig15": {
+    "area": "goals",
+    "outputs": [
+      "fig15_transfer.csv",
+      "fig15_transfer.md",
+      "fig15_transfer.png",
+      "fig15_transfer.svg",
+      "transfer_models.csv",
+      "transfer_models.md"
+    ],
+    "values": {
+      "count_adequate_delta": {
+        "status": "unchecked",
+        "value": -0.021675
+      },
+      "count_adequate_delta_hi": {
+        "status": "unchecked",
+        "value": -0.0128
+      },
+      "count_adequate_delta_lo": {
+        "status": "unchecked",
+        "value": -0.0302
+      },
+      "count_wrong_decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "17"
+        },
+        "status": "ok",
+        "value": 17.0
+      },
+      "count_wrong_delta": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.027"
+        },
+        "status": "ok",
+        "value": 0.026748
+      },
+      "count_wrong_delta_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.155"
+        },
+        "status": "ok",
+        "value": 0.1552
+      },
+      "count_wrong_delta_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.085"
+        },
+        "status": "ok",
+        "value": -0.0847
+      },
+      "counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.154"
+        },
+        "status": "ok",
+        "value": 0.154136
+      },
+      "counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.213"
+        },
+        "status": "ok",
+        "value": 0.2133
+      },
+      "counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.093"
+        },
+        "status": "ok",
+        "value": 0.0934
+      },
+      "decisions": {
+        "expected": {
+          "decimals": 0,
+          "printed": "30"
+        },
+        "status": "ok",
+        "value": 30.0
+      },
+      "episodes": {
+        "status": "unchecked",
+        "value": 15.0
+      },
+      "mixture_weight": {
+        "status": "unchecked",
+        "value": 1.0
+      },
+      "model_minus_mixture": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.012"
+        },
+        "status": "ok",
+        "value": 0.011666
+      },
+      "model_minus_mixture_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.085"
+        },
+        "status": "ok",
+        "value": 0.0854
+      },
+      "model_minus_mixture_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.057"
+        },
+        "status": "ok",
+        "value": -0.0566
+      },
+      "neutral": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.383"
+        },
+        "status": "ok",
+        "value": 0.38272
+      },
+      "neutral_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.514"
+        },
+        "status": "ok",
+        "value": 0.5138
+      },
+      "neutral_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.254"
+        },
+        "status": "ok",
+        "value": 0.2535
+      },
+      "real_goal": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.160"
+        },
+        "status": "ok",
+        "value": 0.159909
+      },
+      "real_goal_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.240"
+        },
+        "status": "ok",
+        "value": 0.2398
+      },
+      "real_goal_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.075"
+        },
+        "status": "ok",
+        "value": 0.0749
+      },
+      "real_minus_counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.006"
+        },
+        "status": "ok",
+        "value": 0.005765
+      },
+      "real_minus_counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.076"
+        },
+        "status": "ok",
+        "value": 0.0763
+      },
+      "real_minus_counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.059"
+        },
+        "status": "ok",
+        "value": -0.0587
+      },
+      "real_minus_neutral": {
+        "status": "unchecked",
+        "value": -0.222811
+      },
+      "real_minus_neutral_hi": {
+        "status": "unchecked",
+        "value": -0.1151
+      },
+      "real_minus_neutral_lo": {
+        "status": "unchecked",
+        "value": -0.3472
+      },
+      "real_minus_situation": {
+        "status": "unchecked",
+        "value": -0.329515
+      },
+      "real_minus_situation_hi": {
+        "status": "unchecked",
+        "value": -0.2166
+      },
+      "real_minus_situation_lo": {
+        "status": "unchecked",
+        "value": -0.4502
+      },
+      "real_minus_wrong": {
+        "status": "unchecked",
+        "value": -0.592223
+      },
+      "real_minus_wrong_hi": {
+        "status": "unchecked",
+        "value": -0.502
+      },
+      "real_minus_wrong_lo": {
+        "status": "unchecked",
+        "value": -0.6847
+      },
+      "situation_only": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.489"
+        },
+        "status": "ok",
+        "value": 0.489424
+      },
+      "situation_only_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.596"
+        },
+        "status": "ok",
+        "value": 0.596
+      },
+      "situation_only_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.381"
+        },
+        "status": "ok",
+        "value": 0.3807
+      },
+      "target_minus_counts": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.060"
+        },
+        "status": "ok",
+        "value": 0.059599
+      },
+      "target_minus_counts_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.126"
+        },
+        "status": "ok",
+        "value": 0.1263
+      },
+      "target_minus_counts_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.009"
+        },
+        "status": "ok",
+        "value": -0.009
+      },
+      "target_minus_population": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.279"
+        },
+        "status": "ok",
+        "value": -0.279343
+      },
+      "target_minus_population_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.196"
+        },
+        "status": "ok",
+        "value": -0.1962
+      },
+      "target_minus_population_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.368"
+        },
+        "status": "ok",
+        "value": -0.368
+      },
+      "wrong_goal": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.752"
+        },
+        "status": "ok",
+        "value": 0.752132
+      },
+      "wrong_goal_hi": {
+        "expected": {
+          "decimals": 3,
+          "known_difference": "display rounding only: the study stored the bound as 0.7755 (unrounded 0.775472) and the report rounded that half up to 0.776; correct rounding gives 0.775",
+          "printed": "0.776"
+        },
+        "status": "known-difference",
+        "value": 0.7755
+      },
+      "wrong_goal_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.719"
+        },
+        "status": "ok",
+        "value": 0.7189
+      }
+    }
+  },
+  "five_questions": {
+    "area": "goals",
+    "outputs": [
+      "five_questions.csv",
+      "five_questions.md"
+    ],
+    "values": {
+      "fixed_state_contracting": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.245"
+        },
+        "status": "ok",
+        "value": 0.2445014375
+      },
+      "fixed_state_office_recorded": {
+        "status": "unchecked",
+        "value": 0.847714
+      },
+      "free_play_contracting": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.002"
+        },
+        "status": "ok",
+        "value": 0.0016144051724137933
+      },
+      "free_play_contracting_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.009"
+        },
+        "status": "ok",
+        "value": 0.0094
+      },
+      "free_play_contracting_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.005"
+        },
+        "status": "ok",
+        "value": -0.005
+      },
+      "free_play_engineering": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.096"
+        },
+        "status": "ok",
+        "value": 0.09582964506172839
+      },
+      "free_play_engineering_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.111"
+        },
+        "status": "ok",
+        "value": 0.1107
+      },
+      "free_play_engineering_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.080"
+        },
+        "status": "ok",
+        "value": 0.0804
+      },
+      "free_play_office": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.184"
+        },
+        "status": "ok",
+        "value": 0.18352368055555557
+      },
+      "free_play_office_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.201"
+        },
+        "status": "ok",
+        "value": 0.2014
+      },
+      "free_play_office_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.166"
+        },
+        "status": "ok",
+        "value": 0.1662
+      },
+      "identify_contracting": {
+        "expected": {
+          "decimals": 0,
+          "printed": "32",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.32286995515695066
+      },
+      "identify_engineering": {
+        "expected": {
+          "decimals": 0,
+          "printed": "62",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.625
+      },
+      "identify_office": {
+        "expected": {
+          "decimals": 0,
+          "printed": "85",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.85
+      },
+      "transfer_office": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.006"
+        },
+        "status": "ok",
+        "value": 0.005765
+      },
+      "transfer_office_hi": {
+        "expected": {
+          "decimals": 3,
+          "printed": "0.076"
+        },
+        "status": "ok",
+        "value": 0.0763
+      },
+      "transfer_office_lo": {
+        "expected": {
+          "decimals": 3,
+          "printed": "-0.059"
+        },
+        "status": "ok",
+        "value": -0.0587
+      }
+    }
+  },
+  "goal_naming": {
+    "area": "goals",
+    "outputs": [
+      "goal_naming.csv",
+      "goal_naming.md",
+      "goal_naming.png",
+      "goal_naming.svg"
+    ],
+    "values": {
+      "chance": {
+        "expected": {
+          "decimals": 0,
+          "printed": "33",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.3333333333333333
+      },
+      "contracting": {
+        "expected": {
+          "decimals": 0,
+          "printed": "32",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.32286995515695066
+      },
+      "contracting_board_per_draw": {
+        "status": "unchecked",
+        "value": 0.3258536585365854
+      },
+      "contracting_count_rule": {
+        "status": "unchecked",
+        "value": 0.375
+      },
+      "contracting_modal": {
+        "status": "unchecked",
+        "value": 0.3055555555555556
+      },
+      "engineering": {
+        "expected": {
+          "decimals": 0,
+          "printed": "62",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.625
+      },
+      "engineering_b2_ordered_modal": {
+        "status": "unchecked",
+        "value": 0.609375
+      },
+      "engineering_count_rule": {
+        "status": "unchecked",
+        "value": 0.6875
+      },
+      "engineering_draw": {
+        "status": "unchecked",
+        "value": 0.609375
+      },
+      "office": {
+        "expected": {
+          "decimals": 0,
+          "printed": "85",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.85
+      },
+      "office_board_only_modal": {
+        "status": "unchecked",
+        "value": 0.35555555555555557
+      },
+      "office_count_rule": {
+        "expected": {
+          "decimals": 0,
+          "printed": "97",
+          "scale": 100
+        },
+        "status": "ok",
+        "value": 0.9666666666666667
+      },
+      "office_draw": {
+        "status": "unchecked",
+        "value": 0.8458333333333333
+      }
+    }
+  }
+}

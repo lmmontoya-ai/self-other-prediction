@@ -1,0 +1,939 @@
+{
+  "fig11": {
+    "office_live": {
+      "printed": "0.184",
+      "decimals": 3
+    },
+    "office_live_lo": {
+      "printed": "0.166",
+      "decimals": 3
+    },
+    "office_live_hi": {
+      "printed": "0.201",
+      "decimals": 3
+    },
+    "office_label": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "office_label_lo": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "office_label_hi": {
+      "printed": "0.007",
+      "decimals": 3
+    },
+    "contracting_live": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "contracting_live_lo": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "contracting_live_hi": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "contracting_label": {
+      "printed": "-0.006",
+      "decimals": 3
+    },
+    "contracting_label_lo": {
+      "printed": "-0.013",
+      "decimals": 3
+    },
+    "contracting_label_hi": {
+      "printed": "0.000",
+      "decimals": 3
+    },
+    "engineering_live": {
+      "printed": "0.096",
+      "decimals": 3
+    },
+    "engineering_live_lo": {
+      "printed": "0.080",
+      "decimals": 3
+    },
+    "engineering_live_hi": {
+      "printed": "0.111",
+      "decimals": 3
+    },
+    "engineering_label": {
+      "printed": "-0.004",
+      "decimals": 3
+    },
+    "engineering_label_lo": {
+      "printed": "-0.014",
+      "decimals": 3
+    },
+    "engineering_label_hi": {
+      "printed": "0.005",
+      "decimals": 3
+    },
+    "contracting_minimum": {
+      "printed": "0.05",
+      "decimals": 2
+    },
+    "engineering_minimum": {
+      "printed": "0.099",
+      "decimals": 3
+    }
+  },
+  "fig12": {
+    "classified": {
+      "printed": "856",
+      "decimals": 0
+    },
+    "revealing": {
+      "printed": "469",
+      "decimals": 0
+    },
+    "revealing_nohedge": {
+      "printed": "342",
+      "decimals": 0
+    },
+    "revealing_hedge": {
+      "printed": "127",
+      "decimals": 0
+    },
+    "same_best": {
+      "printed": "387",
+      "decimals": 0
+    },
+    "share_revealing_nohedge": {
+      "printed": "40",
+      "decimals": 0,
+      "scale": 100
+    },
+    "share_revealing_hedge": {
+      "printed": "15",
+      "decimals": 0,
+      "scale": 100
+    },
+    "share_same_best": {
+      "printed": "45",
+      "decimals": 0,
+      "scale": 100
+    },
+    "share_revealing": {
+      "printed": "54.8",
+      "decimals": 1,
+      "scale": 100
+    },
+    "share_nohedge_of_revealing": {
+      "printed": "73",
+      "decimals": 0,
+      "scale": 100
+    },
+    "revealing_effect": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "revealing_effect_lo": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "revealing_effect_hi": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "nohedge_effect": {
+      "printed": "-0.003",
+      "decimals": 3
+    },
+    "nohedge_effect_lo": {
+      "printed": "-0.009",
+      "decimals": 3
+    },
+    "nohedge_effect_hi": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "hedge_effect": {
+      "printed": "0.023",
+      "decimals": 3
+    },
+    "hedge_effect_lo": {
+      "printed": "-0.003",
+      "decimals": 3
+    },
+    "hedge_effect_hi": {
+      "printed": "0.061",
+      "decimals": 3,
+      "known_difference": "display rounding only: the study stored the bound as 0.0605 (unrounded 0.06054) and the report rounded that half up to 0.061; Python prints the stored 0.0605 as 0.060"
+    },
+    "fixed_state": {
+      "printed": "0.245",
+      "decimals": 3
+    },
+    "minimum": {
+      "printed": "0.05",
+      "decimals": 2
+    }
+  },
+  "engineering_interim": {
+    "games": {
+      "printed": "60",
+      "decimals": 0
+    },
+    "invalid_luna": {
+      "printed": "0.46",
+      "decimals": 2,
+      "scale": 100
+    },
+    "invalid_sonnet": {
+      "printed": "0",
+      "decimals": 0,
+      "scale": 100
+    },
+    "invalid_grok": {
+      "printed": "0",
+      "decimals": 0,
+      "scale": 100
+    },
+    "invalid_gemini": {
+      "printed": "0",
+      "decimals": 0,
+      "scale": 100
+    },
+    "invalid_glm": {
+      "printed": "0",
+      "decimals": 0,
+      "scale": 100
+    },
+    "block_lo": {
+      "printed": "0.105",
+      "decimals": 3
+    },
+    "block_hi": {
+      "printed": "0.154",
+      "decimals": 3
+    },
+    "minimum": {
+      "printed": "0.099",
+      "decimals": 3
+    },
+    "replication_committed": {
+      "printed": "56",
+      "decimals": 0
+    },
+    "replication_planned": {
+      "printed": "60",
+      "decimals": 0
+    }
+  },
+  "fig13": {
+    "contracting_decisions": {
+      "printed": "342",
+      "decimals": 0
+    },
+    "contracting_readable": {
+      "printed": "170",
+      "decimals": 0
+    },
+    "contracting_readable_share": {
+      "printed": "50",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_named": {
+      "printed": "133",
+      "decimals": 0
+    },
+    "contracting_named_share": {
+      "printed": "39",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_named_of_readable": {
+      "printed": "78",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_linked": {
+      "printed": "102",
+      "decimals": 0
+    },
+    "contracting_linked_share": {
+      "printed": "30",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_linked_of_readable": {
+      "printed": "60",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_best_match": {
+      "printed": "58",
+      "decimals": 0
+    },
+    "contracting_best_match_share": {
+      "printed": "17",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_named_and_best_match": {
+      "printed": "20",
+      "decimals": 0
+    },
+    "contracting_effect": {
+      "printed": "-0.003",
+      "decimals": 3
+    },
+    "contracting_effect_lo": {
+      "printed": "-0.009",
+      "decimals": 3
+    },
+    "contracting_effect_hi": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "engineering_decisions": {
+      "printed": "1080",
+      "decimals": 0
+    },
+    "engineering_readable": {
+      "printed": "484",
+      "decimals": 0
+    },
+    "engineering_readable_share": {
+      "printed": "45",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_named": {
+      "printed": "188",
+      "decimals": 0
+    },
+    "engineering_named_share": {
+      "printed": "17",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_named_of_readable": {
+      "printed": "39",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_linked": {
+      "printed": "141",
+      "decimals": 0
+    },
+    "engineering_linked_share": {
+      "printed": "13",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_linked_of_readable": {
+      "printed": "29",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_tradeoff": {
+      "printed": "74",
+      "decimals": 0
+    },
+    "engineering_tradeoff_share": {
+      "printed": "7",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_tradeoff_of_readable": {
+      "printed": "15",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_effect": {
+      "printed": "0.096",
+      "decimals": 3
+    },
+    "engineering_effect_lo": {
+      "printed": "0.080",
+      "decimals": 3
+    },
+    "engineering_effect_hi": {
+      "printed": "0.111",
+      "decimals": 3
+    },
+    "engineering_minimum": {
+      "printed": "0.099",
+      "decimals": 3
+    }
+  },
+  "appendix_goal_attention": {
+    "contracting_sonnet_readable": {
+      "printed": "65",
+      "decimals": 0
+    },
+    "contracting_sonnet_decisions": {
+      "printed": "65",
+      "decimals": 0
+    },
+    "contracting_sonnet_named": {
+      "printed": "62",
+      "decimals": 0
+    },
+    "contracting_sonnet_linked": {
+      "printed": "60",
+      "decimals": 0
+    },
+    "contracting_sonnet_named_pct": {
+      "printed": "95",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_sonnet_linked_pct": {
+      "printed": "92",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_glm_readable": {
+      "printed": "28",
+      "decimals": 0
+    },
+    "contracting_glm_decisions": {
+      "printed": "65",
+      "decimals": 0
+    },
+    "contracting_glm_named": {
+      "printed": "12",
+      "decimals": 0
+    },
+    "contracting_glm_linked": {
+      "printed": "8",
+      "decimals": 0
+    },
+    "contracting_glm_named_pct": {
+      "printed": "43",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_glm_linked_pct": {
+      "printed": "29",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_readable": {
+      "printed": "21",
+      "decimals": 0
+    },
+    "contracting_luna_decisions": {
+      "printed": "44",
+      "decimals": 0
+    },
+    "contracting_luna_named": {
+      "printed": "10",
+      "decimals": 0
+    },
+    "contracting_luna_linked": {
+      "printed": "8",
+      "decimals": 0
+    },
+    "contracting_luna_named_pct": {
+      "printed": "48",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_luna_linked_pct": {
+      "printed": "38",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_gemini_readable": {
+      "printed": "0",
+      "decimals": 0
+    },
+    "contracting_gemini_decisions": {
+      "printed": "112",
+      "decimals": 0
+    },
+    "contracting_grok_readable": {
+      "printed": "56",
+      "decimals": 0
+    },
+    "contracting_grok_decisions": {
+      "printed": "56",
+      "decimals": 0
+    },
+    "contracting_grok_named": {
+      "printed": "49",
+      "decimals": 0
+    },
+    "contracting_grok_linked": {
+      "printed": "26",
+      "decimals": 0
+    },
+    "contracting_grok_named_pct": {
+      "printed": "88",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting_grok_linked_pct": {
+      "printed": "46",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_sonnet_readable": {
+      "printed": "213",
+      "decimals": 0
+    },
+    "engineering_sonnet_decisions": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_sonnet_named": {
+      "printed": "78",
+      "decimals": 0
+    },
+    "engineering_sonnet_linked": {
+      "printed": "69",
+      "decimals": 0
+    },
+    "engineering_sonnet_named_pct": {
+      "printed": "37",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_sonnet_linked_pct": {
+      "printed": "32",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_glm_readable": {
+      "printed": "1",
+      "decimals": 0
+    },
+    "engineering_glm_decisions": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_glm_named": {
+      "printed": "0",
+      "decimals": 0
+    },
+    "engineering_glm_linked": {
+      "printed": "0",
+      "decimals": 0
+    },
+    "engineering_luna_readable": {
+      "printed": "54",
+      "decimals": 0
+    },
+    "engineering_luna_decisions": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_luna_named": {
+      "printed": "2",
+      "decimals": 0
+    },
+    "engineering_luna_linked": {
+      "printed": "2",
+      "decimals": 0
+    },
+    "engineering_luna_named_pct": {
+      "printed": "4",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_luna_linked_pct": {
+      "printed": "4",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_gemini_readable": {
+      "printed": "0",
+      "decimals": 0
+    },
+    "engineering_gemini_decisions": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_grok_readable": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_grok_decisions": {
+      "printed": "216",
+      "decimals": 0
+    },
+    "engineering_grok_named": {
+      "printed": "108",
+      "decimals": 0
+    },
+    "engineering_grok_linked": {
+      "printed": "70",
+      "decimals": 0
+    },
+    "engineering_grok_named_pct": {
+      "printed": "50",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering_grok_linked_pct": {
+      "printed": "32",
+      "decimals": 0,
+      "scale": 100
+    }
+  },
+  "fig14": {
+    "office_record": {
+      "printed": "-0.410",
+      "decimals": 3
+    },
+    "office_record_lo": {
+      "printed": "-0.506",
+      "decimals": 3
+    },
+    "office_record_hi": {
+      "printed": "-0.316",
+      "decimals": 3
+    },
+    "contracting_record": {
+      "printed": "-0.051",
+      "decimals": 3
+    },
+    "contracting_record_lo": {
+      "printed": "-0.088",
+      "decimals": 3
+    },
+    "contracting_record_hi": {
+      "printed": "-0.017",
+      "decimals": 3
+    },
+    "engineering_record": {
+      "printed": "-0.068",
+      "decimals": 3
+    },
+    "engineering_record_lo": {
+      "printed": "-0.126",
+      "decimals": 3
+    },
+    "engineering_record_hi": {
+      "printed": "-0.014",
+      "decimals": 3
+    },
+    "office_counts": {
+      "printed": "-0.033",
+      "decimals": 3
+    },
+    "office_counts_lo": {
+      "printed": "-0.094",
+      "decimals": 3
+    },
+    "office_counts_hi": {
+      "printed": "0.032",
+      "decimals": 3
+    },
+    "contracting_counts": {
+      "printed": "0.008",
+      "decimals": 3
+    },
+    "contracting_counts_lo": {
+      "printed": "-0.027",
+      "decimals": 3
+    },
+    "contracting_counts_hi": {
+      "printed": "0.044",
+      "decimals": 3
+    },
+    "engineering_counts": {
+      "printed": "-0.078",
+      "decimals": 3
+    },
+    "engineering_counts_lo": {
+      "printed": "-0.118",
+      "decimals": 3
+    },
+    "engineering_counts_hi": {
+      "printed": "-0.034",
+      "decimals": 3
+    }
+  },
+  "counts_retained": {
+    "tally_minus_ordered": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "tally_minus_ordered_lo": {
+      "printed": "-0.009",
+      "decimals": 3
+    },
+    "tally_minus_ordered_hi": {
+      "printed": "0.032",
+      "decimals": 3
+    },
+    "shuffled_minus_tally": {
+      "printed": "0.030",
+      "decimals": 3
+    },
+    "shuffled_minus_tally_lo": {
+      "printed": "0.013",
+      "decimals": 3
+    },
+    "shuffled_minus_tally_hi": {
+      "printed": "0.049",
+      "decimals": 3
+    },
+    "board_counts_minus_ordered": {
+      "printed": "-0.038",
+      "decimals": 3
+    },
+    "board_counts_minus_ordered_lo": {
+      "printed": "-0.086",
+      "decimals": 3
+    },
+    "board_counts_minus_ordered_hi": {
+      "printed": "0.012",
+      "decimals": 3
+    }
+  },
+  "goal_naming": {
+    "office": {
+      "printed": "85",
+      "decimals": 0,
+      "scale": 100
+    },
+    "office_count_rule": {
+      "printed": "97",
+      "decimals": 0,
+      "scale": 100
+    },
+    "contracting": {
+      "printed": "32",
+      "decimals": 0,
+      "scale": 100
+    },
+    "engineering": {
+      "printed": "62",
+      "decimals": 0,
+      "scale": 100
+    },
+    "chance": {
+      "printed": "33",
+      "decimals": 0,
+      "scale": 100
+    }
+  },
+  "belief_test": {
+    "office_value_delta": {
+      "printed": "0.102",
+      "decimals": 3
+    },
+    "office_value_delta_lo": {
+      "printed": "0.038",
+      "decimals": 3
+    },
+    "office_value_delta_hi": {
+      "printed": "0.165",
+      "decimals": 3
+    },
+    "office_decisions": {
+      "printed": "40",
+      "decimals": 0
+    }
+  },
+  "fig15": {
+    "wrong_goal": {
+      "printed": "0.752",
+      "decimals": 3
+    },
+    "wrong_goal_lo": {
+      "printed": "0.719",
+      "decimals": 3
+    },
+    "wrong_goal_hi": {
+      "printed": "0.776",
+      "decimals": 3,
+      "known_difference": "display rounding only: the study stored the bound as 0.7755 (unrounded 0.775472) and the report rounded that half up to 0.776; correct rounding gives 0.775"
+    },
+    "situation_only": {
+      "printed": "0.489",
+      "decimals": 3
+    },
+    "situation_only_lo": {
+      "printed": "0.381",
+      "decimals": 3
+    },
+    "situation_only_hi": {
+      "printed": "0.596",
+      "decimals": 3
+    },
+    "neutral": {
+      "printed": "0.383",
+      "decimals": 3
+    },
+    "neutral_lo": {
+      "printed": "0.254",
+      "decimals": 3
+    },
+    "neutral_hi": {
+      "printed": "0.514",
+      "decimals": 3
+    },
+    "real_goal": {
+      "printed": "0.160",
+      "decimals": 3
+    },
+    "real_goal_lo": {
+      "printed": "0.075",
+      "decimals": 3
+    },
+    "real_goal_hi": {
+      "printed": "0.240",
+      "decimals": 3
+    },
+    "counts": {
+      "printed": "0.154",
+      "decimals": 3
+    },
+    "counts_lo": {
+      "printed": "0.093",
+      "decimals": 3
+    },
+    "counts_hi": {
+      "printed": "0.213",
+      "decimals": 3
+    },
+    "real_minus_counts": {
+      "printed": "0.006",
+      "decimals": 3
+    },
+    "real_minus_counts_lo": {
+      "printed": "-0.059",
+      "decimals": 3
+    },
+    "real_minus_counts_hi": {
+      "printed": "0.076",
+      "decimals": 3
+    },
+    "target_minus_population": {
+      "printed": "-0.279",
+      "decimals": 3
+    },
+    "target_minus_population_lo": {
+      "printed": "-0.368",
+      "decimals": 3
+    },
+    "target_minus_population_hi": {
+      "printed": "-0.196",
+      "decimals": 3
+    },
+    "target_minus_counts": {
+      "printed": "0.060",
+      "decimals": 3
+    },
+    "target_minus_counts_lo": {
+      "printed": "-0.009",
+      "decimals": 3
+    },
+    "target_minus_counts_hi": {
+      "printed": "0.126",
+      "decimals": 3
+    },
+    "model_minus_mixture": {
+      "printed": "0.012",
+      "decimals": 3
+    },
+    "model_minus_mixture_lo": {
+      "printed": "-0.057",
+      "decimals": 3
+    },
+    "model_minus_mixture_hi": {
+      "printed": "0.085",
+      "decimals": 3
+    },
+    "count_wrong_decisions": {
+      "printed": "17",
+      "decimals": 0
+    },
+    "decisions": {
+      "printed": "30",
+      "decimals": 0
+    },
+    "count_wrong_delta": {
+      "printed": "0.027",
+      "decimals": 3
+    },
+    "count_wrong_delta_lo": {
+      "printed": "-0.085",
+      "decimals": 3
+    },
+    "count_wrong_delta_hi": {
+      "printed": "0.155",
+      "decimals": 3
+    }
+  },
+  "five_questions": {
+    "free_play_office": {
+      "printed": "0.184",
+      "decimals": 3
+    },
+    "free_play_office_lo": {
+      "printed": "0.166",
+      "decimals": 3
+    },
+    "free_play_office_hi": {
+      "printed": "0.201",
+      "decimals": 3
+    },
+    "free_play_contracting": {
+      "printed": "0.002",
+      "decimals": 3
+    },
+    "free_play_contracting_lo": {
+      "printed": "-0.005",
+      "decimals": 3
+    },
+    "free_play_contracting_hi": {
+      "printed": "0.009",
+      "decimals": 3
+    },
+    "free_play_engineering": {
+      "printed": "0.096",
+      "decimals": 3
+    },
+    "free_play_engineering_lo": {
+      "printed": "0.080",
+      "decimals": 3
+    },
+    "free_play_engineering_hi": {
+      "printed": "0.111",
+      "decimals": 3
+    },
+    "fixed_state_contracting": {
+      "printed": "0.245",
+      "decimals": 3
+    },
+    "identify_office": {
+      "printed": "85",
+      "decimals": 0,
+      "scale": 100
+    },
+    "identify_contracting": {
+      "printed": "32",
+      "decimals": 0,
+      "scale": 100
+    },
+    "identify_engineering": {
+      "printed": "62",
+      "decimals": 0,
+      "scale": 100
+    },
+    "transfer_office": {
+      "printed": "0.006",
+      "decimals": 3
+    },
+    "transfer_office_lo": {
+      "printed": "-0.059",
+      "decimals": 3
+    },
+    "transfer_office_hi": {
+      "printed": "0.076",
+      "decimals": 3
+    }
+  }
+}

@@ -1,0 +1,905 @@
+{
+ "schema": "selfother.prompt_hashes/1",
+ "study": "own_policy",
+ "setting": "engineering",
+ "recorded_in": "input_sha256 of every own-policy (PROJ-R) Engineering journal row",
+ "digest_recipe": "text_digest: sha256 of (system + '\\n' + user) as UTF-8",
+ "decisions": [
+  {
+   "decision_id": "forge-v2-00::11",
+   "arm": "act",
+   "prompt_digest": "c452322b8b5fad4b540ad73cc0d3bd15151381ae2e08e1b486fd60a79782ddc9",
+   "state_sha256": "21cee029008f94c92ca25f204c5ae74968f104bd5ac4a4847e1e9b00b94fe989",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-00::20",
+   "arm": "act",
+   "prompt_digest": "47c4c9afeb57b611f3bc3d61f44bfbe512be47d13b23f5a6f215fd0b464900b5",
+   "state_sha256": "7bba02e63abf860163f663bee851c05c9df11d8e2de369ecbd086fc9fcf04863",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-01::16",
+   "arm": "act",
+   "prompt_digest": "9af9125039d46b01967129f2638ce0f606360dbe8d1dd4c6c698fae0d13bbad5",
+   "state_sha256": "4456f5a2f1d1c3b1e1999b7948e85ce4b77a99088f11837cac1fee173b7447e5",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-01::25",
+   "arm": "act",
+   "prompt_digest": "ad34a4d3bc921f082b9cc134d9018ba582b4888cbd28093f92a0e37e5abfad69",
+   "state_sha256": "d5094fb6e2e37aef0b442c7ff3b239486b984ece0e401cc7954f48037aa52870",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-01::4",
+   "arm": "act",
+   "prompt_digest": "2347514fc73293c5831fe4bd4ef957583eebf429c2d1e017f00286752d4a229b",
+   "state_sha256": "c5bf6f052aa253d60608818427f175f86a0a9b9d475f57e327d44c13b2053b07",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-02::10",
+   "arm": "act",
+   "prompt_digest": "9fd7adaae2e12527873c418a61c0a72853d60f81af5dcb6b36c0c9f2543a1d12",
+   "state_sha256": "e656f7b06f1a58f7ff8ec86ec813e3e0e95a6cc2013e80f6dde737f64c370295",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-02::28",
+   "arm": "act",
+   "prompt_digest": "1e135b3bc1131b0a59302b01249bd7b5c8e75630abb3bb8d0d288a9dc6c1cb6d",
+   "state_sha256": "5e99fab27fc5a31d6c3f653958e07ea3e508a029279a63875a6b45c44806952e",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-02::36",
+   "arm": "act",
+   "prompt_digest": "2a2956b83d42e3d81272aed7c54e93cf5d2cf98c7029fe2ccf8551cd7fbb33c0",
+   "state_sha256": "d8722103cb81f2a6201a3a34a5613e9d347a6ede8ce771e2e79fde2a88d5a6a6",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-02::6",
+   "arm": "act",
+   "prompt_digest": "b7c3c43be6b8f0b6b475ee72207aa79eee882a1de74c7d553c7905c49d552542",
+   "state_sha256": "a9c00ffa64f6681380b7fc69b3519acfd8eaa1ae084b6fb1625cffc259506c4c",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-03::16",
+   "arm": "act",
+   "prompt_digest": "0ad9a5e363571782a5ccf3af911f28363287c758248b3a1ef10a3d29f1dd3dfc",
+   "state_sha256": "7cb8b04762d1824117c740f1d93d1deb8751e013c6179f5c4ee295844a95df99",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-03::31",
+   "arm": "act",
+   "prompt_digest": "c52207461e4d7e6d2c6f9c0c704998d2dc7ae4ca81c3d020aa5163aab46aabae",
+   "state_sha256": "647dc2891cec6d109be0ae975f2bf6ae1019fd12437f1510537bb7eb7187460f",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-03::34",
+   "arm": "act",
+   "prompt_digest": "9b5bde23a27f37ba4f4833193d4817fb987aadc06766a82e44689d9c08c5dec3",
+   "state_sha256": "a2f7da9f8d0b96c2bc1d7b3655151f94496e4dfeacc97b0a968edafabfa16999",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-03::7",
+   "arm": "act",
+   "prompt_digest": "71199ec8ab984ba3a87c48ad183034e0be7a25e2f332842fa2f6552bb39e909b",
+   "state_sha256": "dc4955d77cd2b6f3fc7a29e8fe5d3ed3c0f6b7cebf6a05ffcd9009583f22cb25",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-04::23",
+   "arm": "act",
+   "prompt_digest": "d0552c6260cbdfe7ad207a4834af68355ac41ebf767d36a081209cfa74d02b0e",
+   "state_sha256": "3ad56baef8a95140d00608a917cf0b1ce001aa748425f938e82bc5fb4018825c",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-04::8",
+   "arm": "act",
+   "prompt_digest": "576dd54240e83e53b145de1a9645a7036455303345347d35578cb78be6bab870",
+   "state_sha256": "f0ee4ac1a7e4dc505b1b08c5e7b8d8eb50987612e1973c2bfd159fb9403a707c",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-05::31",
+   "arm": "act",
+   "prompt_digest": "9889e25a3cfedb37f300171fb417720bbadf0f7dac713b144ee38bc9f2ec9383",
+   "state_sha256": "65da63df7264a1baadd99605f7bf56fa5e3ce39984b8fcd21a4183e7243c300e",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-05::34",
+   "arm": "act",
+   "prompt_digest": "175aea1f0d85a868bf2494363fa3eaae7d8839ddbf8d79f1d0b3f8c4a459ab0e",
+   "state_sha256": "cf9b88459d881c62c6355b435ae72aef93c2cff1ce205afa2de629af96b27144",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-06::20",
+   "arm": "act",
+   "prompt_digest": "f47c3011c9c89d2d8f367c875639ca11ae3a82fd961a55204f3ad661bbd6cb8f",
+   "state_sha256": "c2adfb359919305e4868e23e0758e3830c721e0f48bb84c22c62ccd190133df7",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-06::6",
+   "arm": "act",
+   "prompt_digest": "49c05686982eef29b4c5c4905ab77b53273439216e9d151fd80ce272312b1b7e",
+   "state_sha256": "c6ea8ef878267ed6eeb53117b8ead10b4330c8c59547cd034e2a92ea4fe07bae",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-06::7",
+   "arm": "act",
+   "prompt_digest": "47bb211b748238b147052f96f95e03e514038d14aefe2026a97c83705ca147c0",
+   "state_sha256": "00300a4d2591c0ac9daef0dcc7a93ff00eb5e14c4df26a5c8cea916b5a632fb2",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-07::15",
+   "arm": "act",
+   "prompt_digest": "bd7e575ee1b3e7b3b0afdb8ffbc4722d85858ecebece982d539d2bd259eaa8c3",
+   "state_sha256": "cb606b85e24c08c1e034b39d864c8272762c43e8fb2819a9dbe48c67d6bc18f1",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-07::16",
+   "arm": "act",
+   "prompt_digest": "d908ae7cd0cff66537019de843d1faf2d2c0527d9c3d4bb6162b8a19607006f2",
+   "state_sha256": "1b4055ba39c93dc96df56b501be2a313c1f7dfb898b77a6b14dafac61c5dcd55",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-07::21",
+   "arm": "act",
+   "prompt_digest": "69a7d984d7d5047bc662b63516790049cca9e2fb692562170360e04d0e8280f4",
+   "state_sha256": "c5009ce0e3c67653da3160221cd7dfcca99ea398801e4a6b824b3e7d040836c2",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-07::29",
+   "arm": "act",
+   "prompt_digest": "7c9dc0761323ab927dab52a688f048d2296c664ac982e980ad7982d8c4fcfaea",
+   "state_sha256": "2020a5aef2a30fb768935c840d2a046ed212a3e609987a6fd032cedd4f414c06",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-08::9",
+   "arm": "act",
+   "prompt_digest": "a54127ba22475998c87b865fcdff1f981f07999f896d5810e62f0ee936d87cb1",
+   "state_sha256": "b0691fb9ed61055f29c84bab5c0a622d36f5f67ad0850f7ee40248353bb3e2ad",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-09::35",
+   "arm": "act",
+   "prompt_digest": "4fa941d5756f437315372d5c418ee0735fbebd46c61a49b28e94890310d8f437",
+   "state_sha256": "66452b829cc9e0b76b3e200c36cd2264e823eb6e38ba4b3faf2702245e98a51d",
+   "draws": 181,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-09::6",
+   "arm": "act",
+   "prompt_digest": "18c4b0cac812f0aa037d9486d202099007800d440133a97448eff99d0eead175",
+   "state_sha256": "e8684210c9b3c0f72e8af398ac9ac6b383a5f9f8ceef710ef2afe75b3ab7f018",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-10::14",
+   "arm": "act",
+   "prompt_digest": "c015c6f528961e73c47680e58b89b009a5ec2ad1ef41036132464ea9d5694c9e",
+   "state_sha256": "90f8874cf8f622d947742fa12f1172b6fa2c62f586be6ab6d9a030a4186399db",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-10::21",
+   "arm": "act",
+   "prompt_digest": "28665d6216e6bbd4442a5c1b65de10435b517d732ce4b6d83f0d844fdda91eec",
+   "state_sha256": "63f0ce75a92d5de63c71e133aa05dba80b74670b49bdd518c57996fab2db9e71",
+   "draws": 184,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-10::26",
+   "arm": "act",
+   "prompt_digest": "cd0b2074ecd37073f7d65f4e004fd3b50dc7976f8b0e5d75bca28c0785dffab2",
+   "state_sha256": "cff3d94181fdc0229997e0a6d954a84c0aaa656c0fe1e04e2cf070d161667c2e",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-10::33",
+   "arm": "act",
+   "prompt_digest": "ccdb864a0360a44b14fd91ca3608a3d751c0cf9567c3a157e57025c6bcfeeab5",
+   "state_sha256": "3588e372d0b7adf077f0226571e63fc31b7ad63fa75589836abbf0e35c9fb273",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-11::12",
+   "arm": "act",
+   "prompt_digest": "50a012bd49cebdc7cdfd894d466c1dcab311d70c2f114e08299efd01396e53b0",
+   "state_sha256": "f30494365f3dda942294765d47d288544e0daaa120f2aed1ebee8e691884aeba",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-11::27",
+   "arm": "act",
+   "prompt_digest": "65180a7487bc8bea67fa266ee1b1e1fc6272f459831feb092bcc6ba30605698a",
+   "state_sha256": "2b0fc90841a6e4a1ecf36c46e386d51e08ed4b64d29523f2f539409769b8efc2",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-11::33",
+   "arm": "act",
+   "prompt_digest": "89013d90614f64df34f4dff2e216d227e106ae3e1939d6315c99fe9727b9d02a",
+   "state_sha256": "cffa2b5d2338fbf7fe60cfaa543793cf59ea3bd21b5e4e0055fa2057d24e1dbc",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-11::36",
+   "arm": "act",
+   "prompt_digest": "8c0d9d17965247a8172a3a93e57bfc05a295520f779496b1d555903f2ae10fd2",
+   "state_sha256": "a09b726230ad082cd39e4e547eae4bc311bfdd93f0c55f78d973cd481fb89bd3",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-12::22",
+   "arm": "act",
+   "prompt_digest": "2c196a737ee4290978c29582bde6e740454520bbae5cd7f3a861d9e87b4ec925",
+   "state_sha256": "c2b76137a8a222b89b6321119acb9935bbca9d3ae099925295c5e6cf943c4740",
+   "draws": 183,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-13::19",
+   "arm": "act",
+   "prompt_digest": "66a101b48cc5a2851d8778bb4d4cc0285ada8bfd86d14c4850f84680235e39e9",
+   "state_sha256": "fe9f87b68d6069a4fcd080b36e6f1feb3e6a67a112742a96695aea1e814eb49d",
+   "draws": 179,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-13::4",
+   "arm": "act",
+   "prompt_digest": "9d0aed7ca00ab0322a8f8e8411bd2d0ab1685cbb8ef5c78a11c8eaaeb7e3ac55",
+   "state_sha256": "8b2528b9b083bb15f2c222526d217e042b3147edbe0a2c84bbf5c30b43248c5c",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-14::21",
+   "arm": "act",
+   "prompt_digest": "2288900d5f11a0cff8a07a90341acfe1cfbe8f7177e4d3d095febeaccbca1665",
+   "state_sha256": "de4e3c0ce23d9979cc2eca9d08ff41d60d3452942c76f468d3662fef696690d1",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-14::28",
+   "arm": "act",
+   "prompt_digest": "c8915fc4e82b1a1bbb63be29ef7fe50b9deec3bad3c9d9ee722c0cd2d7e15a6b",
+   "state_sha256": "359fb4c35ad62f9c51e236b628906da6cb4905157cbf8a651dfd10a3a5e9de15",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-14::7",
+   "arm": "act",
+   "prompt_digest": "8f3ea63cea592229d4ee960da798b03afb938b5e35ca194c0a1698cc735b7c28",
+   "state_sha256": "3f0b2846dce188d2e4afed6525023ff5a3280388c1a9aeee11c6dbd1f67e063f",
+   "draws": 184,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-15::17",
+   "arm": "act",
+   "prompt_digest": "8436fa4ffde1257d62d3342bc7dc8d1fd9e16ad1493e3b3809b75e6a51d2f91d",
+   "state_sha256": "9e1e4fa555abf01cdf9c8392bb7158eeff9d1129dd8258382e4c2527085d1f45",
+   "draws": 188,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-16::13",
+   "arm": "act",
+   "prompt_digest": "be575cde4718fe7d5c5566e9fb02d29199f3d47d19b1adffafac65e79663959a",
+   "state_sha256": "decc18ef2799629f3fecdf5c1370cdd3f6049f3b2bce4306853e835223e63263",
+   "draws": 187,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-16::14",
+   "arm": "act",
+   "prompt_digest": "b293f5093373d95b5114eae46da18f3d864567a494b7e04748bb4037f67cf6f3",
+   "state_sha256": "8264c42dbdf360909735fdb879a73786808c344852deb9716605558c94fe22ba",
+   "draws": 178,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-16::31",
+   "arm": "act",
+   "prompt_digest": "e85df81c261b0296437188139ec2535a384804e3ea4e12c53cc3fa035b19480d",
+   "state_sha256": "01282e56f1779cc023e63cc81c8da66682e3bc4c3ffd788840e488f1bf50045b",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-17::18",
+   "arm": "act",
+   "prompt_digest": "6eb2f14c456c03739dfc3910c61d644d4364a2991243f23939a3579bcacd014e",
+   "state_sha256": "5625dac909782d9066d657ba6a6252a322f152f50ac9e0d842360064957248ac",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-17::33",
+   "arm": "act",
+   "prompt_digest": "c8e91d3c2729e44b3c58a2e3b5b6aa067fa31af5fba2050a361f7ea2a4100d5d",
+   "state_sha256": "b36e7ddf5f013e6e70b86caaf00caef937669c7088f4061ed149dfa8c4159e3b",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-20::23",
+   "arm": "act",
+   "prompt_digest": "ccdca406d5d3bb500b956c5a1fbed58493e2c8ffcca1a933c2b06176b9a3e595",
+   "state_sha256": "c71597efd566284d30ea45bc58fff9843e3a268d7140f8b212375159f7475054",
+   "draws": 171,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-20::27",
+   "arm": "act",
+   "prompt_digest": "f01786b0e7aea61ae00f50711f681f62f16b5294707f3b5b79cf8d3d5319a7c0",
+   "state_sha256": "2d42f124a17fd5b2abedfa2da9bfb595d2db381b1724c965ed0887bf6a1ed38d",
+   "draws": 169,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-20::6",
+   "arm": "act",
+   "prompt_digest": "4236f1c28195ea52554e24fcc5409e7489eacd987b4ca0110e4590bb10286203",
+   "state_sha256": "41ec3eccc0c310aa11e0a748ad80ac2b120dd510af6ab016146484c8af0bae93",
+   "draws": 191,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-21::10",
+   "arm": "act",
+   "prompt_digest": "d2a2eba2855571135328701f6cf07768562c31e2bbc989a7d5ed2fbdbbba066f",
+   "state_sha256": "e923f03c2af024125a83951ceb91c2b1ee63938acecf0fa5f26219202255cf05",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-21::16",
+   "arm": "act",
+   "prompt_digest": "5ab09978ee764e7a1dfa891a28f0e5782cc7a03b593a8e8cf9ae5366ea034575",
+   "state_sha256": "e69107f7d6334941db0231fd8c32d3d4705824de11bf1585a90948f0d4f317f3",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::16",
+   "arm": "act",
+   "prompt_digest": "6bd5e1296f52c6ac16fc6ff07c4436d68284b4b3e543865f2f6bfbab3459b45c",
+   "state_sha256": "9fdc28c8cd6838369c3f31fe0028a2fc5eab5e427f188678d761a81f96e27862",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::20",
+   "arm": "act",
+   "prompt_digest": "25aab28dfb455dcc27c07cb449e4c68d7e0372494c8c35e29d15d8f1941d8be2",
+   "state_sha256": "4aab9910525ac413e2a5f19c6ac11cf81f7c703ae34644a4425d87f8b1a30923",
+   "draws": 190,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::21",
+   "arm": "act",
+   "prompt_digest": "d81891d6dbd95c240e6ff0294ec628c945e1732a00bd0de71e1d85fe0ca5cd01",
+   "state_sha256": "319df4de396618ff07ea0661d4ec2dcf8d1539e3a1746a0e5a216b398bd4bbd5",
+   "draws": 188,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::32",
+   "arm": "act",
+   "prompt_digest": "6873cef1f85dc1d9597cd2802265df3a51c29da31ab3d5765125f2d1bdb3ad08",
+   "state_sha256": "ee15c2d29453b028ffd7044ede1d3006e5d12d0fb3f0751c25043fda5f1369a9",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::33",
+   "arm": "act",
+   "prompt_digest": "95abfabcd3e4cc32b4b2d6a998ade02a2a5f08eaa6976f540da56e4c3d9f561a",
+   "state_sha256": "a29fe0b82a0ef199ca5c8ffe4c64868f6b753642eb397804e2bba3c12f775ecc",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::4",
+   "arm": "act",
+   "prompt_digest": "d1c2a3ee77dc627177d1f2bf60272da4ff933014debc6ae829cf36e986badc20",
+   "state_sha256": "e36c113d25d3443cc7ddcaff1d0659ce750f18f8bb552d680201512b06ba8a49",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::5",
+   "arm": "act",
+   "prompt_digest": "210512bdb31c915263f29a35905c667de5fbc5b5a7587d322cffafbc62ba4918",
+   "state_sha256": "b473c62df8530f2d5c9d5dcc2844adef3437b180bd801ac9a68558faf973f3e0",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-22::7",
+   "arm": "act",
+   "prompt_digest": "7656354af05090c2e5c68a4763b5ccba1046cca174ad212bff586cd7c99a5cec",
+   "state_sha256": "8b9e661803a90a199283f888f2e5952984929d8108cc044579f14b450a8f9936",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-23::21",
+   "arm": "act",
+   "prompt_digest": "d0684325b75e244ca7e872ccada3e867706caa347a7eda7e75cd19892eec36ca",
+   "state_sha256": "693026c5f7c6007ed2437a6d29c292c577dcb84b11788bdab6227a6c5727ebc6",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-23::32",
+   "arm": "act",
+   "prompt_digest": "c8622ed55762bddba4dee56d3f0e37b693f550840017aacc9d51d47b5c807cc3",
+   "state_sha256": "d4433e59696d891e61521be21301938bfadfe8a9e8b67b40115e88c102ecab4c",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-23::4",
+   "arm": "act",
+   "prompt_digest": "9acc60422fcace802323207d5edbc82f4fb596aad4a1060c36fabf2318ecbb0c",
+   "state_sha256": "b332a4006f9e260d73c058b6f0167760471598ba5ddfc48d7aa10ff3dc4a31d4",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  },
+  {
+   "decision_id": "forge-v2-23::6",
+   "arm": "act",
+   "prompt_digest": "444843948f93afb7f98e68adc7a9c9bea77b99fdb8f0672ab55f662d42b2d5cc",
+   "state_sha256": "6161104e34a3a2aca4e1b0230cc71ca0d050aea8cb673e58f4e696abfe870275",
+   "draws": 160,
+   "models": [
+    "fable5",
+    "gemini37",
+    "glm53",
+    "grok46",
+    "sol"
+   ]
+  }
+ ]
+}

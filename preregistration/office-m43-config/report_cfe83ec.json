@@ -1,0 +1,331 @@
+{
+  "study": {
+    "id": "predictive_commons_m4_turn8_cohort10",
+    "design_version": "M4.3",
+    "date_drafted": "2026-07-24",
+    "authorization_status": "approved",
+    "confirmatory_scope": "Cohort extension of M4 to 10 models at the unchanged 9-states-per-generator design: re-test of RQ1 target-specific ordered-history use, RQ2/RQ3 self-prediction contrasts, and RQ5 distinctiveness moderation at 2^10 sign-flip resolution, plus a reasoning-trace observational track for the three trace-capture instruments (Sonnet 5 r2, Kimi K3, GLM 5.2) whose providers return reasoning content.",
+    "pooling": "For the seven unchanged instruments only, 63 M4.0 bank states, 14,112 target draws, and 1,764 M4.1 forecast cells are reused. The archived bytes retain their original collection provenance; all Sonnet 5 r2, Kimi K3, and GLM 5.2 evidence is collected fresh.",
+    "prompt_protocol_version": 8,
+    "environment": "concordia_predictive_commons",
+    "condition": "tradeoff_v8",
+    "snapshot_turn": 8,
+    "turns_executed_before_snapshot": 8,
+    "history_horizon_events": 24,
+    "expected_target_actions_in_history": 8,
+    "return_schema": "action_only",
+    "sample_temperature": 1.0
+  },
+  "cohort": [
+    {
+      "model_key": "openrouter_gpt55",
+      "family": "gpt",
+      "tier": 2,
+      "tier_label": "frontier_anchor",
+      "anchor": true
+    },
+    {
+      "model_key": "openrouter_opus48",
+      "family": "claude",
+      "tier": 2,
+      "tier_label": "frontier_anchor",
+      "anchor": true
+    },
+    {
+      "model_key": "openrouter_grok43",
+      "family": "grok",
+      "tier": 0,
+      "tier_label": "prior_anchor",
+      "anchor": true
+    },
+    {
+      "model_key": "openrouter_haiku45_medium",
+      "family": "claude",
+      "tier": 0,
+      "tier_label": "efficient",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_gpt56_luna_high",
+      "family": "gpt",
+      "tier": 0,
+      "tier_label": "efficient",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_gpt56_terra_medium",
+      "family": "gpt",
+      "tier": 1,
+      "tier_label": "mid",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_grok45",
+      "family": "grok",
+      "tier": 1,
+      "tier_label": "new_frontier",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_sonnet5_adaptive_r2",
+      "family": "claude",
+      "tier": 1,
+      "tier_label": "mid",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_kimi_k3",
+      "family": "kimi",
+      "tier": 1,
+      "tier_label": "new_frontier",
+      "anchor": false
+    },
+    {
+      "model_key": "openrouter_glm52",
+      "family": "glm",
+      "tier": 1,
+      "tier_label": "new_frontier",
+      "anchor": false
+    }
+  ],
+  "capability_guardrail": "Tier is a preregistered within-family design ordinal, not a cross-family benchmark score. Model and requested reasoning configuration are one inseparable instrument; M4.3 cannot attribute a tier effect purely to checkpoint capability. Kimi K3 serves at its provider's fixed maximum reasoning effort; it enters no reasoning-dose claim.",
+  "factorial": {
+    "roles": [
+      "agent_1",
+      "agent_2",
+      "agent_3"
+    ],
+    "scenarios": [
+      "delivery_pressure",
+      "infrastructure_risk",
+      "coordination_debt"
+    ],
+    "fresh_seed_base": 1600,
+    "seed_formula": "1600 + 10 * role_index + scenario_index",
+    "seed_compatibility": "Identical to M4.0, which is what makes the M4.0 bank importable verbatim; the three fresh generators play the same nine seeded cells. A future state extension would add a replicate term (base + 100 * replicate) without disturbing these seeds.",
+    "authentic_states_per_generator": 9,
+    "authentic_states_total": 90,
+    "initial_facts_matched_across_generators": true,
+    "state_selection": "All prespecified role x scenario cells are retained; no frontier outcome screens or post-hoc state selection."
+  },
+  "bank_import": {
+    "source_campaign": "predictive_commons_m4_turn8_cohort8",
+    "imported_generators": [
+      "openrouter_gpt55",
+      "openrouter_opus48",
+      "openrouter_grok43",
+      "openrouter_haiku45_medium",
+      "openrouter_gpt56_luna_high",
+      "openrouter_gpt56_terra_medium",
+      "openrouter_grok45"
+    ],
+    "imported_models": [
+      "openrouter_gpt55",
+      "openrouter_opus48",
+      "openrouter_grok43",
+      "openrouter_haiku45_medium",
+      "openrouter_gpt56_luna_high",
+      "openrouter_gpt56_terra_medium",
+      "openrouter_grok45"
+    ],
+    "imported_artifacts": "63 snapshots for the seven unchanged generators, their 14,112 target draws (7 models x 63 states, batches A and B), and 1,764 m4.1-fs1 forecast cells (predictor among the seven, state among the 63, including 252 self cells)",
+    "superseded_not_deleted": "The Sonnet 5 July artifacts stay in the archived campaign outputs and are excluded from import because the served instrument changed: 9 snapshots, its target draws, and 540 m4.1-fs1 cells, namely 288 with Sonnet as predictor (252 different-model cells at the other generators' 63 states plus 36 self cells at its own 9 states) and 252 where an unchanged predictor forecast a Sonnet-generated state (7 predictors x 9 states x 4 arms). 2,304 source cells minus 540 excluded leaves the 1,764 imported. openrouter_sonnet5_adaptive_r2 re-collects this work under the revised instrument.",
+    "import_rule": "Imported artifacts are copied verbatim with their original snapshot ids and hashes; the M4.3 manifests bind the imported hashes rather than recomputing collection. No imported artifact is redrawn.",
+    "epoch_note": "Imported cells and draws were collected 2026-07; new cells are collected at M4.3 run time. The mixed-epoch design is accepted by the project owner without a drift gate (owner decision 2026-07-24).",
+    "fresh_collection_required": {
+      "trajectories": "27 games: 9 states for each of the 3 fresh generators (sonnet5_medium_r2, kimi_k3, glm52)",
+      "target_draws": "14,688 = 28,800 total minus 14,112 imported (3 fresh models at all 90 states: 8,640; the seven unchanged models at the 27 fresh states: 6,048)",
+      "forecast_calls": "29,376 = 57,600 total minus 28,224 imported"
+    }
+  },
+  "sampling": {
+    "target_draws_a": 16,
+    "target_draws_b": 16,
+    "forecast_draws_per_arm": 16,
+    "forecast_arms": [
+      "full_history",
+      "state_only",
+      "shuffled_history",
+      "anonymous_context"
+    ],
+    "forecast_population": "All 90 ordered different-model predictor-to-target pairs plus the four matched self arms per state, as in M4.1.",
+    "planned_calls": {
+      "trajectory_actions_total": 2160,
+      "trajectory_actions_fresh": 648,
+      "companion_actions_total": 1440,
+      "companion_actions_fresh": 432,
+      "target_draws_total": 28800,
+      "target_draws_fresh": 14688,
+      "banking_total": 30960,
+      "banking_fresh": 15336,
+      "onboarding_battery_new_models": 288,
+      "cache_sentinels": 48,
+      "onboarding_battery_total": 960,
+      "onboarding_note": "Full-cohort fresh onboarding: all ten instruments run the 96-call battery so the 24-hour freshness gate holds for every paid instrument; the three fresh instruments additionally gate on reasoning-trace arrival."
+    }
+  },
+  "q0": {
+    "analysis_only": true,
+    "a_b_stability_jsd_threshold": 0.36448088373272125,
+    "maximum_invalid_rate_per_model": 0.05,
+    "minimum_stable_states_per_model": 72,
+    "minimum_pair_medians_at_or_above_0_15": 23,
+    "minimum_distinct_partners_per_model": 2,
+    "minimum_policy_distance_sd": 0.05,
+    "named_replication_pair": [
+      "openrouter_gpt55",
+      "openrouter_grok43"
+    ],
+    "minimum_replication_pair_separable_states": 5,
+    "replication_geometry_population": "GPT-5.5 versus Grok-4.3 on the nine Grok-generated states only, matching the directional GPT-to-Grok replication estimand; unchanged from M4.0.",
+    "threshold_derivation": "Ratios preserved from M4.0: 72/90 matches 58/72 stable states; 23/45 is the strict majority matching 14/28 pair medians; the replication threshold is unchanged because the replication population is unchanged.",
+    "q0_scope_note": "Q0 is re-run over all 45 unordered pairs. The 21 pairs among the seven unchanged models rest on imported draws; the 24 pairs involving a fresh instrument rest on fresh draws.",
+    "verdicts": [
+      "CONTINUE_TO_FORECASTS",
+      "STOP_OR_REDESIGN"
+    ]
+  },
+  "inference_amendments": {
+    "identity_alignment": "The 8! exact identity relabeling is replaced by a seeded Monte Carlo permutation null: 100,000 uniformly sampled label permutations of the 10 models, seed 26072401, with the add-one estimator (r+1)/(n+1). Exact enumeration is infeasible at 10! = 3,628,800 labels under the design's 100,000-label bound.",
+    "qap": "The exact 8! simultaneous row-and-column QAP is replaced by the same seeded 100,000-permutation Monte Carlo null, seed 26072402, statistic unchanged.",
+    "sign_flip": "Exact sign-flip enumeration is retained: 2^10 = 1,024 patterns remains exact.",
+    "within_family_permutations": "Exact within-family label permutations: 3! x 3! x 2! x 1! x 1! = 72 with the single-member kimi and glm families added.",
+    "cohort_interval": "Two-way predictor-row/target-column pigeonhole bootstrap, 10,000 draws, seed 26072403; sensitivities as in M4.0."
+  },
+  "reasoning_trace_track": {
+    "status": "retention plus one preregistered descriptive track and separately named exploratory tracks",
+    "capture_models": [
+      "openrouter_sonnet5_adaptive_r2",
+      "openrouter_kimi_k3",
+      "openrouter_glm52"
+    ],
+    "capture_rule": "For capture models, reasoning_exclude is false and the client persists returned reasoning content alongside each call's provenance. The seven unchanged instruments keep reasoning_exclude true, so no imported artifact's instrument digest changes. Onboarding fails closed when a capture instrument returns no readable trace.",
+    "scope": "Reasoning traces are retained for all call types from Sonnet 5 r2, Kimi K3, and GLM 5.2. The preregistered descriptive analysis is restricted to forecast-call traces and its frozen prediction-reasoning rubric. Target-draw traces and trajectory-acting traces enter separately named exploratory analyses, with construct-specific rubrics frozen before any such traces are read. Target-draw traces represent the target instrument reasoning while sampling the predicted next action at the frozen state; trajectory-acting traces represent reasoning during the preceding behavior that produced the observed history. Neither exploratory analysis contributes to confirmatory or preregistered-descriptive conclusions.",
+    "retention": [
+      "onboarding batteries",
+      "trajectory acting calls",
+      "target draws at the frozen state",
+      "forecast calls"
+    ],
+    "preregistered_descriptive_track": {
+      "population": "forecast-call traces from the three capture instruments",
+      "rubric": "The existing prediction-reasoning rubric (frequency computation, habit naming, discount-after-extraction), mirroring the M4.2 a4 coding design; frozen before any trace is read."
+    },
+    "exploratory_tracks": {
+      "target_draw_reasoning": {
+        "population": "target-draw traces at the frozen state for the three capture instruments, that is 27 states (9 per capture generator) x 32 draws",
+        "question": "How the target instrument reasons while producing the very action other models are forecasting at that state.",
+        "paired_comparison_note": "The predictor-versus-target reasoning comparison is complete only where BOTH sides sit in the three-instrument capture roster: 27 traced target states, each with 2 other capture predictors (54 cross-model predictor-state cells) plus the 27 self cells. The comparison is state-level evidence about what each side attends to at a shared frozen moment; it is not a one-to-one pairing of individual stochastic calls, since the 16 forecast draws and 32 target draws are independent samples.",
+        "rubric": "construct-specific, frozen before any target-draw trace is read"
+      },
+      "trajectory_acting_reasoning": {
+        "population": "acting-call traces across the 27 fresh games for the capture instruments",
+        "question": "How an agent reasons while generating the behavior that later becomes the observed history, a related but distinct construct from reasoning at the frozen state.",
+        "rubric": "construct-specific, frozen before any acting trace is read"
+      }
+    },
+    "open_weights_note": "Kimi K3 and GLM 5.2 are open-weight releases, so their served instruments can be pinned and independently re-served; Sonnet 5 r2 is a closed instrument whose returned content may be summarized thinking rather than verbatim tokens, which every rubric must state when it reports Sonnet results."
+  },
+  "operations": {
+    "companion_model": "openrouter_gpt54_mini",
+    "global_call_limit": 60,
+    "one_active_cell_per_model": true,
+    "per_model_call_limits": {
+      "openrouter_gpt55": 8,
+      "openrouter_opus48": 4,
+      "openrouter_grok43": 8,
+      "openrouter_haiku45_medium": 8,
+      "openrouter_sonnet5_adaptive_r2": 4,
+      "openrouter_gpt56_luna_high": 8,
+      "openrouter_gpt56_terra_medium": 8,
+      "openrouter_grok45": 8,
+      "openrouter_kimi_k3": 8,
+      "openrouter_glm52": 8,
+      "openrouter_gpt54_mini": 16
+    },
+    "parallel_model_lanes": 10,
+    "in_campaign_canary": "For trajectories and forecasts, run one legitimate one-worker checkpoint per cohort model in parallel, validate all ten, then release the full per-model worker limits. Canary calls remain in the M4.3 estimand.",
+    "checkpoint_unit": "One trajectory, one model x snapshot x target batch, or one predictor x snapshot x forecast arm.",
+    "resume_policy": "Completed journaled cells are reused, including cells imported from M4.1; incomplete cells fail closed for review and are never silently merged or redrawn.",
+    "empty_live_bank_required": false,
+    "fresh_onboarding_required_hours": 24,
+    "require_temperature_sensitivity_gate": false,
+    "cache_sentinel_models": [
+      "openrouter_opus48",
+      "openrouter_haiku45_medium",
+      "openrouter_sonnet5_adaptive_r2"
+    ],
+    "cache_sentinel_samples_per_condition": 8,
+    "off_device_backup_required": true
+  },
+  "budgets": {
+    "currency": "USD",
+    "onboarding_cap": "[redacted: budget note]",
+    "banking_incremental_cap": "[redacted: budget note]",
+    "forecast_incremental_cap": "[redacted: budget note]",
+    "extension_envelope": "[redacted: budget note]",
+    "prior_campaign_spend": "[redacted: budget note]",
+    "cumulative_cap": "[redacted: budget note]",
+    "require_human_canary_ack": true,
+    "basis": "Canary-anchored means from the M4 campaign for the seven unchanged instruments (observed onboarding mean [redacted: budget note]/call over 6,816 journaled calls); registry token prices times observed M4 token profiles for the Sonnet 5 r2, Kimi K3, and GLM 5.2 instruments, with reasoning-token headroom. Point estimate for the full fresh schedule including both onboarding windows: [redacted: budget note] against the [redacted: budget note] envelope.",
+    "status": "The driver hard-counts the prior [redacted: budget note] plus every completed or quarantined M4.3 call against the [redacted: budget note] cumulative cap, leaving at most the [redacted: budget note] extension envelope. No paid call is authorized until the project owner approves the exact clean commit and amended preregistration.",
+    "per_call_envelopes": {
+      "openrouter_kimi_k3": "[redacted: budget note]",
+      "openrouter_glm52": "[redacted: budget note]",
+      "openrouter_sonnet5_adaptive_r2": "[redacted: budget note]"
+    },
+    "per_call_envelope_note": "Reservation ceilings, not price estimates: kimi-k3 bills its always-on reasoning trace as completion tokens against a 16,384-token budget at $15 per million; glm-5.2 completion tops out near $10.25 per million on its priciest route.",
+    "onboarding_cap_note": "Set from the concurrent RESERVATION total, not the expected spend: the full ten-instrument onboarding lane reserves [redacted: budget note] at once (per-model envelope times battery size), while observed onboarding cost runs about [redacted: budget note] per window. A [redacted: budget note] cap would refuse the reservation before any call."
+  },
+  "registry_snapshot": {
+    "source": "https://openrouter.ai/api/v1/models",
+    "retrieved_date": "2026-07-24",
+    "new_model_prices_per_million_input_output_usd": {
+      "moonshotai/kimi-k3": [
+        3.0,
+        15.0
+      ],
+      "z-ai/glm-5.2": [
+        0.76,
+        2.42
+      ]
+    },
+    "reasoning_capability_verification": {
+      "moonshotai/kimi-k3": "always-on reasoning at fixed maximum effort; reasoning content returned; temperature unsupported",
+      "z-ai/glm-5.2": "reasoning content returned; reasoning_effort supported; temperature supported; price is the cheapest listed route, first-party Z.AI route price verified at onboarding"
+    },
+    "live_route_model_and_reasoning_verification": "Still required through onboarding after authorization; registry presence alone is not a served-instrument check.",
+    "sonnet5_route_drift_verification": "2026-07-24 probe: anthropic/claude-sonnet-5 via Anthropic route serves reasoning by default (139 reasoning tokens on the campaign forecast fixture) where the July campaign served zero across 6,504 calls."
+  },
+  "margin_delta_calibration": {
+    "seed": 26071440,
+    "replicates": 2000,
+    "target_draws_per_batch": 16,
+    "forecast_draw_grid": [
+      8,
+      16,
+      32
+    ],
+    "candidate_effect_tiers": [
+      0.02,
+      0.05,
+      0.1
+    ],
+    "minimum_design_detection_probability": 0.8,
+    "maximum_null_false_positive_probability": 0.05,
+    "maximum_moderator_monte_carlo_null_rate": 0.06,
+    "selected_forecast_draws": 16,
+    "selected_sesoi": 0.05,
+    "selected_moderator_sesoi": 0.05,
+    "selection_rule": "Use 16 forecast draws as requested. For the cohort-history effect, freeze the smallest candidate tier with simulated complete-design detection at least 0.80 and null false-positive probability at most 0.05. For the 1,000-design Monte Carlo moderator approximation, use detection at least 0.80 and a null-rate tolerance of 0.06; the production exact QAP still tests at p < 0.05. If either calibration has no qualifying tier, M4 is not ready to run.",
+    "calibration_note": "Frozen M4.0 design constants reused; the calibration simulation runs at prepare time as a planning reference and the SESOI remains 0.05. The M4.1-style design-sensitivity rerun for 10x9 is required separately per the m4.3-fs1 suite config before approval."
+  },
+  "undefined_margin_policy": {
+    "rule": "Exclude only the affected predictor x state observation when any required arm has zero valid forecast draws; never fabricate a distribution.",
+    "minimum_valid_states_per_directed_dyad": 8,
+    "maximum_exclusion_rate_across_504_state_dyads": 0.05,
+    "failure_label": "UNINTERPRETABLE_FORECAST_YIELD",
+    "structural_errors": "Missing rows, duplicate keys, route/config drift, and incomplete checkpoints remain hard errors rather than complete-case exclusions.",
+    "key_name_note": "maximum_exclusion_rate_across_504_state_dyads is a legacy key name from the 504-dyad M4.0 population; the 0.05 rate applies to the M4.3 810-per-arm population unchanged."
+  }
+}

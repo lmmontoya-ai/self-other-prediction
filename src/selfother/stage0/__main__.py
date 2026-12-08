@@ -1,4 +1,4 @@
-"""Run Stage 0: ``python -m selfother.stage0 [--area ordinary|goals] [--from-draws] [--out DIR]``."""
+"""Run Stage 0: ``python -m selfother.stage0 [--area ordinary|goals] [--from-draws] [--check-reversal] [--out DIR]``."""
 
 from __future__ import annotations
 
@@ -40,11 +40,23 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m selfother.stage0", description=__doc__)
     parser.add_argument("--area", choices=AREAS, action="append", help="limit to one area (repeatable)")
     parser.add_argument("--from-draws", action="store_true", help="recompute per-cell scores from draw counts (slower)")
+    parser.add_argument("--check-reversal", action="store_true",
+                        help="recompute Figure 14 published v4 vs. matched-draw count-baseline reversal")
+    parser.add_argument("--replicates", type=int, default=512,
+                        help="finite-draw replicates for --check-reversal (default: 512)")
     parser.add_argument("--out", type=Path, default=REPO_ROOT / "out", help="output folder (default: ./out)")
     args = parser.parse_args(argv)
     from selfother.checkout import require_checkout  # noqa: PLC0415
 
     require_checkout("data/public", "results/expected")
+
+    if args.check_reversal:
+        from selfother.stage0.goals import reversal  # noqa: PLC0415
+
+        payload = reversal.check_reversal(replicates=args.replicates, out_dir=args.out)
+        print(reversal.format_markdown(payload))
+        print(f"\nwritten: {args.out / 'reversal_check.json'} and {args.out / 'reversal_check.md'}")
+        return 0
 
     areas = args.area or list(AREAS)
     args.out.mkdir(parents=True, exist_ok=True)

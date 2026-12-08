@@ -35,6 +35,7 @@ Related public results:
 
 - `results/expected/ordinary.json` and `results/expected/goals.json` hold the printed values that Stage 0 checks (693 and 217 values).
 - `results/reference/` holds the outputs of one clean Stage 0 run (106 files, 2,675,377 bytes).
+- `results/step2_pilot/` holds Tier-1 outputs from the December 2026 CoT de-duplication Go/No-Go pilot (`pilot_2b_cells.csv` contains per-cell IDs, prompt hashes, and scores with no raw text, provider IDs, or per-call costs; `probe_2a.json` and `pilot_summary.{json,md}` report field-classification counts, bounded error codes, aggregate metrics, and aggregate pilot spend only; raw Step 2 API transcripts remain Tier 2 outside git).
 - `preregistration/` holds copies of the registration documents (78 tracked files with the index files, 1,774,904 bytes). See [PROVENANCE.md](PROVENANCE.md).
 
 License for tier 1: CC BY 4.0.

@@ -38,6 +38,7 @@ import statistics as st
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from selfother.metrics.sums import sequential_sum
 from selfother.stage0.goals import _common as C
 
 SETTINGS = ("Office", "Contracting", "Engineering")
@@ -229,7 +230,7 @@ def _model_x(f: dict, p: dict) -> float | None:
 
 
 def _expected_counts(dist: dict, legal: list[str], m: int = M_DRAWS) -> dict[str, float]:
-    total = sum(dist.get(a, 0.0) for a in legal)
+    total = sequential_sum(dist.get(a, 0.0) for a in legal)
     if total <= 0:
         return {a: m / len(legal) for a in legal}
     return {a: m * dist.get(a, 0.0) / total for a in legal}
@@ -257,7 +258,7 @@ def _score_distribution(dist: dict, p: dict) -> float:
 
 def _dirichlet(counts: dict, legal: list[str]) -> dict[str, float]:
     a = 1.0 / len(legal)
-    tot = sum(counts.get(k, 0.0) for k in legal) + a * len(legal)
+    tot = sequential_sum(counts.get(k, 0.0) for k in legal) + a * len(legal)
     return {k: (counts.get(k, 0.0) + a) / tot for k in legal}
 
 
@@ -275,7 +276,7 @@ def _spread_within_groups(group_counts: dict, group_of: dict, legal: list[str]) 
         share = smoothed_groups.get(g, 0.0) / len(acts)
         for a in acts:
             out[a] = share
-    total = sum(out.values()) or 1.0
+    total = sequential_sum(out.values()) or 1.0
     return {a: out.get(a, 0.0) / total for a in legal}
 
 

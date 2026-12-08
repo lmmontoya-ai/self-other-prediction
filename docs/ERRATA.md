@@ -5,9 +5,8 @@ Items are grouped by report section.
 Each item states what the report says, what the code and data show, the effect on the numbers, and whether the headline result changes.
 The headline result is the abstract claim. Forecasts improved when evidence showed stable patterns. Yet a baseline that uses the current situation and action counts matched or beat the model forecasts. Real-goal examples in new situations showed no measurable advantage beyond counts.
 
-No item below changes that headline result.
-Some items change a local sentence, a caption, a method description or one displayed bound. Those cases say so.
-Unless an item says otherwise, Stage 0 reproduces the numbers as the report prints them.
+**One item below changes that headline result:** the Figure 14 bottom-panel scoring asymmetry invalidates the v4 claim that the count hybrid matched or beat the model. Under unbiased single-sampled matched 8-draw scoring holding v4's blend weights fixed (`python -m selfother.stage0 --check-reversal`), the count hybrid no longer beats the LLM in any setting: Contracting favors the LLM (`+0.0397 [+0.0104, +0.0716]`, CI > 0 in all three variants), Engineering's published count-hybrid win collapses and flips sign to positive (unresolved), and Office stays unresolved. All other items change a local sentence, a caption, a method description, a reasoning-extraction artifact, or one displayed bound.
+Unless an item says otherwise, Stage 0 reproduces the historical numbers as report v4 prints them.
 Stage 0 output files are named where they help. They are written to `out/ordinary/` or `out/goals/`.
 Source notes: `docs/notes/ordinary_errata.md` and `docs/notes/goals_errata.md`.
 
@@ -296,12 +295,20 @@ Source notes: `docs/notes/ordinary_errata.md` and `docs/notes/goals_errata.md`.
 - Effect on the numbers: none. The report does not state the split.
 - Headline result: no change.
 
-### The bottom panel is post hoc and slightly favors counts
+### The bottom panel is post hoc and its count-baseline advantage disappears under matched 8-draw scoring
 
-- Report v4 says: the bottom panel compares situation plus counts with the model forecast. It does not label the panel post hoc.
-- Code and data show: the panel comes from a later analysis, after the three campaign reports. In Office, the chosen blend weight is 1.0 in each fold, so "situation plus counts" is pure counts. Office and Contracting score the baseline with no forecast sampling noise, which is a small advantage for the baseline.
-- Effect on the numbers: the printed numbers are as shown. "No clear difference" in Office and Contracting is measured against a baseline with a small built-in advantage.
-- Headline result: no change. Read the panel as post hoc.
+- Report v4 says: the bottom panel compares situation plus counts with the model forecast (`Office −0.033`, `Contracting +0.008`, `Engineering −0.078`), concluding that counts matched or beat the model. It does not label the panel post hoc.
+- Code and data show: the panel comes from a later analysis, after the three campaign reports. In Office, the chosen blend weight is 1.0 in each fold, so "situation plus counts" is pure counts. All three settings scored the count hybrid asymmetrically relative to the LLM's 8 discrete draws:
+  1. At `w = 0` (situation-only), Office and Contracting pass `8 * _dirichlet(board_counts)` into `_smoothed`, applying **double-smoothing shrinkage** toward uniform (producing `−0.0354` bits in Office and `−0.0198` bits in Contracting relative to `model_board`; Engineering's `_integerised_counts` rounds back to the original 8 draws at `w = 0`, giving `0.0000`).
+  2. For `w > 0` (including `w = 1.0` in Office and `w = 0.5` in Engineering), scoring expected/integerised counts without matching 8-draw sampling variance favors the deterministic baseline.
+  3. An intermediate Sept 9 smooth-then-draw correction (`_draw_samples` from `w * count_dist + (1 - w) * _dirichlet(cb)`) introduced an opposite asymmetry for `w < 1` by double-sampling and double-smoothing the board component (`w = 0` drift: `−0.0130` Office, `+0.0070` Contracting, `+0.0199` Engineering). Replacing it with the exact unbiased single-sampled mixture (`k ~ Binomial(m, w)` draws from `count_dist` plus `m − k` draws without replacement from `cb`) satisfies `hybrid(w = 0) − model_board == 0.0000` identically.
+- Effect on the numbers: re-scoring both forecasters via `python -m selfother.stage0 --check-reversal` (`R = 512` replicates, `hybrid_fitted − model_history`, positive favors LLM) gives:
+  - **Office:** unbiased single-sampled `−0.0043 [−0.0620, +0.0560]` (unresolved; symmetric smooth-draw `−0.0211 [−0.0730, +0.0340]`; Sept 9 smooth-draw `−0.0052 [−0.0631, +0.0551]`; v4 was `−0.0327 [−0.0942, +0.0318]`).
+  - **Contracting:** unbiased single-sampled **`+0.0397 [+0.0104, +0.0716]`** (favors LLM: CI > 0 and ≥ 0.038 SESOI); symmetric smooth-draw `+0.0349 [+0.0069, +0.0649]` (CI > 0, classified `unresolved` under the 0.038-bit SESOI rule); Sept 9 smooth-draw `+0.0483 [+0.0171, +0.0819]` (favors LLM); v4 was `+0.0078 [−0.0269, +0.0441]`.
+  - **Engineering (common scorer, fixed v4 weights):** unbiased single-sampled **`+0.0286 [−0.0016, +0.0626]`** (sign flipped, unresolved); symmetric smooth-draw `+0.0169 [−0.0102, +0.0470]` (unresolved); among the fixed-weight variants, only the double-sampled Sept 9 variant (`+0.0398 [+0.0097, +0.0732]`) excluded zero; v4 was `−0.0778 [−0.1184, −0.0335]`.
+  - **Engineering (native-FORGE matched-draw sensitivity, keeping `score_matched` jackknife):** unbiased single-sampled `+0.0099 [−0.0275, +0.0522]` (unresolved); Sept 9 smooth-draw `+0.0235 [−0.0139, +0.0650]` (unresolved).
+  - All matched-draw variants hold report v4's original LOEO blend weights fixed (`Office w = 1.0`, `Contracting w = 0.2/0.3`, `Engineering w = 0.5`) to isolate the scoring fix from weight re-selection.
+- Headline result: **CHANGED under matched 8-draw scoring.** The count hybrid no longer beats the LLM in any setting: Contracting favors the LLM on the primary unbiased scorer (with 95% CI > 0 across every variant), Engineering's count-hybrid win collapses and flips sign to positive (unresolved under fixed v4 weights), and Office stays unresolved. Default Stage 0 preserves the historical v4 numbers in `fig14_record_and_counts.csv`; run `python -m selfother.stage0 --check-reversal` to verify all variants. Note that this correction is specific to the matched 8-draw interface: an analytic count baseline outputting a direct probability vector avoids 8-draw variance, and Office's separate model-reads-a-tally contrast (`+0.0120 [−0.0087, +0.0324]`) is unchanged.
 
 ### "Across nine Office forecasters"
 
@@ -508,6 +515,13 @@ Source notes: `docs/notes/ordinary_errata.md` and `docs/notes/goals_errata.md`.
 - Code and data show: no analysis in the study reasoning scripts or result files produces this statement.
 - Effect on the numbers: the statement cannot be checked from the public data.
 - Headline result: no change. Treat the sentence as not supported by a stored analysis.
+
+### Contracting reasoning extractor duplicated Sonnet trace text (`reason_view.py:67-70`)
+
+- Report v4 says: Contracting target reasoning improved forecasts by `−0.046 [−0.057, −0.030]` bits, and machine summaries of those traces returned forecasts to the no-reasoning level.
+- Code and data show: the legacy LEDGER trace renderer (`ledger-experiments/harness/reason_view.py:67-70`) concatenated `message["reasoning"]` with every `text` entry in `message["reasoning_details"]` before truncating each past turn to 1,200 characters. On OpenRouter Anthropic routes, both fields mirrored the exact same raw reasoning string, doubling every chunk before truncation across 79/231 calls (all `anthropic/claude-sonnet-5`) and altering the rendered prompt at 10 of 13 trace-bearing Sonnet positions (5 of 7 episodes) — and feeding doubled text into the Haiku summarizer in S1.
+- Effect on the numbers: Stage 0 reproduces the historical R1/S1 numbers as collected. Clean deduplicated extraction is implemented in `src/selfother/study/reasoning_extract.py` (with regression coverage in `tests/test_reversal_and_bugs.py`). A completed December 2026 de-duplication and probability-vector pilot on the 13 trace-bearing Sonnet positions (`results/step2_pilot/`, `$1.59` OpenRouter spend) returned a **NO-GO** verdict: deduplicated traces did not beat a mismatched same-model trace from another episode (`clean − mismatched_clean = +0.0580 [−0.1355, +0.3592]`, n=38 pairs), and `clean_summary − clean` was unresolved (`+0.0414 [−0.1782, +0.1659]`, median `0.0000`, n=39).
+- Headline result: qualifies the Contracting reasoning appendix; the follow-up pilot returned NO-GO because episode-specific trace gains were not separated from cross-episode target-style or phase cues.
 
 ### The coverage table Format column
 

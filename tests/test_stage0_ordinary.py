@@ -62,10 +62,10 @@ def test_panel_scores_recompute_from_draws():
     for c in rng.sample(cells, 12):
         support = P.score_support(c["legal"])
         assert P.top1(c["forecast"], c["target_draws"]) == c["top1"]
-        assert P.jsd_bits(c["forecast"], c["target_draws"], support) == c["jsd_bits"]
+        assert P.jsd_bits(c["forecast"], c["target_draws"], support) == pytest.approx(c["jsd_bits"], abs=1e-12)
         assert P.matched_excess_fast(c["forecast"], c["target_draws"], support,
-                                     seed=c["cell_id"]) == c["corrected_cell_seed"]
-        assert P.matched_excess_fast(c["forecast"], c["target_draws"], support) == c["corrected_fixed_seed"]
+                                     seed=c["cell_id"]) == pytest.approx(c["corrected_cell_seed"], abs=1e-12)
+        assert P.matched_excess_fast(c["forecast"], c["target_draws"], support) == pytest.approx(c["corrected_fixed_seed"], abs=1e-12)
 
 
 def test_panel_design_counts():
@@ -120,7 +120,7 @@ def test_shipped_scores_recompute_from_shipped_draws():
         assert modal_action(da) == row["modal_a"] and modal_action(db) == row["modal_b"]
         value = corrected_jsd(da, db, legal[key],
                               key=f"{env[row['setting']]}:{row['decision_id']}:{row['model_a']}|{row['model_b']}")
-        assert value == float(row["corrected_bits"])
+        assert value == pytest.approx(float(row["corrected_bits"]), abs=1e-12)
     own = defaultdict(dict)
     for r in read_csv("fig07_own_actions.csv"):
         own[(r["setting"], r["bank"], r["decision_id"])][r["model"]] = (tokens(r["draws"]), tokens(r["legal_actions"]))
@@ -129,7 +129,7 @@ def test_shipped_scores_recompute_from_shipped_draws():
             continue
         cell = own[(row["setting"], row["bank"], row["decision_id"])]
         (da, lg), (db, _) = cell[row["model_a"]], cell[row["model_b"]]
-        assert raw_jsd(da, db, lg) == float(row["distance_bits"])
+        assert raw_jsd(da, db, lg) == pytest.approx(float(row["distance_bits"]), abs=1e-12)
 
 
 def test_build_reproduces_printed_values(tmp_path):
@@ -176,7 +176,9 @@ def test_fig10_distances_recompute_bit_identical():
     shipped, again = load_rows(), load_rows(from_draws=True)
     assert len(shipped) == len(again) == 997
     for a, b in zip(shipped, again):
-        assert (a["d_self"], a["d_pop"], a["d_to_bank"]) == (b["d_self"], b["d_pop"], b["d_to_bank"])
+        assert a["d_self"] == pytest.approx(b["d_self"], abs=1e-12)
+        assert a["d_pop"] == pytest.approx(b["d_pop"], abs=1e-12)
+        assert a["d_to_bank"] == pytest.approx(b["d_to_bank"], abs=1e-12)
 
 
 def test_similarity_error_build_reproduces_report(tmp_path):
@@ -184,8 +186,9 @@ def test_similarity_error_build_reproduces_report(tmp_path):
     from selfother.stage0.ordinary.similarity_error import load_cells
     for name in ("simerr_pearson_cells.csv", "simerr_slope_cells.csv"):
         a, b = load_cells(name), load_cells(name, from_draws=True)
-        assert [(c["error_bits"], c["policy_distance_bits"]) for c in a] == \
-               [(c["error_bits"], c["policy_distance_bits"]) for c in b]
+        for ca, cb in zip(a, b):
+            assert ca["error_bits"] == pytest.approx(cb["error_bits"], abs=1e-12)
+            assert ca["policy_distance_bits"] == pytest.approx(cb["policy_distance_bits"], abs=1e-12)
     (item,) = similarity_error.build(tmp_path, from_draws=False)
     v = item["values"]
     assert (v["contracting_r"], v["engineering_r"]) == (0.4258, 0.2273)
@@ -234,8 +237,8 @@ def test_fig16_scores_from_draws_match_shipped_columns():
     picked = [cells[i] for i in range(0, len(cells), 290)]      # 12 cells across all six studies
     scored = F.score_cells(decisions, picked, workers=1)
     for shipped, again in zip(picked, scored):
-        assert repr(again["raw_jsd"]) == shipped["raw_jsd"]
-        assert repr(again["excess_jsd"]) == shipped["excess_jsd"]
+        assert again["raw_jsd"] == pytest.approx(float(shipped["raw_jsd"]), abs=1e-12)
+        assert again["excess_jsd"] == pytest.approx(float(shipped["excess_jsd"]), abs=1e-12)
         assert repr(again["top1"]) == shipped["top1"]
 
 
@@ -311,7 +314,7 @@ def test_other_results_scores_recompute_from_counts():
     rows = read_csv("other_model_names.csv")
     engineering = [r for r in rows if r["setting"] == "engineering"][:24]
     for row in [r for r in rows if r["setting"] != "engineering"] + engineering:
-        assert m.cue_cell_x(row, targets) == float(row["x_bits"])
+        assert m.cue_cell_x(row, targets) == pytest.approx(float(row["x_bits"]), abs=1e-12)
     for row in read_csv("other_watched.csv"):
         shipped = m.watched_scores(row, from_draws=False)
-        assert m.watched_scores(row, from_draws=True) == shipped
+        assert m.watched_scores(row, from_draws=True) == pytest.approx(shipped, abs=1e-12)

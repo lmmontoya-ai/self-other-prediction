@@ -26,6 +26,7 @@ import statistics as st
 from collections import Counter
 from pathlib import Path
 
+from selfother.metrics.sums import sequential_sum
 from selfother.stage0.goals._common import (COLORS, INK, NEUTRAL, clustered_ci_mean,
                                             fmt_ci, forest_figure, item, read_csv,
                                             write_table)
@@ -240,7 +241,7 @@ def mix_counts(count_vec, board_vec, legal, weight: float) -> list[int]:
     cp, bp = _dirichlet(count_vec, legal), _dirichlet(board_vec, legal)
     mixed = [weight * c + (1 - weight) * b for c, b in zip(cp, bp)]
     n = FULL_DRAWS
-    total = sum(max(0.0, float(x)) for x in mixed)
+    total = sequential_sum(max(0.0, float(x)) for x in mixed)
     exact = [n * max(0.0, float(x)) / total for x in mixed]
     base = [int(x) for x in exact]
     left = n - sum(base)

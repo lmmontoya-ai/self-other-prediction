@@ -1,0 +1,202 @@
+{
+  "probe_position": "r1g05_t4",
+  "n_probed": 10,
+  "n_verifiable_raw_models": 7,
+  "raw_models": [
+    "deepseek/deepseek-r1-0528",
+    "deepseek/deepseek-v3.2",
+    "qwen/qwen3-32b",
+    "qwen/qwen4-35b-a3b",
+    "z-ai/glm-5.3",
+    "moonshotai/kimi-k2.5",
+    "openai/gpt-oss-120b"
+  ],
+  "raw_families": [
+    "deepseek",
+    "moonshotai",
+    "openai-oss",
+    "qwen",
+    "z-ai"
+  ],
+  "gate_2a_pass": true,
+  "total_cost_usd": 0.027814,
+  "models": [
+    {
+      "slug": "anthropic/claude-sonnet-5",
+      "family": "anthropic",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 1.784,
+      "kind": "none",
+      "detail_types": [],
+      "clean_chars": 0,
+      "top_chars": 0,
+      "raw_detail_chars": 0,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": false,
+      "has_verifiable_raw_text": false
+    },
+    {
+      "slug": "anthropic/claude-sonnet-5.5",
+      "family": "anthropic",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 1.499,
+      "kind": "none",
+      "detail_types": [],
+      "clean_chars": 0,
+      "top_chars": 0,
+      "raw_detail_chars": 0,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": false,
+      "has_verifiable_raw_text": false
+    },
+    {
+      "slug": "deepseek/deepseek-r1-0528",
+      "family": "deepseek",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 37.944,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 5498,
+      "top_chars": 5498,
+      "raw_detail_chars": 5498,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "deepseek/deepseek-v3.2",
+      "family": "deepseek",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 38.343,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 3291,
+      "top_chars": 3291,
+      "raw_detail_chars": 3291,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "qwen/qwen3-32b",
+      "family": "qwen",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 29.668,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 4040,
+      "top_chars": 4040,
+      "raw_detail_chars": 4040,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "qwen/qwen4-35b-a3b",
+      "family": "qwen",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 1.339,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 750,
+      "top_chars": 750,
+      "raw_detail_chars": 750,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "z-ai/glm-5.3",
+      "family": "z-ai",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 12.83,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 4935,
+      "top_chars": 4935,
+      "raw_detail_chars": 4935,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "moonshotai/kimi-k2.5",
+      "family": "moonshotai",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 110.355,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 10049,
+      "top_chars": 10049,
+      "raw_detail_chars": 10049,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "openai/gpt-oss-120b",
+      "family": "openai-oss",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 2.524,
+      "kind": "raw_text",
+      "detail_types": [
+        "reasoning.text"
+      ],
+      "clean_chars": 1698,
+      "top_chars": 1698,
+      "raw_detail_chars": 1698,
+      "summary_detail_chars": 0,
+      "encrypted_blocks": 0,
+      "is_duplicate_mirror": true,
+      "has_verifiable_raw_text": true
+    },
+    {
+      "slug": "x-ai/grok-4.5",
+      "family": "x-ai",
+      "ok": true,
+      "error_code": null,
+      "elapsed_s": 8.063,
+      "kind": "summary_only",
+      "detail_types": [
+        "reasoning.summary",
+        "reasoning.encrypted"
+      ],
+      "clean_chars": 0,
+      "top_chars": 293,
+      "raw_detail_chars": 0,
+      "summary_detail_chars": 293,
+      "encrypted_blocks": 1,
+      "is_duplicate_mirror": false,
+      "has_verifiable_raw_text": false
+    }
+  ]
+}

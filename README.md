@@ -27,17 +27,37 @@ Words used below:
 - Corrected error: the distance above, minus the target's own replay noise. Zero means the forecast is as close as another replay of the target.
 - Count baseline: a simple method with no model. It uses the current situation and counts of the target's past actions.
 
-## The headline result
+## The headline result (and December 2026 correction)
 
-Forecasts improved when the evidence showed stable patterns in the target's behavior.
-In ordinary play, the full record helped in Office and Engineering and did not help in Contracting.
-Yet the count baseline matched or beat the model forecasts where the report tested it.
-With private goals, the action record helped in all three settings, and counts kept most or all of that gain.
-In new situations, examples from the real goal beat weaker evidence, but they showed no measurable advantage beyond counts from the same examples.
+Report version 4 (3 September 2026) originally concluded that simple count-hybrid baselines matched or beat LLM forecasts wherever tested. **Under fair, unbiased matched 8-draw scoring (holding report v4's blend weights fixed), the count hybrid no longer beats the LLM in any setting: Contracting favors the LLM (`+0.0397 [+0.0104, +0.0716]`, 95% CI > 0 across all three variants and clearing the 0.038-bit SESOI on the primary and Sept 9 scorers), Engineering's published count-hybrid win flips sign to positive and becomes unresolved, and Office stays unresolved.**
 
-This does not prove that a model had no inner model of the other agent.
-It shows that accurate forecasts alone are weak evidence for one.
-Simple counts did as well here.
+In Figure 14's bottom panel, the v4 pipeline compared a fractional expected-count vector (Office, Contracting) or deterministic integerised expected counts (Engineering) against 8 noisy LLM draws. That introduced two distinct distortions: (a) at `w = 0` (situation-only), v4 applied `_smoothed` on top of `_dirichlet(board_counts)`, giving double-smoothing shrinkage of `−0.0354` bits in Office and `−0.0198` bits in Contracting; and (b) for `w > 0` (including pure counts `w = 1` in Office and `w = 0.5` in Engineering), scoring the count/blend component without matching 8-draw sampling variance favored the deterministic baseline.
+
+Re-scoring both forecasters on the exact unbiased single-sampled matched 8-draw mixture (`k ~ Binomial(m, w)` draws from counts plus `m − k` draws without replacement from the observed board draws — zero double-sampling, zero double-smoothing, satisfying `hybrid(w = 0) − model_board == 0.0000` identically) via `python -m selfother.stage0 --check-reversal` (offline, ~35 s, `hybrid_fitted − model_history`, **positive favors the LLM**):
+
+| Setting | Published v4 (asymmetric) | Unbiased single-sampled matched-draw (primary) | Primary reading | Symmetric smooth-draw sensitivity | Sept 9 smooth-draw sensitivity |
+|---|---:|---:|---|---:|---:|
+| Office | −0.0327 [−0.0942, +0.0318] | −0.0043 [−0.0620, +0.0560] | Unresolved | −0.0211 [−0.0730, +0.0340] | −0.0052 [−0.0631, +0.0551] |
+| Contracting | +0.0078 [−0.0269, +0.0441] | **+0.0397 [+0.0104, +0.0716]** | **Favors LLM** | +0.0349 [+0.0069, +0.0649] | +0.0483 [+0.0171, +0.0819] |
+| Engineering | −0.0778 [−0.1184, −0.0335] | **+0.0286 [−0.0016, +0.0626]** | **Unresolved (sign flipped)** | +0.0169 [−0.0102, +0.0470] | +0.0398 [+0.0097, +0.0732] |
+
+Important scope notes on this correction:
+
+- **Estimator sensitivity in Contracting and Engineering (fixed v4 blend weights):** All variants above hold report v4's original leave-one-episode-out blend weights fixed (`Office w = 1.0`, `Contracting w = 0.2/0.3`, `Engineering w = 0.5`) to isolate the scoring fix from weight re-selection. In Contracting, the 95% CI excludes zero in all three variants; the primary unbiased scorer (`+0.0397`) and Sept 9 scorer (`+0.0483`) also clear the 0.038-bit SESOI, whereas the symmetric smooth-draw sensitivity (`+0.0349 [+0.0069, +0.0649]`) has CI > 0 but is classified `unresolved` under the 0.038-bit SESOI rule. In Engineering, keeping Engineering's original `score_matched` jackknife estimator with the unbiased single-sampled mixture gives `+0.0099 [−0.0275, +0.0522]` (n=190, 22 episodes, unresolved); among the fixed-weight variants, only the earlier Sept 9 smooth-then-draw variant (`+0.0398 [+0.0097, +0.0732]`) cleared zero, and its own `w = 0` check reveals `+0.0199` bits of double-sampling/double-smoothing penalty against the hybrid.
+- **Interface nuance (8-draw vs. probability-vector deployment):** This correction applies when both forecasters are restricted to 8 discrete action draws. If an analytic count baseline outputs a direct probability vector while the LLM is restricted to 8 discrete draws, the operational comparison can still favor the analytic baseline.
+- **What survives from report v4:** In ordinary play, the action record helped in Office and Engineering and not in Contracting; with private goals, the action record helped in all three settings; in Office's separate experiment where an LLM *reads a tally* instead of an ordered log, tally versus ordered history remains `+0.0120 [−0.0087, +0.0324]`; and in held-out Office transfer (Figure 15), real-goal examples beat weaker evidence but still showed no clear advantage over counts (`+0.006 [−0.059, +0.076]`).
+
+Default `python -m selfother.stage0` preserves the archival reproduction: **906 checked printed values match at the report's printed precision, with 4 additional documented differences**. Use `python -m selfother.stage0 --check-reversal` to verify both the published v4 numbers and all matched-draw variants side by side. See [docs/ERRATA.md](docs/ERRATA.md) for the full audit trail and [docs/LW_POST_DRAFT.md](docs/LW_POST_DRAFT.md) for the write-up.
+
+## December 2026 CoT De-duplication & Go/No-Go Pilot (Step 2)
+
+While auditing the Contracting reasoning appendix, we found that the legacy trace extractor (`reason_view.py:67-70`) concatenated `message["reasoning"]` with `message["reasoning_details"][*]["text"]`, silently doubling Sonnet's traces on 79/231 R1 calls (10/13 trace-bearing positions). Clean deduplicated extraction lives in `src/selfother/study/reasoning_extract.py`.
+
+Before scaling up a prospective CoT-predictability study, we ran a `$1.59` OpenRouter Go/No-Go pilot (`scripts/step2_cot_pilot.py`, Tier-1 tables in `results/step2_pilot/`, offline rebuild via `python scripts/step2_cot_pilot.py --stage analyze-tier1`):
+
+- **Sub-pilot 2a (raw reasoning availability, 10 models across 7 families, $0.03):** **PASS** — 7 of 10 probed models across 5 families (`deepseek`, `qwen`, `z-ai`, `moonshotai`, `openai-oss`) exposed verifiable raw `reasoning.text`, and **all 7 observed raw-text routes** (plus the historical R1 Sonnet 5 logs) mirrored identical text in both `reasoning` and `reasoning_details`. `x-ai/grok-4.5` returned `reasoning.summary` + `reasoning.encrypted` only.
+- **Sub-pilot 2b (13 R1 Sonnet positions × 3 predictors × 6 arms, explicit JSON probability vectors, $1.57):** **230/234 (98.3%) strict valid** (exact legal keys summing to 1 within `1e-6`) and **233/234 (99.6%) scorable** after normalization (3 cells summed to `0.999–1.005`) and up to 1 corrective retry (5 cells involved a second attempt). Deduplicated real traces showed a point-estimate CE reduction over `no_trace` whose 7-episode bootstrap CI spanned zero (`−0.1314 [−0.2726, +0.1854]` bits, median `−0.0985`, n=39; 7-cluster percentile CIs can undercover), while a clean Sonnet trace from a different episode (`mismatched_clean`, n=38 complete pairs) achieved `−0.1870 [−0.3048, −0.0799]` bits (median `−0.1243`), leaving `clean − mismatched_clean = +0.0580 [−0.1355, +0.3592]` (median `+0.0212`, n=38) and `clean_summary − clean = +0.0414 [−0.1782, +0.1659]` (median `0.0000`, n=39).
+- **Verdict: NO-GO** for scaling a prospective trace-vs-summary study in stock LEDGER: the pilot missed the decision gate and leaves the mechanism unresolved (cross-episode target style, phase cues, and calibration are plausible explanations). Full numbers: [results/step2_pilot/pilot_summary.md](results/step2_pilot/pilot_summary.md).
 
 ## Quick start: Stage 0
 
@@ -84,6 +104,7 @@ Stage 0 takes about 1 to 4 minutes on a laptop CPU.
 The sample above is one observed run (about 103 seconds in total). A slower or busy machine can take longer.
 Use `python -m selfother.stage0 --area ordinary` or `--area goals` to run one area only.
 Add `--from-draws` to recompute each cell score from the stored draws. That path is slower and gives the same outputs.
+Run `python -m selfother.stage0 --check-reversal` (offline, ~35 s) to reproduce both the published v4 Figure 14 count-hybrid numbers and the corrected matched-draw numbers (writing `out/reversal_check.json` and `out/reversal_check.md`).
 
 Outputs go to `out/`, in `out/ordinary/` and `out/goals/`, as CSV, Markdown, PNG and SVG files.
 The runner checks each printed number against `results/expected/ordinary.json` and `results/expected/goals.json`.
@@ -92,8 +113,8 @@ One clean reference run is stored in `results/reference/`.
 The 4 documented differences are display or caption cases. See [docs/ERRATA.md](docs/ERRATA.md).
 
 To run the tests, use `python -m pytest -q`.
-With the `[dev]` extra only, 130 tests pass and 10 are skipped. That took about 172 seconds in one observed run.
-With the environments installed (see Stages below), 177 tests pass and none is skipped. That took about 233 seconds in one observed run.
+With the `[dev]` extra only, 136 tests pass and 10 are skipped (including regression tests for the Figure 14 reversal, the `w = 0` identity diagnostic, the legacy reasoning duplicate-field bug, Python 3.12+ rounding, and offline Step 2 Tier-1 verification).
+With the environments installed (see Stages below), the environment-dependent Stage 1 tests also run.
 The skipped tests need the environments.
 
 ## Check a claim
@@ -112,7 +133,7 @@ The full list is in [docs/CLAIMS.md](docs/CLAIMS.md).
 | The target reasoning helped only in Contracting (reasoning appendix) | `python -m selfother.stage0 --area ordinary` | `out/ordinary/appendix_reasoning_target.csv` |
 | A live goal moved behavior in Office and Engineering; no overall move was found in Contracting (Figure 11) | `python -m selfother.stage0 --area goals` | `out/goals/fig11_goal_effect.csv` |
 | Models often named the goal in readable reasoning, with a weaker link to the action (Figure 13) | `python -m selfother.stage0 --area goals` | `out/goals/fig13_goal_attention.csv` |
-| The action record helped with private goals, and counts matched or beat the model (Figure 14) | `python -m selfother.stage0 --area goals` | `out/goals/fig14_record_and_counts.csv` |
+| The action record helped with private goals (Figure 14, top); bottom-panel count-hybrid advantage **disappears** under matched 8-draw scoring (Contracting favors LLM; Engineering flips sign and becomes unresolved) | `python -m selfother.stage0 --check-reversal` | `out/reversal_check.md`, `out/goals/fig14_record_and_counts.csv` |
 | Goals were named correctly in 85% (Office), 32% (Contracting) and 62% (Engineering) of cases; chance is 33% | `python -m selfother.stage0 --area goals` | `out/goals/goal_naming.csv` |
 | In new situations, real-goal examples showed no advantage beyond counts (Figure 15) | `python -m selfother.stage0 --area goals` | `out/goals/fig15_transfer.csv` |
 
@@ -200,10 +221,9 @@ See [docs/PROVENANCE.md](docs/PROVENANCE.md) for what a reader can check and wha
 - The settings are synthetic and use small, fixed action menus.
 - Each kind of setting appears once. The results cover these models in these settings, not every multi-agent task.
 - Goals were private but not hidden on purpose. Targets had no reason to hide them.
-- Forecast distributions used 8 or 16 samples per decision, so one decision alone is noisy.
+- Forecast distributions used 8 or 16 samples per decision, so one decision alone is noisy, and comparing sampled LLM draws against noiseless analytic distributions creates a systematic scoring bias (see the December 2026 correction above).
 - The Engineering goal effect is interim. A second 60-game run stopped at 56 games and has not been analyzed.
-- Counts matched the model forecasts. That does not show what a model computed inside.
-- Some method sentences in report version 4 differ from the code that ran. The printed numbers still rebuild, with the cases in [docs/ERRATA.md](docs/ERRATA.md).
+- Some method sentences and one headline comparison in report version 4 differ from fair matched-draw re-scoring or the code that ran. Historical printed numbers still rebuild in Stage 0, with all documented cases in [docs/ERRATA.md](docs/ERRATA.md).
 
 ## Citation
 
